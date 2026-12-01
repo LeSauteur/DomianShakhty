@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "batchId": "kovaleva-20261201",
+  "approval": {
+    "confirmed": true,
+    "date": "2026-12-01",
+    "note": "Поручение пользователя от 01.12.2026: выставить с имеющимися данными и опубликовать"
+  },
+  "sources": [
+    {
+      "fingerprint": "иннаковалеваinnakovaleva75mailru|1a22c98a411302cb",
+      "listingId": "shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya",
+      "assignedAgentId": "inessa-kovaleva",
+      "agentAssignmentNote": null,
+      "from": "Инна Ковалева <innakovaleva75@mail.ru>",
+      "id": "1a22c98a411302cb",
+      "photos": [
+        {
+          "name": "image-30-11-26-04-09.jpeg",
+          "outputPath": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/hero.webp",
+          "sourceSha256": "5d54a79e8a71e6da74c38eef13f1b22924dbc47ddbe5e245b56c88f1a3c67779",
+          "outputSha256": "ad99a73399f63dafada2d44d62a0ece4fbfde08216517ae0a36db07eb13c4103"
+        },
+        {
+          "name": "image-30-11-26-04-08.jpeg",
+          "outputPath": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/01.webp",
+          "sourceSha256": "2c4076bd15670e084c761c31c60a89cc44b46032803e4267b9b9ede90fe10fda",
+          "outputSha256": "7c67e85702c272af75adb5a08a7defaba2c08e8e09c97ff8eccb439d706ffebb"
+        },
+        {
+          "name": "image-30-11-26-04-10.jpeg",
+          "outputPath": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/02.webp",
+          "sourceSha256": "5407c9cda94712107a84f4392791b7722888fbccc9a14a4f5c3c646d1e9527c0",
+          "outputSha256": "9f76182fe61cd935e20b3ec8d641ed6f0dc3c5673de86ab912aa1b1758d88bfd"
+        }
+      ]
+    },
+    {
+      "fingerprint": "иннаковалеваinnakovaleva75mailru|1a230a7e8d417c15",
+      "listingId": "shk-h30-naselennyy-punkt-i-adres-utochnyayutsya",
+      "assignedAgentId": "inessa-kovaleva",
+      "agentAssignmentNote": null,
+      "from": "Инна Ковалева <innakovaleva75@mail.ru>",
+      "id": "1a230a7e8d417c15",
+      "photos": [
+        {
+          "name": "image-01-12-26-11-07-2.jpg",
+          "outputPath": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/hero.webp",
+          "sourceSha256": "bd8a53de80546621f02cce4e7193b8c35324080c11b441a6e4492368b6fa66bd",
+          "outputSha256": "61f2ef8dfe579a475a7b0f004ec324d829214ea6c3d2e60a8739799d070dc4b4"
+        },
+        {
+          "name": "image-01-12-26-11-07-3.jpg",
+          "outputPath": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/01.webp",
+          "sourceSha256": "32cd2e848eb82368c2a30cc4ba751fda66934428045af3d3598295839ca3afd6",
+          "outputSha256": "d35b94f6b402116da0d1121d3844608b95d3d53622efd5bfb816fab569746407"
+        },
+        {
+          "name": "image-01-12-26-11-07.jpg",
+          "outputPath": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/02.webp",
+          "sourceSha256": "f5928446c4960ac976020239184878a30f33fe3a29102717ca4f75452a3ebc54",
+          "outputSha256": "729631d6cdf4d00b71c59477a1bb31339b430d16148220e12b2f4445fc359221"
+        },
+        {
+          "name": "image-01-12-26-11-07-1.jpg",
+          "outputPath": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/03.webp",
+          "sourceSha256": "57aefd7835544a6f243670355532412790f3db2de04f4c4a6a12d6314576a10f",
+          "outputSha256": "114e27717e0bce4e143c81efd7da77c7b76a06a716d944d379f9d491691130c9"
+        }
+      ],
+      "originalAttachments": [
+        {
+          "original": "image-01-12-26-11-07-1.heic",
+          "size_bytes": 1151829,
+          "sha256": "19980e1c24484fa83a6d62ede0b55abdd16398c9205e44f71390abfa2c9c4856",
+          "converted": "image-01-12-26-11-07-1.jpg",
+          "converted_size": 2044425,
+          "converted_sha256": "57aefd7835544a6f243670355532412790f3db2de04f4c4a6a12d6314576a10f"
+        },
+        {
+          "original": "image-01-12-26-11-07-2.heic",
+          "size_bytes": 1823606,
+          "sha256": "5d8f2df11129d4f6f1918a7ebb2498a38c110894a26aac7ae3b3d7d0c5038eef",
+          "converted": "image-01-12-26-11-07-2.jpg",
+          "converted_size": 3249142,
+          "converted_sha256": "bd8a53de80546621f02cce4e7193b8c35324080c11b441a6e4492368b6fa66bd"
+        },
+        {
+          "original": "image-01-12-26-11-07-3.heic",
+          "size_bytes": 1406975,
+          "sha256": "10b6579f5599b0348a84a2cd25dc30d78c9e63d96be77b595d1431e97acf42ec",
+          "converted": "image-01-12-26-11-07-3.jpg",
+          "converted_size": 2810120,
+          "converted_sha256": "32cd2e848eb82368c2a30cc4ba751fda66934428045af3d3598295839ca3afd6"
+        },
+        {
+          "original": "image-01-12-26-11-07.heic",
+          "size_bytes": 1661221,
+          "sha256": "1dd52ac26e6b056e3507563be5fb5b34932d8d1551637014b3a5d523518fc9ff",
+          "converted": "image-01-12-26-11-07.jpg",
+          "converted_size": 2981079,
+          "converted_sha256": "f5928446c4960ac976020239184878a30f33fe3a29102717ca4f75452a3ebc54"
+        }
+      ],
+      "conversion": "HEIC в JPEG с сохранением ориентации; исходные размеры сверены с Gmail, SHA-256 исходных и преобразованных файлов приведены выше."
+    }
+  ],
+  "added": [
+    {
+      "kind": "listing",
+      "id": "shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya",
+      "agentId": "inessa-kovaleva",
+      "price": 2900000,
+      "photoCount": 3
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h30-naselennyy-punkt-i-adres-utochnyayutsya",
+      "agentId": "inessa-kovaleva",
+      "price": null,
+      "photoCount": 4
+    }
+  ]
+}

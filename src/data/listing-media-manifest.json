@@ -1025,5 +1025,24 @@
       "19.webp",
       "20.webp"
     ]
+  },
+  {
+    "id": "shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya",
+    "status": "done",
+    "files": [
+      "hero.webp",
+      "01.webp",
+      "02.webp"
+    ]
+  },
+  {
+    "id": "shk-h30-naselennyy-punkt-i-adres-utochnyayutsya",
+    "status": "done",
+    "files": [
+      "hero.webp",
+      "01.webp",
+      "02.webp",
+      "03.webp"
+    ]
   }
 ]
