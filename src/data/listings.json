@@ -6164,5 +6164,109 @@
         "height": 896
       }
     ]
+  },
+  {
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "title": "Двухкомнатная квартира 43 м² — район Олимпийского",
+    "location": "unspecified",
+    "address": "Район Олимпийского, населённый пункт и адрес уточняются",
+    "area": 43,
+    "rooms": 2,
+    "price": 2900000,
+    "description": "Двухкомнатная квартира площадью 43 м² в районе Олимпийского. Изолированная планировка, раздельный санузел. Пятый этаж, над квартирой технический этаж. Квартира расположена в середине дома, по информации агента, очень тёплая. Документы готовы к продаже.",
+    "features": [
+      "43 м²",
+      "2 комнаты",
+      "5 этаж",
+      "Раздельный санузел"
+    ],
+    "agentId": "inessa-kovaleva",
+    "id": "shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-01",
+    "pageUpdatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-01",
+    "verifiedBy": "Поручение пользователя от 01.12.2026: выставить с имеющимися данными и опубликовать",
+    "descriptionOriginal": "Продается двух комнатная квартира 43 кв , район Олимпийского. Изолированна планировка, сан узел раздельный. Пятый этаж с тех этажом. Квартира очень теплая в середине дома.\n\nЦена 2900000\n\nДокументы в порядке, готовы к продаже.\n\n#квартира #ипотека #купить квартиру\n\nВ карточку Ковалевой Инессе\n\nОтправлено из мобильной Почты Mail",
+    "image": {
+      "src": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/hero.webp",
+      "alt": "Двухкомнатная квартира 43 м² — район Олимпийского",
+      "width": 675,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/01.webp",
+        "alt": "Двухкомнатная квартира 43 м² — район Олимпийского: фотография 2",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a30-rayon-olimpiyskogo-naselennyy-punkt-i-adres-utochnyayutsya/02.webp",
+        "alt": "Двухкомнатная квартира 43 м² — район Олимпийского: фотография 3",
+        "width": 675,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "type": "house-secondary",
+    "format": "secondary",
+    "title": "Дом 70 м² на участке 17 соток",
+    "location": "unspecified",
+    "address": "Населённый пункт и адрес уточняются",
+    "area": 70,
+    "landArea": 17,
+    "rooms": 3,
+    "description": "Дом площадью 70 м² на участке 17 соток. Три комнаты, оборудованная кухня, санузел совмещён с ванной. Выполнен аккуратный ремонт. Газовое отопление, центральное водоснабжение, септик, подключён Wi-Fi. Земля под ИЖС, есть место для сада или огорода. К дому ведёт асфальтированная дорога. Цена уточняется.",
+    "features": [
+      "70 м²",
+      "17 соток",
+      "3 комнаты",
+      "Газовое отопление",
+      "Центральное водоснабжение",
+      "Септик"
+    ],
+    "agentId": "inessa-kovaleva",
+    "id": "shk-h30-naselennyy-punkt-i-adres-utochnyayutsya",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-01",
+    "pageUpdatedAt": "2026-12-01",
+    "verifiedAt": "2026-12-01",
+    "verifiedBy": "Поручение пользователя от 01.12.2026: выставить с имеющимися данными и опубликовать",
+    "descriptionOriginal": "Продается уютный дом площадью 70 м², на участке 17 соток. В доме три комнаты, светлые и просторные, что создает атмосферу уюта и комфорта. Кухня оборудована всем необходимым для приготовления пищи.Дом оснащен газовым отоплением, центральным водоснабжением и септиком. Для удобства подключен Wi-Fi. На участке есть возможность организовать сад или огород благодаря наличию земли под ИЖС. Асфальтированная дорога обеспечивает удобный подъезд к дому.Внутри дома выполнен аккуратный ремонт, стены оформлены обоями с приятным рисунком. Сан узел совмещен с ванной .\n\nКарточка Ковалёва Инесса\nОтправлено из мобильной Почты Mail",
+    "image": {
+      "src": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/hero.webp",
+      "alt": "Дом 70 м² на участке 17 соток",
+      "width": 675,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/01.webp",
+        "alt": "Дом 70 м² на участке 17 соток: фотография 2",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/02.webp",
+        "alt": "Дом 70 м² на участке 17 соток: фотография 3",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h30-naselennyy-punkt-i-adres-utochnyayutsya/03.webp",
+        "alt": "Дом 70 м² на участке 17 соток: фотография 4",
+        "width": 675,
+        "height": 1200
+      }
+    ]
   }
 ]
