@@ -164,7 +164,8 @@ test('the privacy notice offers a separate choice before either counter loads', 
   await page.route('https://mc.yandex.ru/**', route => route.fulfill({ contentType: 'text/javascript', body: '' }));
   await page.goto('/privacy.html');
   const scripts = page.locator('script[src*="mc.yandex.ru"], script[src*="googletagmanager.com"]');
-  await expect(page.locator('.analytics-consent a')).toHaveAttribute('href', '/privacy.html');
+  await expect(page.locator('.analytics-consent a[href="/privacy.html"]')).toBeVisible();
+  await expect(page.locator('.analytics-consent a[href="/cookies.html"]')).toBeVisible();
   await expect(scripts).toHaveCount(0);
   await page.locator('[data-analytics-decline]').click();
   await page.reload();

@@ -147,7 +147,7 @@
     var notice = document.createElement("aside");
     notice.className = "analytics-consent";
     notice.setAttribute("aria-label", "Аналитика сайта");
-    notice.innerHTML = '<p>Разрешить аналитические cookies для улучшения сайта? Подробности — в <a href="' + config.basePath + '/privacy.html">политике обработки данных</a>.</p><div><button type="button" data-analytics-accept>Разрешить</button><button type="button" data-analytics-decline>Отказаться</button></div>';
+    notice.innerHTML = '<p>Разрешить аналитические cookies для улучшения сайта? Подробности — в <a href="' + config.basePath + '/cookies.html">политике cookie</a> и <a href="' + config.basePath + '/privacy.html">политике обработки данных</a>.</p><div><button type="button" data-analytics-accept>Разрешить</button><button type="button" data-analytics-decline>Отказаться</button></div>';
     document.body.appendChild(notice);
     notice.addEventListener("click", function (event) {
       var accepted = event.target.hasAttribute("data-analytics-accept");

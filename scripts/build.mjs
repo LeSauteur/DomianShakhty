@@ -8,12 +8,12 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { renderLegacyRedirect, validateLegacyRedirects } from "../src/legacy-redirects.mjs";
 import { EVENING_HOME_PATH, renderEveningHome } from "../src/evening-home.mjs";
+import { legalPages } from "../src/legal.mjs";
 import {
   createContext,
   render404,
   renderCommercialPage,
   renderContacts,
-  renderDetails,
   renderGuide,
   renderGuidesIndex,
   renderHome,
@@ -28,7 +28,7 @@ import {
   renderLocationsIndex,
   renderPerson,
   renderTeam,
-  renderPrivacy,
+  renderLegalPage,
   renderThanks
 } from "../src/templates.mjs";
 
@@ -136,8 +136,7 @@ for (const guide of guides) publish(`guides/${guide.slug}.html`, renderGuide(ctx
 publish("team/index.html", renderTeam(ctx));
 for (const person of team.filter((item) => item.verified === true)) publish(`team/${person.slug || person.id}.html`, renderPerson(ctx, person));
 publish("contacts.html", renderContacts(ctx));
-publish("details.html", renderDetails(ctx));
-publish("privacy.html", renderPrivacy(ctx));
+for (const path of Object.keys(legalPages)) publish(path, renderLegalPage(ctx, path));
 publish("thanks.html", renderThanks(ctx));
 publish("404.html", render404(ctx));
 

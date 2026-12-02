@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
-import { createContext, renderHome, renderLocation, renderPrivacy } from "../src/templates.mjs";
+import { createContext, renderHome, renderLocation, renderLegalPage } from "../src/templates.mjs";
 
 const root = path.resolve("dist");
 const config = JSON.parse(fs.readFileSync("site.config.json", "utf8"));
@@ -35,20 +35,22 @@ test("critical styles and scripts use one content-derived cache version", () => 
 for (const ga4Id of [null, "G-TEST123456"]) for (const metrikaId of [null, 12345678]) {
   test(`privacy policy matches GA4=${Boolean(ga4Id)} and Metrika=${Boolean(metrikaId)}`, () => {
     for (const web3formsAccessKey of [null, "test-only-placeholder"]) {
-      const html = renderPrivacy(createContext({ ...config, ga4Id, metrikaId, web3formsAccessKey }, { locations: [], team: [] }));
-      const section = (heading) => html.match(new RegExp(`<h2>${heading}</h2><p>([^<]+)</p>`, "u"))?.[1];
-      const analytics = section("7. Аналитика");
-      const external = section("5. Внешние сервисы");
+      const ctx = createContext({ ...config, ga4Id, metrikaId, web3formsAccessKey }, { locations: [], team: [] });
+      const html = renderLegalPage(ctx, "privacy.html");
+      const section = (heading) => html.match(new RegExp(`<h2>${heading}</h2>([\\s\\S]+?)</section>`, "u"))?.[1];
+      const analytics = section("8. Веб-аналитика и технологии хранения");
+      const external = section("7. Web3Forms и передача обработчикам");
       assert.ok(analytics);
       assert.ok(external);
       assert.equal(analytics.includes("Google Analytics 4"), Boolean(ga4Id));
       assert.equal(analytics.includes("Яндекс Метрика"), Boolean(metrikaId));
-      assert.equal(external.includes("Web3Forms"), Boolean(web3formsAccessKey));
-      assert.equal(external.includes("разделе 7"), Boolean(ga4Id || metrikaId));
+      assert.equal(external.includes("https://api.web3forms.com/submit"), Boolean(web3formsAccessKey));
       if (ga4Id || metrikaId) {
-        assert.match(analytics, /только после отдельного согласия.*могут использовать аналитические cookies/u);
-        assert.match(analytics, /В события аналитики не включаются имя, телефон, email и текст обращения/u);
-        assert.match(analytics, /Отказ не мешает пользоваться сайтом/u);
+        assert.match(analytics, /только после отдельного согласия/u);
+        assert.match(analytics, /Содержимое форм в события аналитики не передаётся/u);
+        const cookies = renderLegalPage(ctx, "cookies.html");
+        assert.match(cookies, /Аналитические cookie и идентификаторы могут использоваться.*после отдельного согласия/u);
+        assert.match(cookies, /Отказ не мешает пользоваться сайтом/u);
       } else {
         assert.match(analytics, /Счётчики аналитики сейчас не подключены/u);
       }

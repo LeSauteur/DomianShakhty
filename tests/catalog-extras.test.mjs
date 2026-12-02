@@ -16,6 +16,11 @@ test('catalog districts reuse the map classification without fuzzy text alternat
 });
 test('public output has no banned defensive copy; existing SEO remains in source',()=>{
  for(const file of fs.readdirSync('dist',{recursive:true}).filter(f=>/\.(?:html|js|json|xml|txt)$/u.test(f))){
-  assert.doesNotMatch(fs.readFileSync('dist/'+file,'utf8'),/Данные на|уточните график|проверенными данными|не является|публичной офертой/iu,file);
+  const content = fs.readFileSync('dist/'+file,'utf8');
+  // The text of the imported legal documents uses required legal formulations.
+  const publicCopy = content.includes('<body data-page-type="legal">')
+    ? content.replace(/<article class="legal-content container">[\s\S]+?<\/article>/u, "")
+    : content;
+  assert.doesNotMatch(publicCopy,/Данные на|уточните график|проверенными данными|не является|публичной офертой/iu,file);
  }
 });

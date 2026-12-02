@@ -3281,6 +3281,7 @@ textarea {
 .legal-content {
   max-width: 900px;
   padding-block: var(--section-space);
+  overflow-wrap: anywhere;
 }
 
 .legal-content section {
@@ -3291,6 +3292,12 @@ textarea {
 
 .legal-content h2 {
   font-size: clamp(1.55rem, 3vw, 2.5rem);
+}
+
+.legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
 }
 
 .status-page {
