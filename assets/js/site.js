@@ -2,13 +2,22 @@
   "use strict";
 
   var config = window.DOMIAN_SITE_CONFIG || {};
-  var allowedAnalyticsKeys = ["page_type", "object_type", "object_id", "location", "source_section", "source_cta", "interaction", "filter_name", "filter_value", "agent_id", "office_id", "placement", "event_type", "format", "contact_id", "contact_role"];
+  var allowedAnalyticsKeys = ["page_type", "object_type", "object_id", "location", "source_section", "interaction", "filter_name", "office_id", "placement", "event_type", "format", "contact_role", "form_type", "contact_method"];
   var allowedAttributionKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "yclid", "gclid"];
+  // Only known public values are safe to expose to third-party scripts.
+  var safeUrlValues = {
+    utm_source: ["yandex", "google", "telegram", "max", "agent", "office"],
+    utm_medium: ["cpc", "organic", "social", "referral", "email", "share", "qr", "status"],
+    utm_campaign: ["listing_promo"],
+    type: ["all", "apartments", "houses", "lands", "commercial", "parking"],
+    district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy"]
+  };
+  var safeHashes = ["", "#request", "#lead-form-section", "#hot-offers", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
   var allowedEvents = [
     "catalog_filter_use", "property_card_open", "construction_interest", "project_open",
     "guide_to_catalog", "guide_to_lead", "location_to_construction", "map_click",
     "phone_click", "phone_reveal", "promo_open", "promo_download", "promo_copy_text", "promo_copy_link", "promo_qr_download", "email_click", "telegram_click", "max_click",
-    "lead_form_view", "lead_form_open",
+    "lead_form_view", "lead_form_open", "lead_form_start", "messenger_click",
     "lead_form_submit_attempt", "lead_form_success", "lead_form_error", "mortgage_interaction"
   ];
 
@@ -19,13 +28,47 @@
   function analyticsEnvironmentBlocked() {
     var host = (window.location.hostname || "").toLowerCase();
     var qa = new URLSearchParams(window.location.search || "").get("qa") === "1";
-    return (!config.ga4Id) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
+    return (!config.ga4Id && !config.metrikaId) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
   }
 
   function analyticsDisabled() {
     var consent = "";
     try { consent = window.localStorage.getItem("domian_analytics_consent") || ""; } catch (_error) { /* optional */ }
-    return analyticsEnvironmentBlocked() || consent !== "accepted";
+    return analyticsEnvironmentBlocked() || consent !== "accepted" || !analyticsUrlSafe();
+  }
+
+  // The Metrika library can read raw URL and referrer independently of hit options.
+  function safeAnalyticsUrl(url) {
+    if (url.username || url.password) return false;
+    var safe = true;
+    url.searchParams.forEach(function (value, key) {
+      if (!safeUrlValue(key, value)) safe = false;
+    });
+    return safe && safeHashes.indexOf(url.hash) !== -1;
+  }
+
+  function safeUrlValue(key, value) {
+    if (key === "utm_content") return (config.analyticsListingIds || []).indexOf(value) !== -1;
+    return Object.prototype.hasOwnProperty.call(safeUrlValues, key) && safeUrlValues[key].indexOf(value) !== -1;
+  }
+
+  function analyticsUrlSafe() {
+    if (!safeAnalyticsUrl(new URL(window.location.href))) return false;
+    var canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) return false;
+    try {
+      var path = new URL(canonical.href).pathname.replace(/\/index\.html$/u, "/");
+      if (path !== window.location.pathname.replace(/\/index\.html$/u, "/")) return false;
+    } catch (_error) { return false; }
+    if (!document.referrer) return true;
+    try {
+      var referrer = new URL(document.referrer);
+      if (!safeAnalyticsUrl(referrer)) return false;
+      if (referrer.origin === window.location.origin) return (config.analyticsPaths || []).indexOf(referrer.pathname) !== -1;
+      var hosts = ["google.com", "www.google.com", "google.ru", "www.google.ru", "yandex.ru", "www.yandex.ru", "yandex.com", "www.yandex.com", "t.me", "max.ru"];
+      return hosts.indexOf(referrer.hostname) !== -1 && ["/", "/search", "/yandsearch", "/url", "/results"].indexOf(referrer.pathname) !== -1;
+    }
+    catch (_error) { return false; }
   }
 
   window.DOMIAN_ANALYTICS_DISABLED = analyticsDisabled();
@@ -33,10 +76,9 @@
   function analyticsPageUrl() {
     var source = new URLSearchParams(window.location.search || "");
     var safe = new URLSearchParams();
-    allowedAttributionKeys.forEach(function (key) {
+    ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function (key) {
       var value = source.get(key);
-      if (!value) return;
-      safe.set(key, value.slice(0, 200));
+      if (value && safeUrlValue(key, value)) safe.set(key, value);
     });
     var query = safe.toString();
     return window.location.origin + window.location.pathname + (query ? "?" + query : "");
@@ -46,7 +88,9 @@
     var safe = {};
     allowedAnalyticsKeys.forEach(function (key) {
       if (!params || params[key] == null || params[key] === "") return;
-      safe[key] = String(params[key]).trim().replace(/[^a-zа-яё0-9_-]+/giu, "_").slice(0, 64);
+      var value = String(params[key]).trim();
+      if (/@|\+?\d[\d\s().-]{8,}/u.test(value)) return;
+      safe[key] = value.replace(/[^a-zа-яё0-9_-]+/giu, "_").slice(0, 64);
     });
     return safe;
   }
@@ -61,19 +105,35 @@
 
   function track(name, params) {
     if (allowedEvents.indexOf(name) === -1) return;
-    if (window.DOMIAN_ANALYTICS_DISABLED) return;
+    if (window.DOMIAN_ANALYTICS_DISABLED || !analyticsUrlSafe()) return;
     var safe = cleanParams(params || {});
     try {
       if (typeof window.DOMIAN_ANALYTICS_TEST_HOOK === "function") {
         window.DOMIAN_ANALYTICS_TEST_HOOK(name, safe);
       }
-      if (config.ga4Id && typeof window.gtag === "function") window.gtag("event", name, safe);
+      if (config.ga4Id && typeof window.gtag === "function") { try { window.gtag("event", name, safe); } catch (_error) { /* independent transports */ } }
+      if (config.metrikaId && initMetrika.started && typeof window.ym === "function") { try { window.ym(config.metrikaId, "reachGoal", name, safe); } catch (_error) { /* independent transports */ } }
     } catch (_error) {
       // Analytics never interrupts the site.
     }
   }
 
   window.domianTrack = track;
+
+  function initMetrika() {
+    if (window.DOMIAN_ANALYTICS_DISABLED || !config.metrikaId || initMetrika.started || !analyticsUrlSafe()) return;
+    initMetrika.started = true;
+    if (typeof window.ym !== "function") {
+      window.ym = function () { (window.ym.a = window.ym.a || []).push(arguments); };
+      window.ym.l = Date.now();
+      var script = document.createElement("script");
+      script.async = true;
+      script.src = "https://mc.yandex.ru/metrika/tag.js";
+      document.head.appendChild(script);
+    }
+    window.ym(config.metrikaId, "init", { defer: true, clickmap: false, trackLinks: false, webvisor: false, trackHash: false });
+    window.ym(config.metrikaId, "hit", analyticsPageUrl(), { referer: analyticsReferrerUrl(), title: document.title });
+  }
 
   function initGa4() {
     if (window.DOMIAN_ANALYTICS_DISABLED || !config.ga4Id || typeof window.gtag === "function") return;
@@ -104,8 +164,9 @@
       try { window.localStorage.setItem("domian_analytics_consent", accepted ? "accepted" : "declined"); } catch (_error) { /* optional */ }
       notice.remove();
       if (accepted) {
-        window.DOMIAN_ANALYTICS_DISABLED = false;
+        window.DOMIAN_ANALYTICS_DISABLED = analyticsDisabled();
         initGa4();
+        initMetrika();
         window.dispatchEvent(new Event("domian:analytics-ready"));
       }
     });
@@ -487,12 +548,23 @@
         var scope = explicit.closest('[data-object-id]');
         var eventName = explicit.getAttribute('data-analytics');
         var details = { page_type: document.body.dataset.pageType || "" };
+        if (eventName === 'telegram_click' || eventName === 'max_click') { details.contact_method = eventName === 'telegram_click' ? 'telegram' : 'max'; eventName = 'messenger_click'; }
         if (scope) Object.assign(details, { object_id: scope.dataset.objectId, agent_id: scope.dataset.agentId, office_id: scope.dataset.officeId, placement: scope.dataset.placement, event_type: eventName, contact_id: scope.dataset.contactId, contact_role: scope.dataset.contactRole });
         if (!scope && eventName === 'phone_click' && document.body.dataset.listingObjectId) Object.assign(details, { object_id: document.body.dataset.listingObjectId, placement: explicit.closest('header') ? 'header' : explicit.closest('footer') ? 'footer' : 'page', event_type: eventName });
         track(eventName, details);
       }
       if (!link) return;
       var href = link.getAttribute("href") || "";
+      if (!explicit) {
+        if (/^tel:/i.test(href)) track("phone_click", { page_type: document.body.dataset.pageType || "" });
+        else if (/^mailto:/i.test(href)) track("email_click", { page_type: document.body.dataset.pageType || "" });
+        else if (!link.closest('.listing-share')) {
+          var host = "";
+          try { host = new URL(href, window.location.href).hostname.toLowerCase(); } catch (_error) { /* invalid link */ }
+          var method = host === 't.me' ? 'telegram' : host === 'max.ru' ? 'max' : '';
+          if (method) track("messenger_click", { page_type: document.body.dataset.pageType || "", contact_method: method });
+        }
+      }
       var category = link.getAttribute("data-lead-category") || "";
       if (href.indexOf("#lead-form-section") !== -1 || category) {
         var label = link.getAttribute("data-lead-label") || link.textContent.trim().slice(0, 64);
@@ -1035,6 +1107,7 @@
   initReviewWidgets();
   persistAttribution();
   initGa4();
+  initMetrika();
   initAnalyticsConsent();
   initThanks();
   initHeader();

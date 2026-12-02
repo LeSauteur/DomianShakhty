@@ -287,8 +287,8 @@ test("confirmed social links emit allowlisted events without PII", async ({ page
     await link.click();
   }
   events.push(...await page.evaluate(() => window.__domianEvents));
-  expect(events.map((item) => item.name)).toEqual(Object.keys(expected));
-  expect(events.every((item) => JSON.stringify(item.params) === '{"page_type":"contact"}')).toBe(true);
+  expect(events.map((item) => item.name)).toEqual(['messenger_click', 'messenger_click']);
+  expect(events.map((item) => item.params)).toEqual([{page_type:'contact',contact_method:'telegram'},{page_type:'contact',contact_method:'max'}]);
 });
 
 test("Maria portrait is responsive, dimensioned and loads on trust pages", async ({ page }) => {
@@ -474,7 +474,7 @@ test("lead analytics never receives entered personal data", async ({ page }) => 
   expect(payload).not.toContain("123-45-67");
 });
 
-test("GA4 preserves advertising attribution but omits personal URL parameters", async ({ page }) => {
+test("both analytics transports are blocked on unsafe URLs and referrers", async ({ page }) => {
   const runtime = { basePath: "", analyticsTestMode: true, metrikaId: "12345678", ga4Id: "G-TEST123456", web3formsAccessKey: null };
   await page.route("**/assets/js/site-config.js*", (route) => route.fulfill({ contentType: "text/javascript", body: `window.DOMIAN_SITE_CONFIG=Object.freeze(${JSON.stringify(runtime)});` }));
   await page.route("https://mc.yandex.ru/**", (route) => route.fulfill({ contentType: "text/javascript", body: "" }));
@@ -485,25 +485,18 @@ test("GA4 preserves advertising attribution but omits personal URL parameters", 
   await page.locator("[data-analytics-accept]").click();
   await expect(page.locator(".analytics-consent")).toHaveCount(0);
   expect(await page.locator('script[src*="mc.yandex.ru"]').count()).toBe(0);
-  expect(await page.locator('script[src*="googletagmanager.com"]').count()).toBe(1);
+  expect(await page.locator('script[src*="googletagmanager.com"]').count()).toBe(0);
   await page.evaluate(() => window.domianTrack("phone_click", { page_type: "home", phone: "+7 918 123-45-67" }));
   const calls = await page.evaluate(() => JSON.stringify({ ga: window.dataLayer || [], ym: typeof window.ym }));
   expect(calls).not.toContain("reachGoal");
-  expect(calls).toContain("phone_click");
-  expect(calls).toContain("page_view");
-  expect(calls).toContain("utm_source");
-  expect(calls).toContain("yandex");
-  expect(calls).toContain("yclid");
-  expect(calls).toContain("12345");
+  expect(calls).not.toContain("phone_click");
+  expect(calls).not.toContain("page_view");
+  expect(calls).not.toContain("utm_source");
+  expect(calls).not.toContain("yclid");
   expect(calls).not.toContain("79181234567");
   expect(calls).not.toContain("random");
   expect(calls).not.toContain("secret");
   expect(calls).not.toContain("123-45-67");
-  const gaConfig = await page.evaluate(() => (window.dataLayer || []).map(args => Array.from(args)).find(args => args[0] === 'config'));
-  expect(gaConfig[2].send_page_view).toBe(false);
-  expect(gaConfig[2].page_location).toContain('utm_source=yandex');
-  expect(gaConfig[2].page_location).not.toContain('phone');
-  expect(gaConfig[2].page_referrer).toBe('https://referrer.example/landing');
   expect(calls).not.toContain('private@example.com');
   const attribution = await page.evaluate(() => ({
     utmSource: sessionStorage.getItem("domian_utm_source"),

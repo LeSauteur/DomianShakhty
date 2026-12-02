@@ -75,6 +75,8 @@ if (site.metrikaId != null && !/^\d+$/u.test(String(site.metrikaId))) throw new 
 if (site.ga4Id != null && !/^G-[A-Z0-9]+$/u.test(site.ga4Id)) throw new Error("ga4Id must be a GA4 Measurement ID");
 if (process.env.DOMIAN_BROWSER_TEST_FIXTURE === "1") {
   site.web3formsAccessKey = "test-only-placeholder";
+  site.ga4Id = null;
+  site.metrikaId = null;
   site.googleVerification = { meta: "test-google", file: "googlefixture.html", content: "google-site-verification: googlefixture.html" };
   site.yandexVerification = { meta: "test-yandex", file: "yandexfixture.html", content: "test-yandex" };
 }
@@ -157,6 +159,9 @@ const runtimeConfig = {
   basePath: ctx.base,
   analyticsTestMode: process.env.DOMIAN_BROWSER_TEST_FIXTURE === "1",
   ga4Id: site.ga4Id,
+  metrikaId: site.metrikaId,
+  analyticsPaths: [...outputs.flatMap(file => file === "index.html" ? [`${ctx.base}/`, `${ctx.base}/index.html`] : file.endsWith("/index.html") ? [`${ctx.base}/${file}`, `${ctx.base}/${file.slice(0, -"index.html".length)}`] : [`${ctx.base}/${file}`]), ...listings.filter(item => item.verified === true).flatMap(item => [`${ctx.base}/s/${shortKey(item)}.html`, `${ctx.base}/${promoPath(item)}`])],
+  analyticsListingIds: listings.filter(item => item.verified === true).map(item => item.id),
   web3formsAccessKey: site.web3formsAccessKey,
   endpoint: "https://api.web3forms.com/submit",
   redirectUrl: ctx.href("thanks.html"),

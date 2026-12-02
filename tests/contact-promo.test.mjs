@@ -66,10 +66,12 @@ test('promo utility pages and short links remain outside indexation while listin
   }
 });
 
-test('GA4 is the only analytics transport and every new action is allowlisted', () => {
+test('configured analytics transports and contact events are available', () => {
   const runtime = fs.readFileSync('dist/assets/js/site-config.js', 'utf8');
   const source = fs.readFileSync('assets/js/site.js', 'utf8');
-  assert.doesNotMatch(runtime, /metrikaId/u); assert.doesNotMatch(source, /mc\.yandex|reachGoal|window\.ym/u);
+  assert.ok(runtime.includes(`"metrikaId":${JSON.stringify(site.metrikaId)}`)); assert.match(source, /reachGoal/u);
   assert.ok(runtime.includes(`"ga4Id":${JSON.stringify(site.ga4Id)}`));
+  assert.ok(runtime.includes('"analyticsListingIds":')); assert.ok(runtime.includes('"analyticsPaths":'));
+  assert.ok(runtime.includes('/promo/shk-h11-cottage-50.html'));
   for (const name of ['phone_reveal', 'phone_click', 'promo_open', 'promo_download', 'promo_copy_text', 'promo_copy_link', 'promo_qr_download']) assert.ok(source.includes(`"${name}"`));
 });
