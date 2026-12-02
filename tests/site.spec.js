@@ -505,7 +505,7 @@ test("both analytics transports are blocked on unsafe URLs and referrers", async
     phone: sessionStorage.getItem("domian_phone"),
     random: sessionStorage.getItem("domian_random")
   }));
-  expect(attribution).toEqual({ utmSource: "yandex", utmMedium: "cpc", yclid: "12345", phone: null, random: null });
+  expect(attribution).toEqual({ utmSource: "yandex", utmMedium: "cpc", yclid: null, phone: null, random: null });
 });
 
 test("qa=1 and localhost keep analytics disabled", async ({ page }) => {

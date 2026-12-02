@@ -3,12 +3,9 @@
 
   var config = window.DOMIAN_SITE_CONFIG || {};
   var allowedAnalyticsKeys = ["page_type", "object_type", "object_id", "location", "source_section", "interaction", "filter_name", "office_id", "placement", "event_type", "format", "contact_role", "form_type", "contact_method"];
-  var allowedAttributionKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "yclid", "gclid"];
+  var attribution = window.domianAttribution;
   // Only known public values are safe to expose to third-party scripts.
   var safeUrlValues = {
-    utm_source: ["yandex", "google", "telegram", "max", "agent", "office"],
-    utm_medium: ["cpc", "organic", "social", "referral", "email", "share", "qr", "status"],
-    utm_campaign: ["listing_promo"],
     type: ["all", "apartments", "houses", "lands", "commercial", "parking"],
     district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy"]
   };
@@ -28,7 +25,7 @@
   function analyticsEnvironmentBlocked() {
     var host = (window.location.hostname || "").toLowerCase();
     var qa = new URLSearchParams(window.location.search || "").get("qa") === "1";
-    return (!config.ga4Id && !config.metrikaId) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
+    return !attribution || (!config.ga4Id && !config.metrikaId) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
   }
 
   function analyticsDisabled() {
@@ -48,8 +45,8 @@
   }
 
   function safeUrlValue(key, value) {
-    if (key === "utm_content") return (config.analyticsListingIds || []).indexOf(value) !== -1;
-    return Object.prototype.hasOwnProperty.call(safeUrlValues, key) && safeUrlValues[key].indexOf(value) !== -1;
+    return attribution.allows(key, value) ||
+      (Object.prototype.hasOwnProperty.call(safeUrlValues, key) && safeUrlValues[key].indexOf(value) !== -1);
   }
 
   function analyticsUrlSafe() {
@@ -74,13 +71,7 @@
   window.DOMIAN_ANALYTICS_DISABLED = analyticsDisabled();
 
   function analyticsPageUrl() {
-    var source = new URLSearchParams(window.location.search || "");
-    var safe = new URLSearchParams();
-    ["utm_source", "utm_medium", "utm_campaign", "utm_content"].forEach(function (key) {
-      var value = source.get(key);
-      if (value && safeUrlValue(key, value)) safe.set(key, value);
-    });
-    var query = safe.toString();
+    var query = attribution.fromQuery(new URLSearchParams(window.location.search)).toString();
     return window.location.origin + window.location.pathname + (query ? "?" + query : "");
   }
 
@@ -185,15 +176,6 @@
     title.textContent = "Спасибо за обращение";
     message.textContent = "Ваше обращение отправлено. Мы свяжемся с вами по указанному номеру.";
     document.title = "Спасибо за обращение — Домиан Шахты";
-  }
-
-  function persistAttribution() {
-    var params = new URLSearchParams(window.location.search || "");
-    allowedAttributionKeys.forEach(function (key) {
-      var value = params.get(key);
-      if (!value) return;
-      try { window.sessionStorage.setItem("domian_" + key, value.slice(0, 200)); } catch (_error) { /* optional */ }
-    });
   }
 
   function initHeader() {
@@ -1105,7 +1087,6 @@
   initPumpTabs();
   initDistrictMap();
   initReviewWidgets();
-  persistAttribution();
   initGa4();
   initMetrika();
   initAnalyticsConsent();

@@ -157,6 +157,101 @@ test('known internal referrer preserves analytics on ordinary navigation', async
   expect((await page.evaluate(() => window.ymCalls)).filter(x=>x[1]==='reachGoal' && x[2]==='phone_click')).toHaveLength(1);
 });
 
+test('the privacy notice offers a separate choice before either counter loads', async ({ page }) => {
+  const runtime = { basePath: '', analyticsTestMode: true, ga4Id: 'G-TEST123456', metrikaId: 12345678, analyticsPaths: ['/privacy.html'] };
+  await page.route('**/assets/js/site-config.js*', route => route.fulfill({ contentType: 'text/javascript', body: `window.DOMIAN_SITE_CONFIG=${JSON.stringify(runtime)}` }));
+  await page.route('https://www.googletagmanager.com/**', route => route.fulfill({ contentType: 'text/javascript', body: '' }));
+  await page.route('https://mc.yandex.ru/**', route => route.fulfill({ contentType: 'text/javascript', body: '' }));
+  await page.goto('/privacy.html');
+  const scripts = page.locator('script[src*="mc.yandex.ru"], script[src*="googletagmanager.com"]');
+  await expect(page.locator('.analytics-consent a')).toHaveAttribute('href', '/privacy.html');
+  await expect(scripts).toHaveCount(0);
+  await page.locator('[data-analytics-decline]').click();
+  await page.reload();
+  await expect(page.locator('.analytics-consent')).toHaveCount(0);
+  await expect(scripts).toHaveCount(0);
+
+  await page.evaluate(() => localStorage.removeItem('domian_analytics_consent'));
+  await page.reload();
+  const ga4 = page.waitForRequest('https://www.googletagmanager.com/**');
+  const metrika = page.waitForRequest('https://mc.yandex.ru/**');
+  await page.locator('[data-analytics-accept]').click();
+  await Promise.all([ga4, metrika]);
+  await expect(scripts).toHaveCount(2);
+});
+
+for (const width of [390, 1440]) {
+  for (const scenario of [
+    { name: 'clean page', suffix: '', allowed: {} },
+    {
+      name: 'private URL and referrer',
+      suffix: '?phone=79005550173&email=url-private%40example.com&name=PrivateName#private-fragment',
+      referrerPath: '/private-referrer-path?phone=79005550174&email=ref-private%40example.com#private-referrer-fragment',
+      allowed: {}
+    },
+    {
+      name: 'approved and unknown campaign parameters',
+      suffix: '?utm_source=agent&utm_medium=share&utm_campaign=listing_promo&utm_content=shk-a01-studio-olymp&utm_custom=unknown&gclid=google-click&yclid=yandex-click',
+      allowed: { utm_source: 'agent', utm_medium: 'share', utm_campaign: 'listing_promo', utm_content: 'shk-a01-studio-olymp' }
+    },
+    {
+      name: 'rejected campaign values and stale session data',
+      suffix: '?utm_source=source-private%40example.com&utm_content=unpublished-id&utm_term=term-private%40example.com',
+      stored: { utm_source: 'google', utm_medium: '79005550175', utm_campaign: 'unknown-campaign', gclid: 'old-click' },
+      referrerOverride: 'https://private-user:private-password@www.google.com/search',
+      allowed: {}
+    }
+  ]) {
+    test(`Web3Forms receives filtered payload for ${scenario.name} at ${width}px`, async ({ page, baseURL }) => {
+      await page.setViewportSize({ width, height: 900 });
+      await setup(page, 'declined');
+      if (scenario.stored) {
+        await page.addInitScript(({ stored, referrerOverride }) => {
+          for (const [key, value] of Object.entries(stored)) sessionStorage.setItem('domian_' + key, value);
+          Object.defineProperty(document, 'referrer', { value: referrerOverride });
+        }, { stored: scenario.stored, referrerOverride: scenario.referrerOverride });
+      }
+      await page.route('https://api.web3forms.com/submit', route => route.fulfill({ status: 200, json: { success: true } }));
+      const referrer = scenario.referrerPath ? new URL(scenario.referrerPath, baseURL) : null;
+      const pageUrl = new URL('/construction.html', baseURL);
+      await page.goto(pageUrl.href + scenario.suffix, referrer ? { referer: referrer.href } : {});
+      if (referrer) expect(await page.evaluate(() => document.referrer)).toContain(referrer.pathname + referrer.search);
+      const form = page.locator('form[data-lead-form]');
+      await form.locator('[name=name]').fill('Тестовое имя');
+      await form.locator('[name=phone]').fill('8 918 123-45-67');
+      await form.locator('[name=message]').fill('Тестовый комментарий');
+      await form.locator('[name=privacy_consent]').check();
+      const requestPromise = page.waitForRequest('https://api.web3forms.com/submit');
+      await form.locator('button[type=submit]').click();
+      const request = await requestPromise;
+      expect(request.method()).toBe('POST');
+      const headers = await request.allHeaders();
+      expect(headers.referer).toBeUndefined();
+      const body = await new Response(request.postDataBuffer(), { headers: { 'Content-Type': headers['content-type'] } }).formData();
+      expect(Object.fromEntries(body)).toMatchObject({
+        access_key: 'test-only-placeholder',
+        page_url: pageUrl.href,
+        name: 'Тестовое имя',
+        phone: '+79181234567',
+        message: 'Тестовый комментарий',
+        privacy_consent: 'on',
+        service: 'house-builder',
+        goal: 'buy',
+        property_type: 'house',
+        market: 'primary',
+        origin_page: '/construction.html'
+      });
+      expect(body.get('referrer')).toBe(referrer?.origin ?? null);
+      const attribution = [...body].filter(([key]) => /^(?:utm_|gclid$|yclid$)/u.test(key));
+      expect(attribution).toHaveLength(Object.keys(scenario.allowed).length);
+      expect(Object.fromEntries(attribution)).toEqual(scenario.allowed);
+      expect(request.postData()).not.toMatch(/private|7900555017[345]|PrivateName|unpublished-id|unknown-campaign/u);
+      await expect(page).toHaveURL(/thanks\.html$/u);
+      await expect(page.locator('[data-thanks-title]')).toHaveText('Спасибо за обращение');
+    });
+  }
+}
+
 for (const width of [390, 1440]) for (const [path, selector] of [
   ['/', '[data-home-request-builder]'],
   ['/sell.html', '#lead-form-section form[data-lead-form]'],

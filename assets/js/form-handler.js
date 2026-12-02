@@ -4,7 +4,6 @@
   var config = window.DOMIAN_SITE_CONFIG || {};
   var endpoint = config.endpoint || "";
   var timeoutMs = Number(config.requestTimeoutMs) || 12000;
-  var utmKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
 
   function text(value) {
     return value == null ? "" : String(value).replace(/\s+/gu, " ").trim();
@@ -101,12 +100,15 @@
     return true;
   }
 
-  function attribution() {
-    var values = {};
-    utmKeys.forEach(function (key) {
-      try { values[key] = text(window.sessionStorage.getItem("domian_" + key)); } catch (_error) { values[key] = ""; }
-    });
-    return values;
+  function referrerOrigin() {
+    if (!document.referrer) return "";
+    try {
+      var source = new URL(document.referrer);
+      if ((source.protocol === "https:" || source.protocol === "http:") && !source.username && !source.password) {
+        return source.origin;
+      }
+    } catch (_error) { /* invalid referrer */ }
+    return "";
   }
 
   function leadContext() {
@@ -131,7 +133,7 @@
     node.value = text(value);
   }
 
-  function fillPayload(form) {
+  function buildPayload(form) {
     if (form.hasAttribute("data-viewing-form") && form.elements.message) {
       var date = form.elements.viewing_date.value;
       var time = form.elements.viewing_time.value;
@@ -153,14 +155,11 @@
       message.value = (message.value.trim() + "\n" + criteria).trim();
       message.dataset.notifyComment = criteria;
     }
-    var utm = attribution();
     var context = leadContext();
     hidden(form, "access_key", config.web3formsAccessKey || "");
     hidden(form, "subject", "Новая заявка: Домиан · Шахты на Маяковского");
     hidden(form, "from_name", "Домиан · Шахты на Маяковского — сайт");
-    hidden(form, "page_url", window.location.href);
     hidden(form, "page_title", document.title);
-    hidden(form, "referrer", document.referrer || "");
     hidden(form, "lead_type", form.elements.service ? form.elements.service.value : "service");
     hidden(form, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
     hidden(form, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
@@ -170,7 +169,14 @@
     var ownContext = form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
     hidden(form, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
     if (context.criteria && !ownContext) hidden(form, "lead_context", context.criteria);
-    utmKeys.forEach(function (key) { if (utm[key]) hidden(form, key, utm[key]); });
+    var payload = new FormData(form);
+    payload.set("page_url", window.location.origin + window.location.pathname);
+    var referrer = referrerOrigin();
+    if (referrer) payload.set("referrer", referrer);
+    if (window.domianAttribution) {
+      window.domianAttribution.fromSession().forEach(function (value, key) { payload.set(key, value); });
+    }
+    return payload;
   }
 
   function providerError(category) {
@@ -199,7 +205,7 @@
       track("lead_form_error", formContext(form, "offline"));
       return;
     }
-    fillPayload(form);
+    var payload = buildPayload(form);
     var controller = new AbortController();
     var didTimeout = false;
     var timer = window.setTimeout(function () { didTimeout = true; controller.abort(); }, timeoutMs);
@@ -208,7 +214,7 @@
     state.button.textContent = "Отправка…";
     form.setAttribute("aria-busy", "true");
     status(form, "Отправляем заявку…", "");
-    fetch(endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" }, signal: controller.signal })
+    fetch(endpoint, { method: "POST", body: payload, referrerPolicy: "no-referrer", headers: { Accept: "application/json" }, signal: controller.signal })
       .then(function (response) { return response.text().then(function (body) { return { response: response, body: body }; }); })
       .then(function (result) {
         var data;
