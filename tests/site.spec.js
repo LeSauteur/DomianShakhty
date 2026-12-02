@@ -726,7 +726,7 @@ test("new-build card uses the generated modern house instead of the panel facade
   const image = page.locator(".showcase-card img").first();
   await image.scrollIntoViewIfNeeded();
   await expect(image).toHaveAttribute("src", /modern-apartment-house-960\.webp$/u);
-  expect(await image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
+  await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
 });
 
 test("territories keep the approved order and short Ayuta label", async ({ page }) => {
