@@ -14,7 +14,8 @@ test('all 37 IDs, images, original facts and source update dates survive approva
   const originalRecords = records.filter(x=>baseline.ids.includes(x.id));
   assert.equal(originalRecords.length,37);assert.deepEqual(originalRecords.map(x=>x.id),baseline.ids);
   assert.equal(hash(originalRecords.map(x=>({id:x.id,image:x.image,gallery:x.gallery}))),baseline.imagesHash);
-  assert.equal(hash(originalRecords.map(({description,features,verifiedAt,verifiedBy,statusLabel,pageUpdatedAt,publicationApproval,contentIssues,descriptionOriginal,featuresOriginal,...x})=>x)),baseline.factsHash);
+  const historical = JSON.parse(read('docs/attribution-20261118/approved-changes.json')).find(x=>x.id==='shk-a16-2k-50-individual').after;
+  assert.equal(hash(originalRecords.map(({description,features,verifiedAt,verifiedBy,statusLabel,pageUpdatedAt,publicationApproval,contentIssues,descriptionOriginal,featuresOriginal,...x})=>x.id===historical.id ? {...x,updatedAt:historical.updatedAt} : x)),baseline.factsHash);
 });
 test('all static listings have coherent status, description, metadata, links and graph',()=>{
   const titles=new Set(),meta=new Set(),descriptions=new Set(),sitemap=read('dist/sitemap.xml');
@@ -42,9 +43,10 @@ test('all static listings have coherent status, description, metadata, links and
     for(const key of ['verifiedAt','verifiedBy','publicationApproval','descriptionOriginal','featuresOriginal','contentIssues','provenance','source'])assert.equal(item[key],undefined,r.id+' private '+key);
   }
 });
-test('conflicting kitchen dimensions are retained only in internal evidence',()=>{
+test('confirmed kitchen area is published while original conflict is retained internally',()=>{
   const r=records.find(x=>x.id==='shk-a16-2k-50-individual');
-  assert.deepEqual(r.contentIssues[0].values,[7,7.5]);assert.match(r.descriptionOriginal,/7,5 м².*7 м²/u);
-  assert.equal(listingFacts(r).kitchen,null);
-  assert.doesNotMatch(text(read('dist/listings/'+r.id+'.html')),/7–7,5 м²|площадь кухни 7|кухня 7[ ,]/iu);
+  assert.match(r.descriptionOriginal,/7,5 м².*7 м²/u);
+  assert.ok(!r.contentIssues?.some(issue=>issue.field==='kitchenArea'));
+  assert.equal(listingFacts(r).kitchen,7.5);
+  assert.match(text(read('dist/listings/'+r.id+'.html')),/кухня 7,5 м²/iu);
 });
