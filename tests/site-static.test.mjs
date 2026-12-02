@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
-import { createContext, renderHome, renderLocation } from "../src/templates.mjs";
+import { createContext, renderHome, renderLocation, renderLegalPage } from "../src/templates.mjs";
 
 const root = path.resolve("dist");
 const config = JSON.parse(fs.readFileSync("site.config.json", "utf8"));
@@ -26,11 +26,37 @@ test("production publishes indexable pages and required files", () => {
 
 test("critical styles and scripts use one content-derived cache version", () => {
   const html = read("index.html");
-  const versions = [...html.matchAll(/(?:site\.css|site-config\.js|site\.js|form-handler\.js)\?v=([a-f0-9]{12})/gu)]
+  const versions = [...html.matchAll(/(?:site\.css|site-config\.js|attribution\.js|site\.js|form-handler\.js)\?v=([a-f0-9]{12})/gu)]
     .map((match) => match[1]);
-  assert.equal(versions.length, 4);
+  assert.equal(versions.length, 5);
   assert.equal(new Set(versions).size, 1);
 });
+
+for (const ga4Id of [null, "G-TEST123456"]) for (const metrikaId of [null, 12345678]) {
+  test(`privacy policy matches GA4=${Boolean(ga4Id)} and Metrika=${Boolean(metrikaId)}`, () => {
+    for (const web3formsAccessKey of [null, "test-only-placeholder"]) {
+      const ctx = createContext({ ...config, ga4Id, metrikaId, web3formsAccessKey }, { locations: [], team: [] });
+      const html = renderLegalPage(ctx, "privacy.html");
+      const section = (heading) => html.match(new RegExp(`<h2>${heading}</h2>([\\s\\S]+?)</section>`, "u"))?.[1];
+      const analytics = section("8. Веб-аналитика и технологии хранения");
+      const external = section("7. Web3Forms и передача обработчикам");
+      assert.ok(analytics);
+      assert.ok(external);
+      assert.equal(analytics.includes("Google Analytics 4"), Boolean(ga4Id));
+      assert.equal(analytics.includes("Яндекс Метрика"), Boolean(metrikaId));
+      assert.equal(external.includes("https://api.web3forms.com/submit"), Boolean(web3formsAccessKey));
+      if (ga4Id || metrikaId) {
+        assert.match(analytics, /только после отдельного согласия/u);
+        assert.match(analytics, /Содержимое форм в события аналитики не передаётся/u);
+        const cookies = renderLegalPage(ctx, "cookies.html");
+        assert.match(cookies, /Аналитические cookie и идентификаторы могут использоваться.*после отдельного согласия/u);
+        assert.match(cookies, /Отказ не мешает пользоваться сайтом/u);
+      } else {
+        assert.match(analytics, /Счётчики аналитики сейчас не подключены/u);
+      }
+    }
+  });
+}
 
 test("unverified inventory and builders never enter public feeds", () => {
   for (const file of ["assets/data/listings.json", "assets/data/projects.json", "assets/data/builders.json"]) {
@@ -150,7 +176,7 @@ test("rendered nearby cards follow the configured neighbor order", () => {
 
 test("runtime config and search verification match configured services", () => {
   const source = read("assets/js/site-config.js");
-  assert.doesNotMatch(source, /metrikaId/u);
+  assert.ok(source.includes(`"metrikaId":${JSON.stringify(config.metrikaId)}`));
   assert.ok(source.includes(`"ga4Id":${JSON.stringify(config.ga4Id)}`));
   assert.ok(source.includes(`"web3formsAccessKey":${JSON.stringify(config.web3formsAccessKey)}`));
   assert.match(read("index.html"), /<meta name="yandex-verification" content="33fe62fd5bdcd26a">/u);

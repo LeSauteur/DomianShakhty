@@ -7,6 +7,9 @@ execFileSync(process.execPath, ["scripts/build.mjs"], {
   stdio: "inherit"
 });
 const home = fs.readFileSync("dist/index.html", "utf8");
+const runtime = fs.readFileSync("dist/assets/js/site-config.js", "utf8");
+assert.match(runtime, /"ga4Id":null/u);
+assert.match(runtime, /"metrikaId":null/u);
 assert.match(home, /name="google-site-verification" content="test-google"/u);
 assert.match(home, /name="yandex-verification" content="test-yandex"/u);
 assert.equal(fs.readFileSync("dist/googlefixture.html", "utf8"), "google-site-verification: googlefixture.html");

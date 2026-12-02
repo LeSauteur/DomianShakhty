@@ -11,7 +11,11 @@ test('all public HTML omits origin badges and legacy caveats including old pages
     const html=read(`dist/${file}`);
     if(html.includes('http-equiv="refresh"'))continue;
     count++;
-    assert.doesNotMatch(html,/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся|не является|не являются|не заменя|не означает|не обеща|не показывает|не подменяет|не отменяет|уточняется под рынок/iu,file);
+    // Keep the site-wide check outside the legal text.
+    const publicCopy = html.includes('<body data-page-type="legal">')
+      ? html.replace(/<article class="legal-content container">[\s\S]+?<\/article>/u, "")
+      : html;
+    assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся|не является|не являются|не заменя|не означает|не обеща|не показывает|не подменяет|не отменяет|уточняется под рынок/iu,file);
   }
   assert.ok(count>=191);
   for(const file of ['apartments.html','locations/kamenolomni.html'])assert.doesNotMatch(read(`dist/${file}`),/одно название территории|Наличие дороги на карте|Набор вопросов уточняется/u);

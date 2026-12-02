@@ -4,7 +4,6 @@
   var config = window.DOMIAN_SITE_CONFIG || {};
   var endpoint = config.endpoint || "";
   var timeoutMs = Number(config.requestTimeoutMs) || 12000;
-  var utmKeys = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term"];
 
   function text(value) {
     return value == null ? "" : String(value).replace(/\s+/gu, " ").trim();
@@ -22,6 +21,13 @@
 
   function track(name, params) {
     if (typeof window.domianTrack === "function") window.domianTrack(name, params || {});
+  }
+
+  function formContext(form, interaction) {
+    var type = form.hasAttribute("data-viewing-form") ? "viewing" : form.hasAttribute("data-catalog-alert") ? "catalog_alert" : form.hasAttribute("data-home-request-builder") ? "home_selection" : "lead";
+    var values = { page_type: document.body.dataset.pageType || "", form_type: type };
+    if (interaction) values.interaction = interaction;
+    return values;
   }
 
   function status(form, message, kind) {
@@ -94,12 +100,15 @@
     return true;
   }
 
-  function attribution() {
-    var values = {};
-    utmKeys.forEach(function (key) {
-      try { values[key] = text(window.sessionStorage.getItem("domian_" + key)); } catch (_error) { values[key] = ""; }
-    });
-    return values;
+  function referrerOrigin() {
+    if (!document.referrer) return "";
+    try {
+      var source = new URL(document.referrer);
+      if ((source.protocol === "https:" || source.protocol === "http:") && !source.username && !source.password) {
+        return source.origin;
+      }
+    } catch (_error) { /* invalid referrer */ }
+    return "";
   }
 
   function leadContext() {
@@ -124,7 +133,7 @@
     node.value = text(value);
   }
 
-  function fillPayload(form) {
+  function buildPayload(form) {
     if (form.hasAttribute("data-viewing-form") && form.elements.message) {
       var date = form.elements.viewing_date.value;
       var time = form.elements.viewing_time.value;
@@ -146,14 +155,11 @@
       message.value = (message.value.trim() + "\n" + criteria).trim();
       message.dataset.notifyComment = criteria;
     }
-    var utm = attribution();
     var context = leadContext();
     hidden(form, "access_key", config.web3formsAccessKey || "");
     hidden(form, "subject", "Новая заявка: Домиан · Шахты на Маяковского");
     hidden(form, "from_name", "Домиан · Шахты на Маяковского — сайт");
-    hidden(form, "page_url", window.location.href);
     hidden(form, "page_title", document.title);
-    hidden(form, "referrer", document.referrer || "");
     hidden(form, "lead_type", form.elements.service ? form.elements.service.value : "service");
     hidden(form, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
     hidden(form, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
@@ -163,7 +169,14 @@
     var ownContext = form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
     hidden(form, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
     if (context.criteria && !ownContext) hidden(form, "lead_context", context.criteria);
-    utmKeys.forEach(function (key) { if (utm[key]) hidden(form, key, utm[key]); });
+    var payload = new FormData(form);
+    payload.set("page_url", window.location.origin + window.location.pathname);
+    var referrer = referrerOrigin();
+    if (referrer) payload.set("referrer", referrer);
+    if (window.domianAttribution) {
+      window.domianAttribution.fromSession().forEach(function (value, key) { payload.set(key, value); });
+    }
+    return payload;
   }
 
   function providerError(category) {
@@ -171,27 +184,28 @@
     var messages = {
       config: "Форма пока не подключена. Позвоните по номеру " + (config.phoneLabel || "офиса") + " или напишите на " + (config.email || "email офиса") + ".",
       offline: "Нет подключения к интернету. Данные остались в полях — используйте телефон или email.",
-      timeout: "Сервис не ответил вовремя. Данные остались в полях — попробуйте ещё раз.",
+      timeout: "Сервис не ответил вовремя. Статус отправки неизвестен; чтобы избежать повтора, свяжитесь с офисом напрямую. Данные остались в полях.",
       rejected: "Сервис не подтвердил отправку. Данные остались в полях — свяжитесь с офисом напрямую.",
-      network: "Не удалось связаться с сервисом. Данные остались в полях — используйте телефон или email."
+      network: "Не удалось подтвердить отправку. Данные остались в полях; прежде чем повторять, свяжитесь с офисом напрямую."
     };
     return messages[category] || messages.network;
   }
 
   function submit(form, state) {
-    if (state.busy || !validate(form)) return;
-    track("lead_form_submit_attempt", { page_type: document.body.dataset.pageType || "", source_cta: form.getAttribute("data-source-cta") || "" });
+    if (state.busy || state.completed) return;
+    if (!validate(form)) { track("lead_form_error", formContext(form, "validation")); return; }
+    track("lead_form_submit_attempt", formContext(form));
     if (!text(config.web3formsAccessKey) || !text(endpoint)) {
       status(form, providerError("config"), "error");
-      track("lead_form_error", { page_type: document.body.dataset.pageType || "", interaction: "config" });
+      track("lead_form_error", formContext(form, "config"));
       return;
     }
     if (window.navigator && window.navigator.onLine === false) {
       status(form, providerError("offline"), "error");
-      track("lead_form_error", { interaction: "offline" });
+      track("lead_form_error", formContext(form, "offline"));
       return;
     }
-    fillPayload(form);
+    var payload = buildPayload(form);
     var controller = new AbortController();
     var didTimeout = false;
     var timer = window.setTimeout(function () { didTimeout = true; controller.abort(); }, timeoutMs);
@@ -200,13 +214,14 @@
     state.button.textContent = "Отправка…";
     form.setAttribute("aria-busy", "true");
     status(form, "Отправляем заявку…", "");
-    fetch(endpoint, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" }, signal: controller.signal })
+    fetch(endpoint, { method: "POST", body: payload, referrerPolicy: "no-referrer", headers: { Accept: "application/json" }, signal: controller.signal })
       .then(function (response) { return response.text().then(function (body) { return { response: response, body: body }; }); })
       .then(function (result) {
         var data;
         try { data = JSON.parse(result.body); } catch (_error) { data = null; }
         if (!result.response.ok || !data || data.success !== true) throw new Error("rejected");
-        track("lead_form_success", { page_type: document.body.dataset.pageType || "" });
+        state.completed = true;
+        track("lead_form_success", formContext(form));
         try {
           window.sessionStorage.removeItem("domian_lead_context");
           window.sessionStorage.setItem("domian_form_success", String(Date.now()));
@@ -216,13 +231,13 @@
       .catch(function (reason) {
         var category = didTimeout || reason.name === "AbortError" ? "timeout" : (reason.message === "rejected" ? "rejected" : "network");
         status(form, providerError(category), "error");
-        track("lead_form_error", { page_type: document.body.dataset.pageType || "", interaction: category });
+        track("lead_form_error", formContext(form, category));
       })
       .finally(function () {
         window.clearTimeout(timer);
         state.busy = false;
-        state.button.disabled = false;
-        state.button.textContent = state.label;
+        state.button.disabled = state.completed;
+        state.button.textContent = state.completed ? "Отправлено" : state.label;
         form.removeAttribute("aria-busy");
       });
   }
@@ -231,12 +246,16 @@
     var button = form.querySelector('button[type="submit"]');
     var state = { busy: false, button: button, label: button ? button.textContent : "Отправить" };
     if (!button) return;
+    var requiredNote = document.createElement("p");
+    requiredNote.className = "form-note";
+    requiredNote.textContent = form.hasAttribute("data-home-request-builder") ? "Обязательные поля: тип недвижимости, телефон и согласие." : form.hasAttribute("data-lead-compact") ? "Обязательные поля: телефон и согласие." : "Обязательные поля: имя, телефон, цель обращения, тип недвижимости и согласие.";
+    button.parentNode.insertBefore(requiredNote, button);
     var opened = false;
     var viewed = false;
     function markOpen() {
       if (opened) return;
       opened = true;
-      track("lead_form_open", { page_type: document.body.dataset.pageType || "" });
+      track("lead_form_start", formContext(form));
     }
     form.addEventListener("focusin", markOpen);
     form.addEventListener("input", function (event) { markOpen(); if (event.target.name) clearError(event.target); });

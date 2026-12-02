@@ -8,12 +8,12 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { renderLegacyRedirect, validateLegacyRedirects } from "../src/legacy-redirects.mjs";
 import { EVENING_HOME_PATH, renderEveningHome } from "../src/evening-home.mjs";
+import { legalPages } from "../src/legal.mjs";
 import {
   createContext,
   render404,
   renderCommercialPage,
   renderContacts,
-  renderDetails,
   renderGuide,
   renderGuidesIndex,
   renderHome,
@@ -28,7 +28,7 @@ import {
   renderLocationsIndex,
   renderPerson,
   renderTeam,
-  renderPrivacy,
+  renderLegalPage,
   renderThanks
 } from "../src/templates.mjs";
 
@@ -63,6 +63,7 @@ site.assetVersion = createHash("sha256")
   .update(fs.readFileSync(path.join(root, "assets/css/site.css")))
   .update(fs.readFileSync(path.join(root, "assets/css/listing-pump.css")))
   .update(fs.readFileSync(path.join(root, "assets/js/site.js")))
+  .update(fs.readFileSync(path.join(root, "assets/js/attribution.js")))
   .update(fs.readFileSync(path.join(root, "assets/js/form-handler.js")))
   .update(fs.readFileSync(path.join(root, "assets/js/listing-pump.js")))
   .update(fs.readFileSync(path.join(root, "assets/css/promo.css")))
@@ -75,6 +76,8 @@ if (site.metrikaId != null && !/^\d+$/u.test(String(site.metrikaId))) throw new 
 if (site.ga4Id != null && !/^G-[A-Z0-9]+$/u.test(site.ga4Id)) throw new Error("ga4Id must be a GA4 Measurement ID");
 if (process.env.DOMIAN_BROWSER_TEST_FIXTURE === "1") {
   site.web3formsAccessKey = "test-only-placeholder";
+  site.ga4Id = null;
+  site.metrikaId = null;
   site.googleVerification = { meta: "test-google", file: "googlefixture.html", content: "google-site-verification: googlefixture.html" };
   site.yandexVerification = { meta: "test-yandex", file: "yandexfixture.html", content: "test-yandex" };
 }
@@ -133,8 +136,7 @@ for (const guide of guides) publish(`guides/${guide.slug}.html`, renderGuide(ctx
 publish("team/index.html", renderTeam(ctx));
 for (const person of team.filter((item) => item.verified === true)) publish(`team/${person.slug || person.id}.html`, renderPerson(ctx, person));
 publish("contacts.html", renderContacts(ctx));
-publish("details.html", renderDetails(ctx));
-publish("privacy.html", renderPrivacy(ctx));
+for (const path of Object.keys(legalPages)) publish(path, renderLegalPage(ctx, path));
 publish("thanks.html", renderThanks(ctx));
 publish("404.html", render404(ctx));
 
@@ -157,6 +159,9 @@ const runtimeConfig = {
   basePath: ctx.base,
   analyticsTestMode: process.env.DOMIAN_BROWSER_TEST_FIXTURE === "1",
   ga4Id: site.ga4Id,
+  metrikaId: site.metrikaId,
+  analyticsPaths: [...outputs.flatMap(file => file === "index.html" ? [`${ctx.base}/`, `${ctx.base}/index.html`] : file.endsWith("/index.html") ? [`${ctx.base}/${file}`, `${ctx.base}/${file.slice(0, -"index.html".length)}`] : [`${ctx.base}/${file}`]), ...listings.filter(item => item.verified === true).flatMap(item => [`${ctx.base}/s/${shortKey(item)}.html`, `${ctx.base}/${promoPath(item)}`])],
+  analyticsListingIds: listings.filter(item => item.verified === true).map(item => item.id),
   web3formsAccessKey: site.web3formsAccessKey,
   endpoint: "https://api.web3forms.com/submit",
   redirectUrl: ctx.href("thanks.html"),

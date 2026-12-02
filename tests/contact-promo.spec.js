@@ -4,7 +4,7 @@ import fs from 'node:fs/promises';
 const agentObject = 'shk-h11-cottage-50';
 const phone = 'tel:+79188504488';
 async function analytics(page, consent = 'accepted') {
-  await page.route('**/assets/js/site-config.js*', route => route.fulfill({ contentType: 'text/javascript', body: `window.DOMIAN_SITE_CONFIG={basePath:'',analyticsTestMode:true,ga4Id:'G-TEST123456',web3formsAccessKey:'test-only-placeholder',endpoint:'https://api.web3forms.com/submit',phoneHref:'tel:+79185071000'}` }));
+  await page.route('**/assets/js/site-config.js*', route => route.fulfill({ contentType: 'text/javascript', body: `window.DOMIAN_SITE_CONFIG={basePath:'',analyticsTestMode:true,ga4Id:'G-TEST123456',analyticsPaths:['/listings/${agentObject}.html','/promo/${agentObject}.html'],web3formsAccessKey:'test-only-placeholder',endpoint:'https://api.web3forms.com/submit',phoneHref:'tel:+79185071000'}` }));
   await page.route('https://www.googletagmanager.com/**', route => route.fulfill({ contentType: 'text/javascript', body: '' }));
   await page.addInitScript(value => {
     if (value) localStorage.setItem('domian_analytics_consent', value);
@@ -29,7 +29,11 @@ test('administrator contacts reveal once, all duplicates stay in sync, and phone
   const calls = await events(page);
   expect(calls.filter(call => call.name === 'phone_reveal')).toHaveLength(1);
   expect(calls.filter(call => call.name === 'phone_click')).toHaveLength(1);
-  for (const call of calls) expect(call.params).toMatchObject({ object_id: agentObject, agent_id: 'olesya-grigoryan', placement: 'hero', event_type: call.name, contact_id: 'elena-larionova', contact_role: 'administrator' });
+  for (const call of calls) {
+    expect(call.params).toMatchObject({ object_id: agentObject, placement: 'hero', event_type: call.name, contact_role: 'administrator' });
+    expect(call.params).not.toHaveProperty('agent_id');
+    expect(call.params).not.toHaveProperty('contact_id');
+  }
   expect(JSON.stringify(calls)).not.toMatch(/79188504488|44-88|@/);
   await expect(page.locator('a[href^="tel:"]')).toHaveCount(6);
 });

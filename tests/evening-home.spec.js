@@ -41,7 +41,7 @@ test('evening filters, search and enquiry carry real criteria', async ({ page })
   await search.getByRole('button').click();
   await expect(page).toHaveURL(/catalog\.html\?type=houses&city=kamenolomni&priceMax=6000000$/u);
   await expect(page.locator('[data-product-filters] [name="city"]')).toHaveValue('kamenolomni');
-  await page.goto('previews/evening-home.html');
+  await page.goto('previews/evening-home.html?utm_source=office&utm_medium=private%40example.com#private-fragment');
   let payload;
   await page.route('https://api.web3forms.com/submit', async route => {
     payload = route.request().postData();
@@ -58,5 +58,7 @@ test('evening filters, search and enquiry carry real criteria', async ({ page })
   expect(payload).toContain('house');
   expect(payload).toContain('Дом с участком в Шахтах');
   expect(payload).toContain('evening-home');
+  expect(payload).toContain('name="utm_source"\r\n\r\noffice');
+  expect(payload).not.toMatch(/utm_medium|private|\?utm_source/u);
   await expect(form.locator('[data-form-status]')).toBeVisible();
 });
