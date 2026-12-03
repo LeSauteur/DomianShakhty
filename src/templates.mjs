@@ -1,3 +1,5 @@
+import { collectionBuilderPath, comparisonPath } from "../assets/js/property-tool-model.js";
+import { compareToggle, comparisonTray, collectionBuilderLink, propertyToolBody } from "./property-tools.mjs";
 import { formConsent, legalDocument, legalLinks, legalPages } from "./legal.mjs";
 import { listingAgent, listingContact, phoneControl } from './listing-contact.mjs';
 import { promoPage } from './promo-page.mjs';
@@ -57,7 +59,9 @@ const primaryNavigation = [
     ["Кадастровые работы", "kadastrovye-raboty.html", "kadastrovye-raboty"],
     ["Услуги и стоимость", "services.html", "services"],
     ["Помощь с ипотекой", "mortgage.html", "mortgage"],
-    ["Подбор недвижимости", "index.html#request", "request"]
+    ["Подбор недвижимости", "index.html#request", "request"],
+    ["Создать подборку", collectionBuilderPath, "collection-builder"],
+    ["Сравнение объектов", comparisonPath, "comparison"]
   ] }
 ];
 
@@ -264,7 +268,7 @@ function listingCard(ctx, item, { hot = false, searchScope = "", filterable = fa
   const sizes = compact ? "(max-width: 760px) 36vw, (max-width: 1000px) 20vw, 176px" : hot ? "(max-width: 820px) calc(100vw - 32px), 52vw" : "(max-width: 760px) calc(100vw - 64px), 38vw";
   return `<article class="listing-card${hot ? " listing-card--hot" : ""}"${searchAttributes}${filterAttributes} data-reveal>
     <a class="listing-card__media" href="${ctx.href(listingPath(item))}" data-analytics="property_card_open">${listingPicture(ctx, item.image, { sizes })}</a>
-    <div class="listing-card__body"><p class="listing-card__location">${esc(item.address || location?.name || "Территория уточняется")}</p><h3><a href="${ctx.href(listingPath(item))}">${esc(item.title)}</a></h3><div class="listing-card__price">${Number.isFinite(item.price) ? formatPrice(item.price) : "Цена по запросу"}</div><p data-listing-status>${ACTIVE_LABEL}</p>${factsMarkup}${compact ? "" : `<p>${esc(shortDescription(item.description))}</p>`}${payment ? `<strong>${esc(payment.replace("Ориентир по платежу — ", ""))}</strong>` : ""}<a class="listing-card__cta" href="${ctx.href(listingPath(item))}">Смотреть объект <span aria-hidden="true">↗</span></a></div>
+    <div class="listing-card__body"><p class="listing-card__location">${esc(item.address || location?.name || "Территория уточняется")}</p><h3><a href="${ctx.href(listingPath(item))}">${esc(item.title)}</a></h3><div class="listing-card__price">${Number.isFinite(item.price) ? formatPrice(item.price) : "Цена по запросу"}</div><p data-listing-status>${ACTIVE_LABEL}</p>${factsMarkup}${compact ? "" : `<p>${esc(shortDescription(item.description))}</p>`}${payment ? `<strong>${esc(payment.replace("Ориентир по платежу — ", ""))}</strong>` : ""}<a class="listing-card__cta" href="${ctx.href(listingPath(item))}">Смотреть объект <span aria-hidden="true">↗</span></a>${compact ? "" : compareToggle(esc(item.id))}</div>
   </article>`;
 }
 
@@ -273,7 +277,7 @@ function navigationItems(ctx, items, active, mobile = false) {
     const childActive = item.children?.some((child) => child[2] === active);
     const current = item.key === active || childActive;
     if (!item.children) return `<a class="nav-link" href="${ctx.href(item.href)}"${current ? ' aria-current="page"' : ""}>${esc(item.label)}</a>`;
-    return `<details class="nav-menu${mobile ? " nav-menu--mobile" : ""}" data-nav-menu><summary aria-expanded="false"${current ? ' aria-current="page"' : ""}><span>${esc(item.label)}</span><span class="nav-menu__indicator" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="m4 6 4 4 4-4"/></svg></span></summary><div class="nav-menu__panel">${item.children.map(([label, href, key]) => `<a href="${ctx.href(href)}"${key === active ? ' aria-current="page"' : ""}>${esc(label)}</a>`).join("")}</div></details>`;
+    return `<details class="nav-menu${mobile ? " nav-menu--mobile" : ""}" data-nav-menu><summary aria-expanded="false"${current ? ' aria-current="page"' : ""}><span>${esc(item.label)}</span><span class="nav-menu__indicator" aria-hidden="true"><svg viewBox="0 0 16 16" focusable="false"><path d="m4 6 4 4 4-4"/></svg></span></summary><div class="nav-menu__panel">${item.children.map(([label, href, key]) => `<a href="${ctx.href(href)}"${href === comparisonPath ? " data-comparison-link" : ""}${key === active ? ' aria-current="page"' : ""}>${esc(label)}</a>`).join("")}</div></details>`;
   }).join("");
 }
 
@@ -764,13 +768,15 @@ function documentHead(ctx, page, breadcrumbsItems) {
   ${ogImage ? `<meta name="twitter:image" content="${ogImage}">` : ""}
    <link rel="stylesheet" href="${ctx.href(`assets/css/site.css?v=${ctx.site.assetVersion}`)}">
   <script src="${ctx.href(`assets/js/site-config.js?v=${ctx.site.assetVersion}`)}" defer></script>
-  <script src="${ctx.href(`assets/js/attribution.js?v=${ctx.site.assetVersion}`)}" defer></script>
+  ${page.tool ? "" : `<script src="${ctx.href(`assets/js/attribution.js?v=${ctx.site.assetVersion}`)}" defer></script>`}
   <script src="${ctx.href(`assets/js/site.js?v=${ctx.site.assetVersion}`)}" defer></script>
-  <script src="${ctx.href(`assets/js/form-handler.js?v=${ctx.site.assetVersion}`)}" defer></script>
+  ${page.tool ? "" : `<script src="${ctx.href(`assets/js/form-handler.js?v=${ctx.site.assetVersion}`)}" defer></script>`}
   ${page.pageType === "listing" ? `<link rel="stylesheet" href="${ctx.href(`assets/css/listing-pump.css?v=${ctx.site.assetVersion}`)}"><script src="${ctx.href(`assets/js/listing-pump.js?v=${ctx.site.assetVersion}`)}" defer></script>` : ""}
   ${["listing", "promo"].includes(page.pageType) ? `<link rel="stylesheet" href="${ctx.href(`assets/css/promo.css?v=${ctx.site.assetVersion}`)}">` : ""}
   ${page.pageType === "listing" ? `<script src="${ctx.href(`assets/js/listing-contact.js?v=${ctx.site.assetVersion}`)}" defer></script>` : ""}
   ${page.pageType === "promo" ? `<script src="${ctx.href(`assets/js/promo.js?v=${ctx.site.assetVersion}`)}" defer></script>` : ""}
+  <link rel="stylesheet" href="${ctx.href(`assets/css/property-tools.css?v=${ctx.site.assetVersion}`)}">
+  <script type="module" src="${ctx.href(`assets/js/property-tools-entry.js?v=${ctx.site.assetVersion}`)}"></script>
   ${schemaFor(ctx, page, breadcrumbsItems)}`;
 }
 
@@ -781,8 +787,14 @@ function layout(ctx, page, body, { active = "", breadcrumbs: crumbs = [] } = {})
   ${header(shellCtx, active)}
   ${breadcrumbs(ctx, crumbs)}
   <main id="main-content">${body}</main>
+  ${comparisonTray(ctx)}
   ${footer(shellCtx)}
   </body></html>`;
+}
+
+export function renderPropertyTool(ctx, toolPage) {
+  const page = { ...toolPage, pageType: toolPage.tool === "builder" ? "collection-builder" : toolPage.tool };
+  return layout(ctx, page, propertyToolBody(ctx, page), { active: page.pageType });
 }
 
 export function renderCommercialPage(ctx, page) {
@@ -1200,7 +1212,7 @@ export function renderListing(ctx, listing) {
   const similar = similarListings(ctx.listings, listing);
   const related = similar.length ? `<section class="section" data-similar-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Сравните варианты</p><h2>Похожие объекты</h2></div></div><div class="listing-grid pump-cards">${similar.map(item => listingCard(ctx, item)).join("")}</div></div></section>` : "";
   const fullDescription = listing.description?.length > 300 ? `<section class="section listing-description"><div class="container"><h2>Подробнее об объекте</h2><div>${listing.description.split(/(?<=[.!?])\s+(?=[А-ЯЁA-Z])/u).map(paragraph => `<p>${esc(paragraph)}</p>`).join("")}</div></div></section>` : "";
-  const body = `<article class="listing-detail"><header class="listing-detail__hero"><div class="container listing-detail__hero-layout"><div class="listing-detail__copy"><p class="eyebrow">${esc(section.label)} · ${esc(listing.status === "available" ? ACTIVE_LABEL : "Статус объекта")}</p><h1>${esc(listing.title)}</h1><p class="listing-detail__address">${esc(listing.address || "Шахты")}</p><div class="listing-detail__price">${Number.isFinite(listing.price) ? formatPrice(listing.price) : "Цена по запросу"}</div>${listingNumbers(listing)}${listingQuestions(listing)}<p>${esc(fullDescription ? description : listing.description || "")}</p><div class="hero-actions"><a class="button button--primary" href="#lead-form-section">Записаться на просмотр</a>${phoneControl(ctx, listing, agent, "hero")}</div></div><div class="listing-detail__media">${listingPicture(ctx, listing.image, { priority: true, sizes: "(max-width: 820px) calc(100vw - 32px), 52vw" })}</div></div></header><section class="section listing-detail__facts"><div class="container listing-detail__facts-layout"><div><p class="eyebrow">Характеристики</p><h2>Об объекте</h2><ul>${factList}</ul></div><ul>${featureList}</ul></div></section>${fullDescription}${agentContact}<div class="container listing-promo-link"><a class="button button--ghost" href="${ctx.href(promoPath(listing))}">Рекламный комплект <span aria-hidden="true">↗</span></a></div>${gallerySection}${Number.isFinite(listing.price) ? listingCalculator(listing) : ""}<div class="container">${districtLink(ctx, listing)}${listingShare(ctx, listing)}</div></article>${ctx.site.web3formsAccessKey ? viewingForm(contactCtx, listing, { phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form") }) : leadForm(ctx, { type: listing.type, goal: "buy", propertyType: isCommercial ? "commercial" : isLand ? "land" : isApartment ? "apartment" : "house", market: isNewbuild ? "primary" : "secondary", originPage: page.path, title: `Записаться на просмотр: ${listing.title}`, text: "Оставьте телефон, чтобы согласовать просмотр объекта.", phone: administrator.phone, phoneHref: administrator.phoneHref, phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form"), email: false, socials: false })}${related}`;
+  const body = `<article class="listing-detail"><header class="listing-detail__hero"><div class="container listing-detail__hero-layout"><div class="listing-detail__copy"><p class="eyebrow">${esc(section.label)} · ${esc(listing.status === "available" ? ACTIVE_LABEL : "Статус объекта")}</p><h1>${esc(listing.title)}</h1><p class="listing-detail__address">${esc(listing.address || "Шахты")}</p><div class="listing-detail__price">${Number.isFinite(listing.price) ? formatPrice(listing.price) : "Цена по запросу"}</div>${listingNumbers(listing)}${listingQuestions(listing)}<p>${esc(fullDescription ? description : listing.description || "")}</p><div class="hero-actions"><a class="button button--primary" href="#lead-form-section">Записаться на просмотр</a>${phoneControl(ctx, listing, agent, "hero")}${compareToggle(esc(listing.id))}</div></div><div class="listing-detail__media">${listingPicture(ctx, listing.image, { priority: true, sizes: "(max-width: 820px) calc(100vw - 32px), 52vw" })}</div></div></header><section class="section listing-detail__facts"><div class="container listing-detail__facts-layout"><div><p class="eyebrow">Характеристики</p><h2>Об объекте</h2><ul>${factList}</ul></div><ul>${featureList}</ul></div></section>${fullDescription}${agentContact}<div class="container listing-promo-link"><a class="button button--ghost" href="${ctx.href(promoPath(listing))}">Рекламный комплект <span aria-hidden="true">↗</span></a></div>${gallerySection}${Number.isFinite(listing.price) ? listingCalculator(listing) : ""}<div class="container">${districtLink(ctx, listing)}${listingShare(ctx, listing)}</div></article>${ctx.site.web3formsAccessKey ? viewingForm(contactCtx, listing, { phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form") }) : leadForm(ctx, { type: listing.type, goal: "buy", propertyType: isCommercial ? "commercial" : isLand ? "land" : isApartment ? "apartment" : "house", market: isNewbuild ? "primary" : "secondary", originPage: page.path, title: `Записаться на просмотр: ${listing.title}`, text: "Оставьте телефон, чтобы согласовать просмотр объекта.", phone: administrator.phone, phoneHref: administrator.phoneHref, phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form"), email: false, socials: false })}${related}`;
   return layout(ctx, page, body, { active: section.active, breadcrumbs: [{ label: "Главная", href: "" }, { label: section.label, href: section.href }, { label: listing.title, href: page.path }] });
 }
 
@@ -1237,7 +1249,7 @@ export function renderPerson(ctx, person = ctx.team.find((item) => item.id === "
       { index: "02", title: "Продажа недвижимости", text: "Предварительный разбор объекта и следующего шага.", href: "sell.html" },
       { index: "03", title: "Предварительная оценка", text: "Характеристики объекта и доступные аналоги без автоматической цены.", href: "valuation.html" }
     ] });
-    return layout(ctx, page, `${hero(ctx, page)}${profile}${roles}${leadForm(ctx, { type: "service", title: "Написать в офис", text: "Используйте форму, телефон или email, чтобы передать задачу." })}`, { active: "maria-voronina", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: "Мария Воронина", href: page.path }] });
+    return layout(ctx, page, `${hero(ctx, page)}${profile}<div class="container profile-tools">${collectionBuilderLink(ctx, esc(page.person.id))}</div>${roles}${leadForm(ctx, { type: "service", title: "Написать в офис", text: "Используйте форму, телефон или email, чтобы передать задачу." })}`, { active: "maria-voronina", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: "Мария Воронина", href: page.path }] });
   }
 
   const path = `team/${person.slug || person.id}.html`;
@@ -1262,7 +1274,7 @@ export function renderPerson(ctx, person = ctx.team.find((item) => item.id === "
   const biography = person.biography?.length ? editorialSection(ctx, { title: "О подходе к работе", items: person.biography.map(item => ({ title: item.title, paragraphs: [item.text] })) }) : "";
   const assignedListings = ctx.listings.filter(item => item.agentId === person.id && item.verified === true && item.status === "available");
   const inventory = assignedListings.length ? `<section class="section" data-agent-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Предложения специалиста</p><h2>Объекты ${esc(nameGenitive)}</h2></div></div><div class="listing-grid">${assignedListings.map(item => listingCard(ctx, item)).join("")}</div></div></section>` : "";
-  return layout(ctx, page, `${hero(ctx, page)}${profile}${expertise}${biography}${inventory}${person.id === "olga-chernenko" ? editorialSection(ctx, { title: "Межевание и кадастровые работы", items: [{ title: "Дом и участок перед сделкой", paragraphs: ["Обсудите документы, границы земли и характеристики построек. Стоимость определяется после изучения исходных сведений."], links: [{ label: "Кадастровые работы в Шахтах и Каменоломнях", href: "kadastrovye-raboty.html" }] }] }) : ""}${leadForm(ctx, { type: "service", kicker: `Связаться с ${nameInstrumental}`, title: `Передать задачу ${nameDative}`, text: "Укажите тип недвижимости, территорию и желаемый результат. Не отправляйте чувствительные документы через форму.", phone: person.phone, phoneHref: person.phoneHref, email: person.email || false, socials: false })}`, { active: person.id, breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: displayName, href: page.path }] });
+  return layout(ctx, page, `${hero(ctx, page)}${profile}<div class="container profile-tools">${collectionBuilderLink(ctx, esc(person.id))}</div>${expertise}${biography}${inventory}${person.id === "olga-chernenko" ? editorialSection(ctx, { title: "Межевание и кадастровые работы", items: [{ title: "Дом и участок перед сделкой", paragraphs: ["Обсудите документы, границы земли и характеристики построек. Стоимость определяется после изучения исходных сведений."], links: [{ label: "Кадастровые работы в Шахтах и Каменоломнях", href: "kadastrovye-raboty.html" }] }] }) : ""}${leadForm(ctx, { type: "service", kicker: `Связаться с ${nameInstrumental}`, title: `Передать задачу ${nameDative}`, text: "Укажите тип недвижимости, территорию и желаемый результат. Не отправляйте чувствительные документы через форму.", phone: person.phone, phoneHref: person.phoneHref, email: person.email || false, socials: false })}`, { active: person.id, breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: displayName, href: page.path }] });
 }
 
 export function renderContacts(ctx) {

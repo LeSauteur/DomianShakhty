@@ -1,3 +1,6 @@
+import { categoryForListing } from "./listing-search.mjs";
+import { matchingDistricts } from "./district-map.mjs";
+
 export const PUBLICATION_DATE = '2026-11-03';
 export const CONTENT_UPDATED_AT = '2026-11-05';
 export const ACTIVE_LABEL = 'Актуально';
@@ -14,13 +17,28 @@ export function publicationApproval(item) {
 export function listingFacts(item) {
   const text=[item.description,...item.features||[]].join('\n');
   const unique = re => {const a=[...new Set([...text.matchAll(re)].map(m=>Number(m[1].replace(',','.'))))];return a.length===1?a[0]:null;};
-  const floor=unique(/(?:^|\n)(\d{1,3})\s*этаж(?:\s+из\s+\d+)?/giu);
+  const floor=unique(/(?:^|\n)(\d{1,3})\s*этаж(?=\s|[.,;:]|$)/giu);
+  const floors=unique(/(?:^|\n)\d{1,3}\s*этаж\s+из\s+(\d{1,3})(?=\s|[.,;:]|$)/giu);
   const kitchen=item.contentIssues?.some(i=>i.field==='kitchenArea')?null:unique(/(?:кухня|площадь\s+кухни)\s*(\d+(?:[.,]\d+)?)\s*м²/giu);
   const living=unique(/жилая\s+площадь\s*(\d+(?:[.,]\d+)?)\s*м²/giu);
-  return {floor,kitchen,living};
+  return {floor,floors,kitchen,living};
 }
 export function publicListing(item,transform = value=>value) {
   // The existing browser catalogue needs presentation data, not approval provenance.
   const {verifiedAt,verifiedBy,publicationApproval,pageUpdatedAt,contentIssues,descriptionOriginal,featuresOriginal,source,provenance,...visible}=item;
-  return {...visible,description:transform(item.description),features:(item.features||[]).map(transform)};
+
+  const features = (item.features || []).map(transform);
+  const districts = matchingDistricts(item).filter(district => district.match.address?.length);
+  const facts = listingFacts(item);
+  const conditionPattern = /^(?:(?:под ремонт|требует(?:ся)? (?:косметический )?ремонт[а]?|здание требует ремонта|жилое состояние|(?:хорошее|простое)(?: жилое)? состояние|(?:свежий|современный|хороший|качественный|дизайнерский|косметический|капитальный) ремонт|евроремонт|под чистовую отделку|(?:предчистовая|чистовая|простая|современная) отделка(?: white-box)?|без (?:финишной внутренней )?отделки|дом после капитального ремонта))[.!]?$/iu;
+  const conditions = features.filter(text => conditionPattern.test(text));
+  if (!conditions.length) conditions.push(...(item.description || "").split(/[,;.!?]\s*/u).map(text => text.trim()).filter(text => conditionPattern.test(text)));
+  const propertyFacts = {
+    category: categoryForListing(item),
+    district: districts.length === 1 ? districts[0].name : null,
+    floor: item.floor ?? facts.floor,
+    floors: item.floors ?? facts.floors,
+    condition: item.condition || [...new Set(conditions)].join(" · ") || null
+  };
+  return { ...visible, description: transform(item.description), features, propertyFacts };
 }

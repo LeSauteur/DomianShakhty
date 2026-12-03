@@ -1,3 +1,4 @@
+import { propertyToolPaths } from "../assets/js/property-tool-model.js";
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
@@ -8,6 +9,7 @@ const root = path.resolve(process.cwd(), "dist");
 const config = JSON.parse(fs.readFileSync(path.resolve("site.config.json"), "utf8"));
 const base = new URL(config.productionOrigin).pathname.replace(/\/$/u, "");
 const htmlFiles = [];
+const technicalPages = ["404.html", "thanks.html", EVENING_HOME_PATH, ...propertyToolPaths];
 const verificationFiles = new Set([config.googleVerification?.file, config.yandexVerification?.file].filter(Boolean));
 
 function visit(directory) {
@@ -108,7 +110,7 @@ for (const file of htmlFiles) {
   if (listing && (!listing.verifiedAt || !listing.verifiedBy) && /"@type":"Offer"/u.test(html)) failures.push(relative + ': unconfirmed Offer');
   if (builtPaths.has(relative) && /"@type":"(?:Product|Offer)"/u.test(html)) failures.push(relative + ': portfolio example treated as an offer');
   if (/"@type":"(?:AggregateRating|Review)"|"aggregateRating"/u.test(html)) failures.push(relative + ': third-party review schema');
-  const technical = ["404.html", "thanks.html", EVENING_HOME_PATH].includes(relative) || relative.startsWith("promo/");
+  const technical = technicalPages.includes(relative) || relative.startsWith("promo/");
   const route = relative === "index.html" ? "/" : relative.endsWith("/index.html") ? `/${relative.slice(0, -"index.html".length)}` : `/${relative}`;
   const canonical = `${config.productionOrigin}${route}`;
   if (robots.toLowerCase() !== (technical ? "noindex,follow" : "index,follow")) failures.push(`${relative}: incorrect robots directive`);
@@ -163,7 +165,7 @@ for (const file of [".nojekyll", "sitemap.xml", "favicon.ico", "manifest.webmani
 const sitemap = fs.existsSync(path.join(root, "sitemap.xml")) ? fs.readFileSync(path.join(root, "sitemap.xml"), "utf8") : "";
 const actualUrls = matches(sitemap, /<loc>([^<]+)<\/loc>/giu).map((match) => match[1]);
 const expectedUrls = htmlFiles.map((file) => path.relative(root, file).replaceAll("\\", "/"))
-  .filter((relative) => !["404.html", "thanks.html", EVENING_HOME_PATH].includes(relative) && !legacyPaths.has(relative) && !relative.startsWith("promo/") && !relative.startsWith("s/"))
+  .filter((relative) => !technicalPages.includes(relative) && !legacyPaths.has(relative) && !relative.startsWith("promo/") && !relative.startsWith("s/"))
   .map((relative) => `${config.productionOrigin}${relative === "index.html" ? "/" : relative.endsWith("/index.html") ? `/${relative.slice(0, -"index.html".length)}` : `/${relative}`}`);
 if (actualUrls.length !== expectedUrls.length || new Set(actualUrls).size !== expectedUrls.length || expectedUrls.some((url) => !actualUrls.includes(url))) failures.push("sitemap.xml: routes do not match indexable pages");
 for (const provider of ["google", "yandex"]) {

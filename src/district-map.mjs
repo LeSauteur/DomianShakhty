@@ -5,15 +5,19 @@ import { isAvailableListing } from "./listing-search.mjs";
 const esc = (value = "") => String(value).replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 const normalize = value => String(value || "").toLocaleLowerCase("ru").replaceAll("ё", "е");
 
+export function matchingDistricts(listing, districts = config.districts) {
+  return districts.filter(({ match }) =>
+    ((!match.addressLocation || listing.location === match.addressLocation) && (match.address || []).some(value => normalize(listing.address).includes(normalize(value)))) ||
+    (match.location || []).some(value => normalize(listing.location) === normalize(value)));
+}
+
 export function districtInventory(listings, districts = config.districts) {
   const inventory = districts.map(district => ({ ...district, listingIds: [], count: 0 }));
   const seen = new Set();
   for (const listing of listings.filter(isAvailableListing)) {
     if (seen.has(listing.id)) throw new Error(`Карта районов: повтор объявления ${listing.id}`);
     seen.add(listing.id);
-    const matches = inventory.filter(({ match }) =>
-      ((!match.addressLocation || listing.location === match.addressLocation) && (match.address || []).some(value => normalize(listing.address).includes(normalize(value)))) ||
-      (match.location || []).some(value => normalize(listing.location) === normalize(value)));
+    const matches = matchingDistricts(listing, inventory);
     if (matches.length > 1) throw new Error(`Карта районов: объект ${listing.id} попал в несколько районов: ${matches.map(d => d.name).join(", ")}`);
     if (matches.length) matches[0].listingIds.push(listing.id);
   }
