@@ -103,7 +103,11 @@
         window.DOMIAN_ANALYTICS_TEST_HOOK(name, safe);
       }
       if (config.ga4Id && typeof window.gtag === "function") { try { window.gtag("event", name, safe); } catch (_error) { /* independent transports */ } }
-      if (config.metrikaId && initMetrika.started && typeof window.ym === "function") { try { window.ym(config.metrikaId, "reachGoal", name, safe); } catch (_error) { /* independent transports */ } }
+      if (config.metrikaId && initMetrika.started && typeof window.ym === "function") {
+        var goal = name;
+        if (name === "messenger_click") goal = safe.contact_method === "max" ? "max_click" : safe.contact_method === "telegram" ? "telegram_click" : "";
+        if (goal) { try { window.ym(config.metrikaId, "reachGoal", goal, safe); } catch (_error) { /* independent transports */ } }
+      }
     } catch (_error) {
       // Analytics never interrupts the site.
     }
