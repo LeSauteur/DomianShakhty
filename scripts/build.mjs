@@ -1,3 +1,5 @@
+import { collectionPreview, propertyToolPages } from "../src/property-tools.mjs";
+import sharp from "sharp";
 import { buildPromoAssets } from '../src/promo-render.mjs';
 import { promoPath, shortKey, renderShortLink } from '../src/promo.mjs';
 import { publicCopy } from "../src/public-copy.mjs";
@@ -24,6 +26,7 @@ import {
   renderConstructionProject,
   renderListing,
   renderPromo,
+  renderPropertyTool,
   renderLocation,
   renderLocationsIndex,
   renderPerson,
@@ -58,7 +61,21 @@ function writeJson(relativePath, value) {
 }
 
 const site = readJson("site.config.json");
-site.assetVersion = createHash("sha256")
+const toolAssets = [
+  "assets/css/property-tools.css",
+  "assets/js/property-tools-entry.js",
+  "assets/js/property-tools.js",
+  "assets/js/property-tool-model.js",
+  "assets/js/property-tool-dom.js",
+  "assets/js/property-comparison-state.js",
+  "assets/js/property-comparison-view.js",
+  "assets/js/property-collection-view.js",
+  "assets/js/property-collection-builder.js",
+  "assets/js/share-links.js"
+];
+const assetHash = createHash("sha256");
+for (const asset of toolAssets) assetHash.update(fs.readFileSync(path.join(root, asset)));
+site.assetVersion = assetHash
   .update(fs.readFileSync(path.join(root, "site.config.json")))
   .update(fs.readFileSync(path.join(root, "assets/css/site.css")))
   .update(fs.readFileSync(path.join(root, "assets/css/listing-pump.css")))
@@ -140,6 +157,13 @@ for (const path of Object.keys(legalPages)) publish(path, renderLegalPage(ctx, p
 publish("thanks.html", renderThanks(ctx));
 publish("404.html", render404(ctx));
 
+// Keep these routes out of the analytics allowlist; the sitemap adds the public pages below.
+await sharp(path.join(root, collectionPreview.source))
+  .resize(collectionPreview.width, collectionPreview.height)
+  .jpeg({ quality: 85, mozjpeg: true })
+  .toFile(path.join(dist, collectionPreview.path));
+for (const page of propertyToolPages) write(page.path, renderPropertyTool(ctx, page));
+
 // Isolated design review: deliberately outside the production sitemap/navigation.
 const eveningVersion = createHash("sha256")
   .update(fs.readFileSync(path.join(root, "assets/css/evening-home.css")))
@@ -182,7 +206,7 @@ writeJson("assets/data/showcase.json", showcase);
 write(".nojekyll", "");
 {
   const origin = site.productionOrigin;
-  const urls = outputs
+  const urls = [...outputs, ...propertyToolPages.filter(page => !page.noindex).map(page => page.path)]
     .filter((file) => !["404.html", "thanks.html"].includes(file))
     .map((file) => file === "index.html" ? `${origin}/` : (file.endsWith("/index.html") ? `${origin}/${file.slice(0, -"index.html".length)}` : `${origin}/${file}`));
   // Omit optional lastmod until reliable per-page modification dates are available.

@@ -1,3 +1,4 @@
+import { messengerShareLinks } from "../assets/js/share-links.js";
 import { formConsent } from "./legal.mjs";
 import pending from './data/office-pending.json' with { type: 'json' };
 import { listingCode, unitPrice, districtFor } from './catalog-pump.mjs';
@@ -32,8 +33,8 @@ export function listingCalculator(item) {
 }
 export function listingShare(ctx, item) {
   const url = ctx.absolute(`listings/${item.id}.html`);
-  const text = `${objectContext(item)} ${url}`;
-  return `<div class="listing-share" aria-label="Поделиться объектом"><strong>Поделиться</strong><a href="https://max.ru/:share?text=${encodeURIComponent(text)}" target="_blank" rel="noopener noreferrer">MAX</a><a href="https://t.me/share/url?url=${encodeURIComponent(url)}&amp;text=${encodeURIComponent(objectContext(item))}" target="_blank" rel="noopener noreferrer">Telegram</a><a href="https://wa.me/?text=${encodeURIComponent(text)}" target="_blank" rel="noopener noreferrer">WhatsApp</a><button type="button" data-copy-listing="${esc(url)}">Скопировать ссылку</button><span data-copy-status role="status"></span></div>`;
+  const { max, telegram } = messengerShareLinks(url, objectContext(item));
+  return `<div class="listing-share" aria-label="Поделиться объектом"><strong>Поделиться</strong><a href="${esc(max)}" target="_blank" rel="noopener noreferrer">MAX</a><a href="${esc(telegram)}" target="_blank" rel="noopener noreferrer">Telegram</a><button type="button" data-copy-listing="${esc(url)}">Скопировать ссылку</button><span data-copy-status role="status"></span></div>`;
 }
 export function viewingForm(ctx, item, { phoneMarkup } = {}) {
   const category = item.type === 'commercial' ? 'commercial' : item.type === 'land' ? 'land' : item.type.startsWith('apartment') ? 'apartment' : 'house';
