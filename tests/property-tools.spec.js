@@ -3,6 +3,8 @@ import { collectionUrl } from "../assets/js/property-tool-model.js";
 
 test.describe.configure({ timeout: 60_000 });
 
+const agentA = "olesya-grigoryan";
+const agentB = "inessa-kovaleva";
 const apartment = "shk-a02-budget-1k";
 const newbuild = "shk-a13-aleksandrovskiy-park";
 const studio = "shk-a01-studio-olymp";
@@ -18,6 +20,21 @@ const headingClearOfHeader = page => page.locator("main h1").evaluate(heading =>
   heading.getBoundingClientRect().top >= document.querySelector("[data-site-header]").getBoundingClientRect().bottom
 );
 const collectionIds = locator => locator.evaluateAll(cards => cards.map(item => item.dataset.collectionId));
+const tools = page => page.locator("[data-profile-tools]");
+const toolTrigger = page => tools(page).locator("summary");
+const builderHref = agent => `collection-builder.html#agent=${agent}`;
+const shareItem = page => tools(page).getByRole("link", { name: "Создать подборку объектов", exact: true });
+const draftTitle = page => page.getByLabel("Заголовок", { exact: true });
+const greetingField = page => page.getByLabel("Приветствие или комментарий");
+const orderedIds = page => page.locator('[data-order-action="remove"]').evaluateAll(buttons => buttons.map(button => button.dataset.orderId));
+const storageKey = id => `domian_collection_draft_v2:${id}`;
+
+async function openBuilder(page, id) {
+  await page.goto(`team/${id}.html`);
+  await toolTrigger(page).click();
+  await shareItem(page).click();
+  await expect(page.locator("[data-builder-agent]")).toHaveAttribute("href", new RegExp(`/team/${id}\\.html$`, "u"));
+}
 
 test("an agent builds a draft and a mobile buyer opens, compares and reaches viewing", async ({ page, browser }) => {
   test.setTimeout(90_000);
@@ -28,9 +45,9 @@ test("an agent builds a draft and a mobile buyer opens, compares and reaches vie
   });
   const title = "Шахты & район №1 🏡";
   const greeting = "Здравствуйте!\nПроверьте варианты: <центр>, 2+ комнаты и 5% & #цена.";
-  await page.goto("team/olesya-grigoryan.html");
-  await page.getByRole("link", { name: "Создать подборку", exact: true }).last().click();
-  await expect(page.getByRole("combobox", { name: "Агент", exact: true })).toHaveValue("olesya-grigoryan");
+  await openBuilder(page, agentA);
+  const agentName = await page.locator("[data-builder-agent]").textContent();
+  await expect(page.getByRole("combobox", { name: "Агент", exact: true })).toHaveCount(0);
   expect(await headingClearOfHeader(page)).toBe(true);
   await page.getByLabel("Мои объекты").check();
   await expect(add(page, apartment)).toHaveCount(0);
@@ -69,9 +86,10 @@ test("an agent builds a draft and a mobile buyer opens, compares and reaches vie
   const telegram = new URL(await page.getByRole("link", { name: "Отправить в Telegram" }).getAttribute("href"));
   const max = new URL(await page.getByRole("link", { name: "Отправить в MAX" }).getAttribute("href"));
   expect(telegram.searchParams.get("url")).toEqual(url);
-  expect(telegram.searchParams.get("text")).toEqual(title);
+  const message = `Подборка «${title}»\nАгент: ${agentName}`;
+  expect(telegram.searchParams.get("text")).toEqual(message);
   expect(max.pathname).toBe("/:share");
-  expect(max.searchParams.get("text")).toEqual(`${title} ${url}`);
+  expect(max.searchParams.get("text")).toEqual(`${message}\n${url}`);
   await page.getByRole("button", { name: "Скопировать ссылку" }).click();
   await expect(page.locator("[data-builder-status]")).toHaveText("Ссылка скопирована.");
   expect(await page.evaluate(() => window.copiedSelection)).toBe(url);
@@ -82,6 +100,8 @@ test("an agent builds a draft and a mobile buyer opens, compares and reaches vie
     await buyer.goto(url);
     await expect(buyer.getByRole("heading", { name: title, exact: true })).toBeVisible();
     expect(await headingClearOfHeader(buyer)).toBe(true);
+    await expect(buyer.locator('meta[property="og:title"]')).toHaveAttribute("content", "Подборка недвижимости | Домиан Шахты");
+    await expect(buyer.locator('meta[property="og:image"]')).toHaveAttribute("content", /\/assets\/images\/collection-preview\.jpg$/u);
     await expect(buyer.locator("[data-collection-greeting]")).toHaveText(greeting);
     await expect(buyer.locator("[data-collection-greeting] center")).toHaveCount(0);
     const portrait = buyer.locator("[data-collection-agent] img");
@@ -213,7 +233,7 @@ test("a draft stays usable when localStorage and clipboard writes fail", async (
       async writeText() { throw new DOMException("Clipboard blocked", "NotAllowedError"); }
     } });
   });
-  await page.goto("collection-builder.html");
+  await page.goto(builderHref(agentA));
   await add(page, apartment).click();
   await expect(page.locator("[data-draft-notice]")).toContainText("Браузер ограничил сохранение");
   await page.getByLabel("Заголовок", { exact: true }).fill("Один объект");
@@ -229,4 +249,147 @@ test("a draft stays usable when localStorage and clipboard writes fail", async (
   await tray(page).getByRole("link").click();
   await expect(page).toHaveURL(/compare\.html$/u);
   await expect(page.getByRole("table")).toBeVisible();
+});
+
+test("profile tools open and close by keyboard, pointer, and selection", async ({ page }) => {
+  await page.goto(`team/${agentA}.html`);
+  const summary = toolTrigger(page);
+  await expect(summary).toHaveAttribute("aria-label", "Инструменты агента");
+  await expect(summary).toHaveAttribute("aria-expanded", "false");
+  await expect(shareItem(page)).toBeHidden();
+  await summary.press("Enter");
+  await expect(summary).toHaveAttribute("aria-expanded", "true");
+  await expect(shareItem(page)).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(summary).toBeFocused();
+  await expect(summary).toHaveAttribute("aria-expanded", "false");
+  await summary.press("ArrowDown");
+  await expect(shareItem(page)).toBeFocused();
+  await page.keyboard.press("Escape");
+  await expect(summary).toHaveAttribute("aria-expanded", "false");
+  await summary.click();
+  await page.locator(".profile-summary h2").click();
+  await expect(summary).toHaveAttribute("aria-expanded", "false");
+  await summary.click();
+  // Observe the link's close handler without leaving this profile.
+  await shareItem(page).evaluate(link => link.addEventListener("click", event => event.preventDefault(), { once: true }));
+  await shareItem(page).click();
+  await expect(summary).toHaveAttribute("aria-expanded", "false");
+
+  await page.setViewportSize({ width: 360, height: 800 });
+  await page.goto("team/maria-voronina.html");
+  await page.locator("[data-menu-toggle]").click();
+  await page.locator(".nav-menu--mobile summary").first().click();
+  await page.locator(".mobile-drawer__close").click();
+  await toolTrigger(page).evaluate(trigger => {
+    window.scrollBy(0, trigger.getBoundingClientRect().bottom - (window.innerHeight - 32));
+  });
+  await toolTrigger(page).click();
+  await expect(shareItem(page)).toBeVisible();
+  await expect.poll(() => page.locator("#profile-tools-panel").evaluate(panel => {
+    const rect = panel.getBoundingClientRect();
+    return rect.top >= 0 && rect.bottom <= window.innerHeight;
+  })).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(toolTrigger(page)).toHaveAttribute("aria-expanded", "false");
+  await expect(toolTrigger(page)).toBeFocused();
+  await toolTrigger(page).click();
+  expect(await outsideView(page)).toBe(false);
+  await shareItem(page).click();
+  await expect(page.locator("[data-builder-agent]")).toHaveText("Мария Воронина");
+  expect(await outsideView(page)).toBe(false);
+
+  for (const route of ["./", "team/", listing(apartment)]) {
+    await page.goto(route);
+    await expect(tools(page)).toHaveCount(0);
+    await expect(page.locator('a[href*="collection-builder.html"]')).toHaveCount(0);
+  }
+});
+
+test("an unrecognized or missing agent cannot open the builder", async ({ page }) => {
+  for (const url of ["collection-builder.html", "collection-builder.html#agent=../team", builderHref("unknown-agent")]) {
+    await page.goto(url);
+    await expect(page.locator("[data-tool-status]")).toHaveText("Чтобы создать подборку, откройте инструменты на странице своего профиля.");
+    await expect(page.locator("[data-tool-content]")).toBeHidden();
+    await expect(page.getByRole("link", { name: "Перейти к команде" })).toBeVisible();
+  }
+});
+
+test("agents restore separate draft text, ordered objects and builder settings on one browser", async ({ page }) => {
+  await openBuilder(page, agentA);
+  await draftTitle(page).fill("Черновик первого агента");
+  await greetingField(page).fill("Приветствие первого агента");
+  await add(page, apartment).click();
+  await add(page, house).click();
+  await page.locator(`[data-order-action="up"][data-order-id="${house}"]`).click();
+  const search = page.getByRole("searchbox", { name: "Поиск" });
+  const category = page.getByRole("combobox", { name: "Тип недвижимости" });
+  const mine = page.getByLabel("Мои объекты");
+  const preview = page.locator(".builder-preview");
+  await search.fill("ХБК");
+  await category.selectOption("apartments");
+  await mine.check();
+  await preview.locator("summary").click();
+  await expect(preview).toHaveAttribute("open", "");
+
+  await openBuilder(page, agentB);
+  await expect(draftTitle(page)).toHaveValue("");
+  await expect(greetingField(page)).toHaveValue("");
+  expect(await orderedIds(page)).toEqual([]);
+  await expect(search).toHaveValue("");
+  await expect(category).toHaveValue("");
+  await expect(mine).not.toBeChecked();
+  await expect(preview).not.toHaveAttribute("open");
+  await draftTitle(page).fill("Черновик второго агента");
+  await greetingField(page).fill("Приветствие второго агента");
+  await add(page, plot).click();
+  await add(page, studio).click();
+  await search.fill("Коммунар");
+  await category.selectOption("lands");
+
+  await openBuilder(page, agentA);
+  await expect(draftTitle(page)).toHaveValue("Черновик первого агента");
+  await expect(greetingField(page)).toHaveValue("Приветствие первого агента");
+  expect(await orderedIds(page)).toEqual([house, apartment]);
+  await expect(search).toHaveValue("ХБК");
+  await expect(category).toHaveValue("apartments");
+  await expect(mine).toBeChecked();
+  await expect(preview).toHaveAttribute("open", "");
+
+  await openBuilder(page, agentB);
+  await expect(draftTitle(page)).toHaveValue("Черновик второго агента");
+  await expect(greetingField(page)).toHaveValue("Приветствие второго агента");
+  expect(await orderedIds(page)).toEqual([plot, studio]);
+  await expect(search).toHaveValue("Коммунар");
+  await expect(category).toHaveValue("lands");
+  await expect(mine).not.toBeChecked();
+  await expect(preview).not.toHaveAttribute("open");
+});
+
+test("legacy drafts migrate only to their saved agent and preserve existing drafts", async ({ page }) => {
+  const legacyKey = "domian_collection_draft";
+  const legacy = { agentId: agentA, ids: [house, apartment], title: "Старый заголовок", greeting: "Старое приветствие" };
+  await page.goto("team/");
+  await page.evaluate(({ legacyKey, legacy }) => localStorage.setItem(legacyKey, JSON.stringify(legacy)), { legacyKey, legacy });
+
+  await openBuilder(page, agentB);
+  await expect(draftTitle(page)).toHaveValue("");
+  expect(await page.evaluate(key => localStorage.getItem(key), storageKey(agentB))).toBe(null);
+  await openBuilder(page, agentA);
+  await expect(draftTitle(page)).toHaveValue(legacy.title);
+  await expect(greetingField(page)).toHaveValue(legacy.greeting);
+  expect(await orderedIds(page)).toEqual(legacy.ids);
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), storageKey(agentA))).toEqual(legacy);
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), legacyKey)).toEqual(legacy);
+
+  await draftTitle(page).fill("Обновлённый черновик");
+  await page.reload();
+  await expect(draftTitle(page)).toHaveValue("Обновлённый черновик");
+
+  const ambiguous = { ...legacy, agentId: undefined };
+  await page.evaluate(({ legacyKey, ambiguous }) => localStorage.setItem(legacyKey, JSON.stringify(ambiguous)), { legacyKey, ambiguous });
+  await openBuilder(page, agentB);
+  await expect(draftTitle(page)).toHaveValue("");
+  expect(await page.evaluate(key => localStorage.getItem(key), storageKey(agentB))).toBe(null);
+  expect(await page.evaluate(key => JSON.parse(localStorage.getItem(key)), legacyKey)).toEqual({ ids: legacy.ids, title: legacy.title, greeting: legacy.greeting });
 });

@@ -3,7 +3,8 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
-import { collectionUrl, readCollection, collectionLimit, propertyToolPaths } from "../assets/js/property-tool-model.js";
+import sharp from "sharp";
+import { collectionUrl, readCollection, collectionLimit, collectionBuilderPath, propertyToolPaths } from "../assets/js/property-tool-model.js";
 
 const page = "https://example.test/collection.html";
 const collection = { agentId: "inessa-kovaleva", ids: ["shk-a02-budget-1k", "shk-l01-snt-plot"], title: "Квартиры & участки 🏡 #1", greeting: "Здравствуйте!\nЦена: 10% & «сравнить» <текст>." };
@@ -35,19 +36,53 @@ test("collection links reject unsupported, corrupted and oversized input", () =>
   assert.throws(() => collectionUrl(page, { ...collection, ids: longIds, title: "Я".repeat(80), greeting: "Я".repeat(240) }), RangeError);
 });
 
-test("new tool routes are excluded from indexing and analytics, and details retain lead scripts", () => {
+test("only the builder is excluded from indexing and the tools remain outside analytics", () => {
   const sandbox = { window: {} };
   vm.runInNewContext(read("dist/assets/js/site-config.js"), sandbox);
   const { analyticsPaths } = sandbox.window.DOMIAN_SITE_CONFIG;
   const sitemap = read("dist/sitemap.xml");
   for (const route of propertyToolPaths) {
     const html = read(`dist/${route}`);
-    assert.match(html, /name="robots" content="noindex,follow"/u, route);
-    assert.ok(!sitemap.includes(`/${route}</loc>`), route);
+    const indexable = route !== collectionBuilderPath;
+    assert.ok(html.includes(`name="robots" content="${indexable ? "index" : "noindex"},follow"`), route);
+    assert.equal(sitemap.includes(`/${route}</loc>`), indexable, route);
     assert.ok(!analyticsPaths.some(entry => entry.endsWith(`/${route}`)), route);
     assert.doesNotMatch(html, /attribution\.js|form-handler\.js/u, route);
   }
-  assert.match(read("dist/listings/shk-a02-budget-1k.html"), /assets\/js\/form-handler\.js/u);
+  const listing = read("dist/listings/shk-a02-budget-1k.html");
+  assert.match(listing, /assets\/js\/form-handler\.js/u);
+  assert.match(listing, /name="robots" content="index,follow"/u);
+});
+
+test("only verified individual profiles link to the collection builder", () => {
+  const people = JSON.parse(read("src/data/team.json")).filter(person => person.verified === true);
+  const links = new Map(people.map(person => [`team/${person.slug || person.id}.html`, person.id]));
+  for (const file of fs.readdirSync("dist", { recursive: true }).filter(file => file.endsWith(".html"))) {
+    const relative = file.replaceAll(path.sep, "/");
+    const html = read(`dist/${file}`);
+    const match = [...html.matchAll(/<a\b[^>]*href="[^"]*\/collection-builder\.html(?:#([^"]*))?"/gu)];
+    const agent = links.get(relative);
+    assert.equal(match.length, agent ? 1 : 0, relative);
+    if (agent) {
+      assert.equal(match[0][1], `agent=${agent}`);
+      assert.match(html, /data-profile-tools[\s\S]*?aria-label="Инструменты агента"[\s\S]*?Создать подборку объектов/u);
+    }
+  }
+});
+
+test("collection serves static Open Graph metadata with the shared JPEG cover", async () => {
+  const { productionOrigin } = JSON.parse(read("site.config.json"));
+  const html = read("dist/collection.html");
+  const tags = new Map([...html.matchAll(/<meta property="(og:[^"]+)" content="([^"]+)">/gu)].map(match => match.slice(1)));
+  assert.equal(tags.get("og:title"), "Подборка недвижимости | Домиан Шахты");
+  assert.equal(tags.get("og:url"), `${productionOrigin}/collection.html`);
+  assert.equal(tags.get("og:image"), `${productionOrigin}/assets/images/collection-preview.jpg`);
+  assert.match(tags.get("og:description"), /фотографии, цены и характеристики/u);
+  const image = await sharp("dist/assets/images/collection-preview.jpg").metadata();
+  assert.equal(image.format, "jpeg");
+  assert.equal(image.width, Number(tags.get("og:image:width")));
+  assert.equal(image.height, Number(tags.get("og:image:height")));
+  assert.deepEqual([image.width, image.height], [1200, 630]);
 });
 
 test("catalogue derives comparison facts from published data", () => {

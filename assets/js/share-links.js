@@ -1,6 +1,6 @@
-export function messengerShareLinks(url, title) {
+export function messengerShareLinks(url, text, separator = " ") {
   return {
-    max: `https://max.ru/:share?text=${encodeURIComponent(`${title} ${url}`)}`,
-    telegram: `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(title)}`
+    max: `https://max.ru/:share?text=${encodeURIComponent(`${text}${separator}${url}`)}`,
+    telegram: `https://t.me/share/url?url=${encodeURIComponent(url)}&text=${encodeURIComponent(text)}`
   };
 }

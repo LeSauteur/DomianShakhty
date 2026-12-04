@@ -267,8 +267,24 @@
     var menus = queryAll("[data-nav-menu]");
     menus.forEach(function (details) {
       var summary = details.querySelector("summary");
+      var profileTool = details.querySelector("[data-profile-tool-link]");
+      if (profileTool) {
+        profileTool.addEventListener("click", function () { details.open = false; });
+        summary.addEventListener("keydown", function (event) {
+          var activate = event.key === "Enter" || event.key === " ";
+          if (event.key !== "ArrowDown" && (!activate || details.open)) return;
+          event.preventDefault();
+          details.open = true;
+          profileTool.focus({ preventScroll: true });
+        });
+      }
       details.addEventListener("toggle", function () {
         if (summary) summary.setAttribute("aria-expanded", String(details.open));
+        if (profileTool && details.open) {
+          var panelHeight = profileTool.closest(".nav-menu__panel").offsetHeight + 4;
+          var trigger = summary.getBoundingClientRect();
+          details.classList.toggle("profile-tools--up", window.innerHeight - trigger.bottom < panelHeight && trigger.top >= panelHeight);
+        }
         if (!details.open || details.classList.contains("nav-menu--mobile")) return;
         menus.forEach(function (other) {
           if (other !== details && !other.classList.contains("nav-menu--mobile")) other.open = false;
@@ -282,7 +298,8 @@
     });
     document.addEventListener("keydown", function (event) {
       if (event.key !== "Escape") return;
-      var openMenu = menus.find(function (details) { return details.open; });
+      var openMenu = menus.find(function (details) { return details.open && details.hasAttribute("data-profile-tools"); })
+        || menus.find(function (details) { return details.open; });
       if (!openMenu) return;
       event.preventDefault();
       openMenu.open = false;

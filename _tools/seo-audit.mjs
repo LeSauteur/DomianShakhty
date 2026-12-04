@@ -1,4 +1,4 @@
-import { propertyToolPaths } from "../assets/js/property-tool-model.js";
+import { propertyToolPages } from "../src/property-tools.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
@@ -9,7 +9,8 @@ const root = path.resolve(process.cwd(), "dist");
 const config = JSON.parse(fs.readFileSync(path.resolve("site.config.json"), "utf8"));
 const base = new URL(config.productionOrigin).pathname.replace(/\/$/u, "");
 const htmlFiles = [];
-const technicalPages = ["404.html", "thanks.html", EVENING_HOME_PATH, ...propertyToolPaths];
+const toolsByPath = new Map(propertyToolPages.map(page => [page.path, page]));
+const technicalPages = ["404.html", "thanks.html", EVENING_HOME_PATH, ...propertyToolPages.filter(page => page.noindex).map(page => page.path)];
 const verificationFiles = new Set([config.googleVerification?.file, config.yandexVerification?.file].filter(Boolean));
 
 function visit(directory) {
@@ -118,7 +119,7 @@ for (const file of htmlFiles) {
   if (!html.includes(`<meta property="og:url" content="${canonical}">`)) failures.push(`${relative}: incorrect og:url`);
   const listingItem = inventoryByPath.get(relative);
   const promoMeta = listingItem ? fs.readdirSync(path.join(root, 'assets/promo', listingItem.id)).find(version => fs.existsSync(path.join(root, 'assets/promo', listingItem.id, version, 'manifest.json'))) : null;
-  const ogImage = listingItem ? `assets/promo/${listingItem.id}/${promoMeta}/post.png` : relative === EVENING_HOME_PATH ? "assets/images/editorial/house-dark-cta-1440.webp" : "assets/images/og.png";
+  const ogImage = listingItem ? `assets/promo/${listingItem.id}/${promoMeta}/post.png` : relative === EVENING_HOME_PATH ? "assets/images/editorial/house-dark-cta-1440.webp" : (toolsByPath.get(relative)?.ogImage || "assets/images/og.png");
   if (!html.includes(`<meta property="og:image" content="${config.productionOrigin}/${ogImage}">`)) failures.push(`${relative}: incorrect og:image`);
   if (/prelaunch|demo|data:,/iu.test(html)) failures.push(`${relative}: launch placeholder in HTML`);
   if (!html.includes(`${base}/favicon.ico`) || !html.includes(`${base}/manifest.webmanifest`)) failures.push(`${relative}: site icons missing`);

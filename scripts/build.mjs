@@ -1,4 +1,5 @@
-import { propertyToolPages } from "../src/property-tools.mjs";
+import { collectionPreview, propertyToolPages } from "../src/property-tools.mjs";
+import sharp from "sharp";
 import { buildPromoAssets } from '../src/promo-render.mjs';
 import { promoPath, shortKey, renderShortLink } from '../src/promo.mjs';
 import { publicCopy } from "../src/public-copy.mjs";
@@ -156,8 +157,11 @@ for (const path of Object.keys(legalPages)) publish(path, renderLegalPage(ctx, p
 publish("thanks.html", renderThanks(ctx));
 publish("404.html", render404(ctx));
 
-// Tool pages depend on a browser selection or a fragment.
-// Keep the routes outside both the production sitemap and analytics path list.
+// Keep these routes out of the analytics allowlist; the sitemap adds the public pages below.
+await sharp(path.join(root, collectionPreview.source))
+  .resize(collectionPreview.width, collectionPreview.height)
+  .jpeg({ quality: 85, mozjpeg: true })
+  .toFile(path.join(dist, collectionPreview.path));
 for (const page of propertyToolPages) write(page.path, renderPropertyTool(ctx, page));
 
 // Isolated design review: deliberately outside the production sitemap/navigation.
@@ -202,7 +206,7 @@ writeJson("assets/data/showcase.json", showcase);
 write(".nojekyll", "");
 {
   const origin = site.productionOrigin;
-  const urls = outputs
+  const urls = [...outputs, ...propertyToolPages.filter(page => !page.noindex).map(page => page.path)]
     .filter((file) => !["404.html", "thanks.html"].includes(file))
     .map((file) => file === "index.html" ? `${origin}/` : (file.endsWith("/index.html") ? `${origin}/${file.slice(0, -"index.html".length)}` : `${origin}/${file}`));
   // Omit optional lastmod until reliable per-page modification dates are available.

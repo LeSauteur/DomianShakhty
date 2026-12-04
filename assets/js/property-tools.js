@@ -14,6 +14,8 @@ async function loadData(file) {
 
 export function startPropertyTool(root) {
   const mode = root.dataset.propertyTool;
+  const isBuilder = mode === "builder";
+  const agentInstruction = "Чтобы создать подборку, откройте инструменты на странице своего профиля.";
   const status = root.querySelector("[data-tool-status]");
   const retry = root.querySelector("[data-tool-retry]");
   const fallback = root.querySelector("[data-tool-fallback]");
@@ -38,9 +40,18 @@ export function startPropertyTool(root) {
       nodes.greeting.hidden = true;
       nodes.agent.replaceChildren();
     }
-    const collection = nodes ? readCollection(window.location.hash) : null;
+    const hash = window.location.hash;
+    const requestedAgent = isBuilder && hash.match(/^#agent=([a-z0-9-]+)$/u)?.[1];
+    if (isBuilder && !requestedAgent) {
+      status.textContent = agentInstruction;
+      fallback.hidden = false;
+      return;
+    }
+    const collection = nodes ? readCollection(hash) : null;
     if (nodes && !collection) {
-      status.textContent = "Не удалось открыть подборку. Скопируйте полную ссылку из сообщения или попросите агента отправить её снова.";
+      status.textContent = hash
+        ? "Не удалось открыть подборку. Скопируйте полную ссылку из сообщения или попросите агента отправить её снова."
+        : "Чтобы открыть подборку, перейдите по полной ссылке из сообщения агента.";
       fallback.hidden = false;
       return;
     }
@@ -65,8 +76,15 @@ export function startPropertyTool(root) {
       return;
     }
     if (request !== generation) return;
-    if (mode === "builder") initBuilder(root, data);
-    else if (collection) renderCollection(root, nodes, collection, data);
+    if (isBuilder) {
+      const agent = data.team.get(requestedAgent);
+      if (!agent) {
+        status.textContent = agentInstruction;
+        fallback.hidden = false;
+        return;
+      }
+      initBuilder(root, data, agent);
+    } else if (collection) renderCollection(root, nodes, collection, data);
     else initComparison(root, data);
     status.hidden = true;
     content.hidden = false;
@@ -74,5 +92,6 @@ export function startPropertyTool(root) {
 
   retry.addEventListener("click", load);
   if (nodes) window.addEventListener("hashchange", load);
+  if (isBuilder) window.addEventListener("hashchange", () => window.location.reload());
   return load();
 }
