@@ -114,7 +114,7 @@ test("two-level navigation publishes the full desktop and mobile contract", () =
   for (const label of ["Города и районы", "Полезные статьи", "О компании", "Контакты", "Квартиры", "Дома", "Участки", "Новостройки", "Коммерция", "Гаражи и парковка", "Услуги"]) {
     assert.match(home, new RegExp(label, "u"));
   }
-  for (const route of ["apartments.html", "secondary-apartments.html", "newbuilds.html", "houses.html", "secondary-houses.html", "construction.html", "builder-houses.html", "lands.html", "commercial.html", "garages-parking.html", "sell.html", "valuation.html", "mortgage.html", "team/", "team/maria-voronina.html", "team/olga-chernenko.html", "team/maria-smolina.html", "contacts.html", "details.html"]) {
+  for (const route of ["apartments.html", "secondary-apartments.html", "newbuilds.html", "houses.html", "secondary-houses.html", "construction.html", "builder-houses.html", "lands.html", "commercial.html", "garages-parking.html", "sell.html", "valuation.html", "mortgage.html", "team/", "team/maria-voronina.html", "team/olga-chernenko.html", "contacts.html", "details.html"]) {
     assert.match(home, new RegExp(`href="/${route.replace(".", "\\.")}`, "u"), route);
   }
   assert.doesNotMatch(home, />Аренда</u);
@@ -225,8 +225,7 @@ test("team page keeps the owner first and publishes both agent profiles", () => 
   assert.doesNotMatch(home, /<h2>Мария Воронина и Ольга Черненко<\/h2>/u);
   const mariaPosition = team.indexOf('data-team-member="maria-voronina"');
   const olgaPosition = team.indexOf('data-team-member="olga-chernenko"');
-  const smolinaPosition = team.indexOf('data-team-member="maria-smolina"');
-  assert.ok(mariaPosition >= 0 && olgaPosition > mariaPosition && smolinaPosition > olgaPosition);
+  assert.ok(mariaPosition >= 0 && olgaPosition > mariaPosition);
   assert.match(team, /Черненко Ольга Васильевна/u);
   assert.match(team, /Кадастровый инженер · агент по продаже недвижимости/u);
   assert.match(team, /\+7-988-589-59-02/u);
@@ -250,20 +249,7 @@ test("team page keeps the owner first and publishes both agent profiles", () => 
   assert.doesNotMatch(listing, /mailto:olyaka2004@yandex\.ru/u);
   for (const width of [360, 640, 960]) assert.ok(fs.existsSync(path.join(root, `assets/images/olga-chernenko-${width}.webp`)));
 
-  assert.match(team, /Смолина Мария Геннадиевна/u);
-  assert.match(team, /Ведущий специалист по продаже недвижимости/u);
-  assert.match(team, /\+7-900-122-82-11/u);
-  assert.match(team, /mashuta5@mail\.ru/u);
-  assert.match(team, /MAX: \+7-900-122-82-11/u);
-  const smolina = read("team/maria-smolina.html");
-  for (const text of ["Финансовая аналитика и оценка объекта недвижимости", "Проверка и сопровождение документов", "Технические знания о строительстве и эксплуатации", "Красный Сулин", "Зверево"]) assert.match(smolina, new RegExp(text, "u"));
-  assert.match(smolina, /maria-smolina-(?:360|640|960)\.webp/u);
-  const smolinaLead = smolina.match(/<section class="lead-section"[\s\S]*?<\/section>/u)?.[0] || "";
-  assert.match(smolinaLead, /tel:\+79001228211/u);
-  assert.match(smolinaLead, /mailto:mashuta5@mail\.ru/u);
-  assert.doesNotMatch(smolinaLead, /Babushkina_Mariya\.10@mail\.ru/u);
-  for (const width of [360, 640, 960]) assert.ok(fs.existsSync(path.join(root, `assets/images/maria-smolina-${width}.webp`)));
-  assert.ok(fs.existsSync(path.join(root, "assets/images/maria-smolina-original.png")));
+
 });
 
 test("legal details are confined to the details page", () => {
@@ -518,7 +504,7 @@ test("production rendering keeps the Pages base and adds canonical entity metada
 test("team publishes Yana Efimchenko and the team life gallery", () => {
   const team = read("team/index.html");
   const yanaPosition = team.indexOf('data-team-member="yana-efimchenko"');
-  assert.ok(yanaPosition > team.indexOf('data-team-member="maria-smolina"'));
+  assert.ok(yanaPosition > team.indexOf('data-team-member="olga-chernenko"'));
   assert.match(team, /Ефимченко Яна Владимировна/u);
   assert.match(team, /tel:\+79882553101/u);
   assert.match(team, /tel:\+79185453854/u);
