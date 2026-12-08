@@ -4,6 +4,28 @@ import fs from 'node:fs';
 const json = file => JSON.parse(fs.readFileSync(file, 'utf8'));
 const html = file => fs.readFileSync(`dist/${file}`, 'utf8');
 
+test('former specialists are removed and their listings use the administrator', () => {
+  const former = ['maria-smolina', 'vladimir-starchak'];
+  const team = json('src/data/team.json');
+  const listings = json('src/data/listings.json');
+  const teamPage = html('team/index.html');
+  for (const id of former) {
+    assert.ok(!team.some(person => person.id === id));
+    assert.ok(!listings.some(item => item.agentId === id));
+    assert.ok(!fs.existsSync(`dist/team/${id}.html`));
+    assert.ok(!teamPage.includes(id));
+  }
+  for (const id of ['shk-a27-mayakovskogo-54', 'shk-a28-mayakovskogo-59', 'shk-l16-volokolamskiy-3']) {
+    const item = listings.find(listing => listing.id === id);
+    assert.ok(item);
+    assert.equal(item.agentId, undefined);
+    const page = html(`listings/${id}.html`);
+    assert.match(page, /data-listing-contact="administrator"/u);
+    assert.match(page, /tel:\+79188504488/u);
+    for (const formerId of former) assert.ok(!page.includes(formerId));
+  }
+});
+
 test('November apartments keep the supplied prices, photos and office provenance', () => {
   const listings = json('src/data/listings.json').filter(item => ["shk-a15-hbk-1k-37", "shk-a16-2k-50-individual", "shk-a17-kalinina-31a-2k"].includes(item.id));
   assert.deepEqual(listings.map(item => [item.area, item.rooms, item.price, item.gallery.length + 1]), [[37, 1, 3150000, 10], [50, 2, 4250000, 14], [51, 2, 3100000, 12]]);
@@ -31,15 +53,6 @@ test('new specialists expose their own contacts and supplied portraits without i
   assert.ok(roman.includes('tel:+79001889888'));
   assert.ok(roman.includes('mailto:rrb@mail.ru'));
   assert.match(roman, /roman-roslyakov-360.webp/u);
-  const vladimir = html('team/vladimir-starchak.html');
-  assert.ok(vladimir.includes('tel:+79001223627'));
-  const profile = vladimir.match(/<dl class="profile-facts">[\s\S]*?<\/dl>/u)?.[0];
-  assert.ok(profile);
-  assert.doesNotMatch(profile, /mailto:/u);
-  assert.doesNotMatch(vladimir, /mailto:(?:undefined|null|false)?"/u);
-  const person = [...vladimir.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/gs)].flatMap(match => JSON.parse(match[1])['@graph'] || []).find(item => item['@type'] === 'Person');
-  assert.ok(person);
-  assert.equal(person.email, undefined);
   const ksenia = html('team/ksenia-tsygankova.html');
   for (const contact of ['tel:+79895227655', 'mailto:ksenj79@yandex.ru']) assert.ok(ksenia.includes(contact));
   assert.match(ksenia, /Цыганкова Ксения Петровна/u);

@@ -5123,7 +5123,6 @@
       "Новая кровля и заменённые коммуникации",
       "Место для парковки"
     ],
-    "agentId": "vladimir-starchak",
     "location": "shakhty",
     "verified": true,
     "status": "available",
@@ -5188,7 +5187,6 @@
       "Застеклённый балкон",
       "Школа, детский сад и парк рядом"
     ],
-    "agentId": "vladimir-starchak",
     "location": "shakhty",
     "verified": true,
     "status": "available",
@@ -5279,7 +5277,6 @@
       "Забор с трёх сторон",
       "Коммуникации по меже"
     ],
-    "agentId": "vladimir-starchak",
     "location": "shakhty",
     "verified": true,
     "status": "available",

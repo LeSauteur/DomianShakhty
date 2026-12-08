@@ -42,11 +42,9 @@ const representativePages = [
   "team/index.html",
   "team/maria-voronina.html",
   "team/olga-chernenko.html",
-  "team/maria-smolina.html",
   "team/yana-efimchenko.html",
   "team/inessa-kovaleva.html",
   "team/roman-roslyakov.html",
-  "team/vladimir-starchak.html",
   "team/ksenia-tsygankova.html",
   "team/elena-salnikova.html",
   "team/dmitry-shevchenko.html",
@@ -320,8 +318,7 @@ test("team cards and agent portraits fit desktop and mobile without overflow", a
     expect((await cards.evaluateAll(nodes=>nodes.map(x=>x.dataset.teamMember))).sort()).toEqual(publishedTeam.map(x=>x.id).sort());
     await expect(cards.nth(0)).toHaveAttribute("data-team-member", "maria-voronina");
     await expect(cards.nth(1)).toHaveAttribute("data-team-member", "olga-chernenko");
-    await expect(cards.nth(2)).toHaveAttribute("data-team-member", "maria-smolina");
-    await expect(cards.nth(3)).toHaveAttribute("data-team-member", "yana-efimchenko");
+    await expect(cards.nth(2)).toHaveAttribute("data-team-member", "yana-efimchenko");
     const hero = page.locator(".hero-agent");
     await expect(hero.locator("img")).toHaveAttribute("alt", /Мария Воронина/u);
     await expect(hero.locator(".hero-agent__caption")).toContainText("Собственник офиса");
@@ -344,10 +341,6 @@ test("team cards and agent portraits fit desktop and mobile without overflow", a
     await olga.scrollIntoViewIfNeeded();
     await expect(olga).toBeVisible();
     expect((await olga.evaluate((node) => node.currentSrc))).toMatch(/olga-chernenko-(?:360|640|960)\.webp$/u);
-    const smolina = cards.nth(2).locator('img[alt*="Смолина Мария"]');
-    await smolina.scrollIntoViewIfNeeded();
-    await expect(smolina).toBeVisible();
-    expect((await smolina.evaluate((node) => node.currentSrc))).toMatch(/maria-smolina-(?:360|640|960)\.webp$/u);
     const dimensions = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
     expect(dimensions.scroll, `team at ${viewport.width}px`).toBeLessThanOrEqual(dimensions.client + 1);
   }
@@ -357,7 +350,7 @@ test("profile portraits preserve the full image and captions stay below it", asy
   await page.emulateMedia({ reducedMotion: "reduce" });
   for (const width of [320, 434, 820, 1440]) {
     await page.setViewportSize({ width, height: 900 });
-    for (const slug of ["maria-voronina", "olga-chernenko", "maria-smolina", "yana-efimchenko"]) {
+    for (const slug of ["maria-voronina", "olga-chernenko", "yana-efimchenko"]) {
       await page.goto(`team/${slug}.html`);
       const image = page.locator(".hero-agent img");
       await expect.poll(() => image.evaluate((node) => node.naturalWidth)).toBeGreaterThan(0);
@@ -393,23 +386,6 @@ test("Olga profile opens with her portrait and keeps expertise compact on mobile
   for (const card of await page.locator(".agent-direction-grid article").all()) {
     expect((await card.evaluate((node) => node.getBoundingClientRect().height))).toBeLessThan(180);
   }
-  const dimensions = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
-  expect(dimensions.scroll).toBeLessThanOrEqual(dimensions.client + 1);
-});
-
-test("Maria Smolina profile uses her portrait, direct contacts and full expertise", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("team/maria-smolina.html");
-  const portrait = page.locator('.hero-agent img[alt*="Смолина Мария"]');
-  await expect(portrait).toBeVisible();
-  expect((await portrait.evaluate((node) => node.currentSrc))).toMatch(/maria-smolina-(?:360|640|960)\.webp$/u);
-  await expect(page.locator("h1")).toContainText("Смолина Мария Геннадиевна");
-  await expect(page.locator(".agent-direction-grid article")).toHaveCount(5);
-  await expect(page.locator(".agent-skill-panel li")).toHaveCount(6);
-  const directContact = page.locator("#lead-form-section .direct-contact");
-  await expect(directContact.locator('a[href="tel:+79001228211"]')).toBeVisible();
-  await expect(directContact.locator('a[href="mailto:mashuta5@mail.ru"]')).toBeVisible();
-  await expect(directContact.locator('a[href="mailto:Babushkina_Mariya.10@mail.ru"]')).toHaveCount(0);
   const dimensions = await page.evaluate(() => ({ scroll: document.documentElement.scrollWidth, client: document.documentElement.clientWidth }));
   expect(dimensions.scroll).toBeLessThanOrEqual(dimensions.client + 1);
 });
