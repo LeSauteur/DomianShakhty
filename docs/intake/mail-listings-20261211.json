@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "batchId": "mail-listings-20261211",
+  "approval": {
+    "confirmed": true,
+    "date": "2026-12-11",
+    "note": "Поручение пользователя от 11.12.2026: разместить на сайте и опубликовать объекты из трёх найденных писем. Для участка Ковалёвой 5,2 сотки пользователь отдельно разрешил публикацию с уточняемыми данными."
+  },
+  "sources": [
+    {
+      "fingerprint": "евгениякkes0700mailru|1a2548cdf5e1b241",
+      "listingId": "shk-l21-shakhty-ul-chkalova-1",
+      "assignedAgentId": "evgeniya-kargina",
+      "agentAssignmentNote": null,
+      "from": "\"Евгения К\" <kes0700@mail.ru>",
+      "id": "1a2548cdf5e1b241",
+      "photos": [
+        {
+          "name": "237e560d-5b07-44f9-b461-b55b3917e26c.jpg",
+          "outputPath": "assets/images/listings/shk-l21-shakhty-ul-chkalova-1/hero.webp",
+          "sourceSha256": "9efc5d24e9c45e5024c264216c87c72d8d856dc4a31b0e454f608980c1a0339a",
+          "outputSha256": "1f6b72105a3cdad33ce881f8c9ab8f9f168f88e02f80d5bc35ec1ec0b900a8c2"
+        }
+      ]
+    },
+    {
+      "fingerprint": "евгениякkes0700mailru|1a2548479cb2f34d",
+      "listingId": "shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2",
+      "assignedAgentId": "evgeniya-kargina",
+      "agentAssignmentNote": null,
+      "from": "\"Евгения К\" <kes0700@mail.ru>",
+      "id": "1a2548479cb2f34d",
+      "photos": [
+        {
+          "name": "07823f86-dff7-440d-9e8d-b27f5a19086f.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/hero.webp",
+          "sourceSha256": "ffab1998661e1ba80faaa4073a5eb2d2d9cfd8b689897e1a47bcc7a65cea6ddf",
+          "outputSha256": "d30bfa40807462aa32a437f8d12dae606a9baedcb2a2013a6406b49db1655651"
+        },
+        {
+          "name": "4b422394-ee5b-43db-a5d3-6221864b371b.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/01.webp",
+          "sourceSha256": "18918c55cbc8cdf32dc2087e4032461529bfb1d8e87efd6ce4167cf07309e65c",
+          "outputSha256": "2fe922679ad37ef3cd9c8d59eb2d7038a011eb72ca1c7c3894af098ca5b91427"
+        },
+        {
+          "name": "35e8784e-abf2-4b14-b4ff-c23a158fe695.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/02.webp",
+          "sourceSha256": "d5eb00cd8e6381302d1c872d8a21cfa0f94a84a0f3c84f1867a3d35f4eb2aacc",
+          "outputSha256": "dc79fdaff3b768c5d32f41456f2ef7264988c81b8ee6b92db07008c14477f341"
+        },
+        {
+          "name": "7596c6e3-68e1-424f-89bd-2f7fad590d24.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/03.webp",
+          "sourceSha256": "d41f1b0b3ed4f43065bc4d83ef4ffb75e79393b03bf0023d44b3c92eeca7afb8",
+          "outputSha256": "1d64bccface746e31436211d3cff4cc5829a10a49a9c14801ff9bee99ec48398"
+        },
+        {
+          "name": "9137eda8-2cd8-40fe-aea9-2b2b178d2a29.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/04.webp",
+          "sourceSha256": "b8f0e870e0e6f116976d351f56cda9e3db4e98fa1cc7eee90a333afd165d5fcd",
+          "outputSha256": "c7478fa6b3817ea6396a2595fb9ad5580d94cf121a4cf7fdebf2d32ec9082834"
+        },
+        {
+          "name": "77603b6d-678d-4fb5-a77d-4ad39cc34c6b.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/05.webp",
+          "sourceSha256": "7a65663f15be2aa30b54b502885343bd28bb920b5411202aec1a72e198a7fcd1",
+          "outputSha256": "371ee1ba9c4c10328be850f29860cdc5795dba483797ed30f0e7735f111dd89d"
+        },
+        {
+          "name": "a92cb5f3-2909-4bec-a409-127754e7f5a4.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/06.webp",
+          "sourceSha256": "be6f230d9dde3f428049c2486bbc927d0e816b861b9a964379c8ff34a77a5f9e",
+          "outputSha256": "0dbdc248b2bed0ec299962bd8fa64bf75e970c8c081ad4e0fc1e1a8b40dd4a87"
+        },
+        {
+          "name": "ca320511-283f-4228-a32d-7f2f3395e02c.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/07.webp",
+          "sourceSha256": "6f3cd41e30c7219350ab790b849ee0befd648715fdb9888a32f155f3d39549d1",
+          "outputSha256": "9ef243ed90b86f41f24c1d54d3a522f98adc2f36ad3f3eed23593e728c125e42"
+        },
+        {
+          "name": "d4e1b457-40d3-4623-a554-6dbb3ebab6d4.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/08.webp",
+          "sourceSha256": "759c435c36eb81124a0dde32165bf57feb737949f6e800b571ed1a2f61cffa99",
+          "outputSha256": "7a8f9642bb2532d74a1354dc8c6528c0790348961d1fb63bf95b494b3dc0d0a9"
+        },
+        {
+          "name": "ea9f61d1-7325-4e05-8785-c7a70335bbef.jpg",
+          "outputPath": "assets/images/listings/shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2/09.webp",
+          "sourceSha256": "585136e5d5a831552e466294f168b276dadcd1c5f3a9b71d2ff09b710c1cf17b",
+          "outputSha256": "bbd3731ba7a55ecbf516de59874bbc0626bf2f7469f750c7e2f19ffa8f8a49de"
+        }
+      ]
+    },
+    {
+      "fingerprint": "иннаковалеваinnakovaleva75mailru|1a230fbf7c6956b2",
+      "listingId": "shk-l22-naselennyy-punkt-i-adres-utochnyayutsya",
+      "assignedAgentId": "inessa-kovaleva",
+      "agentAssignmentNote": null,
+      "from": "\"Инна Ковалева\" <innakovaleva75@mail.ru>",
+      "id": "1a230fbf7c6956b2",
+      "photos": [
+        {
+          "name": "image-01-12-26-12-40.jpg",
+          "outputPath": "assets/images/listings/shk-l22-naselennyy-punkt-i-adres-utochnyayutsya/hero.webp",
+          "sourceSha256": "68dd1d6813206f1fe694853f24614d01b70dd0dbcc5fb20fb45856eae4b25688",
+          "outputSha256": "b19654a72a4805c5733f0c6f803d692cb0ec22c6e9e67d9b112f5e84df7acddb"
+        }
+      ]
+    }
+  ],
+  "added": [
+    {
+      "kind": "listing",
+      "id": "shk-l21-shakhty-ul-chkalova-1",
+      "agentId": "evgeniya-kargina",
+      "price": 4000000,
+      "photoCount": 1
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h31-shakhty-p-mayskiy-ul-buryatskaya-2",
+      "agentId": "evgeniya-kargina",
+      "price": 2300000,
+      "photoCount": 10
+    },
+    {
+      "kind": "listing",
+      "id": "shk-l22-naselennyy-punkt-i-adres-utochnyayutsya",
+      "agentId": "inessa-kovaleva",
+      "price": null,
+      "photoCount": 1
+    }
+  ]
+}
