@@ -921,6 +921,8 @@
           && (!status || card.dataset.status === status)
           && (!completeness || card.dataset.completeness === completeness)
           && (!builder || card.dataset.builder === builder)
+          && (!field("class") || card.dataset.class === field("class"))
+          && (!field("sales") || card.dataset.sales === field("sales"))
           && (!floors || card.dataset.floors === floors)
           && (!rooms || (rooms === "3plus" ? Number(card.dataset.rooms) >= 3 : card.dataset.rooms === rooms))
           && inArea

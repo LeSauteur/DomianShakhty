@@ -1,0 +1,65 @@
+{
+  "checkedAt": "2026-12-14",
+  "sourceCommit": "1f03b5a94c6bd8903e7880856f804c34cf607397",
+  "targetBaseCommit": "ff9bfa24d24973c79624977d7081ce3d567cd093",
+  "sourceCount": 81,
+  "targetBefore": 78,
+  "sourceMissingInTarget": [
+    "aksay-samotsvety",
+    "aksay-atmosfera",
+    "aksay-novyy"
+  ],
+  "targetOnlyAtBaseline": [],
+  "records": 110,
+  "addedRecords": 32,
+  "newBeyondSource": 29,
+  "verified": 92,
+  "active": 91,
+  "unverified": 18,
+  "archived": 1,
+  "publishedProfiles": 49,
+  "profiles": 49,
+  "legalEntities": 36,
+  "legalWithInn": 13,
+  "originalMissingDeveloper": 31,
+  "originalMissingDeveloperIdentified": 29,
+  "missingDeveloperText": 0,
+  "verifiedPrices": 1,
+  "unverifiedPrices": 109,
+  "covers": 91,
+  "verifiedCovers": 74,
+  "galleries2": 44,
+  "galleries3": 39,
+  "withFloorplans": 6,
+  "addedMediaProjects": 25,
+  "addedMedia": 89,
+  "addedFloorplanProjects": 2,
+  "responsiveWebpFiles": 694,
+  "construction": {
+    "building": 38,
+    "ready": 27,
+    "unknown": 12,
+    "mixed": 15
+  },
+  "sales": {
+    "confirmed": 67,
+    "unknown": 24,
+    "completed": 1
+  },
+  "cities": {
+    "Ростов-на-Дону": 56,
+    "Аксай": 7,
+    "Батайск": 14,
+    "Азов": 3,
+    "посёлок Темерницкий": 1,
+    "посёлок Койсуг": 1,
+    "Новочеркасск": 5,
+    "Волгодонск": 1,
+    "Каменск-Шахтинский": 2,
+    "Таганрог": 2
+  },
+  "completeness": {
+    "partial": 92,
+    "needs_review": 18
+  }
+}

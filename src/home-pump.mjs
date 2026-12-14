@@ -1,5 +1,6 @@
 import pricing from "./data/pricing.json" with { type: "json" };
 import pending from './data/office-pending.json' with { type: 'json' };
+import { activeNewbuilds } from './newbuilds.mjs';
 import { QUICK_FILTERS, filterCatalog, newestListings } from './catalog-pump.mjs';
 import { categoryForListing, SEARCH_CATEGORIES } from './listing-search.mjs';
 const esc = value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
@@ -29,12 +30,12 @@ export function homeSpecials(ctx, card, complexCard) {
   const recentIds = new Set(newestListings(ctx.listings).map(item => item.id));
   const available = newestListings(ctx.listings, ctx.listings.length).filter(item => !recentIds.has(item.id));
   const apartmentsInNewbuilds = available.filter(i => i.type === 'apartment-newbuild');
-  const complexes = (ctx.newbuilds?.items || []).filter(i => i.completeness?.state === 'complete' && i.cover?.src);
+  const complexes = activeNewbuilds(ctx.newbuilds).filter(i => i.sales.status === 'confirmed' && i.cover?.src);
   const newbuilds = [...apartmentsInNewbuilds, ...complexes].slice(0, 3);
   const groups = [
     ['apartments', 'Квартиры', available.filter(i => categoryForListing(i) === 'apartments' && i.type !== 'apartment-newbuild'), 'apartments.html'],
     ['houses-land', 'Дома и участки', [...available.filter(i => categoryForListing(i) === 'houses').slice(0, 2), ...available.filter(i => categoryForListing(i) === 'lands').slice(0, 1)], 'catalog.html?type=houses'],
-    ['newbuilds', 'Новостройки', newbuilds, 'novostroyki-shakhty.html']
+    ['newbuilds', 'Новостройки', newbuilds, 'newbuilds.html']
   ];
   return section('specials', 'Специальные предложения', `<div data-pump-tabs><div class="pump-tabs" role="tablist" aria-label="Тип недвижимости">${groups.map(([key, label], i) => `<button type="button" role="tab" id="tab-${key}" aria-controls="panel-${key}" aria-selected="${i === 0}">${label}</button>`).join('')}</div>${groups.map(([key, label, items, href]) => `<div id="panel-${key}" role="tabpanel" aria-labelledby="tab-${key}" tabindex="0"><div class="listing-grid pump-cards">${items.slice(0, 3).map(item => item.type ? card(ctx, item) : complexCard(ctx, item)).join('')}</div><a class="text-link" href="${ctx.href(href)}">Смотреть раздел ↗</a>${key === 'houses-land' ? `<a class="text-link" href="${ctx.href('lands.html')}">Все участки ↗</a>` : ''}</div>`).join('')}</div>`, 'Несколько вариантов из каталога для сравнения по цене, площади и расположению.');
 }

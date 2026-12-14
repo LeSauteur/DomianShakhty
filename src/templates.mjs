@@ -1,3 +1,4 @@
+import { renderRegionalNewbuilds, renderRegionalNewbuild, renderDevelopers, renderRegionalCard } from './regional-newbuilds.mjs';
 import { comparisonPath } from "../assets/js/property-tool-model.js";
 import { compareToggle, comparisonTray, profileToolsMenu, propertyToolBody } from "./property-tools.mjs";
 import { formConsent, legalDocument, legalLinks, legalPages } from "./legal.mjs";
@@ -50,7 +51,7 @@ const primaryNavigation = [
     ["Дома от застройщиков", "builder-houses.html", "builder-houses"]
   ] },
   { key: "lands", label: "Участки", href: "lands.html" },
-  { key: "newbuilds", label: "Новостройки", href: "novostroyki-shakhty.html" },
+  { key: "newbuilds", label: "Новостройки", href: "newbuilds.html" },
   { key: "commercial", label: "Коммерция", href: "commercial.html" },
   { key: "garages-parking", label: "Гаражи и парковка", href: "garages-parking.html" },
   { key: "services", label: "Услуги", children: [
@@ -332,6 +333,8 @@ function hero(ctx, page) {
         ${personPicture(ctx, page.person, "(max-width: 820px) calc(100vw - 32px), 40vw", { priority: true })}
         <div class="hero-agent__caption"><strong>${esc(page.person.shortName || page.person.name)}</strong><span>${esc(page.person.role)}</span></div>
       </div>`
+    : page.catalogMedia
+    ? `<div class="hero-media" data-reveal>${catalogPicture(ctx, page.catalogMedia, {className:'hero-media__picture', sizes:'(max-width: 820px) calc(100vw - 32px), 44vw', priority:true})}<div class="hero-media__caption"><span>${esc(page.heroMediaLabel)}</span><strong>${esc(page.heroMediaLocation)}</strong></div></div>`
     : heroImageKey
     ? `<div class="hero-media" data-reveal>
         ${editorialImage(ctx, heroImageKey, page.heroImageAlt || "Современная жилая недвижимость", { className: "hero-media__picture", sizes: "(max-width: 820px) calc(100vw - 32px), 44vw", priority: true })}
@@ -663,7 +666,7 @@ function leadForm(ctx, form = {}) {
   const directPhoneMarkup = form.phoneMarkup || `<a href="${esc(directPhoneHref)}" data-analytics="phone_click">${esc(directPhone)}</a>`;
   if (!ctx.site.web3formsAccessKey) return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout"><div><p class="eyebrow">${esc(form.kicker || "Связаться с офисом")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || "Расскажите, что нужно решить.")}</p></div><div class="direct-contact">${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}${directSocials}</div></div></section>`;
   const goals = [["buy", "Купить"], ["sell", "Продать"], ["valuation", "Предварительно оценить"], ["consultation", "Обсудить другую задачу"]];
-  const locationOptions = ctx.locations.map((location) => `<option value="${esc(location.name)}"${location.name === form.territory ? " selected" : ""}>${esc(location.name)}</option>`).join("");
+  const locationOptions = (form.territories || ctx.locations.map(location => location.name)).map(name => `<option value="${esc(name)}"${name === form.territory ? " selected" : ""}>${esc(name)}</option>`).join("");
   const defaultGoal = form.goal || ({ sell: "sell", valuation: "valuation" })[form.type] || "buy";
   const defaultPropertyType = form.propertyType || ({ apartment: "apartment", "apartment-secondary": "apartment", "apartment-newbuild": "apartment", house: "house", "house-new": "house", "house-secondary": "house", "house-builder": "house", land: "land", commercial: "commercial", "garage-parking": "garage-parking" })[form.type] || "";
   return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout">
@@ -735,35 +738,38 @@ function schemaFor(ctx, page, breadcrumbsItems) {
 }
 
 function documentHead(ctx, page, breadcrumbsItems) {
+  const metaEsc = ['newbuild-catalog','newbuild','newbuild-review','developer','developers'].includes(page.pageType)
+    ? value => String(value ?? '').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;')
+    : esc;
   const canonical = ctx.absolute(page.path || "");
   const ogImage = ctx.absolute(page.ogImage || "assets/images/og.png");
   const robots = page.noindex || ["404.html", "thanks.html"].includes(page.path) ? "noindex,follow" : "index,follow";
   return `<meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="${robots}">
-  <meta name="description" content="${esc(page.description)}">
+  <meta name="description" content="${metaEsc(page.description)}">
   <meta name="theme-color" content="#29383a">
   <link rel="icon" href="${ctx.href("favicon.ico")}" sizes="any">
   <link rel="icon" type="image/svg+xml" href="${ctx.href("assets/icons/favicon.svg")}">
   <link rel="apple-touch-icon" href="${ctx.href("assets/icons/apple-touch-icon.png")}">
   <link rel="manifest" href="${ctx.href("manifest.webmanifest")}">
-  <title>${esc(page.title)}</title>
+  <title>${metaEsc(page.title)}</title>
   <link rel="canonical" href="${canonical}">
   ${ctx.site.googleVerification?.meta ? `<meta name="google-site-verification" content="${esc(ctx.site.googleVerification.meta)}">` : ""}
   ${ctx.site.yandexVerification?.meta ? `<meta name="yandex-verification" content="${esc(ctx.site.yandexVerification.meta)}">` : ""}
   <meta property="og:locale" content="ru_RU">
   <meta property="og:type" content="${page.pageType === "guide" ? "article" : "website"}">
   <meta property="og:site_name" content="${esc(ctx.site.displayName)}">
-  <meta property="og:title" content="${esc(page.title)}">
-  <meta property="og:description" content="${esc(page.description)}">
+  <meta property="og:title" content="${metaEsc(page.title)}">
+  <meta property="og:description" content="${metaEsc(page.description)}">
   <meta property="og:url" content="${canonical}">
   ${ogImage ? `<meta property="og:image" content="${ogImage}">
   <meta property="og:image:width" content="${page.ogWidth || 1536}">
   <meta property="og:image:height" content="${page.ogHeight || 1024}">
   <meta property="og:image:alt" content="${esc(page.ogAlt || "Домиан Шахты — недвижимость в жемчужной, мятной, шалфейной и шампанской палитре")}">` : ""}
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${esc(page.title)}">
-  <meta name="twitter:description" content="${esc(page.description)}">
+  <meta name="twitter:title" content="${metaEsc(page.title)}">
+  <meta name="twitter:description" content="${metaEsc(page.description)}">
   ${ogImage ? `<meta name="twitter:image" content="${ogImage}">` : ""}
    <link rel="stylesheet" href="${ctx.href(`assets/css/site.css?v=${ctx.site.assetVersion}`)}">
   <script src="${ctx.href(`assets/js/site-config.js?v=${ctx.site.assetVersion}`)}" defer></script>
@@ -853,49 +859,12 @@ function areaRange(item) {
   return "Уточняется";
 }
 
-function newbuildCard(ctx, item) {
-  const quality = completenessMeta(item);
-  const search = [item.title, item.city, item.district, item.address, item.developer].filter(Boolean).join(" ");
-  return `<article class="product-card" data-product-card data-city="${esc(item.city || "unknown")}" data-status="${newbuildStatusGroup(item)}" data-completeness="${esc(item.completeness?.state || "needs_review")}" data-search="${esc(search.toLocaleLowerCase("ru-RU"))}">
-    <a class="product-card__media" href="${ctx.href(newbuildPath(item))}">${catalogPicture(ctx, item.cover, { sizes: "(max-width: 760px) calc(100vw - 32px), 31vw" })}<span class="product-quality ${quality.className}">${quality.label}</span></a>
-    <div class="product-card__body"><p class="product-card__eyebrow">${esc(item.city || "Расположение — уточните у агента")}</p><h3><a href="${ctx.href(newbuildPath(item))}">${esc(item.title)}</a></h3>
-    <div class="product-card__price-row">${newbuildPrice(item)}</div>
-    <dl class="product-card__facts"><div><dt>Застройщик</dt><dd>${esc(item.developer || "Уточняется")}</dd></div><div><dt>Статус</dt><dd>${esc(item.status || item.deadline || "Уточняется")}</dd></div><div><dt>Площади</dt><dd>${esc(areaRange(item))}</dd></div></dl>
-    <a class="product-card__cta" href="${ctx.href(newbuildPath(item))}">О жилом комплексе <span aria-hidden="true">↗</span></a></div>
-  </article>`;
-}
+function newbuildCard(ctx, item) { return renderRegionalCard(ctx, item, regionalApi(), {compact:true}); }
 
-export function renderNewbuilds(ctx) {
-  const items = ctx.newbuilds?.items || [];
-  const cities = [...new Set(items.map((item) => item.city).filter(Boolean))].sort((left, right) => left.localeCompare(right, "ru"));
-  const complete = items.filter((item) => item.completeness?.state === "complete").length;
-  const page = { path: "newbuilds.html", pageType: "newbuild-catalog", title: "Новостройки Ростова и Ростовской области | Домиан Шахты", description: "Жилые комплексы Ростова-на-Дону, Аксая, Батайска и других территорий: статус данных, цены, площади, застройщики и запрос актуальных квартир.", eyebrow: "Новостройки через Домиан", h1: "Новостройки Ростова и Ростовской области", lead: "Каталог помогает сравнить проекты за пределами Шахт. География указана в каждой карточке; наличие квартир, цены и условия проверяются на дату обращения.", primaryCta: { label: "Перейти к каталогу", href: "#newbuild-catalog" }, secondaryCta: { label: "Получить подборку", href: "#lead-form-section" }, heroFacts: [`${items.length} жилых комплексов`, `${complete} с полными данными`, "цены без искусственного подтверждения"], heroImage: "new-buildings", heroImageAlt: "Современный жилой комплекс" };
-  const filters = `<section class="section product-catalog-section" id="newbuild-catalog" data-product-catalog="newbuilds"><div class="container"><div class="product-catalog__heading"><div><p class="eyebrow">Каталог ЖК</p><h2>Сравните факты до запроса квартиры</h2></div><p>Карточки с неполными данными остаются в выдаче с явной пометкой. Цена показывается только там, где подтверждена минимальная стоимость.</p></div>
-    <form class="product-filters" data-product-filters role="search"><label><span>Название или адрес</span><input type="search" name="query" placeholder="Например, Ростов или название ЖК"></label><label><span>Город</span><select name="city"><option value="">Все города</option>${cities.map((city) => `<option value="${esc(city)}">${esc(city)}</option>`).join("")}<option value="unknown">Расположение — уточните у агента</option></select></label><label><span>Статус</span><select name="status"><option value="">Любой</option><option value="building">Строится</option><option value="ready">Сдан / завершён</option><option value="clarify">Уточните у агента</option></select></label><label><span>Полнота данных</span><select name="completeness"><option value="">Любая</option><option value="complete">Проверено</option><option value="partial">Частично проверено</option><option value="needs_review">Актуализируется</option></select></label><button class="button button--ghost" type="reset">Сбросить</button></form>
-    <p class="product-catalog__count" aria-live="polite">Показано <strong data-product-count>${items.length}</strong> из ${items.length}</p><div class="product-grid" data-product-grid>${items.map((item) => newbuildCard(ctx, item)).join("")}</div><div class="product-empty" data-product-empty hidden><h3>По этим условиям комплексов не найдено</h3><p>Сбросьте часть фильтров или передайте критерии — офис уточнит доступные варианты.</p></div></div></section>`;
-  const bridge = `<section class="section section--ink"><div class="container split-cards"><article class="split-card split-card--sage"><p class="eyebrow">Альтернатива квартире</p><h3>Дом по проекту</h3><p>Сравните площадь, этажность и исходную комплектацию проектов строительства.</p><a class="text-link" href="${ctx.href("construction.html")}">Каталог проектов ↗</a></article><article class="split-card"><p class="eyebrow">Как читать каталог</p><h3>Статус важнее рекламной цены</h3><p>Проверяем город, застройщика, срок и наличие конкретной квартиры перед следующим шагом.</p><a class="text-link" href="#lead-form-section">Уточнить квартиры ↗</a></article></div></section>`;
-  const listedApartments = visibleListings(ctx).filter((item) => item.type === "apartment-newbuild");
-  const listingsSection = listedApartments.length ? `<section class="section"><div class="container"><div class="section-heading"><div><p class="eyebrow">Квартиры в продаже</p><h2>Объекты в новостройках Шахт</h2></div></div><div class="listing-grid" data-reveal-group>${listedApartments.map((item) => listingCard(ctx, item)).join("")}</div></div></section>` : "";
-  const localHub = editorialSection(ctx, { title: "Ищете квартиру в Шахтах?", items: [{ title: "Локальные новостройки отдельно", paragraphs: ["Выберите квартиру в Шахтах или Каменоломнях под ваши планы. Сравните комплексы, сохраните интересные адреса и обсудите следующий шаг с офисом Домиан."], links: [{ label: "Новостройки Шахт", href: "novostroyki-shakhty.html" }] }] });
-  const body = `${hero(ctx, page)}${localHub}${listingsSection}${filters}${bridge}${leadForm(ctx, { type: "apartment-newbuild", goal: "buy", propertyType: "apartment", market: "primary", title: "Получить актуальную подборку новостроек", text: "Укажите город, бюджет и желаемую площадь. Конкретные квартиры и цены проверяются перед предложением." })}`;
-  return layout(ctx, page, body, { active: "newbuilds", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Новостройки", href: page.path }] });
-}
-
-export function renderNewbuild(ctx, item) {
-  const quality = completenessMeta(item);
-  const page = { path: newbuildPath(item), pageType: "newbuild", title: `${item.title} — квартиры и данные проекта | Домиан Шахты`, description: `${item.title}: ${item.city || "география уточняется"}, ${item.status || "статус уточняется"}. Площади, цена, застройщик и запрос актуальных квартир через офис Домиан в Шахтах.`, h1: item.title };
-  const facts = [["Город", item.city], ["Район", item.district], ["Адрес", item.address], ["Застройщик", item.developer], ["Класс", item.class], ["Статус", item.status], ["Срок", item.deadline], ["Площади", areaRange(item)]].filter(([, value]) => value);
-  const galleryMedia = [...new Map((item.images || []).filter((media) => media.src !== item.cover?.src).map((media) => [media.src, media])).values()];
-  const price = item.price?.verified === true && Number.isFinite(item.price.value) ? `${item.price.type === "minimum_total" ? "от " : ""}${formatPrice(item.price.value)}` : "По запросу";
-
-  const heroBlock = `<header class="catalog-detail__hero"><div class="container catalog-detail__hero-layout"><div><p class="eyebrow">${esc(item.city || "Расположение — уточните у агента")} · ${esc(quality.label)}</p><h1>${esc(item.title)}</h1><p>${esc(item.description)}</p><div class="catalog-detail__price"><span>Стоимость</span><strong>${esc(price)}</strong><small>${esc(item.price?.note || "Актуальные условия уточняются")}</small></div><div class="hero-actions"><a class="button button--primary" href="#lead-form-section" data-lead-category="apartment-newbuild" data-lead-label="${esc(item.title)}">Уточнить квартиры</a><a class="button button--ghost" href="${ctx.href("newbuilds.html")}">К каталогу</a></div></div><div class="catalog-detail__media">${catalogPicture(ctx, item.cover, { priority: true, sizes: "(max-width: 820px) calc(100vw - 32px), 52vw" })}<span>${esc(item.city || "Расположение — уточните у агента")}</span></div></div></header>`;
-  const factsBlock = `<section class="section"><div class="container catalog-detail__facts"><div><p class="eyebrow">Основные данные</p><h2>Выберите параметры вашей квартиры</h2><p>Сравните расположение, площадь и планировку. Поможем обсудить подходящие варианты и следующий шаг к покупке.</p></div><dl>${facts.map(([label, value]) => `<div><dt>${esc(label)}</dt><dd>${esc(value)}</dd></div>`).join("")}<div><dt>Цена</dt><dd>${esc(price)}</dd></div></dl></div></section>`;
-  const features = item.features?.length ? `<section class="section section--stone"><div class="container">${sectionHeading({ kicker: "Характеристики", title: "Особенности жилого комплекса", intro: "Сравните инфраструктуру, расположение и характеристики выбранного корпуса вместе с агентом." })}<ul class="product-feature-list">${item.features.map((feature) => `<li>${esc(feature)}</li>`).join("")}</ul></div></section>` : "";
-  const gallery = galleryMedia.length ? `<section class="section catalog-gallery"><div class="container">${sectionHeading({ kicker: "Галерея", title: "Архитектура и территория", intro: "Фактическое состояние конкретного корпуса проверяется отдельно." })}<div class="catalog-gallery__grid">${galleryMedia.map((media, index) => `<figure${index === 0 ? ' class="is-wide"' : ""}>${catalogPicture(ctx, media, { sizes: index === 0 ? "(max-width: 820px) calc(100vw - 32px), 70vw" : "(max-width: 820px) calc(100vw - 32px), 36vw" })}</figure>`).join("")}</div></div></section>` : "";
-  const plans = item.floorplans?.length ? `<section class="section section--stone"><div class="container">${sectionHeading({ kicker: "Планировки", title: "Доступные примеры планировочных решений", intro: "Обсудите подходящую квартиру и её параметры с агентом, чтобы подготовить просмотр и покупку." })}<div class="catalog-plan-grid">${item.floorplans.map((media) => `<figure>${catalogPicture(ctx, media, { sizes: "(max-width: 820px) calc(100vw - 32px), 31vw", fit: "contain" })}</figure>`).join("")}</div></div></section>` : "";
-  const body = `${heroBlock}${factsBlock}${features}${gallery}${plans}${leadForm(ctx, { type: "apartment-newbuild", goal: "buy", propertyType: "apartment", market: "primary", originPage: page.path, title: `Уточнить квартиры в ${item.title}`, text: "Офис проверит актуальное наличие, цену и применимые условия. Не отправляйте чувствительные документы через форму." })}`;
-  return layout(ctx, page, body, { active: "newbuilds", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Новостройки", href: "newbuilds.html" }, { label: item.title, href: page.path }] });
-}
+const regionalApi = () => ({ hero, layout, leadForm, catalogPicture });
+export function renderNewbuilds(ctx) { return renderRegionalNewbuilds(ctx, regionalApi()); }
+export function renderNewbuild(ctx, item) { return renderRegionalNewbuild(ctx, item, regionalApi()); }
+export function renderDeveloper(ctx, item = null) { return renderDevelopers(ctx, regionalApi(), item); }
 
 function constructionPrice(item) {
   if (!Number.isFinite(item.price)) return { value: "Расчёт по запросу", note: "Стоимость зависит от участка, проекта и комплектации" };
@@ -922,7 +891,7 @@ function catalogMediaWidth(media) {
 
 function selectFeaturedNewbuilds(items, limit = 6) {
   const ranked = items
-    .filter((item) => item.completeness?.state === "complete" && item.cover?.src)
+    .filter((item) => item.verified === true && item.completeness?.state === "complete" && item.cover?.src)
     .map((item) => ({ item, score: (item.price?.verified === true ? 14 : 0) + (catalogMediaWidth(item.cover) >= 960 ? 7 : 0) + [item.city, item.district, item.developer, item.status, item.deadline, item.areas?.min, item.areas?.max].filter((value) => value !== null && value !== undefined && value !== "" && value !== "Уточняется").length + Math.min(item.images?.length || 0, 4) }))
     .sort((left, right) => right.score - left.score || left.item.title.localeCompare(right.item.title, "ru"));
   const selected = [];

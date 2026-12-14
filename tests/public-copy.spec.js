@@ -9,7 +9,10 @@ for(const width of [390,1440]){
       await page.goto(path);
       await expect(page.locator('h1')).toBeVisible();
       const text=await page.locator('body').innerText();
-      expect(text,path).not.toMatch(/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся/iu);
+      if(path.startsWith('newbuilds/')){
+        expect(text,path).not.toMatch(/Объект из обзора рынка|Объект офиса/iu);
+        await expect(page.locator('.regional-availability')).toContainText(/Продажи от застройщика подтверждены|Наличие уточняется/u);
+      }else expect(text,path).not.toMatch(/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся/iu);
       expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),path).toBe(true);
       if(path==='index.html'){
         await expect(page.locator('#hot-offers .listing-card')).toHaveCount(6);

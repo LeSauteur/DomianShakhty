@@ -1,0 +1,833 @@
+{
+  "checkedAt": "2026-12-14",
+  "source": {
+    "repository": "ZuhraDomian/Domian",
+    "commit": "1f03b5a94c6bd8903e7880856f804c34cf607397",
+    "readOnly": true,
+    "files": [
+      {
+        "path": "output/newbuilds/catalog-v3.json",
+        "sha256": "c001ed7859f478b31c9b96114112b66b3b981101f6154fa0694326e3da8b6060"
+      },
+      {
+        "path": "_private/output/newbuilds/newbuilds-v2.json",
+        "sha256": "5886790cdee8dd1c5a3cfb669185477937d15799d440b6f30cd478f115326371"
+      },
+      {
+        "path": "_private/output/newbuilds/newbuilds-v2-descriptions.json",
+        "sha256": "023439a91724136d8a352981cd1044caa98903faf1c6464175809a5debb2dbc9"
+      },
+      {
+        "path": "_private/build-newbuilds-v3.js",
+        "sha256": "721e8778519075e108ba26da2c4ada8642b71365be17958d0ba4e1c091db5669"
+      },
+      {
+        "path": "_private/newbuilds-media-selection.json",
+        "sha256": "43cbb89bc193402656f5d10b7f22d51b70cff4a1a81038c8be3dc08f2af92645"
+      },
+      {
+        "path": "aksay.json",
+        "sha256": "baa95d165d81c0592bc2eaee5ad8405bd79799b2b93737664c12b430f840ba5c"
+      }
+    ]
+  },
+  "access": [
+    {
+      "url": "https://61-kvartal.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://alfastroyinvest.com/zhk-academia/",
+      "finalUrl": "https://alfastroyinvest.com/zhk-academia/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "0d6b5a6bc351e3663c8a5ca7b2cad933368cd3790a03545eabece92020324c43",
+      "error": null
+    },
+    {
+      "url": "https://alfastroyinvest.com/zhk-botanika/",
+      "finalUrl": "https://alfastroyinvest.com/zhk-botanika/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "17c18f86fbef6f871d0c83dcf053b98030986e6af203f72f1f35343db2760a4b",
+      "error": null
+    },
+    {
+      "url": "https://alyance-group.ru/projects/riviera",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://dom-persona.ru/",
+      "finalUrl": "https://dom-persona.ru/",
+      "status": 500,
+      "checkedAt": "2026-12-14",
+      "sha256": "54a0e8c17ebb21a11f8a25b8042786ef7efe52441e6cc87e92c67e0c4c0c6e78",
+      "error": null
+    },
+    {
+      "url": "https://dom-sobranie.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://domproyavlenie.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://donskie-legendy.ru/",
+      "finalUrl": "https://donskie-legendy.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "458bc37c88f2adce72fb217471ead92427f3b01218fa7e8cf136300aaa884690",
+      "error": null
+    },
+    {
+      "url": "https://dvizhenie61.ru/",
+      "finalUrl": "https://dvizhenie61.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "a5d2e1a624dbf2ddc92f037a229e95c6f80ba04621cde95d08db6845aeb2e457",
+      "error": null
+    },
+    {
+      "url": "https://estetkvartal.ru/",
+      "finalUrl": "https://estetkvartal.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "e99322674d4b998d690bef62156a771c8e3634851925e3720a2506bc6d37318b",
+      "error": null
+    },
+    {
+      "url": "https://frame-dom.com/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://gk-usi.ru/territoriya-komforta/",
+      "finalUrl": "https://gk-usi.ru/territoriya-komforta/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "73e1d4f796a3ebe90f92d61d8ec9355eff0f0d49de631487c95de9316a42a63e",
+      "error": null
+    },
+    {
+      "url": "https://grayhome.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://jk-tochka.ru/",
+      "finalUrl": "https://jk-tochka.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "27d6c678c2a517183794bc3ec78efe79ecbf469668dd671c1ddb7e4e104c7cd5",
+      "error": null
+    },
+    {
+      "url": "https://korolev1a.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://kvartal-siyanie.ru/",
+      "finalUrl": "https://kvartal-siyanie.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "b22e15bacd3af19b7266a75a9fc89ace336dfd94d76714162b2e96661898b99e",
+      "error": null
+    },
+    {
+      "url": "https://lebedhouse.ru/",
+      "finalUrl": "https://lebedhouse.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "69890fbb188ee747a2966410ea38a7a90957fb8b1ef1454940fdf1df9d238def",
+      "error": null
+    },
+    {
+      "url": "https://levoberezhe.ru/",
+      "finalUrl": "https://levoberezhe.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "13bf172c2a78b20637fb7d24e205b5f58712eb997eae5e9a54b43093d0f40069",
+      "error": null
+    },
+    {
+      "url": "https://m2.ru/aksay/novostroyki/zhk-atmosfera-7066/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://m2.ru/aksay/novostroyki/zhk-novii-aksai-3755/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://m2.ru/aksay/novostroyki/zhk-samotsveti-6237/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://mankhetten.ru/",
+      "finalUrl": "https://mankhetten.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "8dd9a98c6d94fd79b331d479b1144d7a1c5cd31945ba324721a2325714232bdd",
+      "error": null
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/aquatoria",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/donskoi-arbat",
+      "finalUrl": "https://msk-development.ru/projects/flats/donskoi-arbat",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "8be7fceee705f5f583cef6a4ba49a9740dc4fb04dd3bece873229965f0f39a84",
+      "error": null
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/four-premiers",
+      "finalUrl": "https://msk-development.ru/projects/flats/four-premiers",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "7794f9cbf7b2d007b8125d0f83940b2e83780beaed5f77014670e215bc396375",
+      "error": null
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/gorod-u-reki",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/green-park",
+      "finalUrl": "https://msk-development.ru/projects/flats/green-park",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "69d8207ec00f83fb91df980821ed23f76d0180230ca6c3a51a3ff3ab9bcaca5f",
+      "error": null
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/kristall2",
+      "finalUrl": "https://msk-development.ru/projects/flats/kristall2",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "fca4a6f489fd728ff257badb8a3e6f4786f1f4abcdcf71cb46e158ba13da7e6c",
+      "error": null
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/legenda-rostova",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://neometria.ru/rostov-na-donu/complex-1799",
+      "finalUrl": "https://neometria.ru/rostov-na-donu/complex-1799",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "b0a8095102919e6f73a0e160ead2c5c6b0e982f1f523edccb84faaa61f70c171",
+      "error": null
+    },
+    {
+      "url": "https://poletsmart.ru/",
+      "finalUrl": "https://smartpolet2.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "93a7d1c94526799f3ea147449c6317015b8670c926a422bf136fe7cbf20b0da4",
+      "error": null
+    },
+    {
+      "url": "https://pridonye.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+      "finalUrl": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "4f438a5c96e526a80b03badb03ee63b20499fb88545f1a787c5d26af7398a4d4",
+      "error": null
+    },
+    {
+      "url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+      "finalUrl": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "8b088612a9a2e45e37ed2a0cbe8e0b283d078f98618b2008eab9365e875b3ebf",
+      "error": null
+    },
+    {
+      "url": "https://rskdevelopment.ru/",
+      "finalUrl": "https://rskdevelopment.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "c5ae8ae02352efacb85a33d5a1a59241ee839b9a2fe0393400330a484b1423eb",
+      "error": null
+    },
+    {
+      "url": "https://sk-anastasia.ru/bulgakov",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk-anastasia.ru/luna",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk-anastasia.ru/palmira",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk-sova.ru/proekty/puls",
+      "finalUrl": "https://sk-sova.ru/proekty/puls",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "91be4055e0be4ad7b695fdb8b0d32a4132ff5cb01b416169a62794c86c1ab377",
+      "error": null
+    },
+    {
+      "url": "https://sk-sova.ru/proekty/temp",
+      "finalUrl": "https://sk-sova.ru/proekty/temp",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "549c5ea550fae0b2c2952f03b2f8d96641570dfee43190dc2740b595126e4299",
+      "error": null
+    },
+    {
+      "url": "https://sk10.ru/blog/48",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10.ru/projects/zhk-kosmos",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10.ru/projects/zhk-kultura",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10.ru/projects/zhk-malina-park",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10.ru/projects/zhk-sezony",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10.ru/requisites",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://sk10greenside.ru/",
+      "finalUrl": "https://sk10greenside.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "d4ba3433699fc6865acf32ac6ba8c3a05393502df5b34fd0a49a55a2ecc9fd30",
+      "error": null
+    },
+    {
+      "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "finalUrl": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "41fbe1e463272c470de38b7668e633e59b074497936cc21925478a366f4b2588",
+      "error": null
+    },
+    {
+      "url": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "finalUrl": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "1cd88b79f2c9ba2fc0d95716aa2ed0d4f7f44a6af26c35cda4e57bb84222f2f3",
+      "error": null
+    },
+    {
+      "url": "https://su5aksay.ru",
+      "finalUrl": "https://su5aksay.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "98201d9ba2266bb1ceacaf4bd5c68682a5e1aa1c830cbef8e37e8e72485fcb55",
+      "error": null
+    },
+    {
+      "url": "https://su5aksay.ru/dokumenti",
+      "finalUrl": "https://su5aksay.ru/dokumenti",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "31b9d4e2563eec0c8093dd77bab3651c1f03919b1ddde903d9175c581de2230a",
+      "error": null
+    },
+    {
+      "url": "https://su5aksay.ru/dokumenty",
+      "finalUrl": "https://su5aksay.ru/dokumenty",
+      "status": 404,
+      "checkedAt": "2026-12-14",
+      "sha256": "1579ef2da749b0c245af088946a6efa7122189676cdd718609d853089bb6c7e9",
+      "error": null
+    },
+    {
+      "url": "https://suvorovski.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://suvorovski.ru/sales_by_liter/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://szfenix.ru/yantarniy",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://taganrog.restate.ru/novostroy/mayak-14421.html",
+      "finalUrl": "https://taganrog.restate.ru/novostroy/mayak-14421.html",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "d8ce963127fa44f626f7535d7787d94c7c39db2fc4413a09f09169b5df89515e",
+      "error": null
+    },
+    {
+      "url": "https://teatral.center/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://tochki.group/projects",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://tochno.life/rostov-na-donu/stolicyno",
+      "finalUrl": "https://tochno.life/rostov-na-donu/stolicyno",
+      "status": 404,
+      "checkedAt": "2026-12-14",
+      "sha256": "8b3082213bd701cbc8efc279201d76f9caa21797d888e4e60181eb0e494a4fbf",
+      "error": null
+    },
+    {
+      "url": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+      "finalUrl": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "f2224992363e765106a946e2c5a4994cc94222dd5ace07c118424f9b1c1c7775",
+      "error": null
+    },
+    {
+      "url": "https://ugstroy.info/",
+      "finalUrl": "https://ugstroy.info/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "f088d1ec7933ad6db4e899b6bbca846c8819f9b09599abdc15f1428e54f78ea4",
+      "error": null
+    },
+    {
+      "url": "https://ugstroy.info/insale/zhk-avia-park.html",
+      "finalUrl": "https://ugstroy.info/insale/zhk-avia-park.html",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "8969d05e2b06145cf5a210553ab3805a89a35eb478090b1631b47d8d88324389",
+      "error": null
+    },
+    {
+      "url": "https://ugstroy.info/insale/zhk-aviapark.html",
+      "finalUrl": "https://ugstroy.info/insale/zhk-aviapark.html",
+      "status": 404,
+      "checkedAt": "2026-12-14",
+      "sha256": "bbf1f426df70de0659ef81392ddf77f8721a64f87f3b773b097779f30805424f",
+      "error": null
+    },
+    {
+      "url": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "finalUrl": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "9aea269cc016c27b4d4562f6793fc62ce093716d159cfd809381fdac12857395",
+      "error": null
+    },
+    {
+      "url": "https://vertoldevelopment.ru/kontakty",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://vertolet-development.ru",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.develug.ru/projects/zhk-sostoyaniye",
+      "finalUrl": "https://www.develug.ru/projects/zhk-sostoyaniye",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "341cfb4f97fe401f4a27a174a84c5e5708cd9c1b5d48362e6446fb170f4cf71d",
+      "error": null
+    },
+    {
+      "url": "https://www.pridonye.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.recordi.ru/regata",
+      "finalUrl": "https://www.recordi.ru/regata",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "188a3a8c7bfbf398239681db4f5ce930c8b50775e5cc9bd32f88f3a78fcb4a5e",
+      "error": null
+    },
+    {
+      "url": "https://www.ssk-oktyabr-park.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.szsinvest.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.yugspecstroy.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://www.zhk-blizkiy.com/",
+      "finalUrl": "https://www.zhk-blizkiy.com/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "14fd40add244237acd06681cd3ac6279295cd4f6ca1a2f135053ee6c211b3c77",
+      "error": null
+    },
+    {
+      "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+      "finalUrl": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "9b70d247f59729d039dc2237d6851dfab66d50676eee45ebb83a08783e8511ec",
+      "error": null
+    },
+    {
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "finalUrl": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "fbd65e935b8372bee40c7395df5dd2202f05c267cbc06e9ed74b9f205d57a5b7",
+      "error": null
+    },
+    {
+      "url": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+      "finalUrl": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "2bc9daeedef31e324910af96a228c1017cf33b2ea35f3076630af64b3cc171c2",
+      "error": null
+    },
+    {
+      "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://xn--90aefem2a.xn--p1ai/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "3dbca239d66e9ef2e9cccfb3f7f768d6beb7f821475dfe6787b4532dc8e665e0",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/flora",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/flora",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "afdfcc92faeb6bcc91ab0073240b01d788b9d6ce5fb2c53ffd3a781dcd68eca6",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "58f18796495756d672431225a3a2b6cc193f2e22f31c212e3963657a36dcf270",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/panorama-na-teatralnom",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/panorama-na-teatralnom",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "603a207e40b9afa905ca94a90dc83ff79f72fd6b521b07b89304d83e5f392a4e",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/prityazhenie",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/prityazhenie",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "c4c4101d32a4d62ee81245429b142449cabadc8fc396a1b19ebec1612e3d196d",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "9892a18b72272d76b56c37540ab000b511ed07b05eba252564eaeafa8f6289a6",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "16c189d3a2ea7476480dfc19e98e610a5c8e9c5aa4ae7bd6ead990a1b6f4bcfe",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-zvezda-stolicy",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-zvezda-stolicy",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "7aa91220e249665292e661db943b0fb5b293a1371e301b1c8d1de56627a32cac",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zvezda-stolicy-2",
+      "finalUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zvezda-stolicy-2",
+      "status": 404,
+      "checkedAt": "2026-12-14",
+      "sha256": "1614c4d93cb6995de467c517efbc18a2d845ad424b0e1ddfe4784c657c0f4940",
+      "error": null
+    },
+    {
+      "url": "https://xn--d1adkcbrgcz.xn--p1ai/",
+      "finalUrl": "https://xn--d1adkcbrgcz.xn--p1ai/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "479116fa2dc619c83209504b4ff9714dbe8a512c59eb3d7883f6e58c0702eb71",
+      "error": null
+    },
+    {
+      "url": "https://yugspecstroy.ru/kompleksy/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://zhk-ataman.ru/",
+      "finalUrl": "https://zhk-ataman.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "962a6c5fd4fab61d3bbedb41dd9d05bf387dfbb95eb6573b05ef4d8ca9112170",
+      "error": null
+    },
+    {
+      "url": "https://zhk-dom-roz-rostov-i.cian.ru/",
+      "finalUrl": "https://zhk-dom-roz-rostov-i.cian.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "ceae8878cea0afa852758f87d4881d473be60e145d2c9b6819e2293163753af6",
+      "error": null
+    },
+    {
+      "url": "https://zhk-leningradskiy-rostov-i.cian.ru/",
+      "finalUrl": "https://zhk-leningradskiy-rostov-i.cian.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "9ab96aed2c8f73bcaf5e3c11609a19526685c3122567073ed72cdccb99cd122d",
+      "error": null
+    },
+    {
+      "url": "https://zhk-mayak-rostov-taganrog-i.cian.ru/",
+      "finalUrl": "https://zhk-mayak-rostov-taganrog-i.cian.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "ba9c1eb8f2eee0ed4faa229945739350a006aedf78ce05880a8cb2f3d13721ba",
+      "error": null
+    },
+    {
+      "url": "https://zhk-molodezhnyy-rostov-volgodonsk-i.cian.ru/",
+      "finalUrl": "https://zhk-molodezhnyy-rostov-volgodonsk-i.cian.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "80ab8502c8f8bbf25d0dceee78545e4fe1539f91a0934a97f7b3df2895293b8e",
+      "error": null
+    },
+    {
+      "url": "https://zhk-orion.ru/",
+      "finalUrl": null,
+      "status": null,
+      "checkedAt": "2026-12-14",
+      "sha256": null,
+      "error": "fetch failed"
+    },
+    {
+      "url": "https://zhk-po-ul-transportnaya-rostov-taganrog-i.cian.ru/",
+      "finalUrl": "https://zhk-po-ul-transportnaya-rostov-taganrog-i.cian.ru/",
+      "status": 200,
+      "checkedAt": "2026-12-14",
+      "sha256": "a63e14ec00238444df21e658c10a370f1723ad5c3dba3eab88d7bbd24c8f45c0",
+      "error": null
+    }
+  ],
+  "limitations": [
+    "Access log describes HTTP download attempts, not factual verification of every retrieved page.",
+    "Official search snapshots used when the EIS page/API returned 403; current PDF declarations were not obtained for those records.",
+    "No credentials, page HTML, form payloads or third-party tracking code are included in this report."
+  ]
+}

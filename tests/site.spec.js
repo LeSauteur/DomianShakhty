@@ -813,11 +813,10 @@ test("newbuild and construction filters update the catalog without hiding missin
   await expect(page.locator("[data-product-count]")).toHaveText(String(newbuildProjects.length));
   await page.locator('select[name="city"]').selectOption({ label: "Аксай" });
   await expect(page.locator("[data-product-count]")).toHaveText(String(newbuildProjects.filter(x=>x.city==="Аксай").length));
-  await page.locator('select[name="completeness"]').selectOption("needs_review");
-  const remaining = Number(await page.locator("[data-product-count]").textContent());
-  expect(remaining).toBeGreaterThanOrEqual(0);
+  await page.locator('select[name="sales"]').selectOption("unknown");
+  await expect(page.locator("[data-product-count]")).toHaveText(String(newbuildProjects.filter(x=>x.city==="Аксай" && x.sales.status==="unknown").length));
   for (const card of await page.locator("[data-product-card]:visible").all()) {
-    await expect(card).toContainText("Актуализируется");
+    await expect(card).toContainText("Наличие уточняется");
   }
   await page.locator('button[type="reset"]').click();
   await expect(page.locator("[data-product-count]")).toHaveText(String(newbuildProjects.length));

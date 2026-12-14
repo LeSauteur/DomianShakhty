@@ -1,0 +1,2182 @@
+[
+  {
+    "id": "yugstroyinvest",
+    "name": "ЮгСтройИнвест",
+    "projects": [
+      "dvizhenie-61",
+      "levoberezhe",
+      "siyanie",
+      "smartpolet",
+      "estet",
+      "zhk-krasnyy-aksay-rostov",
+      "persona",
+      "61-kvartal",
+      "smarpolet-2"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://gk-usi.ru/territoriya-komforta/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "msk",
+    "name": "Московская Строительная Компания",
+    "projects": [
+      "royal-towers",
+      "four-premiers",
+      "akvatoriya",
+      "gorod-u-reki",
+      "green-park",
+      "donskoy-arbat",
+      "donskoy-arbat-2",
+      "kristall-2",
+      "legenda-rostova",
+      "serdce-rostova-2"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://msk-development.ru/projects/flats/four-premiers",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "ssk",
+    "name": "ССК",
+    "projects": [
+      "oktyabr-park",
+      "pridone"
+    ],
+    "legalEntities": [
+      {
+        "id": "pravovoy-standart",
+        "name": "ООО СЗ «ГРУППА КОМПАНИЙ ПРАВОВОЙ СТАНДАРТ»",
+        "inn": "2312165185",
+        "ogrn": "1092312007336",
+        "sources": [
+          {
+            "url": "https://www.pridonye.ru/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_page"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ssk-oktyabr-park.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://www.pridonye.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_page"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "alfastroyinvest",
+    "name": "АльфаСтройИнвест",
+    "projects": [
+      "academia",
+      "frame-freym",
+      "gray",
+      "botanika-botanika"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://alfastroyinvest.com/zhk-academia/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "donneftestroy",
+    "name": "ДОННЕФТЕСТРОЙ",
+    "projects": [
+      "zapadnye-allei",
+      "zvezda-stolicy-2",
+      "panorama-na-teatralnom",
+      "prityazhenie",
+      "flora",
+      "svoboda",
+      "klubny-dom-mechnikova"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "ten",
+    "name": "ТЭН девелопмент",
+    "projects": [
+      "leventsovka-park",
+      "5-element-aske"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "sk10",
+    "name": "СК10",
+    "projects": [
+      "grinside",
+      "kultura",
+      "sezony",
+      "malina-park",
+      "kosmos"
+    ],
+    "legalEntities": [
+      {
+        "id": "kp5",
+        "name": "ООО «Специализированный застройщик КП №5»",
+        "inn": "6163222120",
+        "ogrn": "1216100005550",
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/76f3ab91b4131354374e435251dae59a3b8fff4e.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "sk10-12",
+        "name": "ООО «Специализированный застройщик СК10 №12»",
+        "inn": "6163230185",
+        "ogrn": "1236100024313",
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/2778730e0cdf9945f6f11c43f6af7ea861d19b74.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "sk10-9",
+        "name": "ООО «Специализированный застройщик СК10 №9»",
+        "inn": "6163222610",
+        "ogrn": "1216100011522",
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/30ac2fe20ac89094a5fa5a3ba04ff7af98664d00.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "kp4",
+        "name": "ООО «Специализированный застройщик КП №4»",
+        "inn": "6163222138",
+        "ogrn": "1216100005593",
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/57fd6de19ac3cd8ce3d8f0ce550b1cfdb5745b53.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "kp2",
+        "name": "ООО «Специализированный застройщик КП №2»",
+        "inn": "6163222522",
+        "ogrn": "1216100010510",
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/b06835a724b783bf1651834c26d4f7a3a7025157.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "kp3",
+        "name": "ООО «Специализированный застройщик КП №3»",
+        "inn": "6163222530",
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/b06835a724b783bf1651834c26d4f7a3a7025157.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://sk10.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "sova",
+    "name": "СОВА",
+    "projects": [
+      "temp",
+      "puls"
+    ],
+    "legalEntities": [
+      {
+        "id": "voskhod",
+        "name": "ООО СЗ «Восход»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://sk-sova.ru/proekty",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://sk-sova.ru/proekty/puls",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "anastasia",
+    "name": "СК Анастасия",
+    "projects": [
+      "bulgakov",
+      "luna",
+      "palmira-2-0"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://sk-anastasia.ru/luna",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "fortcity",
+    "name": "ФОРТСИТИ / ГК ФОРТ",
+    "projects": [
+      "mechta",
+      "ataman-novocherkassk"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://zhk-ataman.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "admiral",
+    "name": "СЗ Адмирал",
+    "projects": [
+      "usadba-platova"
+    ],
+    "legalEntities": [
+      {
+        "id": "admiral",
+        "name": "ООО «СЗ Адмирал»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "lebed",
+    "name": "СЗ ЖК Лебедь",
+    "projects": [
+      "lebed-novocherkassk"
+    ],
+    "legalEntities": [
+      {
+        "id": "lebed",
+        "name": "ООО СЗ «ЖК Лебедь»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "konkrit",
+    "name": "СЗ Конкрит",
+    "projects": [
+      "imperiya-bataysk"
+    ],
+    "legalEntities": [
+      {
+        "id": "konkrit",
+        "name": "ООО СЗ «Конкрит»",
+        "inn": "6164144605",
+        "ogrn": "1246100013785",
+        "sources": [
+          {
+            "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history"
+    ],
+    "sources": [
+      {
+        "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "zapadny-park",
+    "name": "СЗ Западный парк",
+    "projects": [
+      "tochka-bataysk"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://jk-tochka.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "rsk",
+    "name": "Ростовская Строительная Компания",
+    "projects": [
+      "blizkiy-bataysk"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://rskdevelopment.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "ug-stroy-bataysk",
+    "name": "Юг-Строй (Батайск)",
+    "projects": [
+      "komsomolskiy-bataysk"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "smu1",
+    "name": "СМУ1 Ростов",
+    "projects": [
+      "zhk-belyy-angel-rostov",
+      "tekuchev"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "pokolenie",
+    "name": "Поколение Девелопмент",
+    "projects": [
+      "donskie-legendy"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://donskie-legendy.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "su5aksay",
+    "name": "СУ-5 Аксай",
+    "projects": [
+      "aksay-samotsvety"
+    ],
+    "legalEntities": [
+      {
+        "id": "su5aksay",
+        "name": "ООО СЗ «СУ-5 Аксай»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://su5aksay.ru/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://su5aksay.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "ava-aksay",
+    "name": "СЗ АВА",
+    "projects": [
+      "aksay-atmosfera"
+    ],
+    "legalEntities": [
+      {
+        "id": "ava-aksay",
+        "name": "ООО СЗ «АВА»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "ds-group",
+    "name": "СЗ ДС ГРУПП",
+    "projects": [
+      "dom-roz-azov"
+    ],
+    "legalEntities": [
+      {
+        "id": "ds-group",
+        "name": "ООО СЗ «ДС ГРУПП»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "leningradskiy-azov",
+    "name": "СЗ ЖК Ленинградский",
+    "projects": [
+      "leningradskiy-azov"
+    ],
+    "legalEntities": [
+      {
+        "id": "leningradskiy-azov",
+        "name": "ООО СЗ «ЖК Ленинградский»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "stroyproekt-vostok",
+    "name": "СЗ Стройпроект-Восток",
+    "projects": [
+      "molodezhny-volgodonsk"
+    ],
+    "legalEntities": [
+      {
+        "id": "stroyproekt-vostok",
+        "name": "ООО СЗ «Стройпроект-Восток»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "mir-kamensk",
+    "name": "СЗ Мир",
+    "projects": [
+      "korolev-kamensk"
+    ],
+    "legalEntities": [
+      {
+        "id": "mir-kamensk",
+        "name": "ООО СЗ «Мир»",
+        "inn": "6147043029",
+        "ogrn": "1256100021198",
+        "sources": [
+          {
+            "url": "https://korolev1a.ru/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history"
+    ],
+    "sources": [
+      {
+        "url": "https://korolev1a.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "edinstvo-taganrog",
+    "name": "СЗ Единство (Таганрог)",
+    "projects": [
+      "edinstvo-taganrog"
+    ],
+    "legalEntities": [
+      {
+        "id": "edinstvo-taganrog",
+        "name": "ООО СЗ «Единство»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "yugzhilstroy",
+    "name": "СЗ Югжилстрой",
+    "projects": [
+      "mayak-taganrog"
+    ],
+    "legalEntities": [
+      {
+        "id": "yugzhilstroy",
+        "name": "ООО СЗ «Югжилстрой»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "address",
+              "construction",
+              "sales",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "address",
+          "construction",
+          "sales",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "nosta",
+    "name": "ГК НОСТА",
+    "projects": [
+      "sosedi",
+      "manhetten-2-0-novaya-vysota"
+    ],
+    "legalEntities": [
+      {
+        "id": "manhetten",
+        "name": "ООО СЗ «Манхэттен»",
+        "inn": "6167201918",
+        "ogrn": "1216100026339",
+        "sources": [
+          {
+            "url": "https://mankhetten.ru/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      },
+      {
+        "id": "uralskaya87",
+        "name": "ООО СЗ «УРАЛЬСКАЯ 87»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/60860",
+            "type": "registry",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_search_snapshot"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://mankhetten.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      },
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/60860",
+        "type": "registry",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_search_snapshot"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "maksimum",
+    "name": "СК Максимум",
+    "projects": [
+      "orion"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://zhk-orion.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "maksimum-2",
+    "name": "СЗ Максимум 2",
+    "projects": [
+      "park-pleven"
+    ],
+    "legalEntities": [
+      {
+        "id": "maksimum2",
+        "name": "ООО СЗ «Максимум 2»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "alyance",
+    "name": "Альянс Групп",
+    "projects": [
+      "rivera"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://alyance-group.ru/projects/riviera",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "yugspecstroy",
+    "name": "ЮгСпецСтрой",
+    "projects": [
+      "truda-12-3",
+      "vishnevyy-sad",
+      "teatral",
+      "eko-kvartal-novyy-gorizont"
+    ],
+    "legalEntities": [
+      {
+        "id": "stroy-yug",
+        "name": "ООО Специализированный Застройщик «Строй ЮГ»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://teatral.center/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_page"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://www.yugspecstroy.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "tochki",
+    "name": "Точки",
+    "projects": [
+      "v53",
+      "vysotka"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://tochki.group/projects",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "fenix-aksay",
+    "name": "СЗ Феникс",
+    "projects": [
+      "yantarnyy"
+    ],
+    "legalEntities": [
+      {
+        "id": "fenix",
+        "name": "ООО «Специализированный застройщик Феникс»",
+        "inn": "6168007590",
+        "ogrn": "1056168087568",
+        "sources": [
+          {
+            "url": "https://szfenix.ru/yantarniy",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history"
+    ],
+    "sources": [
+      {
+        "url": "https://szfenix.ru/yantarniy",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "vechno",
+    "name": "ВЕЧНО Девелопмент",
+    "projects": [
+      "nasledie"
+    ],
+    "legalEntities": [
+      {
+        "id": "zavod",
+        "name": "ООО «СЗ Завод»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "develug",
+    "name": "Девелопмент-Юг",
+    "projects": [
+      "sostoyanie"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://www.develug.ru/projects/zhk-sostoyaniye",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "sk-rds",
+    "name": "СЗ СК-РДС",
+    "projects": [
+      "regata"
+    ],
+    "legalEntities": [
+      {
+        "id": "sk-rds",
+        "name": "ООО СЗ «СК-РДС»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "tochno",
+    "name": "ГК ТОЧНО",
+    "projects": [
+      "stolicyno"
+    ],
+    "legalEntities": [
+      {
+        "id": "stolicyno",
+        "name": "ООО СЗ «Столицыно»",
+        "inn": "2366024462",
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://tochno.life/file/documents/files/1746426222386.pdf",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "vertol",
+    "name": "Вертол-Девелопмент",
+    "projects": [
+      "aviator"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://vertoldevelopment.ru/kontakty",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "inpk",
+    "name": "ИНПК Девелопмент",
+    "projects": [
+      "donskoy"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--d1adkcbrgcz.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "gradstroy-azov",
+    "name": "СЗ Градстрой (Азовград)",
+    "projects": [
+      "azov-grad"
+    ],
+    "legalEntities": [
+      {
+        "id": "gradstroy",
+        "name": "ООО СЗ «Градстрой»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "talalikhina",
+    "name": "СЗ Талалихина",
+    "projects": [
+      "avia-park-bataysk"
+    ],
+    "legalEntities": [
+      {
+        "id": "talalikhina",
+        "name": "ООО СЗ «Талалихина»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "stroygarant-novocherkassk",
+    "name": "СЗ Стройгарант (Новочеркасск)",
+    "projects": [
+      "uyut-novocherkassk"
+    ],
+    "legalEntities": [
+      {
+        "id": "stroygarant-novocherkassk",
+        "name": "ООО СЗ «Стройгарант»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "su5-kamensk",
+    "name": "СЗ СУ-5 Каменск",
+    "projects": [
+      "bogatyr-kamensk"
+    ],
+    "legalEntities": [
+      {
+        "id": "su5-kamensk",
+        "name": "ООО СЗ «СУ-5 Каменск»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "stroy-don-bataysk",
+    "name": "СЗ СтройДон",
+    "projects": [
+      "vysota"
+    ],
+    "legalEntities": [
+      {
+        "id": "stroydon",
+        "name": "ООО СЗ «СТРОЙДОН»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+            "type": "registry",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_search_snapshot"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+        "type": "registry",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_search_snapshot"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "sokol",
+    "name": "ГК Сокол",
+    "projects": [
+      "sokolniki",
+      "sokol-grad"
+    ],
+    "legalEntities": [
+      {
+        "id": "galaktika4",
+        "name": "ООО СЗ «ГАЛАКТИКА 4»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_page"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_page"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "stroystandart-novocherkassk",
+    "name": "СЗ Стройстандарт",
+    "projects": [
+      "oktyabrskiy-novocherkassk"
+    ],
+    "legalEntities": [
+      {
+        "id": "stroystandart",
+        "name": "ООО СЗ «СТРОЙСТАНДАРТ»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+            "type": "registry",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_search_snapshot"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+        "type": "registry",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_search_snapshot"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "donyug-bataysk",
+    "name": "СЗ Донюг",
+    "projects": [
+      "krasnyy-bataysk"
+    ],
+    "legalEntities": [
+      {
+        "id": "donyug",
+        "name": "ООО СЗ «ДОНЮГ»",
+        "inn": null,
+        "ogrn": null,
+        "sources": [
+          {
+            "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+            "type": "registry",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_search_snapshot"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "inn",
+      "ogrn"
+    ],
+    "sources": [
+      {
+        "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+        "type": "registry",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_search_snapshot"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "neometria",
+    "name": "Неометрия",
+    "projects": [
+      "1799"
+    ],
+    "legalEntities": [],
+    "missing": [
+      "logo",
+      "documented_detailed_history",
+      "legal_entity"
+    ],
+    "sources": [
+      {
+        "url": "https://neometria.ru/rostov-na-donu/complex-1799",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_page"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  },
+  {
+    "id": "teatralstroy",
+    "name": "СЗ ТеатралСтрой",
+    "projects": [
+      "proyavlenie"
+    ],
+    "legalEntities": [
+      {
+        "id": "teatralstroy",
+        "name": "ООО «СЗ «ТеатралСтрой»",
+        "inn": "6167200791",
+        "ogrn": "1216100011049",
+        "sources": [
+          {
+            "url": "https://domproyavlenie.ru/",
+            "type": "official",
+            "fields": [
+              "city",
+              "developer",
+              "description"
+            ],
+            "checkedAt": "2026-12-14",
+            "method": "official_page"
+          }
+        ]
+      }
+    ],
+    "missing": [
+      "logo",
+      "documented_detailed_history"
+    ],
+    "sources": [
+      {
+        "url": "https://domproyavlenie.ru/",
+        "type": "official",
+        "fields": [
+          "city",
+          "developer",
+          "description"
+        ],
+        "checkedAt": "2026-12-14",
+        "method": "official_page"
+      }
+    ],
+    "checkedAt": "2026-12-14"
+  }
+]

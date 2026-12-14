@@ -1,0 +1,59 @@
+{
+  "items": [
+    {
+      "slug": "pridone",
+      "key": "phase5-1",
+      "url": "https://apiv2.sskuban.ru/storage/190318/conversions/1920%D1%851080-744-header_slider.webp",
+      "sourcePage": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "role": "cover",
+      "alt": "Придонье — вид жилого комплекса",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "pridone",
+      "key": "phase5-2",
+      "url": "https://apiv2.sskuban.ru/storage/214743/conversions/1920%D1%851080-822-(1)-header_slider.webp",
+      "sourcePage": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "role": "gallery",
+      "alt": "Придонье — вид жилого комплекса",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "pridone",
+      "key": "phase5-3",
+      "url": "https://apiv2.sskuban.ru/storage/214744/conversions/1920%D1%851080-823-(1)-header_slider.webp",
+      "sourcePage": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "role": "gallery",
+      "alt": "Придонье — вид жилого комплекса",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "pridone",
+      "key": "phase5-4",
+      "url": "https://apiv2.sskuban.ru/storage/214741/conversions/1920%D1%851080-821-(1)-header_slider.webp",
+      "sourcePage": "https://sskuban.ru/rostov-na-donu/pridonye",
+      "role": "gallery",
+      "alt": "Придонье — вид жилого комплекса",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "blizkiy-bataysk",
+      "key": "phase5-1",
+      "url": "https://cdn.prod.website-files.com/6a1bff350e10b16f67898b06/6a1bff777682ee1bfcfb8779_about-img.avif",
+      "sourcePage": "https://www.zhk-blizkiy.com/",
+      "role": "cover",
+      "alt": "Близкий — вид комплекса",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    }
+  ]
+}

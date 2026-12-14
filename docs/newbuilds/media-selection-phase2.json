@@ -1,0 +1,164 @@
+{
+  "items": [
+    {
+      "slug": "tekuchev",
+      "key": "phase2-1",
+      "url": "https://smu1rostov.ru/upload/iblock/f92/95v8fb3bc4py38j1wrxb5u6dp8cyrrly.jpg",
+      "sourcePage": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "role": "cover",
+      "alt": "ЖК Текучев — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "tekuchev",
+      "key": "phase2-2",
+      "url": "https://smu1rostov.ru/upload/iblock/a02/372mccjmt8kwwpk2vcs19wdu0r72oed0.jpg",
+      "sourcePage": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "role": "gallery",
+      "alt": "ЖК Текучев — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "tekuchev",
+      "key": "phase2-3",
+      "url": "https://smu1rostov.ru/upload/iblock/96c/6l3ihpk1w3n70xc8i1odna1q4pcvutth.jpg",
+      "sourcePage": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "role": "gallery",
+      "alt": "ЖК Текучев — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "tekuchev",
+      "key": "phase2-4",
+      "url": "https://smu1rostov.ru/upload/iblock/c1e/kq7e0s8q475sb878phbwmewi05wxk9d4.jpg",
+      "sourcePage": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "role": "gallery",
+      "alt": "ЖК Текучев — визуализация проекта 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "avia-park-bataysk",
+      "key": "phase2-2",
+      "url": "https://ugstroy.info/wp-content/themes/custom-theme/images/appre1.webp",
+      "sourcePage": "https://ugstroy.info/insale/zhk-avia-park.html",
+      "role": "cover",
+      "alt": "ЖК Авиа Парк — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "avia-park-bataysk",
+      "key": "phase2-3",
+      "url": "https://ugstroy.info/wp-content/themes/custom-theme/images/appre2.webp",
+      "sourcePage": "https://ugstroy.info/insale/zhk-avia-park.html",
+      "role": "gallery",
+      "alt": "ЖК Авиа Парк — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "avia-park-bataysk",
+      "key": "phase2-4",
+      "url": "https://ugstroy.info/wp-content/themes/custom-theme/images/appre3.webp",
+      "sourcePage": "https://ugstroy.info/insale/zhk-avia-park.html",
+      "role": "gallery",
+      "alt": "ЖК Авиа Парк — визуализация проекта 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "svoboda",
+      "key": "phase2-1",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/fe5e72cfdfe9542b685ba26a9346e2.JPG",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+      "role": "cover",
+      "alt": "ЖК Свобода — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "svoboda",
+      "key": "phase2-2",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/6d384d6b4de1cea8dc13c78c40c894.jpg",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+      "role": "gallery",
+      "alt": "ЖК Свобода — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "svoboda",
+      "key": "phase2-3",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/0627ad19338c86e2e4d3c69bb9611c.jpg",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+      "role": "gallery",
+      "alt": "ЖК Свобода — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "klubny-dom-mechnikova",
+      "key": "phase2-1",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/3cd98f800726fb324766f6bab5813cabe2f65.jpg",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+      "role": "cover",
+      "alt": "ЖК Клубный дом на Мечникова — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "klubny-dom-mechnikova",
+      "key": "phase2-2",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/a50f3ab27f277cbb19a6b366a4de93fbb3fee.jpg",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+      "role": "gallery",
+      "alt": "ЖК Клубный дом на Мечникова — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "klubny-dom-mechnikova",
+      "key": "phase2-3",
+      "url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fill:1920:980:0/plain/production/263125227b088e8d6dbd03354265f5c753036.jpg",
+      "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+      "role": "gallery",
+      "alt": "ЖК Клубный дом на Мечникова — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "smarpolet-2",
+      "key": "phase2-1",
+      "url": "https://smartpolet2.ru/assets/templates/botanica/img/smartpolet/main-bg-1.jpg",
+      "sourcePage": "https://poletsmart.ru/",
+      "role": "cover",
+      "alt": "ЖК Смартполёт 2.0 — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "smarpolet-2",
+      "key": "phase2-2",
+      "url": "https://smartpolet2.ru/assets/templates/botanica/img/smartpolet/main-bg-2.jpg",
+      "sourcePage": "https://poletsmart.ru/",
+      "role": "gallery",
+      "alt": "ЖК Смартполёт 2.0 — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "smarpolet-2",
+      "key": "phase2-3",
+      "url": "https://smartpolet2.ru/assets/templates/botanica/img/smartpolet/main-bg-3.jpg",
+      "sourcePage": "https://poletsmart.ru/",
+      "role": "gallery",
+      "alt": "ЖК Смартполёт 2.0 — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    }
+  ]
+}

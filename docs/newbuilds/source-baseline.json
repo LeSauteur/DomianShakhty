@@ -1,0 +1,4728 @@
+{
+  "repository": "ZuhraDomian/Domian",
+  "commit": "1f03b5a94c6bd8903e7880856f804c34cf607397",
+  "checkedAt": "2026-12-14",
+  "itemCount": 81,
+  "items": [
+    {
+      "id": "newbuild-001",
+      "slug": "dvizhenie-61",
+      "title": "Движение 61",
+      "city": "Ростов-на-Дону",
+      "district": "Первомайский район, пр-т Шолохова",
+      "address": "Первомайский район, пр-т Шолохова",
+      "developer": "ЮгСтройИнвест",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Квартал комплексной застройки на территории бывшего ростовского аэропорта. Проект включает дома разной этажности, дворы, социальную и коммерческую инфраструктуру.",
+      "features": [],
+      "official_url": "https://dvizhenie61.ru/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/dvizhenie-61/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/dvizhenie61-50406/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/5bec74a0df1eb4fafced437db5bc6fda1a0283ce.jpeg",
+        "price": "4 679 400"
+      },
+      "sources": [
+        {
+          "url": "https://dvizhenie61.ru/",
+          "domain": "dvizhenie61.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/dvizhenie-61/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-002",
+      "slug": "levoberezhe",
+      "title": "Левобережье",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Левобережная, 6/6",
+      "developer": "ЮгСтройИнвест",
+      "class": null,
+      "status": "Строительство завершено; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой квартал на левом берегу Дона с благоустроенной территорией и домами у зелёной зоны. Официальный сайт сообщает о завершении строительства в мае 2026 года.",
+      "features": [],
+      "official_url": "https://levoberezhe.ru/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/levoberezhe/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/levoberezhe-12843/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/26b51d44c46f86fedbb3780d316833fb966709a0.jpeg",
+        "price": "7 135 895"
+      },
+      "sources": [
+        {
+          "url": "https://levoberezhe.ru/",
+          "domain": "levoberezhe.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 90,
+        "missing": [
+          "gallery_3"
+        ]
+      },
+      "cover": "assets/images/newbuilds/levoberezhe/cover.webp",
+      "imageCount": 2,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-003",
+      "slug": "siyanie",
+      "title": "Сияние (Ростов-на-Дону)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пр-кт Шолохова",
+      "developer": "ЮгСтройИнвест",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Новый квартал в районе проспекта Шолохова, спроектированный как часть комплексного развития территории с дворами, прогулочными зонами и собственной инфраструктурой.",
+      "features": [],
+      "official_url": "https://kvartal-siyanie.ru/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/siyanie/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/siyanie-16614/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/1d5a4fec072cf9a6d7b233f9ce48922ecfe05a7c.jpeg",
+        "price": "5 245 080"
+      },
+      "sources": [
+        {
+          "url": "https://kvartal-siyanie.ru/",
+          "domain": "kvartal-siyanie.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/siyanie/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-004",
+      "slug": "smartpolet",
+      "title": "Умный квартал «Смартполет»",
+      "city": "Ростов-на-Дону",
+      "district": "Первомайский район",
+      "address": "Ростов-на-Дону, ул. Берберовская",
+      "developer": "ГК «ЮгСтройИнвест»",
+      "class": "комфорт+",
+      "status": "Строится; продажи открыты",
+      "deadline": "Уточняется по литеру",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": 31.3,
+        "max": 84.9,
+        "unit": "m2"
+      },
+      "description": "Умный квартал на территории бывшего ростовского аэропорта. Проект объединяет жилые дома разной этажности, закрытые дворы, детский сад, сквер и цифровые сервисы для жителей.",
+      "features": [
+        "закрытые дворы",
+        "детский сад",
+        "сквер",
+        "умные технологии"
+      ],
+      "official_url": "https://poletsmart.ru/",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/smartpolet/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/polet-14057/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/ff8eed463b3772f343eb725d9e93a7f6782869d6.jpeg",
+        "price": "8 712 900"
+      },
+      "sources": [
+        {
+          "url": "https://poletsmart.ru/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://poletsmart.ru/stroyashhiesya-obekty/klaster-1/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://poletsmart.ru/stroyashhiesya-obekty/klaster-3/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/smartpolet/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-005",
+      "slug": "oktyabr-park",
+      "title": "Октябрь Парк",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, территория в границах пер. Элеваторного, пер. Нефтяного и ул. Таганрогской",
+      "developer": "СЗ «Ростовстрой-Дон» (ССК)",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "IV квартал 2026",
+      "price": {
+        "value": 2900000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная стоимость студии на официальном сайте проекта на дату проверки."
+      },
+      "areas": {
+        "min": 18.57,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс комфорт-класса с закрытой территорией, детскими садами, школой, прогулочными зонами и спортивными площадками. Предусмотрены квартиры от студий до трёхкомнатных.",
+      "features": [
+        "закрытая территория",
+        "школа",
+        "детские сады",
+        "паркинг"
+      ],
+      "official_url": "https://www.ssk-oktyabr-park.ru/",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/oktyabr-park/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/oktyabr-park-16892/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/a2fc4be5bdbae072cfbad3882c076f7f4e96af83.jpeg",
+        "price": "2 413 590"
+      },
+      "sources": [
+        {
+          "url": "https://www.ssk-oktyabr-park.ru/",
+          "domain": "ssk-oktyabr-park.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://apiv2.sskuban.ru/storage/4372/%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%80%D0%BE%D0%B3%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B7.-1.1%2C-%D0%BF%D0%BE%D0%B7.-1.2.pdf",
+          "domain": "apiv2.sskuban.ru",
+          "type": "official_document",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/oktyabr-park/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-006",
+      "slug": "royal-towers",
+      "title": "РОЯЛ ТАУЭРС",
+      "city": "Ростов-на-Дону",
+      "district": "Железнодорожный район",
+      "address": "Ростов-на-Дону, ул. Привокзальная, 9",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "I квартал 2027",
+      "price": {
+        "value": 3789450,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость доступной студии в официальном подборе квартир на дату проверки."
+      },
+      "areas": {
+        "min": 24,
+        "max": 72,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс бизнес-класса из четырёх высотных домов в Железнодорожном районе. Проект включает закрытый многоуровневый двор, спортивные и детские зоны, торговую инфраструктуру и подземный паркинг.",
+      "features": [
+        "закрытый двор",
+        "подземный паркинг",
+        "торговый центр",
+        "воркаут-зона"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/royal-towers/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/royal-towers-royal-tauehrs-13577/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/fdb0b73032468e4a54394c01c3adbc3cd92ed76c.jpeg",
+        "price": "4 186 440"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/zhk-royal-towers-studii",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/royal-towers/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-007",
+      "slug": "four-premiers",
+      "title": "ФОР ПРЕМЬЕРС",
+      "city": "Ростов-на-Дону",
+      "district": "Ленинский район",
+      "address": "Ростов-на-Дону, ул. Мечникова, 110Г",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Часть домов сдана; строительство и продажи продолжаются",
+      "deadline": "По литерам: сдан и IV квартал 2028",
+      "price": {
+        "value": 5859240,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 35,
+        "max": 110,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс бизнес-класса в Ленинском районе с четырьмя домами, закрытым двором, фитнес-залом, кафе, подземным паркингом и обзорной площадкой на крыше.",
+      "features": [
+        "фитнес-зал",
+        "кафе",
+        "подземный паркинг",
+        "обзорная площадка"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/four-premiers",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/four-premiers/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/four-premiers-chetyre-premery-11103/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/4e21a0f6c7ef7ac4a0cdfd4008be74faa47846d7.jpeg",
+        "price": "5 804 760"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/four-premiers",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=four-premiers",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/four-premiers/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-008",
+      "slug": "akvatoriya",
+      "title": "Акватория",
+      "city": "Ростов-на-Дону",
+      "district": "Ворошиловский район",
+      "address": "Ростов-на-Дону, пр-т Космонавтов, 1В",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 3356700,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость студии в официальном подборе квартир на дату проверки."
+      },
+      "areas": {
+        "min": 16.6,
+        "max": 77,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой комплекс бизнес-класса на берегу Темерника рядом с Северным водохранилищем. В двух домах предусмотрены закрытый двор, детская площадка, подземный паркинг и коммерческие помещения.",
+      "features": [
+        "закрытый двор",
+        "подземный паркинг",
+        "вид на водохранилище",
+        "магазины в доме"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/aquatoria",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/akvatoriya/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/akvatoriya-8961/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/b503be89ae80a16f31de67be241162a78fff24f3.jpeg",
+        "price": "3 320 000"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/aquatoria",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/aquatoria",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/akvatoriya/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-009",
+      "slug": "gorod-u-reki",
+      "title": "Город у реки",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. 23-я Линия, 54",
+      "developer": "Московская строительная компания",
+      "class": "комфорт+",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": 29,
+        "max": 78,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой комплекс на берегу Дона с домами на стилобате, подземным паркингом и квартирами разных форматов.",
+      "features": [],
+      "official_url": "https://msk-development.ru/projects/flats/gorod-u-reki",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/gorod-u-reki/",
+      "legacy": {
+        "source_url": "https://msk-development.ru/projects/flats/gorod-u-reki",
+        "source_domain": "msk-development.ru",
+        "image": "assets/images/newbuilds/gorod-u-reki/cover.webp",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/gorod-u-reki",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/gorod-u-reki/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-010",
+      "slug": "green-park",
+      "title": "Грин Парк",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Раздорская, 2А",
+      "developer": "Московская строительная компания",
+      "class": "комфорт",
+      "status": "Сдан",
+      "deadline": "2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс состоит из нескольких многоквартирных домов. Объект введён в эксплуатацию.",
+      "features": [],
+      "official_url": "https://msk-development.ru/projects/flats/green-park",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/green-park/",
+      "legacy": {
+        "source_url": "https://msk-development.ru/projects/flats/green-park",
+        "source_domain": "msk-development.ru",
+        "image": "assets/images/newbuilds/green-park/courtyard-01.webp",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/green-park",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/green-park/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-011",
+      "slug": "donskoy-arbat",
+      "title": "ДОНСКОЙ АРБАТ",
+      "city": "Ростов-на-Дону",
+      "district": "Кировский район",
+      "address": "Ростов-на-Дону, пр-т Кировский, 89",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 6006000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 27,
+        "max": 77,
+        "unit": "m2"
+      },
+      "description": "Сданный комплекс из пяти домов переменной этажности в центре Ростова-на-Дону. Для жителей предусмотрены благоустроенные дворы и три многоуровневых паркинга.",
+      "features": [
+        "центр города",
+        "благоустроенные дворы",
+        "многоуровневые паркинги",
+        "коммерческие помещения"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/donskoi-arbat",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/donskoy-arbat/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-arbat-11271/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/c127e8959f477c12164b1adca3e031521636c8c0.jpeg",
+        "price": "4 313 400"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/donskoi-arbat",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=donskoi-arbat",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/donskoy-arbat/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-012",
+      "slug": "donskoy-arbat-2",
+      "title": "ДОНСКОЙ АРБАТ 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр-т Кировский, 89А",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III квартал 2026",
+      "price": {
+        "value": 4160500,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 28,
+        "max": 77,
+        "unit": "m2"
+      },
+      "description": "Два 20-этажных дома в центре Ростова-на-Дону рядом с пересечением улицы Текучёва и Кировского проспекта. В проекте предусмотрены благоустроенная территория и коммерческие помещения.",
+      "features": [
+        "центр города",
+        "благоустроенная территория",
+        "коммерческие помещения",
+        "закрытая территория"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/donskoy-arbat-2/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-arbat-2-14922/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/5aa66d9e3de65550d0f0dca52dc4672c149d4d39.jpeg",
+        "price": "4 097 700"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=donskoi-arbat2",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/donskoy-arbat-2/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-013",
+      "slug": "kristall-2",
+      "title": "КРИСТАЛЛ-2",
+      "city": "Ростов-на-Дону",
+      "district": "Кировский район",
+      "address": "Ростов-на-Дону, пр-т Ворошиловский, 82/4",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Сдан; наличие квартир уточняется",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": 58,
+        "max": 76,
+        "unit": "m2"
+      },
+      "description": "Сданный дом бизнес-класса переменной этажности в Кировском районе. Проект включает двухуровневый подземный паркинг, террасу на стилобате и коммерческие помещения.",
+      "features": [
+        "подземный паркинг",
+        "терраса на стилобате",
+        "коммерческие помещения",
+        "центр города"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/kristall2",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/kristall-2/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/kristall-2-7759/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/0848e7558380d03070fb1d01e21d51c0385e0d1a.png",
+        "price": "12 524 500"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/kristall2",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/kristall2",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/kristall-2/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-014",
+      "slug": "legenda-rostova",
+      "title": "ЛЕГЕНДА РОСТОВА",
+      "city": "Ростов-на-Дону",
+      "district": "Ворошиловский район",
+      "address": "Ростов-на-Дону, пр-т Михаила Нагибина, 40",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III квартал 2026",
+      "price": {
+        "value": 3463260,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 23,
+        "max": 87,
+        "unit": "m2"
+      },
+      "description": "Крупный жилой комплекс из тринадцати домов в Ворошиловском районе. В составе проекта заявлены детский сад, двухуровневый подземный паркинг, спортивные и детские площадки.",
+      "features": [
+        "детский сад",
+        "подземный паркинг",
+        "футбольное поле",
+        "детские площадки"
+      ],
+      "official_url": "https://msk-development.ru/projects/flats/legenda-rostova",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/legenda-rostova/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/legenda-rostova-11101/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/e60c229fb12880da126238e90084ca7e0c85ae08.jpeg",
+        "price": "3 241 135"
+      },
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/legenda-rostova",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=legenda-rostova",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/legenda-rostova/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-015",
+      "slug": "academia",
+      "title": "ACADEMIA",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр-т Стачки, 196",
+      "developer": "ГК «АльфаСтройИнвест»",
+      "class": "комфорт+",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "По этапам: II–IV кварталы 2028",
+      "price": {
+        "value": 5800000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная стоимость квартиры «от 5,8 млн ₽» на официальной странице застройщика на дату проверки."
+      },
+      "areas": {
+        "min": 33,
+        "max": 144,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс комфорт-класса на проспекте Стачки из семи секций, реализуемых в три этапа. Проект предусматривает закрытую территорию, дворы без машин, лобби, коворкинг и подземный паркинг.",
+      "features": [
+        "дворы без машин",
+        "подземный паркинг",
+        "коворкинг",
+        "закрытая территория"
+      ],
+      "official_url": "https://alfastroyinvest.com/zhk-academia/",
+      "checked_at": "2026-07-16",
+      "source_type": "official",
+      "detail_url": "newbuilds/academia/",
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/academia-akademiya-50648/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/5012022e7f72976fb5f7a8f2d94c4b96447fe774.jpeg",
+        "price": "5 623 800"
+      },
+      "sources": [
+        {
+          "url": "https://alfastroyinvest.com/zhk-academia/",
+          "domain": "alfastroyinvest.com",
+          "type": "official_developer",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://academia-dom.ru/",
+          "domain": "academia-dom.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/academia/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-016",
+      "slug": "frame-freym",
+      "title": "Frame (Фрейм)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Зорге",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в жилом районе города. Включает многоквартирные дома.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/frame-frejjm-12318/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/d033872d771d914b30bd7010642b09b2b40bd8d3.jpeg",
+        "price": "4 539 080"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/frame-frejjm-12318/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/d033872d771d914b30bd7010642b09b2b40bd8d3.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-017",
+      "slug": "gray",
+      "title": "Грей (GRAY)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Маршала Жукова, 18",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 5500000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная опубликованная цена доступного типа квартиры; студии на официальной странице отмечены как распроданные."
+      },
+      "areas": {
+        "min": 33,
+        "max": 68,
+        "unit": "m2"
+      },
+      "description": "Готовый жилой комплекс в Левенцовке с квартирами от одной до трёх комнат, подземным и наземным паркингом.",
+      "features": [],
+      "official_url": "https://grayhome.ru/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/gray/",
+      "legacy": {
+        "source_url": "https://grayhome.ru/",
+        "source_domain": "grayhome.ru",
+        "image": "assets/images/newbuilds-v2/0c1c6dbe61f17e284676322656589d4372facabe.jpeg",
+        "price": "5 500 000"
+      },
+      "sources": [
+        {
+          "url": "https://grayhome.ru/",
+          "domain": "grayhome.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/gray/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 2
+    },
+    {
+      "id": "newbuild-018",
+      "slug": "botanika-botanika",
+      "title": "Ботаника (Botanika)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Курская",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен рядом с Ботаническим садом. Проект реализуется очередями.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/botanika-botanika-50419/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/686b30a823aab88106120cacc8104173adae581e.jpeg",
+        "price": "4 165 200"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/botanika-botanika-50419/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/686b30a823aab88106120cacc8104173adae581e.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-019",
+      "slug": "zapadnye-allei",
+      "title": "Западные Аллеи",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Маршала Жукова / ул. Ткачёва",
+      "developer": "ГК Доннефтестрой",
+      "class": "комфорт+",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Проект сдан",
+      "price": {
+        "value": 3500000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 23,
+        "max": 69.4,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой квартал в Левенцовском микрорайоне с дворами без машин, подземным паркингом, школой и двумя детскими садами.",
+      "features": [],
+      "official_url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/zapadnye-allei/",
+      "legacy": {
+        "source_url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+        "source_domain": "xn--d1acaqraferjjcw.xn--p1ai",
+        "image": "assets/images/newbuilds-v2/bf3902e22820186125839a23034373c2757dacbf.jpeg",
+        "price": "3 500 000"
+      },
+      "sources": [
+        {
+          "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+          "domain": "xn--d1acaqraferjjcw.xn--p1ai",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/zapadnye-allei/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-020",
+      "slug": "zvezda-stolicy-2",
+      "title": "Звезда столицы 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, жилой комплекс Звезда Столицы 2",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/zvezdy-stolicy-2-50445/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/dc03587b12885e0c95ac83dec12d04936a629088.jpeg",
+        "price": "4 277 340"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/zvezdy-stolicy-2-50445/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/dc03587b12885e0c95ac83dec12d04936a629088.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-021",
+      "slug": "panorama-na-teatralnom",
+      "title": "Панорама на Театральном",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Театральный проспект, 62",
+      "developer": "ДонНефтеСтрой",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой квартал расположен в центральной части города. Проект включает жилые дома и объекты инфраструктуры.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/panorama-na-teatralnom-50187/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/1474f43729b5b51d9ceeb7b758d28a52fa4ae0f9.jpeg",
+        "price": "4 639 176"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/panorama-na-teatralnom-50187/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/1474f43729b5b51d9ceeb7b758d28a52fa4ae0f9.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-022",
+      "slug": "prityazhenie",
+      "title": "Притяжение",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Советская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/prityazhenie-50068/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/ea873aec5083a7ebe207df8e6c8958ba04c91ee2.jpeg",
+        "price": "3 069 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/prityazhenie-50068/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/ea873aec5083a7ebe207df8e6c8958ba04c91ee2.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-023",
+      "slug": "flora",
+      "title": "Флора",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай, ул. Александра Невского",
+      "developer": "ДонНефтеСтрой",
+      "class": "комфорт+",
+      "status": null,
+      "deadline": "2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой квартал строится в районе крупного торгового узла. Проект реализуется очередями.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/flora-13792/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/64d4cab6bebc13945f50041df302e5cd4677667f.png",
+        "price": "2 989 691"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/flora-13792/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "local_detail_url": "/seo/zhk-flora-aksay.html",
+      "cover": "assets/images/newbuilds-v2/64d4cab6bebc13945f50041df302e5cd4677667f.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-024",
+      "slug": "bulgakov",
+      "title": "Булгаков",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Булгакова",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/bulgakov-16551/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/070b9151e17a20fa2698d2f34609529bf8edbacf.jpeg",
+        "price": "3 545 469"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/bulgakov-16551/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/070b9151e17a20fa2698d2f34609529bf8edbacf.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-025",
+      "slug": "luna",
+      "title": "Луна",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. переулок Луначарского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/luna-16851/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/2d916abe4ee1fb3cf2063a4f2d9f7a873dd32fa9.jpeg",
+        "price": "3 356 747"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/luna-16851/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/2d916abe4ee1fb3cf2063a4f2d9f7a873dd32fa9.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-026",
+      "slug": "palmira-2-0",
+      "title": "Пальмира 2.0",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Ушинского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/palmira-2-0-9381/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/42223f4d294913eaa028730072c7730a1ec2ede4.jpeg",
+        "price": "4 517 689"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/palmira-2-0-9381/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/42223f4d294913eaa028730072c7730a1ec2ede4.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-027",
+      "slug": "1799",
+      "title": "1799",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Сиверса",
+      "developer": "Неометрия",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой квартал расположен в центральной части города. Состоит из нескольких многоквартирных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/jk-14632/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/89fd7ffeae2ededfbbe31157c186989fceb2edc4.jpeg",
+        "price": "7 854 168"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/jk-14632/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/89fd7ffeae2ededfbbe31157c186989fceb2edc4.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-028",
+      "slug": "v53",
+      "title": "В53",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Воровского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/v53-52484/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/69816ad6d1e446dbcd3bbb3c5cbd1ab7a409798b.png",
+        "price": "3 950 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/v53-52484/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/69816ad6d1e446dbcd3bbb3c5cbd1ab7a409798b.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-029",
+      "slug": "ilovayskiy",
+      "title": "Иловайский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Иловайская",
+      "developer": "Юг-Стройфорт",
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в районе Каменка. Проект предусматривает строительство многоквартирных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/ilovajjskijj-52409/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/468fa3cd6b10a57f6c6e04eecc4f4451fa9c5af5.png",
+        "price": "3 757 800"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ilovajjskijj-52409/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/468fa3cd6b10a57f6c6e04eecc4f4451fa9c5af5.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-030",
+      "slug": "yantarnyy",
+      "title": "Янтарный",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/yantarnyjj-52293/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/a4000af3d9cb62e4b79c7cb7fb419b7c16f909cf.png",
+        "price": "4 483 980"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/yantarnyjj-52293/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/a4000af3d9cb62e4b79c7cb7fb419b7c16f909cf.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-031",
+      "slug": "azov-grad",
+      "title": "Азов Град",
+      "city": "Азов",
+      "district": null,
+      "address": "Азов, ул. Инзенская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "1 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/azov-grad-52101/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/829a14f2c49a68e543a80b861c0b0f5a19595f9f.png",
+        "price": "4 130 100"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/azov-grad-52101/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/829a14f2c49a68e543a80b861c0b0f5a19595f9f.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-032",
+      "slug": "truda-12-3",
+      "title": "Труда 12/3",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Труда",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/truda-12-3-51886/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/889ad83594e645c0b03f8044943c185bded48dcc.jpeg",
+        "price": "6 800 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/truda-12-3-51886/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/889ad83594e645c0b03f8044943c185bded48dcc.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-033",
+      "slug": "pridone",
+      "title": "Придонье",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/pridone-51846/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/c7a2c21b2960e5f95e754a5eb69abab963da2088.png",
+        "price": "3 112 200"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/pridone-51846/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/c7a2c21b2960e5f95e754a5eb69abab963da2088.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-034",
+      "slug": "vysota",
+      "title": "Высота",
+      "city": "Батайск",
+      "district": "Батайск, микрорайон Авиагородок",
+      "address": "Батайск, микрорайон Авиагородок",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/vysota-51355/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/192d19e3e241b2c1a790935057a44547f4a827e5.jpeg",
+        "price": "3 305 760"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vysota-51355/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/192d19e3e241b2c1a790935057a44547f4a827e5.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-035",
+      "slug": "vysotka",
+      "title": "Высотка",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Штахановского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/vysotka-51120/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/25b42888175e22d15f736c1fe01ff84072748d7c.jpeg",
+        "price": "5 313 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vysotka-51120/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/25b42888175e22d15f736c1fe01ff84072748d7c.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-036",
+      "slug": "rezidencii-bereg",
+      "title": "Резиденции \"Берег\"",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Береговая, 16",
+      "developer": "НСК-Дон",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Комплекс расположен на набережной реки Дон. Проект включает несколько зданий разной этажности.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/rezidencii-bereg-51049/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/111aa1a213f37d4ad86d1f2261d2274796bf5bc9.jpeg",
+        "price": "83 160 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rezidencii-bereg-51049/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/111aa1a213f37d4ad86d1f2261d2274796bf5bc9.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-037",
+      "slug": "estet",
+      "title": "Эстет",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ЖК Эстет",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026 - 2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/ehstet-50877/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/7dc0303f9e1ee7637137170b0009c57931485d10.png",
+        "price": "4 868 448"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ehstet-50877/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/7dc0303f9e1ee7637137170b0009c57931485d10.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-038",
+      "slug": "aviator",
+      "title": "Авиатор",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Добровольского, 9",
+      "developer": "Вертол-Девелопмент",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в северной части города. Состоит из нескольких многоквартирных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/aviator-50754/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/e07e59fa55457d7d8f871c3d6eb9c6ffa911b4d3.jpeg",
+        "price": "4 902 530"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/aviator-50754/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/e07e59fa55457d7d8f871c3d6eb9c6ffa911b4d3.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-039",
+      "slug": "temp",
+      "title": "Темп",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026 - 4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/temp-50584/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/dd7b0fc317a4a7ea067a5724c81387fbae05f95f.jpeg",
+        "price": "3 780 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/temp-50584/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/dd7b0fc317a4a7ea067a5724c81387fbae05f95f.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-040",
+      "slug": "stolicyno",
+      "title": "Столицыно",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Аксай",
+      "developer": "ГК Точно",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Крупный жилой район строится на новой территории развития города. Проект реализуется поэтапно.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/stolicyno-50470/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/93646a3dd93beed5ca618c3fd35880ec1725e869.jpeg",
+        "price": "3 665 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/stolicyno-50470/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/93646a3dd93beed5ca618c3fd35880ec1725e869.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-041",
+      "slug": "sosedi",
+      "title": "Соседи",
+      "city": "посёлок Темерницкий",
+      "district": null,
+      "address": "посёлок Темерницкий, ул. Ростовский бульвар",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026 - 1 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sosedi-50453/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/673141827fe40c83e847934c65fc719c90b87d50.jpeg",
+        "price": "4 563 990"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sosedi-50453/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/673141827fe40c83e847934c65fc719c90b87d50.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-042",
+      "slug": "manhetten-2-0-novaya-vysota",
+      "title": "Манхэттен 2.0 Новая высота",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Шолохова",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/mankhehtten-2-0-novaya-vysota-50452/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5.png",
+        "price": "4 454 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mankhehtten-2-0-novaya-vysota-50452/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-043",
+      "slug": "leventsovka-park",
+      "title": "Концепт-проект «Левенцовка Парк»",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "проспект Маршала Жукова",
+      "developer": "ТЭН девелопмент",
+      "class": null,
+      "status": "Строится; часть домов сдана",
+      "deadline": "III–IV кв. 2026; есть сданные дома",
+      "price": {
+        "value": 2821932,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 21.2,
+        "max": 58.4,
+        "unit": "m2"
+      },
+      "description": "Проект в Левенцовском районе с несколькими домами и очередями. На официальной витрине одновременно представлены сданные и строящиеся дома.",
+      "features": [],
+      "official_url": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/leventsovka-park/",
+      "legacy": {
+        "source_url": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+        "source_domain": "rostov.ten-stroy.ru",
+        "image": "assets/images/newbuilds-v2/18ce6db964b5099293e60cb100bffdb641f902a6.jpeg",
+        "price": "2 821 932"
+      },
+      "sources": [
+        {
+          "url": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+          "domain": "rostov.ten-stroy.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/leventsovka-park/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-044",
+      "slug": "orion",
+      "title": "Орион",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Стачки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/orion-50069/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/e22584fab20ba01ad7bb88c8a9b2273b656c327e.jpeg",
+        "price": "7 369 600"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/orion-50069/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/e22584fab20ba01ad7bb88c8a9b2273b656c327e.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-045",
+      "slug": "rechnoy-zhemchug",
+      "title": "Речной Жемчуг",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Половинко",
+      "developer": "Твой дом",
+      "class": null,
+      "status": null,
+      "deadline": "2029",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой квартал расположен на берегу реки. Проект включает несколько многоквартирных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/rechnojj-zhemchug-17463/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/70c9c26314087715107569532104642a2c3f8f3a.jpeg",
+        "price": "3 520 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rechnojj-zhemchug-17463/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/70c9c26314087715107569532104642a2c3f8f3a.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-046",
+      "slug": "dom-rezidenciya-sobranie",
+      "title": "ДОМ-РЕЗИДЕНЦИЯ \"СОБРАНИЕ\"",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Социалистическая, 118",
+      "developer": "ГК Альянс",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой дом расположен в центральной части города. Проект предусматривает закрытую территорию.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/dom-rezidenciya-sobranie-17184/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/f18c9a9d15e1d965a17dd7f70f6f13ea13775301.jpeg",
+        "price": "24 687 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/dom-rezidenciya-sobranie-17184/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/f18c9a9d15e1d965a17dd7f70f6f13ea13775301.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-047",
+      "slug": "rivera",
+      "title": "Ривьера",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Донская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/rivera-17150/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/c8877bb0ce45650e2d615a5908b9d785ec07d1d4.jpeg",
+        "price": "6 400 800"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rivera-17150/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/c8877bb0ce45650e2d615a5908b9d785ec07d1d4.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-048",
+      "slug": "park-pleven",
+      "title": "Парк Плевен",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Стачки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/park-pleven-16593/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/7b14a72eee335f829040a1af6493dc18d0631ac1.jpeg",
+        "price": "11 448 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/park-pleven-16593/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/7b14a72eee335f829040a1af6493dc18d0631ac1.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-049",
+      "slug": "proyavlenie",
+      "title": "Проявление",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пер. Чувашский",
+      "developer": "Театралстрой",
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой дом расположен в центральной части города. Проект включает несколько секций.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/proyavlenie-16379/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/fa7d6a6ec2dfaa644392c1863b96b7447c4dbd33.png",
+        "price": "9 189 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/proyavlenie-16379/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/fa7d6a6ec2dfaa644392c1863b96b7447c4dbd33.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-050",
+      "slug": "sokolniki",
+      "title": "Сокольники",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Ерёменко",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026 - 4 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sokolniki-15802/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/b0597f458b973191626e6a12ff28c682de0a0a27.jpeg",
+        "price": "3 572 100"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sokolniki-15802/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/b0597f458b973191626e6a12ff28c682de0a0a27.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-051",
+      "slug": "donskoy",
+      "title": "Донской",
+      "city": "посёлок Койсуг",
+      "district": null,
+      "address": "посёлок Койсуг",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-15643/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1.jpeg",
+        "price": "4 070 336"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-15643/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-052",
+      "slug": "dva-kapitana",
+      "title": "Два Капитана",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Чехова / ул. Седова",
+      "developer": "СЗ Два Капитана",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс состоит из двух домов. Расположен в центральной части города.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/dva-kapitana-15557/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/2f4508759bea5a9ab8a9611657fd92465b427d79.jpeg",
+        "price": "14 553 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/dva-kapitana-15557/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/2f4508759bea5a9ab8a9611657fd92465b427d79.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-053",
+      "slug": "nasledie",
+      "title": "Наследие",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Буйнакская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/nasledie-15331/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/d33b3a2c4a52a4a34eede84fd5232ea754b5b42a.jpeg",
+        "price": "7 595 100"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/nasledie-15331/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/d33b3a2c4a52a4a34eede84fd5232ea754b5b42a.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-054",
+      "slug": "regata",
+      "title": "Регата",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Сиверса",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/regata-14627/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/eab4ca961abb7e78caaf14e43ed27535353bf243.jpeg",
+        "price": "5 700 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/regata-14627/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/eab4ca961abb7e78caaf14e43ed27535353bf243.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-055",
+      "slug": "vishnevyy-sad",
+      "title": "Вишневый сад",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай, жилой комплекс Вишнёвый Сад",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/vishnevyjj-sad-14568/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/3009ebeede73572ab06e8bfc178e58bf1f79b020.jpeg",
+        "price": "4 924 800"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vishnevyjj-sad-14568/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "local_detail_url": "/seo/zhk-vishnevyy-sad-aksay.html",
+      "cover": "assets/images/newbuilds-v2/3009ebeede73572ab06e8bfc178e58bf1f79b020.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-056",
+      "slug": "sostoyanie",
+      "title": "Состояние",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Благодатная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sostoyanie-14358/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/8b9043226e30f1e2448891d82b009d6ea077cc83.jpeg",
+        "price": "8 445 600"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sostoyanie-14358/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/8b9043226e30f1e2448891d82b009d6ea077cc83.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-057",
+      "slug": "nord-premer",
+      "title": "Норд-Премьер",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Орбитальная",
+      "developer": "СТСУ",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в северной части города. Проект включает строительство многоквартирного дома.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/nord-premer-14344/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/fada71ea408dd0066df40294acecadf99cb422de.jpeg",
+        "price": "4 947 800"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/nord-premer-14344/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/fada71ea408dd0066df40294acecadf99cb422de.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-058",
+      "slug": "sozvezdie-rostov-na-donu",
+      "title": "Созвездие (Ростов-на-Дону)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Штахановского",
+      "developer": "Донстрой",
+      "class": null,
+      "status": null,
+      "deadline": "2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен рядом с рекой Темерник. Проект реализуется очередями.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sozvezdie-14229/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/4b8c505d5d3e1c1c5a281902313212c52fc70d5f.jpeg",
+        "price": "3 448 800"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sozvezdie-14229/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/4b8c505d5d3e1c1c5a281902313212c52fc70d5f.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-059",
+      "slug": "lime-city-laym-siti",
+      "title": "LIME CITY (Лайм Сити)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Михаила Нагибина",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/limecity-14213/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/31c569da52aea3077954025ac1512287d8149504.png",
+        "price": "9 156 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/limecity-14213/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/31c569da52aea3077954025ac1512287d8149504.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-060",
+      "slug": "brusnika",
+      "title": "Брусника",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Димитрова, 63",
+      "developer": "СК Победа",
+      "class": null,
+      "status": null,
+      "deadline": "2022",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Небольшой жилой дом расположен в городской застройке. Объект введён в эксплуатацию.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/brusnika-12644/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/eadfde13a50bab1827ea8b5e96f97d6c4a2c81ce.jpeg",
+        "price": "4 641 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/brusnika-12644/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/eadfde13a50bab1827ea8b5e96f97d6c4a2c81ce.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-061",
+      "slug": "mechta",
+      "title": "Мечта",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. 1-й Пятилетки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/mechta-12311/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/afca66db36b3d0ceabde6b1bfdbff69cd2dd4ab7.jpeg",
+        "price": "2 961 480"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mechta-12311/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/afca66db36b3d0ceabde6b1bfdbff69cd2dd4ab7.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-062",
+      "slug": "teatral",
+      "title": "Театрал",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Максима Горького",
+      "developer": "ЮгСпецСтрой",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в центральной части города. Включает многоквартирные дома.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/teatral-11459/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/d712cfd95b21d328a075021019c61a473cafc9d8.jpeg",
+        "price": "14 472 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/teatral-11459/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/d712cfd95b21d328a075021019c61a473cafc9d8.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-063",
+      "slug": "severnyy-bulvar",
+      "title": "Северный бульвар",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Комарова",
+      "developer": "Вертол-Девелопмент",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс построен на территории бывшего торгового объекта. Состоит из нескольких высотных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/severnyjj-bulvar-11268/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/939c9b29ea9abe49d0086ecd8034b6ad67d8496c.jpeg",
+        "price": "5 087 760"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/severnyjj-bulvar-11268/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/939c9b29ea9abe49d0086ecd8034b6ad67d8496c.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-064",
+      "slug": "puls",
+      "title": "Пульс",
+      "city": null,
+      "district": null,
+      "address": "ДНТ Исток, ул. Родная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/puls-10826/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/78e4e5d3141f6c196324d37d040029d6048acfc5.jpeg",
+        "price": "3 576 300"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/puls-10826/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 20,
+        "missing": [
+          "city",
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/78e4e5d3141f6c196324d37d040029d6048acfc5.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-065",
+      "slug": "na-shkolnoy",
+      "title": "На Школьной",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Школьная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/na-shkolnojj-10820/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/639c570858889c4dbc2ce18583d0e2f9f0b7b96e.jpeg",
+        "price": "5 827 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/na-shkolnojj-10820/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/639c570858889c4dbc2ce18583d0e2f9f0b7b96e.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-066",
+      "slug": "5-element-aske",
+      "title": "5 элемент Аске",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Солженицына",
+      "developer": "ТЭН девелопмент",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III кв. 2026",
+      "price": {
+        "value": 4264311,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 29.5,
+        "max": 55.3,
+        "unit": "m2"
+      },
+      "description": "Арт-квартал в Левенцовке. Официальная витрина показывает одно- и двухкомнатные квартиры в строящемся доме.",
+      "features": [],
+      "official_url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/5-element-aske/",
+      "legacy": {
+        "source_url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+        "source_domain": "rostov.ten-stroy.ru",
+        "image": "assets/images/newbuilds-v2/d5bc958a734c9a10c90991ff03d7822ea5a1e082.jpeg",
+        "price": "4 264 311"
+      },
+      "sources": [
+        {
+          "url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+          "domain": "rostov.ten-stroy.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/5-element-aske/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-067",
+      "slug": "eko-kvartal-novyy-gorizont",
+      "title": "ЭКО Квартал Новый Горизонт",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Тибетская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/ehko-kvartal-novyjj-gorizont-8695/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/88cb5cd23e85aedd7f78528bff814468f2623902.jpeg",
+        "price": "5 332 500"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ehko-kvartal-novyjj-gorizont-8695/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/88cb5cd23e85aedd7f78528bff814468f2623902.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-068",
+      "slug": "sirenevyy-kvartal",
+      "title": "Сиреневый квартал",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Вересаева",
+      "developer": "РСК",
+      "class": "комфорт+",
+      "status": null,
+      "deadline": "3 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой дом расположен в восточной части города. Проект включает несколько секций.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sirenevyjj-kvartal-8415/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/0cdaa4ea8bf3d30116184a87ebe652ff6c528ff6.jpeg",
+        "price": "3 050 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sirenevyjj-kvartal-8415/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/0cdaa4ea8bf3d30116184a87ebe652ff6c528ff6.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-069",
+      "slug": "sokol-grad",
+      "title": "Сокол Градъ",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пр. 40-летия Победы",
+      "developer": "СЗ Галактика",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в Пролетарском районе города. Дома введены в эксплуатацию.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sokol-grad-7636/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/48fdf01982fb56f5c4bfd0b5c3bc6c276b47420a.jpeg",
+        "price": "9 699 500"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sokol-grad-7636/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/48fdf01982fb56f5c4bfd0b5c3bc6c276b47420a.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-070",
+      "slug": "serdce-rostova-2",
+      "title": "Сердце Ростова 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Ларина",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/serdce-rostova-2-4152/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/77d9c9e9ff1b2de8c9c63966c92dee3a58e7dca8.jpeg",
+        "price": "6 201 500"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/serdce-rostova-2-4152/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/77d9c9e9ff1b2de8c9c63966c92dee3a58e7dca8.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-071",
+      "slug": "mikrorayon-pribrezhnyy",
+      "title": "Микрорайон Прибрежный",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Леонова",
+      "developer": "Жилстрой",
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой микрорайон расположен на территории города Батайск. Проект включает несколько жилых домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/mikrorajjon-pribrezhnyjj-2284/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/d490c1a35f8f688c280455d53e0be1b5f99317b9.jpeg",
+        "price": "5 466 000"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mikrorajjon-pribrezhnyjj-2284/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/d490c1a35f8f688c280455d53e0be1b5f99317b9.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-072",
+      "slug": "suvorovskiy",
+      "title": "Суворовский",
+      "city": "Ростов-на-Дону",
+      "district": "Ростов-на-Дону, жилой район Суворовский",
+      "address": "Ростов-на-Дону, жилой район Суворовский",
+      "developer": "ВКБ-Новостройки",
+      "class": null,
+      "status": "Продажи от застройщика; часть литеров сдана",
+      "deadline": "Уточняется по литеру",
+      "price": {
+        "value": 3690000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Официальная страница указывает дату обновления списка квартир 21.11.2025; актуальность конкретного лота нужно подтвердить."
+      },
+      "areas": {
+        "min": 25.49,
+        "max": 86.15,
+        "unit": "m2"
+      },
+      "description": "Крупный жилой район Ростова-на-Дону. На официальной странице продажи ведутся по отдельным литерам с разными сроками и вариантами отделки.",
+      "features": [],
+      "official_url": "https://suvorovski.ru/sales_by_liter/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/suvorovskiy/",
+      "legacy": {
+        "source_url": "https://suvorovski.ru/sales_by_liter/",
+        "source_domain": "suvorovski.ru",
+        "image": "assets/images/newbuilds-v2/14fd1e5dff7d19ef4ae4c9c72dcf4af3a29eb291.png",
+        "price": "3 690 000"
+      },
+      "sources": [
+        {
+          "url": "https://suvorovski.ru/sales_by_liter/",
+          "domain": "suvorovski.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/suvorovskiy/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-073",
+      "slug": "platovskiy",
+      "title": "Платовский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Теряева",
+      "developer": "ВКБ-Новостройки",
+      "class": "эконом, комфорт",
+      "status": null,
+      "deadline": "4 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой комплекс расположен в северной части города. Проект включает несколько многоквартирных домов.",
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "aggregator",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/platovskijj-1144/",
+        "source_domain": "rostov-na-donu.etagi.com",
+        "image": "assets/images/newbuilds-v2/f3098237f847c479009e211d737f152d5ceefa1d.jpeg",
+        "price": "3 466 124"
+      },
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/platovskijj-1144/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds-v2/f3098237f847c479009e211d737f152d5ceefa1d.jpeg",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-074",
+      "slug": "grinside",
+      "title": "Гринсайд",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Нансена, 109",
+      "developer": "СК10",
+      "class": "комфорт",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 3600000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Рекламная цена квартир с ремонтом «от» на официальной странице проекта."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой комплекс в центре Ростова-на-Дону с собственной прогулочной аллеей, детскими садами, школой и коммерческой инфраструктурой.",
+      "features": [],
+      "official_url": "https://sk10greenside.ru/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": "newbuilds/grinside/",
+      "legacy": {
+        "source_url": "https://sk10greenside.ru/",
+        "source_domain": "sk10greenside.ru",
+        "image": "assets/hero/hero.jpg",
+        "price": "3 600 000"
+      },
+      "sources": [
+        {
+          "url": "https://sk10greenside.ru/",
+          "domain": "sk10greenside.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/grinside/cover.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-075",
+      "slug": "zhk-krasnyy-aksay-rostov",
+      "title": "Красный Аксай",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, Нахичевань, ул. Богданова",
+      "developer": "ЮгСтройИнвест",
+      "class": "комфорт",
+      "status": "Проект существует; наличие первичных продаж уточняется",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Жилой микрорайон в Нахичевани с благоустроенными дворами и общественными пространствами. Актуальное наличие квартир требует подтверждения.",
+      "features": [],
+      "official_url": "https://gk-usi.ru/territoriya-komforta/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://gk-usi.ru/territoriya-komforta/",
+        "source_domain": "gk-usi.ru",
+        "image": "assets/hero/hero.jpg",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://gk-usi.ru/territoriya-komforta/",
+          "domain": "gk-usi.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-krasnyy-aksay-rostov/cover-user.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-076",
+      "slug": "zhk-lenina-46-rostov",
+      "title": "Ленина, 46",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Ленина, 46",
+      "developer": "СК10",
+      "class": "комфорт",
+      "status": "Сдан; наличие квартир уточняется",
+      "deadline": "Сдан в 2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой комплекс рядом с площадью Ленина. Актуальная цена и наличие квартир на официальной странице не подтверждены.",
+      "features": [],
+      "official_url": "https://sk10.ru/blog/48",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://sk10.ru/company",
+        "source_domain": "sk10.ru",
+        "image": "assets/hero/hero.jpg",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://sk10.ru/blog/48",
+          "domain": "sk10.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-lenina-46-rostov/cover-user.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-077",
+      "slug": "zhk-belyy-angel-rostov",
+      "title": "Белый Ангел",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Береговая, 6",
+      "developer": "АО «СЗ «СМУ-1»",
+      "class": null,
+      "status": "Сдан; объект распродан застройщиком",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Сданный жилой комплекс на набережной Дона. Официальный каталог застройщика отмечает объект как распроданный.",
+      "features": [],
+      "official_url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+      "checked_at": "2026-07-13",
+      "source_type": "official",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://smu1rostov.ru/zhilye-kompleksy/",
+        "source_domain": "smu1rostov.ru",
+        "image": "assets/hero/hero.jpg",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+          "domain": "smu1rostov.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-belyy-angel-rostov/cover-user.png",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-078",
+      "slug": "zhk-ekaterininskiy-rostov",
+      "title": "Екатерининский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Магнитогорская",
+      "developer": "АСО «Комстрой»",
+      "class": null,
+      "status": "Сдан; наличие предложений уточняется",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена не подтверждена на первичном источнике."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": "Многокорпусный жилой комплекс в западной части Ростова-на-Дону. Актуальная цена первичного предложения не подтверждена.",
+      "features": [],
+      "official_url": null,
+      "checked_at": "2026-07-13",
+      "source_type": "industry_registry",
+      "detail_url": null,
+      "legacy": {
+        "source_url": "https://erzrf.ru/novostroyki/zhk-ekaterininskij-3850716001",
+        "source_domain": "erzrf.ru",
+        "image": "assets/hero/hero.jpg",
+        "price": null
+      },
+      "sources": [
+        {
+          "url": "https://erzrf.ru/novostroyki/zhk-ekaterininskij-3850716001",
+          "domain": "erzrf.ru",
+          "type": "industry_registry",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 70,
+        "missing": [
+          "official_url",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-ekaterininskiy-rostov/cover-user.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "aksay-samotsvety",
+      "slug": "aksay-samotsvety",
+      "title": "Самоцветы",
+      "city": "Аксай",
+      "district": null,
+      "address": null,
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": null,
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": null
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "site_page",
+      "detail_url": null,
+      "sources": [],
+      "completeness": {
+        "state": "needs_review",
+        "score": 10,
+        "missing": [
+          "address",
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "cover",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "local_detail_url": "/seo/zhk-samotsvety-aksay.html",
+      "cover": null,
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "aksay-atmosfera",
+      "slug": "aksay-atmosfera",
+      "title": "Атмосфера",
+      "city": "Аксай",
+      "district": null,
+      "address": null,
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": null,
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": null
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "site_page",
+      "detail_url": null,
+      "sources": [],
+      "completeness": {
+        "state": "needs_review",
+        "score": 10,
+        "missing": [
+          "address",
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "cover",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "local_detail_url": "/seo/zhk-atmosfera-aksay.html",
+      "cover": null,
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "aksay-novyy",
+      "slug": "aksay-novyy",
+      "title": "Новый Аксай",
+      "city": "Аксай",
+      "district": null,
+      "address": null,
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": null,
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": null
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "description": null,
+      "features": [],
+      "official_url": null,
+      "checked_at": null,
+      "source_type": "site_page",
+      "detail_url": null,
+      "sources": [],
+      "completeness": {
+        "state": "needs_review",
+        "score": 10,
+        "missing": [
+          "address",
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "cover",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "local_detail_url": "/seo/zhk-novyy-aksay.html",
+      "cover": null,
+      "imageCount": 0,
+      "floorplanCount": 0
+    }
+  ]
+}
