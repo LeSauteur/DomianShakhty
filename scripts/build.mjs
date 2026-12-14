@@ -1,4 +1,4 @@
-import { validateNewbuilds, publishedNewbuilds, developerPath } from '../src/newbuilds.mjs';
+import { validateNewbuilds, publishedNewbuilds, reviewNewbuilds, developerPath } from '../src/newbuilds.mjs';
 import { collectionPreview, propertyToolPages } from "../src/property-tools.mjs";
 import sharp from "sharp";
 import { buildPromoAssets } from '../src/promo-render.mjs';
@@ -141,11 +141,26 @@ for (const page of pages.filter((item) => item.path !== "construction.html" && (
 for (const complex of localComplexes.filter(item => item.publish === true && item.officeSells === true && item.page)) publish(complex.page.path, renderCommercialPage(ctx, complex.page));
 if (rentalDraft.publish === true && rentalDraft.officeRents === true) publish(rentalDraft.page.path, renderCommercialPage(ctx, rentalDraft.page));
 publish("newbuilds.html", renderNewbuilds(ctx));
-for (const item of publishedNewbuilds(newbuilds)) publish(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+for (const item of publishedNewbuilds(newbuilds)) {
+  // Fail the build on missing/replaced files even when stale approval metadata
+  // still looks valid. These are the exact bytes reviewed for publication.
+  const c = item.cover;
+  if (createHash('sha256').update(fs.readFileSync(c.src)).digest('hex') !== c.publicationReview.sha256) throw new Error(`Cover changed since review: ${item.slug}`);
+  for (const variant of c.srcset || []) {
+    if (!variant.src.startsWith(`assets/images/newbuilds/${item.slug}/`) || variant.src.includes('..')) throw new Error(`Unsafe cover variant: ${item.slug}`);
+    const meta = await sharp(variant.src).metadata();
+    if (meta.format !== 'webp' || meta.width !== variant.width || createHash('sha256').update(fs.readFileSync(variant.src)).digest('hex') !== c.publicationReview.variantHashes[variant.src]) throw new Error(`Invalid cover variant: ${item.slug}`);
+  }
+  const meta = await sharp(c.src).metadata();
+  if (meta.format !== 'webp' || meta.width !== c.width || meta.height !== c.height) throw new Error(`Invalid cover dimensions: ${item.slug}`);
+  publish(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+}
 // Preserve historical URLs without publishing unverified project facts.
-for (const item of newbuilds.items.filter(i => i.verified !== true && i.legacyPublished)) write(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+for (const item of reviewNewbuilds(newbuilds)) write(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
 publish('developers/index.html', renderDeveloper(ctx));
 for (const item of developers.items.filter(d => d.verified && publishedNewbuilds(newbuilds).some(i => i.developerId === d.id))) publish(developerPath(item), renderDeveloper(ctx, item));
+// Previously public company URLs stay available, but empty profiles leave search.
+for (const item of developers.items.filter(d => d.verified && !publishedNewbuilds(newbuilds).some(i => i.developerId === d.id))) write(developerPath(item), renderDeveloper(ctx, item));
 publish("construction.html", renderConstruction(ctx));
 publish("construction/builders/postroim-dom.html", renderConstructionBuilder(ctx));
 for (const item of [...constructionProjects.items, ...(constructionProjects.builtExamples || [])]) publish(`construction/projects/${item.slug}.html`, renderConstructionProject(ctx, item));

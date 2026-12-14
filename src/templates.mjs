@@ -1,4 +1,5 @@
 import { renderRegionalNewbuilds, renderRegionalNewbuild, renderDevelopers, renderRegionalCard } from './regional-newbuilds.mjs';
+import { isPublishedNewbuild } from './newbuilds.mjs';
 import { comparisonPath } from "../assets/js/property-tool-model.js";
 import { compareToggle, comparisonTray, profileToolsMenu, propertyToolBody } from "./property-tools.mjs";
 import { formConsent, legalDocument, legalLinks, legalPages } from "./legal.mjs";
@@ -891,7 +892,7 @@ function catalogMediaWidth(media) {
 
 function selectFeaturedNewbuilds(items, limit = 6) {
   const ranked = items
-    .filter((item) => item.verified === true && item.completeness?.state === "complete" && item.cover?.src)
+    .filter((item) => isPublishedNewbuild(item) && item.completeness?.state === "complete")
     .map((item) => ({ item, score: (item.price?.verified === true ? 14 : 0) + (catalogMediaWidth(item.cover) >= 960 ? 7 : 0) + [item.city, item.district, item.developer, item.status, item.deadline, item.areas?.min, item.areas?.max].filter((value) => value !== null && value !== undefined && value !== "" && value !== "Уточняется").length + Math.min(item.images?.length || 0, 4) }))
     .sort((left, right) => right.score - left.score || left.item.title.localeCompare(right.item.title, "ru"));
   const selected = [];

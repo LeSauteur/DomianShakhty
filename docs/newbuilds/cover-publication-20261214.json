@@ -1,0 +1,1151 @@
+{
+  "checkedAt": "2026-12-14",
+  "baseCommit": "50d29553ccb0e79979d131d1b47c3fa5e98e4ca2",
+  "records": 110,
+  "factuallyVerified": 92,
+  "previouslyPublished": 92,
+  "published": 50,
+  "heldForCover": 42,
+  "alreadyUnverified": 18,
+  "coverReplacements": [
+    {
+      "slug": "frame-freym",
+      "title": "Frame (Фрейм)",
+      "cover": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+      "sourceUrl": "https://static.tildacdn.com/tild3236-3061-4837-b064-316637313761/juvdgucpy1rbn_1i8kdf.jpeg",
+      "sourcePage": "https://frame-dom.com/"
+    },
+    {
+      "slug": "botanika-botanika",
+      "title": "Ботаника (Botanika)",
+      "cover": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+      "sourceUrl": "https://alfastroyinvest.com/wp-content/uploads/2025/02/2025-02-25-10.40.37-2.jpg",
+      "sourcePage": "https://alfastroyinvest.com/zhk-botanika/"
+    },
+    {
+      "slug": "1799",
+      "title": "1799",
+      "cover": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+      "sourceUrl": "https://3fb882b9-b5a2-4b63-b99c-8b7755fb94e5.selstorage.ru/media/c/p/p/pts/4632c17c0657babe9e6ef259e957b354dec2ba67/ff1c5be8e450689bb5b3aad06c0aef1d.jpg",
+      "sourcePage": "https://neometria.ru/rostov-na-donu/complex-1799"
+    },
+    {
+      "slug": "estet",
+      "title": "Эстет",
+      "cover": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+      "sourceUrl": "https://estetkvartal.ru/assets/templates/pervyj/img/genplan-1400.jpg?v=1778062414",
+      "sourcePage": "https://estetkvartal.ru/"
+    },
+    {
+      "slug": "manhetten-2-0-novaya-vysota",
+      "title": "Манхэттен 2.0 Новая высота",
+      "cover": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+      "sourceUrl": "https://mankhetten.ru/img/52665197.jpg",
+      "sourcePage": "https://mankhetten.ru/"
+    },
+    {
+      "slug": "sokolniki",
+      "title": "Сокольники",
+      "cover": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+      "sourceUrl": "https://static.tildacdn.com/tild6235-3835-4765-a432-333938343162/6p1_1__.jpg",
+      "sourcePage": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/"
+    },
+    {
+      "slug": "donskoy",
+      "title": "Донской",
+      "cover": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+      "sourceUrl": "https://xn--d1adkcbrgcz.xn--p1ai/wp-content/uploads/2023/09/kottedzhnyj-poselok-donskoj_f-9-1200x675.webp",
+      "sourcePage": "https://xn--d1adkcbrgcz.xn--p1ai/"
+    },
+    {
+      "slug": "grinside",
+      "title": "Гринсайд",
+      "cover": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+      "sourceUrl": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:2560:1248/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/6dfdf3af-dcbd-4d53-afaf-ceae92e65351/3260758bd20c493d83eed8109272d7bb.jpg@webp",
+      "sourcePage": "https://sk10greenside.ru/"
+    }
+  ],
+  "removed": [
+    {
+      "slug": "bulgakov",
+      "title": "Булгаков",
+      "city": "Батайск",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/bulgakov.html",
+      "officialUrl": "https://sk-anastasia.ru/bulgakov",
+      "previousCover": "assets/images/newbuilds/bulgakov/070b9151e17a20fa2698d2f34609529bf8edbacf-320.webp",
+      "sources": [
+        {
+          "url": "https://sk-anastasia.ru/bulgakov",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "luna",
+      "title": "Луна",
+      "city": "Батайск",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/luna.html",
+      "officialUrl": "https://sk-anastasia.ru/luna",
+      "previousCover": "assets/images/newbuilds/luna/2d916abe4ee1fb3cf2063a4f2d9f7a873dd32fa9-320.webp",
+      "sources": [
+        {
+          "url": "https://sk-anastasia.ru/luna",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "palmira-2-0",
+      "title": "Пальмира 2.0",
+      "city": "Батайск",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/palmira-2-0.html",
+      "officialUrl": "https://sk-anastasia.ru/proj-palmira-2-0",
+      "previousCover": "assets/images/newbuilds/palmira-2-0/42223f4d294913eaa028730072c7730a1ec2ede4-320.webp",
+      "sources": [
+        {
+          "url": "https://sk-anastasia.ru/proj-palmira-2-0",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "v53",
+      "title": "В53",
+      "city": "Батайск",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/v53.html",
+      "officialUrl": "https://tochki.group/projects",
+      "previousCover": "assets/images/newbuilds/v53/69816ad6d1e446dbcd3bbb3c5cbd1ab7a409798b-240.webp",
+      "sources": [
+        {
+          "url": "https://tochki.group/projects",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "yantarnyy",
+      "title": "Янтарный",
+      "city": "Аксай",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/yantarnyy.html",
+      "officialUrl": "https://szfenix.ru/yantarniy",
+      "previousCover": "assets/images/newbuilds/yantarnyy/a4000af3d9cb62e4b79c7cb7fb419b7c16f909cf-320.webp",
+      "sources": [
+        {
+          "url": "https://szfenix.ru/yantarniy",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "azov-grad",
+      "title": "Азов Град",
+      "city": "Азов",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/azov-grad.html",
+      "officialUrl": null,
+      "previousCover": "assets/images/newbuilds/azov-grad/829a14f2c49a68e543a80b861c0b0f5a19595f9f-320.webp",
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "truda-12-3",
+      "title": "Труда 12/3",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/truda-12-3.html",
+      "officialUrl": "https://www.yugspecstroy.ru/",
+      "previousCover": "assets/images/newbuilds/truda-12-3/889ad83594e645c0b03f8044943c185bded48dcc-320.webp",
+      "sources": [
+        {
+          "url": "https://www.yugspecstroy.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "sales",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "vysota",
+      "title": "Высота",
+      "city": "Батайск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/vysota.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "vysotka",
+      "title": "Высотка",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/vysotka.html",
+      "officialUrl": "https://tochki.group/projects",
+      "previousCover": "assets/images/newbuilds/vysotka/25b42888175e22d15f736c1fe01ff84072748d7c-320.webp",
+      "sources": [
+        {
+          "url": "https://tochki.group/projects",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "aviator",
+      "title": "Авиатор",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/aviator.html",
+      "officialUrl": "https://vertoldevelopment.ru/kontakty",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://vertoldevelopment.ru/kontakty",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "stolicyno",
+      "title": "Столицыно",
+      "city": "Аксай",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/stolicyno.html",
+      "officialUrl": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+      "previousCover": "assets/images/newbuilds/stolicyno/93646a3dd93beed5ca618c3fd35880ec1725e869-320.webp",
+      "sources": [
+        {
+          "url": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "sosedi",
+      "title": "Соседи",
+      "city": "посёлок Темерницкий",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/sosedi.html",
+      "officialUrl": null,
+      "previousCover": "assets/images/newbuilds/sosedi/673141827fe40c83e847934c65fc719c90b87d50-320.webp",
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/60860",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "orion",
+      "title": "Орион",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/orion.html",
+      "officialUrl": "https://zhk-orion.ru/",
+      "previousCover": "assets/images/newbuilds/orion/e22584fab20ba01ad7bb88c8a9b2273b656c327e-320.webp",
+      "sources": [
+        {
+          "url": "https://zhk-orion.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "class",
+            "address",
+            "district"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "rivera",
+      "title": "Ривьера",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/rivera.html",
+      "officialUrl": "https://alyance-group.ru/projects/riviera",
+      "previousCover": "assets/images/newbuilds/rivera/c8877bb0ce45650e2d615a5908b9d785ec07d1d4-320.webp",
+      "sources": [
+        {
+          "url": "https://alyance-group.ru/projects/riviera",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "park-pleven",
+      "title": "Парк Плевен",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/park-pleven.html",
+      "officialUrl": null,
+      "previousCover": "assets/images/newbuilds/park-pleven/7b14a72eee335f829040a1af6493dc18d0631ac1-259.webp",
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "proyavlenie",
+      "title": "Проявление",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/proyavlenie.html",
+      "officialUrl": "https://domproyavlenie.ru/",
+      "previousCover": "assets/images/newbuilds/proyavlenie/fa7d6a6ec2dfaa644392c1863b96b7447c4dbd33-320.webp",
+      "sources": [
+        {
+          "url": "https://domproyavlenie.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ]
+    },
+    {
+      "slug": "regata",
+      "title": "Регата",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/regata.html",
+      "officialUrl": null,
+      "previousCover": "assets/images/newbuilds/regata/eab4ca961abb7e78caaf14e43ed27535353bf243-320.webp",
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "vishnevyy-sad",
+      "title": "Вишневый сад",
+      "city": "Аксай",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/vishnevyy-sad.html",
+      "officialUrl": "https://www.yugspecstroy.ru/kompleksy/",
+      "previousCover": "assets/images/newbuilds/vishnevyy-sad/3009ebeede73572ab06e8bfc178e58bf1f79b020-320.webp",
+      "sources": [
+        {
+          "url": "https://www.yugspecstroy.ru/kompleksy/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "mechta",
+      "title": "Мечта",
+      "city": "Батайск",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/mechta.html",
+      "officialUrl": null,
+      "previousCover": "assets/images/newbuilds/mechta/afca66db36b3d0ceabde6b1bfdbff69cd2dd4ab7-426.webp",
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/54918",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "teatral",
+      "title": "Театрал",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/teatral.html",
+      "officialUrl": "https://teatral.center/",
+      "previousCover": "assets/images/newbuilds/teatral/d712cfd95b21d328a075021019c61a473cafc9d8-360.webp",
+      "sources": [
+        {
+          "url": "https://teatral.center/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ]
+    },
+    {
+      "slug": "eko-kvartal-novyy-gorizont",
+      "title": "ЭКО Квартал Новый Горизонт",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/eko-kvartal-novyy-gorizont.html",
+      "officialUrl": "https://www.yugspecstroy.ru/",
+      "previousCover": "assets/images/newbuilds/eko-kvartal-novyy-gorizont/88cb5cd23e85aedd7f78528bff814468f2623902-305.webp",
+      "sources": [
+        {
+          "url": "https://www.yugspecstroy.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "sales"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "sokol-grad",
+      "title": "Сокол Градъ",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/sokol-grad.html",
+      "officialUrl": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+      "previousCover": "assets/images/newbuilds/sokol-grad/48fdf01982fb56f5c4bfd0b5c3bc6c276b47420a-308.webp",
+      "sources": [
+        {
+          "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ]
+    },
+    {
+      "slug": "serdce-rostova-2",
+      "title": "Сердце Ростова 2",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/serdce-rostova-2.html",
+      "officialUrl": "https://msk-development.ru/projects/flats/serdce-rostova2",
+      "previousCover": "assets/images/newbuilds/serdce-rostova-2/77d9c9e9ff1b2de8c9c63966c92dee3a58e7dca8-320.webp",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/serdce-rostova2",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "sales",
+            "address"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "zhk-krasnyy-aksay-rostov",
+      "title": "Красный Аксай",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/zhk-krasnyy-aksay-rostov.html",
+      "officialUrl": "https://gk-usi.ru/territoriya-komforta/",
+      "previousCover": "assets/images/newbuilds/zhk-krasnyy-aksay-rostov/cover-user-1280.webp",
+      "sources": [
+        {
+          "url": "https://gk-usi.ru/territoriya-komforta/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "zhk-belyy-angel-rostov",
+      "title": "Белый Ангел",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_source_unconfirmed",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение.",
+      "legacyUrl": "newbuilds/zhk-belyy-angel-rostov.html",
+      "officialUrl": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+      "previousCover": "assets/images/newbuilds/zhk-belyy-angel-rostov/cover-user-978.webp",
+      "sources": [
+        {
+          "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "persona",
+      "title": "Персона",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/persona.html",
+      "officialUrl": "https://dom-persona.ru/",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://dom-persona.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "61-kvartal",
+      "title": "61 квартал",
+      "city": "Ростов-на-Дону",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/61-kvartal.html",
+      "officialUrl": "https://61-kvartal.ru/",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://61-kvartal.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "lebed-novocherkassk",
+      "title": "Лебедь",
+      "city": "Новочеркасск",
+      "reason": "cover_quality",
+      "note": "Обложка показывает лифт; новый официальный кандидат — портрет перед домом. Подходящий общий вид комплекса не подтверждён.",
+      "legacyUrl": "newbuilds/lebed-novocherkassk.html",
+      "officialUrl": "https://lebedhouse.ru/",
+      "previousCover": "assets/images/newbuilds/lebed-novocherkassk/regional-phase3-3-1440.webp",
+      "sources": [
+        {
+          "url": "https://lebedhouse.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "imperiya-bataysk",
+      "title": "Империя",
+      "city": "Батайск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/imperiya-bataysk.html",
+      "officialUrl": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "tochka-bataysk",
+      "title": "Точка",
+      "city": "Батайск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/tochka-bataysk.html",
+      "officialUrl": "https://jk-tochka.ru/",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://jk-tochka.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "dom-roz-azov",
+      "title": "Дом Роз",
+      "city": "Азов",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/dom-roz-azov.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description",
+            "class"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "leningradskiy-azov",
+      "title": "Ленинградский",
+      "city": "Азов",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/leningradskiy-azov.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "molodezhny-volgodonsk",
+      "title": "Молодёжный",
+      "city": "Волгодонск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/molodezhny-volgodonsk.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description",
+            "class"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71466",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "korolev-kamensk",
+      "title": "Королёв",
+      "city": "Каменск-Шахтинский",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/korolev-kamensk.html",
+      "officialUrl": "https://korolev1a.ru/",
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://korolev1a.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "edinstvo-taganrog",
+      "title": "Единство",
+      "city": "Таганрог",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/edinstvo-taganrog.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "mayak-taganrog",
+      "title": "Маяк",
+      "city": "Таганрог",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/mayak-taganrog.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description",
+            "class"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "slug": "aksay-samotsvety",
+      "title": "Самоцветы",
+      "city": "Аксай",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/aksay-samotsvety.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/40962",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "aksay-atmosfera",
+      "title": "Атмосфера",
+      "city": "Аксай",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/aksay-atmosfera.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "uyut-novocherkassk",
+      "title": "Уют",
+      "city": "Новочеркасск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/uyut-novocherkassk.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "bogatyr-kamensk",
+      "title": "Богатырь",
+      "city": "Каменск-Шахтинский",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/bogatyr-kamensk.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "class",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "oktyabrskiy-novocherkassk",
+      "title": "Октябрьский",
+      "city": "Новочеркасск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/oktyabrskiy-novocherkassk.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address",
+            "class"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    },
+    {
+      "slug": "krasnyy-bataysk",
+      "title": "Красный",
+      "city": "Батайск",
+      "reason": "cover_missing",
+      "note": "Корректную обложку пока не удалось получить.",
+      "legacyUrl": "newbuilds/krasnyy-bataysk.html",
+      "officialUrl": null,
+      "previousCover": null,
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description",
+            "construction",
+            "address"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ]
+    }
+  ]
+}

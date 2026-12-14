@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-12-14",
+  "items": [
+    {
+      "slug": "frame-freym",
+      "key": "cover-review",
+      "role": "cover",
+      "url": "https://static.tildacdn.com/tild3236-3061-4837-b064-316637313761/juvdgucpy1rbn_1i8kdf.jpeg",
+      "sourcePage": "https://frame-dom.com/",
+      "sourceType": "official",
+      "alt": "Фрейм — визуализация жилого комплекса",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "botanika-botanika",
+      "key": "cover-review",
+      "role": "cover",
+      "url": "https://alfastroyinvest.com/wp-content/uploads/2025/02/2025-02-25-10.40.37-2.jpg",
+      "sourcePage": "https://alfastroyinvest.com/zhk-botanika/",
+      "sourceType": "official",
+      "alt": "Ботаника — общий вид комплекса",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "1799",
+      "key": "cover-review",
+      "role": "cover",
+      "url": "https://3fb882b9-b5a2-4b63-b99c-8b7755fb94e5.selstorage.ru/media/c/p/p/pts/4632c17c0657babe9e6ef259e957b354dec2ba67/ff1c5be8e450689bb5b3aad06c0aef1d.jpg",
+      "sourcePage": "https://neometria.ru/rostov-na-donu/complex-1799",
+      "sourceType": "official",
+      "alt": "1799 — визуализация жилого комплекса",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "sokolniki",
+      "key": "cover-review",
+      "role": "cover",
+      "url": "https://static.tildacdn.com/tild6235-3835-4765-a432-333938343162/6p1_1__.jpg",
+      "sourcePage": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+      "sourceType": "official",
+      "alt": "Сокольники — визуализация жилого парка",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "donskoy",
+      "key": "cover-review",
+      "role": "cover",
+      "url": "https://xn--d1adkcbrgcz.xn--p1ai/wp-content/uploads/2023/09/kottedzhnyj-poselok-donskoj_f-9-1200x675.webp",
+      "sourcePage": "https://xn--d1adkcbrgcz.xn--p1ai/",
+      "sourceType": "official",
+      "alt": "Донской — визуализация жилого комплекса",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "manhetten-2-0-novaya-vysota",
+      "key": "cover-candidate-0",
+      "role": "cover",
+      "url": "https://mankhetten.ru/img/52665197.jpg",
+      "sourcePage": "https://mankhetten.ru/",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14",
+      "alt": "Манхэттен 2.0 — жилой комплекс"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-import { activeNewbuilds, publishedNewbuilds, constructionLabels, salesLabels, developerPath, hasCurrentPrice } from './newbuilds.mjs';
+import { activeNewbuilds, publishedNewbuilds, isPublishedNewbuild, constructionLabels, salesLabels, developerPath, hasCurrentPrice } from './newbuilds.mjs';
 
 const esc = (v = '') => String(v ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const projectPath = item => `newbuilds/${item.slug}.html`;
@@ -8,9 +8,10 @@ const date = v => v ? new Intl.DateTimeFormat('ru-RU', {day:'numeric', month:'lo
 const company = (ctx, i) => ctx.developers?.items.find(d => d.id === i.developerId && d.verified);
 const companyLink = (ctx, i) => {const d = company(ctx, i); return d ? `<a href="${ctx.href(developerPath(d))}">${esc(d.name)}</a>` : esc(i.developer || 'Уточняется');};
 const sourceLinks = sources => `<ul class="regional-sources">${sources.map((s, i) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title || (s.type === 'registry' ? 'ЕИСЖС: сведения о доме' : new URL(s.url).hostname))}</a>${s.checkedAt ? ` · проверено ${date(s.checkedAt)}` : ''}${s.note ? `<p>${esc(s.note)}</p>` : ''}</li>`).join('')}</ul>`;
-const image = (ctx, media, api, opts = {}) => media?.src ? api.catalogPicture(ctx, media, opts) : `<span class="regional-no-photo">Фотографии комплекса уточняются</span>`;
+const image = (ctx, media, api, opts = {}) => media?.src ? api.catalogPicture(ctx, media, opts) : '';
 
 export function renderRegionalCard(ctx, i, api, { compact = false } = {}) {
+  if (!isPublishedNewbuild(i)) throw new Error(`Cannot render unpublished newbuild card: ${i.slug}`);
   const facts = [['Застройщик',companyLink(ctx,i),true],['Строительство',constructionLabels[i.construction.status],i.construction.status!=='unknown'],['Срок сдачи',esc(i.deadline || 'Уточняется'),!!i.deadline && i.deadline!=='Уточняется'],['Класс',esc(i.class || 'Уточняется'),!!i.class]].filter(([, , known])=>!compact || known);
   return `<article class="product-card" data-product-card data-city="${esc(i.city)}" data-builder="${esc(i.developerId)}" data-status="${esc(i.construction.status)}" data-sales="${esc(i.sales.status)}" data-class="${esc(i.class || 'unknown')}" data-completeness="${esc(i.completeness.state)}" data-search="${esc([i.title, i.city, i.address, i.developer].filter(Boolean).join(' ').toLocaleLowerCase('ru-RU'))}">
     <a class="product-card__media" href="${ctx.href(projectPath(i))}">${image(ctx, i.cover, api, {sizes:'(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) 46vw, 31vw'})}<span class="product-quality ${i.sales.status === 'confirmed' ? 'is-complete' : 'is-review'}">${i.sales.status === 'confirmed' ? 'Продажи подтверждены' : salesLabels[i.sales.status]}</span></a>
@@ -35,7 +36,7 @@ export function renderRegionalNewbuilds(ctx, api) {
 }
 
 export function renderRegionalNewbuild(ctx,i,api) {
-  if(i.verified !== true) {
+  if(!isPublishedNewbuild(i)) {
     const page={path:projectPath(i),pageType:'newbuild-review',noindex:true,title:`${i.title} — информация уточняется | Домиан Шахты`,description:`Сведения о жилом комплексе ${i.title} проходят проверку. Обратитесь в офис Домиан в Шахтах за актуальным подбором.`,h1:i.title};
     return api.layout(ctx,page,`<section class="section"><div class="container prose"><p class="eyebrow">Информация уточняется</p><h1>${esc(i.title)}</h1><p>Сведения о комплексе проходят проверку. Офис уточнит расположение, застройщика и актуальное наличие квартир перед подбором.</p><a class="button button--primary" href="${ctx.href('newbuilds.html')}">Проверенные жилые комплексы</a><a class="text-link" href="${ctx.href('contacts.html')}">Связаться с офисом</a></div></section>`,{active:'newbuilds',breadcrumbs:[{label:'Главная',href:''},{label:'Новостройки',href:'newbuilds.html'},{label:i.title,href:page.path}]});
   }
@@ -61,6 +62,7 @@ export function renderDevelopers(ctx,api,developer=null) {
   const all=publishedNewbuilds(ctx.newbuilds);
   const page=developer?{path:developerPath(developer),pageType:'developer',title:`${developer.name} — застройщик и жилые комплексы | Домиан Шахты`,description:`${developer.name}: сведения о компании, юридические застройщики, документы и жилые комплексы Ростовской области. Подбор квартиры через Домиан в Шахтах.`,h1:developer.name}:{path:'developers/index.html',pageType:'developers',title:'Застройщики Ростовской области — компании и ЖК | Домиан Шахты',description:'Профили застройщиков Ростовской области: компании, юридические лица, источники и жилые комплексы. Сравните проекты и обратитесь за подбором квартиры.',h1:'Застройщики Ростовской области'};
   const cards=developer?all.filter(i=>i.developerId===developer.id):[];
+  if (developer && !cards.length) page.noindex = true;
   const details=developer?`<p>${esc(developer.description)}</p>${developer.website?`<a class="text-link" href="${esc(developer.website)}" target="_blank" rel="noopener noreferrer">Официальный сайт ↗</a>`:''}<p>${esc((developer.cities||[]).join(' · '))}</p>`:'<p>Познакомьтесь с компаниями и сравните их проекты. Бренд группы и юридический застройщик конкретного корпуса указаны отдельно.</p>';
   const companies=developer?`<section class="section"><div class="container prose"><h2>Юридические сведения</h2><p>Бренд группы не заменяет юридическое лицо в договоре. Застройщика выбранного корпуса нужно сверить с его проектной декларацией.</p>${developer.legalEntities?.length?developer.legalEntities.map(e=>`<article><h3>${esc(e.name)}</h3><dl>${[['ИНН',e.inn],['ОГРН',e.ogrn]].map(([k,v])=>`<div><dt>${k}</dt><dd>${esc(v || 'Уточняется')}</dd></div>`).join('')}</dl>${sourceLinks(e.sources)}</article>`).join(''):'<p>Полное юридическое наименование и реквизиты уточняются по документам конкретного корпуса.</p>'}<h2>Материалы компании</h2>${sourceLinks(developer.sources || [])}</div></section><section class="section section--stone"><div class="container"><h2>Жилые комплексы ${esc(developer.name)}</h2><div class="product-grid">${cards.map(i=>renderRegionalCard(ctx,i,api)).join('')}</div></div></section>`:`<section class="section"><div class="container regional-developers-grid">${ctx.developers.items.filter(d=>d.verified && all.some(i=>i.developerId===d.id)).map(d=>`<article class="editorial-card">${d.logo?image(ctx,d.logo,api,{fit:'contain'}):''}<h2><a href="${ctx.href(developerPath(d))}">${esc(d.name)}</a></h2><p>${esc(d.description)}</p><p>${all.filter(i=>i.developerId===d.id).length} ЖК в каталоге</p><a class="text-link" href="${ctx.href(developerPath(d))}">Проекты и документы ↗</a></article>`).join('')}</div></section>`;
   const body=`<header class="section regional-company-hero"><div class="container"><p class="eyebrow">Домиан · Застройщики</p><h1>${esc(page.h1)}</h1>${details}<a class="text-link" href="${ctx.href('newbuilds.html')}">Каталог новостроек ↗</a></div></header>${companies}`;

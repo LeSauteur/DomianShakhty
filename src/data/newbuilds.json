@@ -77,7 +77,22 @@
         ],
         "alt": "Общий вид квартала Движение 61",
         "source_url": "https://dvizhenie61.ru/assets/templates/pervyj/img/dv-genplan.jpg?v=1761720733",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "dvizhenie-61",
+          "imageSrc": "assets/images/newbuilds/dvizhenie-61/cover-1440.webp",
+          "sha256": "a547b159a0f20ee32f3750e151bf0cf463647dbd97ff66066a3736df6b3f3957",
+          "sourcePage": "https://dvizhenie61.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/dvizhenie-61/cover-640.webp": "4300ba2b2582924f41e8f55d1ca5bebfef058027c59eef93f94f31da88fa4ec5",
+            "assets/images/newbuilds/dvizhenie-61/cover-960.webp": "3fba6c9c2ddd0823c62c743b40d5821e3af041b84772d658ee5dc6830f3931c6",
+            "assets/images/newbuilds/dvizhenie-61/cover-1440.webp": "a547b159a0f20ee32f3750e151bf0cf463647dbd97ff66066a3736df6b3f3957"
+          }
+        }
       },
       "images": [
         {
@@ -250,7 +265,22 @@
         ],
         "alt": "Мастер-план квартала Левобережье",
         "source_url": "https://levoberezhe.ru/assets/templates/vrs/img/plan-new.jpg?v=1759153739",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "levoberezhe",
+          "imageSrc": "assets/images/newbuilds/levoberezhe/cover-1440.webp",
+          "sha256": "d7420aa42d10342b9a4566cecc15c32bc84836e1a2094ac09895d8540553279b",
+          "sourcePage": "https://levoberezhe.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/levoberezhe/cover-640.webp": "3354d5fb805ef65b570c000e0448db85e8284fa68ddfb3f22ebd55a9eed9fa2c",
+            "assets/images/newbuilds/levoberezhe/cover-960.webp": "4ba9dff97fa2aa86b9d4c8415a90e8859ee265193445b17370aafb6158400b85",
+            "assets/images/newbuilds/levoberezhe/cover-1440.webp": "d7420aa42d10342b9a4566cecc15c32bc84836e1a2094ac09895d8540553279b"
+          }
+        }
       },
       "images": [
         {
@@ -462,7 +492,22 @@
         ],
         "alt": "Общий вид квартала Сияние",
         "source_url": "https://kvartal-siyanie.ru/assets/templates/siyanie/img/genplan-siyanie.jpg?v=1782714227",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "siyanie",
+          "imageSrc": "assets/images/newbuilds/siyanie/cover-1440.webp",
+          "sha256": "32d6963da04512b9bdc1fabe4da705d678a3075d0cb2ef76a67bce85bead4932",
+          "sourcePage": "https://kvartal-siyanie.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/siyanie/cover-640.webp": "601fef03ff55aa749f12b4978abe6f291cdacedd2d80f29954943c21be0f3035",
+            "assets/images/newbuilds/siyanie/cover-960.webp": "49479f1cbcfd03b049abcad2fb6d6333cde4c44cac3b287eec6ad43f2ce7d456",
+            "assets/images/newbuilds/siyanie/cover-1440.webp": "32d6963da04512b9bdc1fabe4da705d678a3075d0cb2ef76a67bce85bead4932"
+          }
+        }
       },
       "images": [
         {
@@ -633,7 +678,22 @@
         ],
         "alt": "Дома умного квартала Смартполет",
         "source_url": "https://poletsmart.ru/assets/cache/images/assets/galleries/800/_dsc8918-panorama_ok-1920x1080-2ca.jpg?v=1771333756",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "smartpolet",
+          "imageSrc": "assets/images/newbuilds/smartpolet/cover-1440.webp",
+          "sha256": "9e59b244cc03e61dbef8538e6308a20a8c9ee65cfec40ff6b08cb946e8ca0854",
+          "sourcePage": "https://poletsmart.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/smartpolet/cover-640.webp": "07c66d5c4d8eb8f7e5d408615604ec5348829ea2d2ab08b42c7745680dad2b70",
+            "assets/images/newbuilds/smartpolet/cover-960.webp": "ed6029419b4bf2525118b06f2687d43d74dd39b1684989ea27468c2a9f9d1a69",
+            "assets/images/newbuilds/smartpolet/cover-1440.webp": "9e59b244cc03e61dbef8538e6308a20a8c9ee65cfec40ff6b08cb946e8ca0854"
+          }
+        }
       },
       "images": [
         {
@@ -804,7 +864,22 @@
         ],
         "alt": "Жилой комплекс Октябрь Парк и прогулочная аллея",
         "source_url": "https://static.tildacdn.com/tild3630-6235-4331-a662-613735666330/Screenshot_1_1_2.png",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "oktyabr-park",
+          "imageSrc": "assets/images/newbuilds/oktyabr-park/cover-1440.webp",
+          "sha256": "96124421b4276aa2b6b136ca2c2b12d8dfcd190545ff74dfc32315a4f70c73a3",
+          "sourcePage": "https://www.ssk-oktyabr-park.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/oktyabr-park/cover-640.webp": "3172ede9f1155b7c131b0fd0449758072a0199a697824550bd7f3ce04887b30d",
+            "assets/images/newbuilds/oktyabr-park/cover-960.webp": "5c6ea5a7b4c95e5a5407803f071f949205a8c269e6d504ad3d9e60d47712008c",
+            "assets/images/newbuilds/oktyabr-park/cover-1440.webp": "96124421b4276aa2b6b136ca2c2b12d8dfcd190545ff74dfc32315a4f70c73a3"
+          }
+        }
       },
       "images": [
         {
@@ -1044,7 +1119,22 @@
         ],
         "alt": "Общий вид жилого комплекса РОЯЛ ТАУЭРС",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/pgs/i/5d16f2cab0c7c9780fd5c65890904dde438daf4a.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "royal-towers",
+          "imageSrc": "assets/images/newbuilds/royal-towers/cover-1440.webp",
+          "sha256": "9a8f971497615d4ad5cc760767a897cf346602c248ba7a49664146b719154f43",
+          "sourcePage": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/royal-towers/cover-640.webp": "ba66819e8e593b6dbc031981f38f5ae72bb80bd899b11c61511a089a165ae79c",
+            "assets/images/newbuilds/royal-towers/cover-960.webp": "f3efc1d34e289182a02a674cd10f4b1efa82da99dd5edf7bdd70dad34b3aa79d",
+            "assets/images/newbuilds/royal-towers/cover-1440.webp": "9a8f971497615d4ad5cc760767a897cf346602c248ba7a49664146b719154f43"
+          }
+        }
       },
       "images": [
         {
@@ -1229,7 +1319,22 @@
         ],
         "alt": "Фасады жилого комплекса ФОР ПРЕМЬЕРС",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/pgs/i/8c228d98bd407413fa88dec7e3b013467501b248.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "four-premiers",
+          "imageSrc": "assets/images/newbuilds/four-premiers/cover-1440.webp",
+          "sha256": "0cd0b5348aa80417e2ca45053a562fe46d113864302ea98416dd8cda75a5bfa5",
+          "sourcePage": "https://msk-development.ru/projects/flats/four-premiers",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/four-premiers/cover-640.webp": "e6d340c3558fb37f765157cabbdd916c973d42d5d1a707cd7905d1251e48f144",
+            "assets/images/newbuilds/four-premiers/cover-960.webp": "5411d6d5997c48603bf89973eb515041ac5c0944037bc2fdb7b8bd24750b4516",
+            "assets/images/newbuilds/four-premiers/cover-1440.webp": "0cd0b5348aa80417e2ca45053a562fe46d113864302ea98416dd8cda75a5bfa5"
+          }
+        }
       },
       "images": [
         {
@@ -1414,7 +1519,22 @@
         ],
         "alt": "Сданные дома жилого комплекса Акватория",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/pgs/i/c4cc76d06698e6e17d84f05ad7ce8554c512bdae.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "akvatoriya",
+          "imageSrc": "assets/images/newbuilds/akvatoriya/cover-1440.webp",
+          "sha256": "20166c3bc1e0d9cf007802a9ac408952b71f0037fcbb83bc8b3770eabfcf9902",
+          "sourcePage": "https://msk-development.ru/projects/flats/aquatoria",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/akvatoriya/cover-640.webp": "ee94bd63c3484804e8b86a2559bab6632eb9e5eeca8ed1da1e5c146dc91b8c20",
+            "assets/images/newbuilds/akvatoriya/cover-960.webp": "abb2c10c8114765e6854df2efefd9b7c1ed42d38b3a612cf6b4ddfd475f46498",
+            "assets/images/newbuilds/akvatoriya/cover-1440.webp": "20166c3bc1e0d9cf007802a9ac408952b71f0037fcbb83bc8b3770eabfcf9902"
+          }
+        }
       },
       "images": [
         {
@@ -1599,7 +1719,22 @@
         ],
         "alt": "Жилой комплекс Город у реки со стороны Дона",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/ps/i/6a234ac845d7a516e8f7ebdef8ed046c01dc32f2.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "gorod-u-reki",
+          "imageSrc": "assets/images/newbuilds/gorod-u-reki/cover-1422.webp",
+          "sha256": "f651c56b626ca9179a310c9801b37b6a6ad97de9df20193ca429a521616a5f0e",
+          "sourcePage": "https://msk-development.ru/projects/flats/gorod-u-reki",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/gorod-u-reki/cover-640.webp": "0ed60e53bbe5dc8ec1e682d71d179bc52bca38bc6b9da857ec3f18ac19f56edd",
+            "assets/images/newbuilds/gorod-u-reki/cover-960.webp": "3cc8c72e011615e94f19d2d3cc35d4396380965e20bb19af894f353263caa5b5",
+            "assets/images/newbuilds/gorod-u-reki/cover-1422.webp": "f651c56b626ca9179a310c9801b37b6a6ad97de9df20193ca429a521616a5f0e"
+          }
+        }
       },
       "images": [
         {
@@ -1773,7 +1908,22 @@
         ],
         "alt": "Двор жилого комплекса Грин Парк",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/ps/i/47104288a25314ee9e1cd0f76c3f31eb532b3450.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "green-park",
+          "imageSrc": "assets/images/newbuilds/green-park/cover-1422.webp",
+          "sha256": "323b3672fccefb2ba509d21edc63052fe8a6784218c2c65d1c2f1ddffb61cdec",
+          "sourcePage": "https://msk-development.ru/projects/flats/green-park",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/green-park/cover-640.webp": "f8f48af54f79b2d9c19f485c866a9e4b0ce7b185e7c4cee130c05061a981d3b9",
+            "assets/images/newbuilds/green-park/cover-960.webp": "3fcb6314b225e27bdfc6576a2159588e65a831dd6395a609270688499fb1f3c4",
+            "assets/images/newbuilds/green-park/cover-1422.webp": "323b3672fccefb2ba509d21edc63052fe8a6784218c2c65d1c2f1ddffb61cdec"
+          }
+        }
       },
       "images": [
         {
@@ -1947,7 +2097,22 @@
         ],
         "alt": "Общий вид жилого комплекса ДОНСКОЙ АРБАТ",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/ps/i/82b3f77f281a82f7c4234bf197391ace6719b55e.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "donskoy-arbat",
+          "imageSrc": "assets/images/newbuilds/donskoy-arbat/cover-1440.webp",
+          "sha256": "0be4396f320345e99a9fdf646eefc10b249b8a97c4b46be3e96de2f7d1fbc6ad",
+          "sourcePage": "https://msk-development.ru/projects/flats/donskoi-arbat",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/donskoy-arbat/cover-640.webp": "a94a82022cbb3cda11561f18d89cf92d84078647526ea5e1879216d145d86359",
+            "assets/images/newbuilds/donskoy-arbat/cover-960.webp": "c4da22e4ae9de0703d24433d303bef09a17329cc4076be74eda2796542d7a293",
+            "assets/images/newbuilds/donskoy-arbat/cover-1440.webp": "0be4396f320345e99a9fdf646eefc10b249b8a97c4b46be3e96de2f7d1fbc6ad"
+          }
+        }
       },
       "images": [
         {
@@ -2131,7 +2296,22 @@
         ],
         "alt": "Общий вид жилого комплекса ДОНСКОЙ АРБАТ 2",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/ps/i/d430ecae1751225349509984cb9910b07e8b3a6c.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "donskoy-arbat-2",
+          "imageSrc": "assets/images/newbuilds/donskoy-arbat-2/cover-1440.webp",
+          "sha256": "6d4cad699b371070ab804a64ce2772fb1c2137186e9218c6c7f9c7a791c04e35",
+          "sourcePage": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/donskoy-arbat-2/cover-640.webp": "03c3cce1344184a6036a748819432feefee9004976c429525c9b9c51b9dfc164",
+            "assets/images/newbuilds/donskoy-arbat-2/cover-960.webp": "5fcf78abe686dc874ae06cf1aa761fd8671c3f222b3dd135e3226e8b46d7c347",
+            "assets/images/newbuilds/donskoy-arbat-2/cover-1440.webp": "6d4cad699b371070ab804a64ce2772fb1c2137186e9218c6c7f9c7a791c04e35"
+          }
+        }
       },
       "images": [
         {
@@ -2314,7 +2494,22 @@
         ],
         "alt": "Общий вид жилого комплекса КРИСТАЛЛ-2",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/pgs/i/1807c1842f5f72acd887cc76bc2e9b3c0c7535a0.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "kristall-2",
+          "imageSrc": "assets/images/newbuilds/kristall-2/cover-1440.webp",
+          "sha256": "68b47ee8619f50a07c154d62f6b20fdbdddb4396e616e4b6f1e82779c6431a1d",
+          "sourcePage": "https://msk-development.ru/projects/flats/kristall2",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/kristall-2/cover-640.webp": "65774c3b9a9eb630601c8b9251f1edaae8764813dc6d1cf8d8f0a5bf6d82c8d3",
+            "assets/images/newbuilds/kristall-2/cover-960.webp": "83442cce7d7f28fa031f1c86b1241c14fe05c9925e7e9a25fbf820ea7dbd999e",
+            "assets/images/newbuilds/kristall-2/cover-1440.webp": "68b47ee8619f50a07c154d62f6b20fdbdddb4396e616e4b6f1e82779c6431a1d"
+          }
+        }
       },
       "images": [
         {
@@ -2490,7 +2685,22 @@
         ],
         "alt": "Двор и дома жилого комплекса ЛЕГЕНДА РОСТОВА",
         "source_url": "https://msk-development.ru/proxy/insecure/w:1920/q:80/plain/https://storage.yandexcloud.net/msk-dev/p/pgs/i/4b60d5ae8cc99fedef242a54ce608998f6768ec1.jpg@webp",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "legenda-rostova",
+          "imageSrc": "assets/images/newbuilds/legenda-rostova/cover-1440.webp",
+          "sha256": "cb2126a2879d795ab2cd9aa990158a34b5ff923e9e135daae610bcdb8a9aa4bb",
+          "sourcePage": "https://msk-development.ru/projects/flats/legenda-rostova",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/legenda-rostova/cover-640.webp": "17151562334fc577dd42b40db3764161e554c12b1f7b47636222d80cc957c765",
+            "assets/images/newbuilds/legenda-rostova/cover-960.webp": "fc17b7f505decd60bc2318b57ecafe8eb59bd9754f476b0515c74eba5caaf08f",
+            "assets/images/newbuilds/legenda-rostova/cover-1440.webp": "cb2126a2879d795ab2cd9aa990158a34b5ff923e9e135daae610bcdb8a9aa4bb"
+          }
+        }
       },
       "images": [
         {
@@ -2674,7 +2884,22 @@
         ],
         "alt": "Благоустроенный двор жилого комплекса ACADEMIA",
         "source_url": "https://alfastroyinvest.com/wp-content/uploads/2025/02/img_2594-1.jpg",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "academia",
+          "imageSrc": "assets/images/newbuilds/academia/cover-1440.webp",
+          "sha256": "1dc600d13c42aad1c0b9fdb1a84c45761d85025695b4452243f2e75d1cebfeed",
+          "sourcePage": "https://alfastroyinvest.com/zhk-academia/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/academia/cover-640.webp": "50327415833cfe02beaace7556ff8696cbd34f7819e435db880612318cde6b2f",
+            "assets/images/newbuilds/academia/cover-960.webp": "18c6571b5f118c020ac00749468a75981ad812fd340dede508bc0deb27b95ba8",
+            "assets/images/newbuilds/academia/cover-1440.webp": "1dc600d13c42aad1c0b9fdb1a84c45761d85025695b4452243f2e75d1cebfeed"
+          }
+        }
       },
       "images": [
         {
@@ -2904,20 +3129,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
-        "width": 262,
-        "height": 240,
+        "src": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+        "width": 1440,
+        "height": 1440,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
-            "width": 262
+            "src": "assets/images/newbuilds/frame-freym/regional-cover-review-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/frame-freym/regional-cover-review-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+            "width": 1440
           }
         ],
-        "alt": "Жилой комплекс Frame (Фрейм)",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/frame-frejjm-12318/",
-        "source_type": "legacy"
+        "alt": "Фрейм — визуализация жилого комплекса",
+        "source_url": "https://static.tildacdn.com/tild3236-3061-4837-b064-316637313761/juvdgucpy1rbn_1i8kdf.jpeg",
+        "source_page": "https://frame-dom.com/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "1ac73a40674be7795b4725e7cbe5e25346162f548c8ba4a83aee15962826a834",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "frame-freym",
+          "imageSrc": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+          "sha256": "12efb00b7d25ad6077bcadc9d95449d1e2be3d54a01819d8e90e5b3f5abca6b1",
+          "sourcePage": "https://frame-dom.com/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/frame-freym/regional-cover-review-640.webp": "2c6bd59e5ba59527be7dd946af51cb217efcd180de3b3a0af67229cee726ac97",
+            "assets/images/newbuilds/frame-freym/regional-cover-review-960.webp": "2706a1de89ff2ea3b8471759a1dcb45d826c873482a1fcddb3dbcafd4b17b4db",
+            "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp": "12efb00b7d25ad6077bcadc9d95449d1e2be3d54a01819d8e90e5b3f5abca6b1"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+          "width": 1440,
+          "height": 1440,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/frame-freym/regional-cover-review-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/frame-freym/regional-cover-review-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+              "width": 1440
+            }
+          ],
+          "alt": "Фрейм — визуализация жилого комплекса",
+          "source_url": "https://static.tildacdn.com/tild3236-3061-4837-b064-316637313761/juvdgucpy1rbn_1i8kdf.jpeg",
+          "source_page": "https://frame-dom.com/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "1ac73a40674be7795b4725e7cbe5e25346162f548c8ba4a83aee15962826a834",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -2948,7 +3227,23 @@
       },
       "legacyFactCandidates": {
         "class": "комфорт"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
+          "width": 262,
+          "height": 240,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
+              "width": 262
+            }
+          ],
+          "alt": "Жилой комплекс Frame (Фрейм)",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/frame-frejjm-12318/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-017",
@@ -3023,7 +3318,22 @@
         ],
         "alt": "Двор жилого комплекса Грей",
         "source_url": "https://static.tildacdn.com/tild3461-3833-4837-b164-333036623362/1_81_-_.jpg",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "gray",
+          "imageSrc": "assets/images/newbuilds/gray/courtyard-01-1440.webp",
+          "sha256": "7e2b5b0ee624cd8bf3fdd595cdaea539599b8ac2f5224d570255ceeb0e7c2ec3",
+          "sourcePage": "https://grayhome.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/gray/courtyard-01-640.webp": "4e01979d666fb009c68458489eea9a4afe8a22d98e00978a2cf09db4ea801b21",
+            "assets/images/newbuilds/gray/courtyard-01-960.webp": "521fc791179e066d0534a9bbc33664d618cedeb179b7c03c414ee57030dfad1b",
+            "assets/images/newbuilds/gray/courtyard-01-1440.webp": "7e2b5b0ee624cd8bf3fdd595cdaea539599b8ac2f5224d570255ceeb0e7c2ec3"
+          }
+        }
       },
       "images": [
         {
@@ -3240,18 +3550,40 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
-        "width": 320,
-        "height": 170,
+        "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+        "width": 960,
+        "height": 640,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
-            "width": 320
+            "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+            "width": 960
           }
         ],
-        "alt": "Жилой комплекс Ботаника (Botanika)",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/botanika-botanika-50419/",
-        "source_type": "legacy"
+        "alt": "Ботаника — общий вид комплекса",
+        "source_url": "https://alfastroyinvest.com/wp-content/uploads/2025/02/2025-02-25-10.40.37-2.jpg",
+        "source_page": "https://alfastroyinvest.com/zhk-botanika/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "c85ee47ca2bbebfb4af5295f3b151c7c8a5e00c58a0e87b810b715c90bcbcac6",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "botanika-botanika",
+          "imageSrc": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+          "sha256": "950b0850ba69132a6738aee60c75288494b6faef62229b5aea4c0535e1176836",
+          "sourcePage": "https://alfastroyinvest.com/zhk-botanika/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/botanika-botanika/regional-cover-review-640.webp": "60e993f05832cacbf9c02ecffc0f049ee2d62641b376de4964d8067b64843f5d",
+            "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp": "950b0850ba69132a6738aee60c75288494b6faef62229b5aea4c0535e1176836"
+          }
+        }
       },
       "images": [
         {
@@ -3331,6 +3663,28 @@
           "checkedAt": "2026-12-14",
           "sha256": "1ea35ed53a39ee3e085554f8501828467a3349962f03139b199f12030757133c",
           "type": "gallery"
+        },
+        {
+          "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+          "width": 960,
+          "height": 640,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+              "width": 960
+            }
+          ],
+          "alt": "Ботаника — общий вид комплекса",
+          "source_url": "https://alfastroyinvest.com/wp-content/uploads/2025/02/2025-02-25-10.40.37-2.jpg",
+          "source_page": "https://alfastroyinvest.com/zhk-botanika/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "c85ee47ca2bbebfb4af5295f3b151c7c8a5e00c58a0e87b810b715c90bcbcac6",
+          "type": "cover"
         }
       ],
       "floorplans": [
@@ -3464,7 +3818,23 @@
       "developerId": "alfastroyinvest",
       "legacyFactCandidates": {
         "class": "комфорт"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
+          "width": 320,
+          "height": 170,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
+              "width": 320
+            }
+          ],
+          "alt": "Жилой комплекс Ботаника (Botanika)",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/botanika-botanika-50419/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-019",
@@ -3539,7 +3909,22 @@
         ],
         "alt": "Мастер-план жилого района Западные Аллеи",
         "source_url": "https://img.xn--d1acaqraferjjcw.xn--p1ai/rs:fit:1920:0:0/plain/production/672b701f5ac871739af39adfc57bbf461e10f.jpg",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "zapadnye-allei",
+          "imageSrc": "assets/images/newbuilds/zapadnye-allei/cover-1440.webp",
+          "sha256": "1abfe633e3ac342150c81f1f83456983807ce3e7ad3ea410d437901fbc33fe8f",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/zapadnye-allei/cover-640.webp": "73a313fb9d9393731412654f2727f71f8680dbca9c9637410bf96ad28b8051c5",
+            "assets/images/newbuilds/zapadnye-allei/cover-960.webp": "79625ba2408b474170d41f78dea6bd8943f86e8133477a468da12f6e843bc710",
+            "assets/images/newbuilds/zapadnye-allei/cover-1440.webp": "1abfe633e3ac342150c81f1f83456983807ce3e7ad3ea410d437901fbc33fe8f"
+          }
+        }
       },
       "images": [
         {
@@ -3728,7 +4113,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "7e5a789e11f811f6d522a747449f0c769e78118855cc11fe67cec1cc80ca2124",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "zvezda-stolicy-2",
+          "imageSrc": "assets/images/newbuilds/zvezda-stolicy-2/regional-phase4-1-1440.webp",
+          "sha256": "bd056e3bdc9195d51b04d935754626d84faf4ff2d5357cc3cf1ccb8b680907fa",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-zvezda-stolicy",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/zvezda-stolicy-2/regional-phase4-1-640.webp": "1fda5831b8e84180e50ca5edb2b93c688ef385c8eddfe9142735c5b35ffeec1f",
+            "assets/images/newbuilds/zvezda-stolicy-2/regional-phase4-1-960.webp": "d99b7dc3480df1011c38ebc57acef583fe7524ecee62565391fa357e5c29d0eb",
+            "assets/images/newbuilds/zvezda-stolicy-2/regional-phase4-1-1440.webp": "bd056e3bdc9195d51b04d935754626d84faf4ff2d5357cc3cf1ccb8b680907fa"
+          }
+        }
       },
       "images": [
         {
@@ -3956,7 +4356,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "157d321c12e1b8b944df8c3d871d5ae117c73313610bb23e2e31ae42d0ab29b4",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "panorama-na-teatralnom",
+          "imageSrc": "assets/images/newbuilds/panorama-na-teatralnom/regional-phase4-1-1440.webp",
+          "sha256": "66e6dc7308bcefaef2688e3cf755f7988acd904ea3557b91c37998c8a023bb73",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/panorama-na-teatralnom",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/panorama-na-teatralnom/regional-phase4-1-640.webp": "5c1b279cabce0f62c09b05f46e29db1246347dc059c79a9efe9f98c8052445e2",
+            "assets/images/newbuilds/panorama-na-teatralnom/regional-phase4-1-960.webp": "eff992676c9404fd5cd4e9e45cdb5f6c452b1202238e193f7f0918e4746b2f16",
+            "assets/images/newbuilds/panorama-na-teatralnom/regional-phase4-1-1440.webp": "66e6dc7308bcefaef2688e3cf755f7988acd904ea3557b91c37998c8a023bb73"
+          }
+        }
       },
       "images": [
         {
@@ -4185,7 +4600,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "2af169d8e85cf6d8c73a14811d1fe84c6004f0ebae1b4a988b135847d40be25b",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "prityazhenie",
+          "imageSrc": "assets/images/newbuilds/prityazhenie/regional-phase4-1-1440.webp",
+          "sha256": "d7d507344b5bca5c9cf21cc929f760729849f1d9c2007c29618071d67d0437dd",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/prityazhenie",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/prityazhenie/regional-phase4-1-640.webp": "6eec17fe8914c7dd8faafeeb0febae712f360379a8559c73e7acce12a2d2bad9",
+            "assets/images/newbuilds/prityazhenie/regional-phase4-1-960.webp": "ae770192e0654d01cc86dcc76c43e99bd149f5cf72cd05e520b38af17ef57384",
+            "assets/images/newbuilds/prityazhenie/regional-phase4-1-1440.webp": "d7d507344b5bca5c9cf21cc929f760729849f1d9c2007c29618071d67d0437dd"
+          }
+        }
       },
       "images": [
         {
@@ -4413,7 +4843,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "81e0dc12dc9dfebfda9568b6bb09b81c6470a195d7665d7898fd4977a2aa7e15",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "flora",
+          "imageSrc": "assets/images/newbuilds/flora/regional-phase4-1-1440.webp",
+          "sha256": "715ddb3704c2cab79dc3a6537a4aed35387281387579b36b0532eb4e3a0bed39",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/flora",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/flora/regional-phase4-1-640.webp": "f10d2bc1222d125f51bb34b72942c538cad511e8760fe33b54fcbf8f8321fc88",
+            "assets/images/newbuilds/flora/regional-phase4-1-960.webp": "5e75658710ce1fddff6dd86c7ef5ce3bf712452d5fd5c0bd534908cb8feb72b5",
+            "assets/images/newbuilds/flora/regional-phase4-1-1440.webp": "715ddb3704c2cab79dc3a6537a4aed35387281387579b36b0532eb4e3a0bed39"
+          }
+        }
       },
       "images": [
         {
@@ -4658,7 +5103,12 @@
         ]
       },
       "developerId": "anastasia",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-025",
@@ -4752,7 +5202,12 @@
         ]
       },
       "developerId": "anastasia",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-026",
@@ -4846,7 +5301,12 @@
         ]
       },
       "developerId": "anastasia",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-027",
@@ -4902,20 +5362,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
-        "width": 320,
-        "height": 198,
+        "src": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+        "width": 1440,
+        "height": 960,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
-            "width": 320
+            "src": "assets/images/newbuilds/1799/regional-cover-review-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/1799/regional-cover-review-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+            "width": 1440
           }
         ],
-        "alt": "Жилой комплекс 1799",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/jk-14632/",
-        "source_type": "legacy"
+        "alt": "1799 — визуализация жилого комплекса",
+        "source_url": "https://3fb882b9-b5a2-4b63-b99c-8b7755fb94e5.selstorage.ru/media/c/p/p/pts/4632c17c0657babe9e6ef259e957b354dec2ba67/ff1c5be8e450689bb5b3aad06c0aef1d.jpg",
+        "source_page": "https://neometria.ru/rostov-na-donu/complex-1799",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "1a5e66e01411f6e3852ef4809c865d58d1d18f375befc58a6972a8b31ee5fd82",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "1799",
+          "imageSrc": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+          "sha256": "314f0984a137dd4a8f006cc1de1eb7339b9a558fa29af824c8eff2ce417d4217",
+          "sourcePage": "https://neometria.ru/rostov-na-donu/complex-1799",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/1799/regional-cover-review-640.webp": "168766b8cd3041a61aa724639f190a0136cd5e77c25ca4ca7d82fbf52ceb80e8",
+            "assets/images/newbuilds/1799/regional-cover-review-960.webp": "446620ffbae1a75b1bb9a1c2fa1c3f497f9da6c9fa5466ecab80558b1b5d9a48",
+            "assets/images/newbuilds/1799/regional-cover-review-1440.webp": "314f0984a137dd4a8f006cc1de1eb7339b9a558fa29af824c8eff2ce417d4217"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+          "width": 1440,
+          "height": 960,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/1799/regional-cover-review-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/1799/regional-cover-review-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+              "width": 1440
+            }
+          ],
+          "alt": "1799 — визуализация жилого комплекса",
+          "source_url": "https://3fb882b9-b5a2-4b63-b99c-8b7755fb94e5.selstorage.ru/media/c/p/p/pts/4632c17c0657babe9e6ef259e957b354dec2ba67/ff1c5be8e450689bb5b3aad06c0aef1d.jpg",
+          "source_page": "https://neometria.ru/rostov-na-donu/complex-1799",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "1a5e66e01411f6e3852ef4809c865d58d1d18f375befc58a6972a8b31ee5fd82",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -4946,7 +5460,23 @@
       },
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. проспект Сиверса"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
+          "width": 320,
+          "height": 198,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
+              "width": 320
+            }
+          ],
+          "alt": "Жилой комплекс 1799",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/jk-14632/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-028",
@@ -5041,7 +5571,12 @@
         "sourceUrl": "https://tochki.group/projects",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-029",
@@ -5214,7 +5749,12 @@
         "fenix"
       ],
       "developerId": "fenix-aksay",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-031",
@@ -5309,7 +5849,12 @@
         "gradstroy"
       ],
       "developerId": "gradstroy-azov",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-032",
@@ -5400,7 +5945,12 @@
         ]
       },
       "developerId": "yugspecstroy",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-033",
@@ -5482,7 +6032,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "c65ef0164fccbfde1d87c39e032844302d83c1e989c07435a026efde2eb0ee43",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "pridone",
+          "imageSrc": "assets/images/newbuilds/pridone/regional-phase5-1-1440.webp",
+          "sha256": "fd3e1dbc21f37492bdc9f54dfbc27b347567b4614821e535f2ab11097485c6ff",
+          "sourcePage": "https://sskuban.ru/rostov-na-donu/pridonye",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/pridone/regional-phase5-1-640.webp": "b2295303911e17385ec23eb6bfd7e1a36f56786210b89b642cf3e66ee9766991",
+            "assets/images/newbuilds/pridone/regional-phase5-1-960.webp": "6331b2ab0625666b770b6bd90ed347b1c4223d631b622bdf91d768c2f435743f",
+            "assets/images/newbuilds/pridone/regional-phase5-1-1440.webp": "fd3e1dbc21f37492bdc9f54dfbc27b347567b4614821e535f2ab11097485c6ff"
+          }
+        }
       },
       "images": [
         {
@@ -5743,6 +6308,11 @@
         "checkedAt": "2026-12-14",
         "excluded": "assets/images/newbuilds/vysota/192d19e3e241b2c1a790935057a44547f4a827e5-320.webp",
         "reason": "При расхождении компаний в агрегаторах принадлежность старого изображения дому ЕИСЖС 64636 пока не установлена."
+      },
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
       }
     },
     {
@@ -5841,7 +6411,12 @@
         "sourceUrl": "https://tochki.group/projects",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-036",
@@ -5973,20 +6548,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
-        "width": 320,
-        "height": 180,
+        "src": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+        "width": 1400,
+        "height": 788,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
-            "width": 320
+            "src": "assets/images/newbuilds/estet/regional-cover-genplan-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/estet/regional-cover-genplan-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+            "width": 1400
           }
         ],
-        "alt": "Жилой комплекс Эстет",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/ehstet-50877/",
-        "source_type": "legacy"
+        "alt": "Эстет — генеральный план комплекса",
+        "source_url": "https://estetkvartal.ru/assets/templates/pervyj/img/genplan-1400.jpg?v=1778062414",
+        "source_page": "https://estetkvartal.ru/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "d5855b8851bc6f7bb6ad123c6ef9c255eaedb2a0c7a6680997cfe00d7fb37820",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "estet",
+          "imageSrc": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+          "sha256": "48d7fae496bbcfce12572d18be76091b2d9de71c3f601abe08413b2a5fbda161",
+          "sourcePage": "https://estetkvartal.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/estet/regional-cover-genplan-640.webp": "ff276ffa993a2470540719dffcac909d9836684eabb3a1ff4969e6e2d4aae019",
+            "assets/images/newbuilds/estet/regional-cover-genplan-960.webp": "791eb86dadf979c70021bfdfc1b4a1a33f8fe8b126f92a64889c46cb35666ba0",
+            "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp": "48d7fae496bbcfce12572d18be76091b2d9de71c3f601abe08413b2a5fbda161"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+          "width": 1400,
+          "height": 788,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/estet/regional-cover-genplan-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/estet/regional-cover-genplan-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+              "width": 1400
+            }
+          ],
+          "alt": "Эстет — генеральный план комплекса",
+          "source_url": "https://estetkvartal.ru/assets/templates/pervyj/img/genplan-1400.jpg?v=1778062414",
+          "source_page": "https://estetkvartal.ru/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "d5855b8851bc6f7bb6ad123c6ef9c255eaedb2a0c7a6680997cfe00d7fb37820",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -6011,7 +6640,23 @@
         ]
       },
       "developerId": "yugstroyinvest",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
+          "width": 320,
+          "height": 180,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
+              "width": 320
+            }
+          ],
+          "alt": "Жилой комплекс Эстет",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/ehstet-50877/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-038",
@@ -6113,6 +6758,11 @@
         "checkedAt": "2026-12-14",
         "excluded": "assets/images/newbuilds/aviator/e07e59fa55457d7d8f871c3d6eb9c6ffa911b4d3-320.webp",
         "reason": "На старой обложке размещён логотип; принадлежность именно ростовскому, а не аксайскому Авиатору не подтверждена."
+      },
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
       }
     },
     {
@@ -6191,7 +6841,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "f3828fef2bc320f2928a947f8ca382d275ed64bf48f57cb4a8ee2915e0f9ddb0",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "temp",
+          "imageSrc": "assets/images/newbuilds/temp/regional-cover-1-1440.webp",
+          "sha256": "8d08b8b47e610928b1970659d71c6be4d951e7bf7e7fd3fa81310b5e2079781f",
+          "sourcePage": "https://sk-sova.ru/proekty/temp",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/temp/regional-cover-1-640.webp": "52f674eb0211d59719ad4ed897e12b8198c1a780a642e07687c60986aba37fe3",
+            "assets/images/newbuilds/temp/regional-cover-1-960.webp": "b46e1f8ebe6077d31be59bda284b3816d82ca23dbb503fce2b799ff8534db4e8",
+            "assets/images/newbuilds/temp/regional-cover-1-1440.webp": "8d08b8b47e610928b1970659d71c6be4d951e7bf7e7fd3fa81310b5e2079781f"
+          }
+        }
       },
       "images": [
         {
@@ -6469,7 +7134,12 @@
         "stolicyno"
       ],
       "developerId": "tochno",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-041",
@@ -6563,7 +7233,12 @@
         "uralskaya87"
       ],
       "developerId": "nosta",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-042",
@@ -6619,20 +7294,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
-        "width": 310,
-        "height": 320,
+        "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+        "width": 1440,
+        "height": 1488,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
-            "width": 310
+            "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+            "width": 1440
           }
         ],
-        "alt": "Жилой комплекс Манхэттен 2.0 Новая высота",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/mankhehtten-2-0-novaya-vysota-50452/",
-        "source_type": "legacy"
+        "alt": "Манхэттен 2.0 — жилой комплекс",
+        "source_url": "https://mankhetten.ru/img/52665197.jpg",
+        "source_page": "https://mankhetten.ru/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "1a6942d96598a43ab45fc332c9af66e239de78e997cb2a73c2a54e4bfc573939",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "manhetten-2-0-novaya-vysota",
+          "imageSrc": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+          "sha256": "9d91ef0b50858c8b14c5a92799e00b3ab7b545a1566f66d4b15b4008e5f7eed8",
+          "sourcePage": "https://mankhetten.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-640.webp": "89a0a614c5a86249408d9349a8c647cbd1a87257a6e6b9be71e356565c420e16",
+            "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-960.webp": "02737a80bc1867a484eb55c1fd495c05b42f4201c60d2803e8e90d6849319f07",
+            "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp": "9d91ef0b50858c8b14c5a92799e00b3ab7b545a1566f66d4b15b4008e5f7eed8"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+          "width": 1440,
+          "height": 1488,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+              "width": 1440
+            }
+          ],
+          "alt": "Манхэттен 2.0 — жилой комплекс",
+          "source_url": "https://mankhetten.ru/img/52665197.jpg",
+          "source_page": "https://mankhetten.ru/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "1a6942d96598a43ab45fc332c9af66e239de78e997cb2a73c2a54e4bfc573939",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -6665,7 +7394,23 @@
       "developerId": "nosta",
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. проспект Шолохова"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
+          "width": 310,
+          "height": 320,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
+              "width": 310
+            }
+          ],
+          "alt": "Жилой комплекс Манхэттен 2.0 Новая высота",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/mankhehtten-2-0-novaya-vysota-50452/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-043",
@@ -6741,7 +7486,22 @@
         ],
         "alt": "Дома жилого комплекса Левенцовка Парк",
         "source_url": "https://rostov.ten-stroy.ru/upload/kelnik.adminpage/7da/ukjvs0t7ghes5oo1k484rlxipszah2a9/LC_02.jpg",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "leventsovka-park",
+          "imageSrc": "assets/images/newbuilds/leventsovka-park/exterior-01-1440.webp",
+          "sha256": "ca9d9fdbf73e649677ef952bf69f1fc123a20c554321398d12b28c5740a20a9c",
+          "sourcePage": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/leventsovka-park/exterior-01-640.webp": "0178fa4dd59ce3693b570706247ab80b6de556a732725f0ff053409c2fc5840a",
+            "assets/images/newbuilds/leventsovka-park/exterior-01-960.webp": "54007cd782d46059d2c63e6f9ea8ff12a230f1b9b1cfe46fb70e8e420db56b08",
+            "assets/images/newbuilds/leventsovka-park/exterior-01-1440.webp": "ca9d9fdbf73e649677ef952bf69f1fc123a20c554321398d12b28c5740a20a9c"
+          }
+        }
       },
       "images": [
         {
@@ -6949,7 +7709,12 @@
         ]
       },
       "developerId": "maksimum",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-045",
@@ -7197,6 +7962,11 @@
       "developerId": "alyance",
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. Донская"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -7296,7 +8066,12 @@
         "sourceUrl": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-049",
@@ -7396,6 +8171,11 @@
       "deadlineEvidence": {
         "checkedAt": "2026-12-14",
         "sourceUrl": "https://domproyavlenie.ru/"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -7452,20 +8232,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
-        "width": 320,
-        "height": 222,
+        "src": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+        "width": 1200,
+        "height": 830,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
-            "width": 320
+            "src": "assets/images/newbuilds/sokolniki/regional-cover-review-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/sokolniki/regional-cover-review-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+            "width": 1200
           }
         ],
-        "alt": "Жилой комплекс Сокольники",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sokolniki-15802/",
-        "source_type": "legacy"
+        "alt": "Сокольники — визуализация жилого парка",
+        "source_url": "https://static.tildacdn.com/tild6235-3835-4765-a432-333938343162/6p1_1__.jpg",
+        "source_page": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "f35c07b10ac387995324aa03bfa1e9014a152db5e3d4c25545d1a56ea340c158",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "sokolniki",
+          "imageSrc": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+          "sha256": "bf5ab7cd28605bfc0c8f49f6cedc948d0568e10007a0ebd0a39b906d209acdd2",
+          "sourcePage": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/sokolniki/regional-cover-review-640.webp": "47828c5789c9350a981a54b9c64a154dad9ccdc8f3c2c0a5f1e24b3e46c209df",
+            "assets/images/newbuilds/sokolniki/regional-cover-review-960.webp": "4c93a9613316bdd33312f05556eeaa841bad9ae7c901deb13349cd55880eb565",
+            "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp": "bf5ab7cd28605bfc0c8f49f6cedc948d0568e10007a0ebd0a39b906d209acdd2"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+          "width": 1200,
+          "height": 830,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/sokolniki/regional-cover-review-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/sokolniki/regional-cover-review-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+              "width": 1200
+            }
+          ],
+          "alt": "Сокольники — визуализация жилого парка",
+          "source_url": "https://static.tildacdn.com/tild6235-3835-4765-a432-333938343162/6p1_1__.jpg",
+          "source_page": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "f35c07b10ac387995324aa03bfa1e9014a152db5e3d4c25545d1a56ea340c158",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -7495,7 +8329,23 @@
       "developerId": "sokol",
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. Ерёменко"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
+          "width": 320,
+          "height": 222,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
+              "width": 320
+            }
+          ],
+          "alt": "Жилой комплекс Сокольники",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/sokolniki-15802/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-051",
@@ -7551,20 +8401,74 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
-        "width": 320,
-        "height": 180,
+        "src": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+        "width": 1200,
+        "height": 675,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
-            "width": 320
+            "src": "assets/images/newbuilds/donskoy/regional-cover-review-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/donskoy/regional-cover-review-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+            "width": 1200
           }
         ],
-        "alt": "Жилой комплекс Донской",
-        "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-15643/",
-        "source_type": "legacy"
+        "alt": "Донской — визуализация жилого комплекса",
+        "source_url": "https://xn--d1adkcbrgcz.xn--p1ai/wp-content/uploads/2023/09/kottedzhnyj-poselok-donskoj_f-9-1200x675.webp",
+        "source_page": "https://xn--d1adkcbrgcz.xn--p1ai/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "37acd277e23c8168128240588af4c4ff6c010a360cfa79f7f94d7df5ea19eab8",
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "donskoy",
+          "imageSrc": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+          "sha256": "a987344a0c698020e40834b87a37dd058c30127830fdbe4d945eba87ab8b1368",
+          "sourcePage": "https://xn--d1adkcbrgcz.xn--p1ai/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/donskoy/regional-cover-review-640.webp": "dc02db648c716e1d4ca4da861c053f15317a8a1135581e1cbc9209f1c975d4d3",
+            "assets/images/newbuilds/donskoy/regional-cover-review-960.webp": "cd2d2dbce94bdf998628c44471abb7cf2d4f8780defcb3a48365cf814bdd80a4",
+            "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp": "a987344a0c698020e40834b87a37dd058c30127830fdbe4d945eba87ab8b1368"
+          }
+        }
       },
-      "images": [],
+      "images": [
+        {
+          "src": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+          "width": 1200,
+          "height": 675,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/donskoy/regional-cover-review-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/donskoy/regional-cover-review-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+              "width": 1200
+            }
+          ],
+          "alt": "Донской — визуализация жилого комплекса",
+          "source_url": "https://xn--d1adkcbrgcz.xn--p1ai/wp-content/uploads/2023/09/kottedzhnyj-poselok-donskoj_f-9-1200x675.webp",
+          "source_page": "https://xn--d1adkcbrgcz.xn--p1ai/",
+          "source_type": "official",
+          "checkedAt": "2026-12-14",
+          "sha256": "37acd277e23c8168128240588af4c4ff6c010a360cfa79f7f94d7df5ea19eab8",
+          "type": "cover"
+        }
+      ],
       "floorplans": [],
       "legacyPublished": true,
       "verified": true,
@@ -7589,7 +8493,23 @@
         ]
       },
       "developerId": "inpk",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
+          "width": 320,
+          "height": 180,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
+              "width": 320
+            }
+          ],
+          "alt": "Жилой комплекс Донской",
+          "source_url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-15643/",
+          "source_type": "legacy"
+        }
+      ]
     },
     {
       "id": "newbuild-052",
@@ -7742,7 +8662,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "75b5f08938b353a9df7c6fb0a40e2a8003a23f4fe9e57ccfbff39cc5751b16e8",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "nasledie",
+          "imageSrc": "assets/images/newbuilds/nasledie/regional-phase4-1-1200.webp",
+          "sha256": "7faf2a47c98addbe6461ac0a20ef485e7f0c0b2f61ded6d7aa802fe86713bf66",
+          "sourcePage": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/nasledie/regional-phase4-1-640.webp": "29cc61723d206438cfe92468dafd5e566ee5490ad46e2df513f83226a0018b25",
+            "assets/images/newbuilds/nasledie/regional-phase4-1-960.webp": "955d29645b1dc2a71bbe474587195377a6f9481e428c19fc72883f70e41b82cd",
+            "assets/images/newbuilds/nasledie/regional-phase4-1-1200.webp": "7faf2a47c98addbe6461ac0a20ef485e7f0c0b2f61ded6d7aa802fe86713bf66"
+          }
+        }
       },
       "images": [
         {
@@ -7987,6 +8922,11 @@
       "developerId": "sk-rds",
       "legacyFactCandidates": {
         "address": "проспект Сиверса, 12Д"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -8080,6 +9020,11 @@
       "developerId": "yugspecstroy",
       "legacyFactCandidates": {
         "address": "Аксай, жилой комплекс Вишнёвый Сад"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -8159,7 +9104,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "7623168c1a4e12abfccc714379666f345c40347bfa3fd61b2a0d8e01851293c3",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "sostoyanie",
+          "imageSrc": "assets/images/newbuilds/sostoyanie/regional-phase4-1-1440.webp",
+          "sha256": "b73936b6123a66781183adc587ebbb541cdf159fd40b591b2f7325c8878f5b6e",
+          "sourcePage": "https://www.develug.ru/projects/zhk-sostoyaniye",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/sostoyanie/regional-phase4-1-640.webp": "4d034c8d8438a24cad4d95cac5df4048e7d2875b4c0af358f523fc20ff33fc54",
+            "assets/images/newbuilds/sostoyanie/regional-phase4-1-960.webp": "8489068aba767f6d39f82ddf402f1cc5583d9ebecfdd32b781937e46e4bfba56",
+            "assets/images/newbuilds/sostoyanie/regional-phase4-1-1440.webp": "b73936b6123a66781183adc587ebbb541cdf159fd40b591b2f7325c8878f5b6e"
+          }
+        }
       },
       "images": [
         {
@@ -8666,7 +9626,12 @@
         ]
       },
       "developerId": "fortcity",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-062",
@@ -8769,6 +9734,11 @@
       },
       "legacyFactCandidates": {
         "class": "бизнес"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -8922,7 +9892,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "55482bb8549fc475ae59ceee2dd7d24d12be137c79ac6b69e15fe96d4aa1a4ad",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "puls",
+          "imageSrc": "assets/images/newbuilds/puls/regional-cover-1-1440.webp",
+          "sha256": "9acfe8f171f561b53a0e33beca935e8910f199a7c5f6ad68824e886e4284028c",
+          "sourcePage": "https://sk-sova.ru/proekty/puls",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/puls/regional-cover-1-640.webp": "e41989a7f0b77c316c816b5302f8c86fc81c16ecf743d3440e1de3c1208a509b",
+            "assets/images/newbuilds/puls/regional-cover-1-960.webp": "355d2e6d705cfe7d1ed9e630d1c85de4385c50d55ae3378c2c9a16b34f8e73ef",
+            "assets/images/newbuilds/puls/regional-cover-1-1440.webp": "9acfe8f171f561b53a0e33beca935e8910f199a7c5f6ad68824e886e4284028c"
+          }
+        }
       },
       "images": [
         {
@@ -9239,7 +10224,22 @@
         ],
         "alt": "Двор квартала 5 элемент Аске",
         "source_url": "https://rostov.ten-stroy.ru/upload/resize_cache/resized/w2760/d45cd83dd7bbf43a74d03e3073a68a40.jpg",
-        "source_type": "official"
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "5-element-aske",
+          "imageSrc": "assets/images/newbuilds/5-element-aske/cover-1440.webp",
+          "sha256": "98954569e05d5aa6cb1ae926d8cc6fef01f7c3cbf556255f7a09493865112eaf",
+          "sourcePage": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/5-element-aske/cover-640.webp": "638cbb29acb19236b7c0b1d47bf56a7002b32183530d77cd077ea7337490cb52",
+            "assets/images/newbuilds/5-element-aske/cover-960.webp": "7af299641054dc4192e53d33bca91def7708df88142feab1397536ff7dfbb56f",
+            "assets/images/newbuilds/5-element-aske/cover-1440.webp": "98954569e05d5aa6cb1ae926d8cc6fef01f7c3cbf556255f7a09493865112eaf"
+          }
+        }
       },
       "images": [
         {
@@ -9443,6 +10443,11 @@
       "developerId": "yugspecstroy",
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. Тибетская"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -9618,6 +10623,11 @@
       },
       "legacyFactCandidates": {
         "class": "комфорт"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -9716,7 +10726,12 @@
         "sourceUrl": "https://msk-development.ru/projects/flats/serdce-rostova2",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+      }
     },
     {
       "id": "newbuild-071",
@@ -10082,18 +11097,41 @@
         ]
       },
       "cover": {
-        "src": "assets/images/newbuilds/grinside/cover-500.webp",
-        "width": 500,
-        "height": 403,
+        "src": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+        "width": 1440,
+        "height": 702,
         "srcset": [
           {
-            "src": "assets/images/newbuilds/grinside/cover-500.webp",
-            "width": 500
+            "src": "assets/images/newbuilds/grinside/courtyard-01-640.webp",
+            "width": 640
+          },
+          {
+            "src": "assets/images/newbuilds/grinside/courtyard-01-960.webp",
+            "width": 960
+          },
+          {
+            "src": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+            "width": 1440
           }
         ],
-        "alt": "Вид жилого комплекса Гринсайд",
-        "source_url": "https://cdn.idalite.ru/i/insecure/q:100/rs:fill:500:0/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/f6bd332e3f8f4350a971b69c56b722af.jpg@webp",
-        "source_type": "official"
+        "alt": "Детская площадка жилого комплекса Гринсайд",
+        "source_url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:2560:1248/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/6dfdf3af-dcbd-4d53-afaf-ceae92e65351/3260758bd20c493d83eed8109272d7bb.jpg@webp",
+        "source_type": "official",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "grinside",
+          "imageSrc": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+          "sha256": "da32d1dbf64ec3bce4ecba69c1d68d4eed35e64570c7187d0b4361765d537c6e",
+          "sourcePage": "https://sk10greenside.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/grinside/courtyard-01-640.webp": "5f939520e3ad12e3a7e3d53dcedfc104684396036a95e1c796f507d25c4b0350",
+            "assets/images/newbuilds/grinside/courtyard-01-960.webp": "f3466321ba610ef970598d70fee400cc495ad87b92c3603c870c983db1c545dc",
+            "assets/images/newbuilds/grinside/courtyard-01-1440.webp": "da32d1dbf64ec3bce4ecba69c1d68d4eed35e64570c7187d0b4361765d537c6e"
+          }
+        }
       },
       "images": [
         {
@@ -10201,7 +11239,55 @@
       "legacyFactCandidates": {
         "class": "комфорт",
         "address": "Ростов-на-Дону, ул. Нансена, 109"
-      }
+      },
+      "legacyMedia": [
+        {
+          "src": "assets/images/newbuilds/grinside/cover-500.webp",
+          "width": 500,
+          "height": 403,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/grinside/cover-500.webp",
+              "width": 500
+            }
+          ],
+          "alt": "Вид жилого комплекса Гринсайд",
+          "source_url": "https://cdn.idalite.ru/i/insecure/q:100/rs:fill:500:0/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/f6bd332e3f8f4350a971b69c56b722af.jpg@webp",
+          "source_type": "official"
+        },
+        {
+          "src": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+          "width": 1440,
+          "height": 702,
+          "srcset": [
+            {
+              "src": "assets/images/newbuilds/grinside/courtyard-01-640.webp",
+              "width": 640
+            },
+            {
+              "src": "assets/images/newbuilds/grinside/courtyard-01-960.webp",
+              "width": 960
+            },
+            {
+              "src": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+              "width": 1440
+            }
+          ],
+          "alt": "Детская площадка жилого комплекса Гринсайд",
+          "source_url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:2560:1248/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/6dfdf3af-dcbd-4d53-afaf-ceae92e65351/3260758bd20c493d83eed8109272d7bb.jpg@webp",
+          "source_type": "official",
+          "publicationReview": {
+            "status": "approved",
+            "checkedAt": "2026-12-14",
+            "projectSlug": "grinside",
+            "imageSrc": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
+            "sha256": "da32d1dbf64ec3bce4ecba69c1d68d4eed35e64570c7187d0b4361765d537c6e",
+            "sourcePage": "https://sk10greenside.ru/",
+            "rightsBasis": "official_project_material",
+            "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя."
+          }
+        }
+      ]
     },
     {
       "id": "newbuild-075",
@@ -10302,6 +11388,11 @@
       "legacyFactCandidates": {
         "class": "комфорт",
         "address": "Ростов-на-Дону, Нахичевань, ул. Богданова"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -10488,6 +11579,11 @@
       },
       "legacyFactCandidates": {
         "address": "Ростов-на-Дону, ул. Береговая, 6"
+      },
+      "publicationHold": {
+        "reason": "cover_source_unconfirmed",
+        "checkedAt": "2026-12-14",
+        "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
       }
     },
     {
@@ -10687,7 +11783,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "cc34c5f32d2ca396489ac83795281079190ee3ab11dcc1670036d15650b978a6",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "kultura",
+          "imageSrc": "assets/images/newbuilds/kultura/regional-cover-1-1440.webp",
+          "sha256": "eb35a2dbe0301be9305e2c7009a4134e2b86a2026f1d14089311b5d3889143ad",
+          "sourcePage": "https://sk10.ru/projects/zhk-kultura",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/kultura/regional-cover-1-640.webp": "4e98de421ca999daab0652705be74bcc642735c813145ba47cfa41b8ee8bcb67",
+            "assets/images/newbuilds/kultura/regional-cover-1-960.webp": "8ea058468e28174e05f446fc98374c2433080efc98b343600c97b0ae1df27e67",
+            "assets/images/newbuilds/kultura/regional-cover-1-1440.webp": "eb35a2dbe0301be9305e2c7009a4134e2b86a2026f1d14089311b5d3889143ad"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -10759,7 +11870,8 @@
       ],
       "description": "Культура — жилой комплекс в Ростов-на-Дону. Офис поможет сравнить расположение, планировки и условия покупки. Доступность выбранной квартиры и её характеристики уточняются отдельно.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-sezony",
@@ -10875,7 +11987,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "b6e31a6cc5b28a5492b36b1fe6a9789ef49bd59b9ee088441185f6055fe73878",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "sezony",
+          "imageSrc": "assets/images/newbuilds/sezony/regional-cover-1-1440.webp",
+          "sha256": "6440ac4b85b1dab57f501840f6ce6d0e0f55792028f7fd526625b001bf9ccabe",
+          "sourcePage": "https://sk10.ru/projects/zhk-sezony",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/sezony/regional-cover-1-640.webp": "8edfaca45f0d8fc124578d362c9ce51205d2e0d1f24a1ed9aa9b86675ad2e390",
+            "assets/images/newbuilds/sezony/regional-cover-1-960.webp": "d275319b157ac7f9897836d8d7c07e656ea65cc4df73868999e63254d1762c9d",
+            "assets/images/newbuilds/sezony/regional-cover-1-1440.webp": "6440ac4b85b1dab57f501840f6ce6d0e0f55792028f7fd526625b001bf9ccabe"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -10947,7 +12074,8 @@
         "sourceUrl": "https://sk10.ru/projects/zhk-sezony",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-malina-park",
@@ -11063,7 +12191,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "fac1775d7e1ec09c99ae02105095cf065dbeb841fa8f506a5896d231be9553fc",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "malina-park",
+          "imageSrc": "assets/images/newbuilds/malina-park/regional-phase3-1-1440.webp",
+          "sha256": "b2855d9e5c5d211ec1077665e17b85a1c73cb3285d9c811eeeabb807701ef08f",
+          "sourcePage": "https://sk10.ru/projects/malinovskogo",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/malina-park/regional-phase3-1-640.webp": "f54b3e19d52b0c27b717566c1ddcd178894750387fc7492373b804c8c7bfb686",
+            "assets/images/newbuilds/malina-park/regional-phase3-1-960.webp": "754b17979b17eb9aa717fd8c735fbb58ad222747091ad5b6ae13cfdb4c813d03",
+            "assets/images/newbuilds/malina-park/regional-phase3-1-1440.webp": "b2855d9e5c5d211ec1077665e17b85a1c73cb3285d9c811eeeabb807701ef08f"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -11135,7 +12278,8 @@
       ],
       "description": "Малина Парк — жилой комплекс в Ростов-на-Дону. Офис поможет сравнить расположение, планировки и условия покупки. Доступность выбранной квартиры и её характеристики уточняются отдельно.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-kosmos",
@@ -11251,7 +12395,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "6d0f9bd20371ba72ae5759d1a5565a2ea4d282d808273358ec961d43615f64b7",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "kosmos",
+          "imageSrc": "assets/images/newbuilds/kosmos/regional-cover-1-1440.webp",
+          "sha256": "7189dd868a37cd9ccc7f70c847116db8bf2c6e5969235f7b1a8529530f4d8cfa",
+          "sourcePage": "https://sk10.ru/projects/zhk-kosmos",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/kosmos/regional-cover-1-640.webp": "304da33772a6241fe03f80e82a418227e6ac29c6283522395a19f7620bc848d7",
+            "assets/images/newbuilds/kosmos/regional-cover-1-960.webp": "8310d44a47b88b697cafb933f080cdf063e427fce7d485a018ce654082bbb850",
+            "assets/images/newbuilds/kosmos/regional-cover-1-1440.webp": "7189dd868a37cd9ccc7f70c847116db8bf2c6e5969235f7b1a8529530f4d8cfa"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -11323,7 +12482,8 @@
         "sourceUrl": "https://sk10.ru/projects/zhk-kosmos",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-donskie-legendy",
@@ -11439,7 +12599,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "3eb95052842dbe6c5fcff87fb47f252e5e29f191f4ce5aed4ad2ff7eab893c4d",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "donskie-legendy",
+          "imageSrc": "assets/images/newbuilds/donskie-legendy/regional-phase3-1-1200.webp",
+          "sha256": "a8631adc872dab9c54c2843bae9dd16384812a8af6424fbfc3614db7b3fde8b5",
+          "sourcePage": "https://donskie-legendy.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/donskie-legendy/regional-phase3-1-640.webp": "9c24b4d9a7ff447591552d996da19a7323915b32cb7f8dcd7d697fbf19611740",
+            "assets/images/newbuilds/donskie-legendy/regional-phase3-1-960.webp": "f8746df848e820adc3e828d70cd34be0ed4eb30c5c0db187f38b36233d26cdad",
+            "assets/images/newbuilds/donskie-legendy/regional-phase3-1-1200.webp": "a8631adc872dab9c54c2843bae9dd16384812a8af6424fbfc3614db7b3fde8b5"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -11504,7 +12679,8 @@
       },
       "description": "Новый жилой район на левом берегу Дона, который развивается отдельными кварталами. Первым представлен квартал Чехова. Проект объединяет жилую застройку и общественные пространства; характеристики и срок уточняются по выбранному корпусу.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-persona",
@@ -11581,7 +12757,13 @@
       },
       "description": "Жилой квартал ЮгСтройИнвест на улице Вересаева. Официальный проект предусматривает закрытые внутренние дворы, подземный паркинг и квартиры с отделкой white box. Наличие и условия выбранной квартиры уточняются перед предложением.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-61-kvartal",
@@ -11660,7 +12842,13 @@
       },
       "description": "Жилой квартал ЮгСтройИнвест в Ростове-на-Дону. В проекте предусмотрены дворы без машин, подземная парковка и социальная инфраструктура. Корпуса одного квартала могут находиться на разных этапах строительства.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-tekuchev",
@@ -11802,7 +12990,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "2aa66beb140b21a008db3766a477cd30bac006aabcfbadd27a3091e58b9e2c64",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "tekuchev",
+          "imageSrc": "assets/images/newbuilds/tekuchev/regional-phase2-1-1440.webp",
+          "sha256": "b36530824be2ea2e462cefcd7d6576b673ff306a6bc58cef98f32efa9550dd4d",
+          "sourcePage": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/tekuchev/regional-phase2-1-640.webp": "7b7bd695ea006c4807fb3e13757fa027658ea4411141f963fc6a3004d4d72b35",
+            "assets/images/newbuilds/tekuchev/regional-phase2-1-960.webp": "7e20af8fc952fac7b9e262cba99d16f9e2b8a9e9327b5447b3e36b23b46dba77",
+            "assets/images/newbuilds/tekuchev/regional-phase2-1-1440.webp": "b36530824be2ea2e462cefcd7d6576b673ff306a6bc58cef98f32efa9550dd4d"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -11868,7 +13071,8 @@
         "В открытом каталоге официального сайта категории квартир отмечены как отсутствующие. Подтверждённое свободное наличие не заявляется."
       ],
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-ataman-novocherkassk",
@@ -11958,7 +13162,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "d3461bb0c232d19767baa05ade73d6e155fa0fb9c8801af85f1ecc4b086150cd",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "ataman-novocherkassk",
+          "imageSrc": "assets/images/newbuilds/ataman-novocherkassk/regional-gallery-3-1440.webp",
+          "sha256": "edf198b124f513e2bc71bf5516a8c1639fdb489ec2f635b52e25571c4f236044",
+          "sourcePage": "https://zhk-ataman.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/ataman-novocherkassk/regional-gallery-3-640.webp": "d90f13409d5aa6e3d5f0343b9df654a4ad070285f7f27211ee567bfec5677a38",
+            "assets/images/newbuilds/ataman-novocherkassk/regional-gallery-3-960.webp": "4534faebe1c5bbc4b85f6c9b12f56cce2eb5f9e4e455634a92a3e300c81208f2",
+            "assets/images/newbuilds/ataman-novocherkassk/regional-gallery-3-1440.webp": "edf198b124f513e2bc71bf5516a8c1639fdb489ec2f635b52e25571c4f236044"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -12028,7 +13247,8 @@
         "sourceUrl": "https://zhk-ataman.ru/",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-usadba-platova",
@@ -12196,7 +13416,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "8eb25621b0fbfa1e905ece139ceeda222aab2e1b36ff475b022f6a773dd52452",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "usadba-platova",
+          "imageSrc": "assets/images/newbuilds/usadba-platova/regional-cover-1-1440.webp",
+          "sha256": "8b83e41a7bab9042403eef35aa38051f627c5872f4d16ecd00b4536ee7df8eb2",
+          "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/usadba-platova/regional-cover-1-640.webp": "83eed231ec9b3323db1a6577a70ed8353b7055121e0eefe7e2cf02e7c88d1d31",
+            "assets/images/newbuilds/usadba-platova/regional-cover-1-960.webp": "2b1fda8cab2f5c3edca1e4eef505e35cc041d91626785c7758ffb0d20e8a22c9",
+            "assets/images/newbuilds/usadba-platova/regional-cover-1-1440.webp": "8b83e41a7bab9042403eef35aa38051f627c5872f4d16ecd00b4536ee7df8eb2"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -12268,7 +13503,8 @@
         "sourceUrl": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-lebed-novocherkassk",
@@ -12469,7 +13705,13 @@
         "sourceUrl": "https://lebedhouse.ru/",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_quality",
+        "checkedAt": "2026-12-14",
+        "note": "Обложка показывает лифт; новый официальный кандидат — портрет перед домом. Подходящий общий вид комплекса не подтверждён."
+      }
     },
     {
       "id": "regional-imperiya-bataysk",
@@ -12551,7 +13793,13 @@
         "konkrit"
       ],
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-tochka-bataysk",
@@ -12630,7 +13878,13 @@
       },
       "description": "24-этажный жилой дом в центральной части Батайска с закрытой территорией. Официальный сайт представляет варианты планировок и адрес проекта. Срок ввода уточняется по актуальной декларации.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-blizkiy-bataysk",
@@ -12775,7 +14029,21 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "8a0d59e4a749e5cdf7e4a991abaa036ed91455b475b1a9a957b9b0a17dfb59e7",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "blizkiy-bataysk",
+          "imageSrc": "assets/images/newbuilds/blizkiy-bataysk/regional-phase5-1-663.webp",
+          "sha256": "90de0a80e88273a807db1d2c1e2f6ca6cd66e730564d3f18c804372345b45b36",
+          "sourcePage": "https://www.zhk-blizkiy.com/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/blizkiy-bataysk/regional-phase5-1-640.webp": "386d5bba18a6e5f28278a31829a7eef50256d498dff87be7ed61c33de1c8455a",
+            "assets/images/newbuilds/blizkiy-bataysk/regional-phase5-1-663.webp": "90de0a80e88273a807db1d2c1e2f6ca6cd66e730564d3f18c804372345b45b36"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -12844,7 +14112,8 @@
         "sourceUrl": "https://www.zhk-blizkiy.com/",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-komsomolskiy-bataysk",
@@ -12908,7 +14177,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "3ae94f472a8923fac81d6ace399819c07d02357527a1045973d66e15b56ef1f0",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "komsomolskiy-bataysk",
+          "imageSrc": "assets/images/newbuilds/komsomolskiy-bataysk/regional-cover-1-1440.webp",
+          "sha256": "2e642f1cf9c0751b0d9b41cec7ddcc868db5d6e509c0bf24caefc34f4603835f",
+          "sourcePage": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/komsomolskiy-bataysk/regional-cover-1-640.webp": "9a089957d2a3cdc8f80ec8ab6f4a986d0520e74a781da4a35bf443662f83eca2",
+            "assets/images/newbuilds/komsomolskiy-bataysk/regional-cover-1-960.webp": "309bee3719d4ccb2aa2af96b826d1c892ceddaec637b58e62076e1b23572a8e1",
+            "assets/images/newbuilds/komsomolskiy-bataysk/regional-cover-1-1440.webp": "2e642f1cf9c0751b0d9b41cec7ddcc868db5d6e509c0bf24caefc34f4603835f"
+          }
+        }
       },
       "price": {
         "value": null,
@@ -12972,7 +14256,8 @@
       },
       "description": "Жилой комплекс Юг-Строй в Батайске. На официальной странице представлены планировки квартир, варианты отделки и фотографии комплекса. Состояние и срок уточняются для выбранного корпуса.",
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-dom-roz-azov",
@@ -13056,7 +14341,13 @@
         "sourceUrl": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-leningradskiy-azov",
@@ -13136,7 +14427,13 @@
         "leningradskiy-azov"
       ],
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-molodezhny-volgodonsk",
@@ -13233,7 +14530,13 @@
         "sourceUrl": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-korolev-kamensk",
@@ -13319,7 +14622,13 @@
         "sourceUrl": "https://korolev1a.ru/",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-edinstvo-taganrog",
@@ -13399,7 +14708,13 @@
         "edinstvo-taganrog"
       ],
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-mayak-taganrog",
@@ -13482,7 +14797,13 @@
         "yugzhilstroy"
       ],
       "deadline": "Уточняется",
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "aksay-samotsvety",
@@ -13572,7 +14893,13 @@
         "sourceUrl": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/40962",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "aksay-atmosfera",
@@ -13662,7 +14989,13 @@
         "sourceUrl": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
         "checkedAt": "2026-12-14"
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "aksay-novyy",
@@ -13844,7 +15177,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "24048e51bf944217f97143c648bf9a139b644fbf5525d649fa2bb8b6dfee86ec",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "avia-park-bataysk",
+          "imageSrc": "assets/images/newbuilds/avia-park-bataysk/regional-phase2-2-1000.webp",
+          "sha256": "13d693afea6bbe578542d9ce5a4d26bf3170258ab1b9a486f59c64066b14f6bf",
+          "sourcePage": "https://ugstroy.info/insale/zhk-avia-park.html",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/avia-park-bataysk/regional-phase2-2-640.webp": "97915116ce2ac9ba6bcbb5aea35f7f1adbbf2e715ed920b72333c619d95aaf69",
+            "assets/images/newbuilds/avia-park-bataysk/regional-phase2-2-960.webp": "e6bc2206c6d3d66fd25dbeea6c6c4075422d1a5df40714796a252d853e62967c",
+            "assets/images/newbuilds/avia-park-bataysk/regional-phase2-2-1000.webp": "13d693afea6bbe578542d9ce5a4d26bf3170258ab1b9a486f59c64066b14f6bf"
+          }
+        }
       },
       "features": [],
       "areas": {
@@ -13909,7 +15257,8 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-uyut-novocherkassk",
@@ -13993,7 +15342,13 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-bogatyr-kamensk",
@@ -14077,7 +15432,13 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-smarpolet-2",
@@ -14192,7 +15553,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "a8838737cb99fa61d4d2f79987cae6e2f9d96bc095a5ade7f76136185d33456f",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "smarpolet-2",
+          "imageSrc": "assets/images/newbuilds/smarpolet-2/regional-phase2-1-1440.webp",
+          "sha256": "a99de3cb82589602592ce86d879b4fd4f2af83b33974ada312b3027fcfa85f24",
+          "sourcePage": "https://poletsmart.ru/",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/smarpolet-2/regional-phase2-1-640.webp": "3f5cc294a556031435f60b9e845efd8d77e719c440cce2af60554878ec6b65a4",
+            "assets/images/newbuilds/smarpolet-2/regional-phase2-1-960.webp": "727ae880e6de05147efb291f2386a69df8e150c7aff195581937a09a792bda77",
+            "assets/images/newbuilds/smarpolet-2/regional-phase2-1-1440.webp": "a99de3cb82589602592ce86d879b4fd4f2af83b33974ada312b3027fcfa85f24"
+          }
+        }
       },
       "features": [],
       "areas": {
@@ -14258,7 +15634,8 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-svoboda",
@@ -14373,7 +15750,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "65bd3d0b2075d515cf119e465fd64731652609e4679eb7af88938c8dbabcc08d",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "svoboda",
+          "imageSrc": "assets/images/newbuilds/svoboda/regional-phase2-1-1440.webp",
+          "sha256": "d4258227f77906e92c962d2d2a627c89e77a8cad2c0f06adab8b6deb7ce9eb87",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/svoboda/regional-phase2-1-640.webp": "c4d32c3939d2a435220ef63fc7d8769e4e8b8195fb6a3cd3973e99c08b7cf2c8",
+            "assets/images/newbuilds/svoboda/regional-phase2-1-960.webp": "febea964ae5ae4e8a536b674e93590aada73176cc1ec4c5bc87fa03ca0712836",
+            "assets/images/newbuilds/svoboda/regional-phase2-1-1440.webp": "d4258227f77906e92c962d2d2a627c89e77a8cad2c0f06adab8b6deb7ce9eb87"
+          }
+        }
       },
       "features": [],
       "areas": {
@@ -14439,7 +15831,8 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-klubny-dom-mechnikova",
@@ -14554,7 +15947,22 @@
         "source_type": "official",
         "checkedAt": "2026-12-14",
         "sha256": "50c9df9cce3922d32329d8e0fa463482e20250c50cc095d327daf79c1d7221ad",
-        "type": "cover"
+        "type": "cover",
+        "publicationReview": {
+          "status": "approved",
+          "checkedAt": "2026-12-14",
+          "projectSlug": "klubny-dom-mechnikova",
+          "imageSrc": "assets/images/newbuilds/klubny-dom-mechnikova/regional-phase2-1-1440.webp",
+          "sha256": "1734742efa4b926ff4a46cda667db375cdcc8e79d45a784d15b88d68870a0915",
+          "sourcePage": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova",
+          "rightsBasis": "official_project_material",
+          "note": "Официальный материал проекта; привязка и визуальное качество проверены, без водяного знака. Не является подтверждением отдельной лицензии правообладателя.",
+          "variantHashes": {
+            "assets/images/newbuilds/klubny-dom-mechnikova/regional-phase2-1-640.webp": "7fc7743da6ad8f0a1afb314aadfd82b61333d4762e07cc3816313aec9505aa74",
+            "assets/images/newbuilds/klubny-dom-mechnikova/regional-phase2-1-960.webp": "2280f7ddcdc4992d044660df872bcb3b7af8c702f78da470a0c9ac29c253ee1a",
+            "assets/images/newbuilds/klubny-dom-mechnikova/regional-phase2-1-1440.webp": "1734742efa4b926ff4a46cda667db375cdcc8e79d45a784d15b88d68870a0915"
+          }
+        }
       },
       "features": [],
       "areas": {
@@ -14617,7 +16025,8 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true
     },
     {
       "id": "regional-oktyabrskiy-novocherkassk",
@@ -14696,7 +16105,13 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     },
     {
       "id": "regional-krasnyy-bataysk",
@@ -14779,7 +16194,13 @@
           "floorplans"
         ]
       },
-      "legacyFactCandidates": {}
+      "legacyFactCandidates": {},
+      "legacyPublished": true,
+      "publicationHold": {
+        "reason": "cover_missing",
+        "checkedAt": "2026-12-14",
+        "note": "Корректную обложку пока не удалось получить."
+      }
     }
   ],
   "sourceRepository": "https://github.com/ZuhraDomian/Domian",

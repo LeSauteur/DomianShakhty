@@ -6,6 +6,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -179,6 +181,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -354,6 +358,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -525,6 +531,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -731,6 +739,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -926,6 +936,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -1123,6 +1135,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -1320,6 +1334,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -1516,6 +1532,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -1690,6 +1708,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -1863,6 +1883,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -2058,6 +2080,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -2253,6 +2277,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -2450,6 +2476,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -2646,6 +2674,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -2842,6 +2872,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -2999,8 +3031,8 @@
       },
       "developerId": "alfastroyinvest",
       "legalDeveloperIds": [],
-      "cover": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/frame-freym/regional-cover-review-1440.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -3028,6 +3060,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -3200,6 +3234,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -3356,8 +3392,8 @@
       },
       "developerId": "alfastroyinvest",
       "legalDeveloperIds": [],
-      "cover": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
-      "images": 3,
+      "cover": "assets/images/newbuilds/botanika-botanika/regional-cover-review-960.webp",
+      "images": 4,
       "floorplans": 4,
       "sources": [
         {
@@ -3385,6 +3421,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -3559,6 +3597,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -3751,6 +3791,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -3937,6 +3979,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -4128,6 +4172,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -4315,6 +4361,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -4507,6 +4559,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -4698,6 +4756,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -4890,6 +4954,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5046,8 +5112,8 @@
       },
       "developerId": "neometria",
       "legalDeveloperIds": [],
-      "cover": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/1799/regional-cover-review-1440.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -5075,6 +5141,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5262,6 +5334,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5429,6 +5503,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5623,6 +5703,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5812,6 +5898,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -5999,6 +6091,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -6196,6 +6290,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -6386,6 +6486,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -6576,6 +6682,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -6743,6 +6851,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -6904,8 +7014,8 @@
       },
       "developerId": "yugstroyinvest",
       "legalDeveloperIds": [],
-      "cover": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/estet/regional-cover-genplan-1400.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -6933,6 +7043,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -7113,6 +7229,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -7308,6 +7426,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -7499,6 +7623,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -7687,6 +7817,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -7852,8 +7984,8 @@
       "legalDeveloperIds": [
         "manhetten"
       ],
-      "cover": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/regional-cover-candidate-0-1440.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -7881,6 +8013,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -8053,6 +8187,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -8247,6 +8387,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -8414,6 +8556,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -8581,6 +8725,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -8770,6 +8920,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -8961,6 +9117,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -9149,6 +9311,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -9313,8 +9477,8 @@
       "legalDeveloperIds": [
         "galaktika4"
       ],
-      "cover": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/sokolniki/regional-cover-review-1200.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -9342,6 +9506,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -9504,8 +9670,8 @@
       },
       "developerId": "inpk",
       "legalDeveloperIds": [],
-      "cover": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
-      "images": 0,
+      "cover": "assets/images/newbuilds/donskoy/regional-cover-review-1200.webp",
+      "images": 1,
       "floorplans": 0,
       "sources": [
         {
@@ -9532,6 +9698,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -9699,6 +9867,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -9889,6 +10059,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10074,6 +10250,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10258,6 +10440,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10450,6 +10634,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10617,6 +10803,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10784,6 +10972,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -10957,6 +11147,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -11124,6 +11316,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -11313,6 +11511,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -11501,6 +11705,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -11668,6 +11874,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -11863,6 +12071,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -12036,6 +12246,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -12209,6 +12421,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -12395,6 +12613,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -12564,6 +12784,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -12750,6 +12976,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -12940,6 +13172,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -13107,6 +13341,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -13262,6 +13498,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -13429,6 +13667,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "description"
@@ -13576,7 +13816,7 @@
         "kp3",
         "kp4"
       ],
-      "cover": "assets/images/newbuilds/grinside/cover-500.webp",
+      "cover": "assets/images/newbuilds/grinside/courtyard-01-1440.webp",
       "images": 3,
       "floorplans": 0,
       "sources": [
@@ -13604,6 +13844,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -13778,6 +14024,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -13939,6 +14187,12 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_source_unconfirmed",
+      "checkedAt": "2026-12-14",
+      "note": "Старая миниатюра из агрегатора или переданное изображение: права/качество для публикации не подтверждены. Требуется официальный материал или документированное разрешение."
+    },
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -14117,6 +14371,8 @@
     "inSource": true,
     "inTargetBefore": true,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "baseline_differs",
     "baselineDifferences": [
       "price",
@@ -14280,6 +14536,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14364,6 +14622,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14444,6 +14704,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14526,6 +14788,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14606,6 +14870,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14684,6 +14950,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14760,6 +15032,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14838,6 +15116,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14916,6 +15196,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -14996,6 +15278,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15078,6 +15362,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_quality",
+      "checkedAt": "2026-12-14",
+      "note": "Обложка показывает лифт; новый официальный кандидат — портрет перед домом. Подходящий общий вид комплекса не подтверждён."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15171,6 +15461,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15251,6 +15547,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15329,6 +15631,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15407,6 +15711,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15483,6 +15789,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15562,6 +15874,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15639,6 +15957,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15731,6 +16055,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15811,6 +16141,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15888,6 +16224,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -15967,6 +16309,12 @@
     "inSource": true,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "missing_in_target",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16096,6 +16444,12 @@
     "inSource": true,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "missing_in_target",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16225,6 +16579,8 @@
     "inSource": true,
     "inTargetBefore": false,
     "verified": false,
+    "published": false,
+    "publicationHold": null,
     "comparison": "missing_in_target",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16333,6 +16689,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16407,6 +16765,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16484,6 +16848,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16563,6 +16933,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16641,6 +17013,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16717,6 +17091,8 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": true,
+    "publicationHold": null,
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16792,6 +17168,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
@@ -16870,6 +17252,12 @@
     "inSource": false,
     "inTargetBefore": false,
     "verified": true,
+    "published": false,
+    "publicationHold": {
+      "reason": "cover_missing",
+      "checkedAt": "2026-12-14",
+      "note": "Корректную обложку пока не удалось получить."
+    },
     "comparison": "market_discovery",
     "baselineDifferences": [],
     "changesFromTarget": [
