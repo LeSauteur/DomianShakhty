@@ -7514,7 +7514,6 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
 .regional-archive { border: 1px solid #cad5cd; padding: 22px; border-radius: 20px; }
 .regional-archive summary { font-size: 1.15rem; font-weight: 650; cursor: pointer; }
 .regional-archive li { margin: 12px 0; }
-.regional-no-photo { display: flex; align-items: center; justify-content: center; min-height: 260px; background: #e8eee8; color: #3a5146; padding: 30px; text-align: center; }
 .regional-developer { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; align-items: center; }
 .regional-developer picture img { max-height: 160px; object-fit: contain; }
 .regional-developers-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }

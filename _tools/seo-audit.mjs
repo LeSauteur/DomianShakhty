@@ -4,6 +4,7 @@ import path from "node:path";
 import process from "node:process";
 import { validateLegacyRedirects } from "../src/legacy-redirects.mjs";
 import { EVENING_HOME_PATH } from "../src/evening-home.mjs";
+import { reviewNewbuilds, publishedNewbuilds, isPublishedNewbuild, developerPath } from '../src/newbuilds.mjs';
 
 const root = path.resolve(process.cwd(), "dist");
 const config = JSON.parse(fs.readFileSync(path.resolve("site.config.json"), "utf8"));
@@ -11,7 +12,8 @@ const base = new URL(config.productionOrigin).pathname.replace(/\/$/u, "");
 const htmlFiles = [];
 const toolsByPath = new Map(propertyToolPages.map(page => [page.path, page]));
 const newbuilds = JSON.parse(fs.readFileSync('src/data/newbuilds.json', 'utf8'));
-const reviewPages = newbuilds.items.filter(item => item.verified !== true && item.legacyPublished).map(item => `newbuilds/${item.slug}.html`);
+const developers = JSON.parse(fs.readFileSync('src/data/developers.json', 'utf8'));
+const reviewPages = [...reviewNewbuilds(newbuilds).map(item => `newbuilds/${item.slug}.html`), ...developers.items.filter(d => d.verified && !publishedNewbuilds(newbuilds).some(i => i.developerId === d.id)).map(developerPath)];
 const technicalPages = ["404.html", "thanks.html", EVENING_HOME_PATH, ...reviewPages, ...propertyToolPages.filter(page => page.noindex).map(page => page.path)];
 const verificationFiles = new Set([config.googleVerification?.file, config.yandexVerification?.file].filter(Boolean));
 
@@ -121,7 +123,7 @@ for (const file of htmlFiles) {
   if (!html.includes(`<meta property="og:url" content="${canonical}">`)) failures.push(`${relative}: incorrect og:url`);
   const listingItem = inventoryByPath.get(relative);
   const promoMeta = listingItem ? fs.readdirSync(path.join(root, 'assets/promo', listingItem.id)).find(version => fs.existsSync(path.join(root, 'assets/promo', listingItem.id, version, 'manifest.json'))) : null;
-  const project = newbuilds.items.find(item => item.verified === true && relative === `newbuilds/${item.slug}.html`);
+  const project = newbuilds.items.find(item => isPublishedNewbuild(item) && relative === `newbuilds/${item.slug}.html`);
   const ogImage = listingItem ? `assets/promo/${listingItem.id}/${promoMeta}/post.png` : relative === EVENING_HOME_PATH ? "assets/images/editorial/house-dark-cta-1440.webp" : (project?.cover?.src || toolsByPath.get(relative)?.ogImage || "assets/images/og.png");
   if (!html.includes(`<meta property="og:image" content="${config.productionOrigin}/${ogImage}">`)) failures.push(`${relative}: incorrect og:image`);
   if (/prelaunch|demo|data:,/iu.test(html)) failures.push(`${relative}: launch placeholder in HTML`);

@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "slug": "estet",
+      "key": "cover-genplan",
+      "role": "cover",
+      "url": "https://estetkvartal.ru/assets/templates/pervyj/img/genplan-1400.jpg?v=1778062414",
+      "sourcePage": "https://estetkvartal.ru/",
+      "sourceType": "official",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14",
+      "alt": "Эстет — генеральный план комплекса"
+    }
+  ]
+}

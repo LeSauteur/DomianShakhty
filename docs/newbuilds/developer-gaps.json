@@ -8,9 +8,6 @@
       "siyanie",
       "smartpolet",
       "estet",
-      "zhk-krasnyy-aksay-rostov",
-      "persona",
-      "61-kvartal",
       "smarpolet-2"
     ],
     "legalEntities": [],
@@ -48,8 +45,7 @@
       "donskoy-arbat",
       "donskoy-arbat-2",
       "kristall-2",
-      "legenda-rostova",
-      "serdce-rostova-2"
+      "legenda-rostova"
     ],
     "legalEntities": [],
     "missing": [
@@ -446,11 +442,7 @@
   {
     "id": "anastasia",
     "name": "СК Анастасия",
-    "projects": [
-      "bulgakov",
-      "luna",
-      "palmira-2-0"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -478,7 +470,6 @@
     "id": "fortcity",
     "name": "ФОРТСИТИ / ГК ФОРТ",
     "projects": [
-      "mechta",
       "ataman-novocherkassk"
     ],
     "legalEntities": [],
@@ -559,9 +550,7 @@
   {
     "id": "lebed",
     "name": "СЗ ЖК Лебедь",
-    "projects": [
-      "lebed-novocherkassk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "lebed",
@@ -611,9 +600,7 @@
   {
     "id": "konkrit",
     "name": "СЗ Конкрит",
-    "projects": [
-      "imperiya-bataysk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "konkrit",
@@ -661,9 +648,7 @@
   {
     "id": "zapadny-park",
     "name": "СЗ Западный парк",
-    "projects": [
-      "tochka-bataysk"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -749,7 +734,6 @@
     "id": "smu1",
     "name": "СМУ1 Ростов",
     "projects": [
-      "zhk-belyy-angel-rostov",
       "tekuchev"
     ],
     "legalEntities": [],
@@ -807,9 +791,7 @@
   {
     "id": "su5aksay",
     "name": "СУ-5 Аксай",
-    "projects": [
-      "aksay-samotsvety"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "su5aksay",
@@ -859,9 +841,7 @@
   {
     "id": "ava-aksay",
     "name": "СЗ АВА",
-    "projects": [
-      "aksay-atmosfera"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "ava-aksay",
@@ -911,9 +891,7 @@
   {
     "id": "ds-group",
     "name": "СЗ ДС ГРУПП",
-    "projects": [
-      "dom-roz-azov"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "ds-group",
@@ -963,9 +941,7 @@
   {
     "id": "leningradskiy-azov",
     "name": "СЗ ЖК Ленинградский",
-    "projects": [
-      "leningradskiy-azov"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "leningradskiy-azov",
@@ -1015,9 +991,7 @@
   {
     "id": "stroyproekt-vostok",
     "name": "СЗ Стройпроект-Восток",
-    "projects": [
-      "molodezhny-volgodonsk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stroyproekt-vostok",
@@ -1067,9 +1041,7 @@
   {
     "id": "mir-kamensk",
     "name": "СЗ Мир",
-    "projects": [
-      "korolev-kamensk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "mir-kamensk",
@@ -1117,9 +1089,7 @@
   {
     "id": "edinstvo-taganrog",
     "name": "СЗ Единство (Таганрог)",
-    "projects": [
-      "edinstvo-taganrog"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "edinstvo-taganrog",
@@ -1169,9 +1139,7 @@
   {
     "id": "yugzhilstroy",
     "name": "СЗ Югжилстрой",
-    "projects": [
-      "mayak-taganrog"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "yugzhilstroy",
@@ -1222,7 +1190,6 @@
     "id": "nosta",
     "name": "ГК НОСТА",
     "projects": [
-      "sosedi",
       "manhetten-2-0-novaya-vysota"
     ],
     "legalEntities": [
@@ -1298,9 +1265,7 @@
   {
     "id": "maksimum",
     "name": "СК Максимум",
-    "projects": [
-      "orion"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -1324,9 +1289,7 @@
   {
     "id": "maksimum-2",
     "name": "СЗ Максимум 2",
-    "projects": [
-      "park-pleven"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "maksimum2",
@@ -1370,9 +1333,7 @@
   {
     "id": "alyance",
     "name": "Альянс Групп",
-    "projects": [
-      "rivera"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -1396,12 +1357,7 @@
   {
     "id": "yugspecstroy",
     "name": "ЮгСпецСтрой",
-    "projects": [
-      "truda-12-3",
-      "vishnevyy-sad",
-      "teatral",
-      "eko-kvartal-novyy-gorizont"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stroy-yug",
@@ -1446,10 +1402,7 @@
   {
     "id": "tochki",
     "name": "Точки",
-    "projects": [
-      "v53",
-      "vysotka"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -1473,9 +1426,7 @@
   {
     "id": "fenix-aksay",
     "name": "СЗ Феникс",
-    "projects": [
-      "yantarnyy"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "fenix",
@@ -1589,9 +1540,7 @@
   {
     "id": "sk-rds",
     "name": "СЗ СК-РДС",
-    "projects": [
-      "regata"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "sk-rds",
@@ -1635,9 +1584,7 @@
   {
     "id": "tochno",
     "name": "ГК ТОЧНО",
-    "projects": [
-      "stolicyno"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stolicyno",
@@ -1680,9 +1627,7 @@
   {
     "id": "vertol",
     "name": "Вертол-Девелопмент",
-    "projects": [
-      "aviator"
-    ],
+    "projects": [],
     "legalEntities": [],
     "missing": [
       "logo",
@@ -1732,9 +1677,7 @@
   {
     "id": "gradstroy-azov",
     "name": "СЗ Градстрой (Азовград)",
-    "projects": [
-      "azov-grad"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "gradstroy",
@@ -1824,9 +1767,7 @@
   {
     "id": "stroygarant-novocherkassk",
     "name": "СЗ Стройгарант (Новочеркасск)",
-    "projects": [
-      "uyut-novocherkassk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stroygarant-novocherkassk",
@@ -1870,9 +1811,7 @@
   {
     "id": "su5-kamensk",
     "name": "СЗ СУ-5 Каменск",
-    "projects": [
-      "bogatyr-kamensk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "su5-kamensk",
@@ -1916,9 +1855,7 @@
   {
     "id": "stroy-don-bataysk",
     "name": "СЗ СтройДон",
-    "projects": [
-      "vysota"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stroydon",
@@ -1965,8 +1902,7 @@
     "id": "sokol",
     "name": "ГК Сокол",
     "projects": [
-      "sokolniki",
-      "sokol-grad"
+      "sokolniki"
     ],
     "legalEntities": [
       {
@@ -2013,9 +1949,7 @@
   {
     "id": "stroystandart-novocherkassk",
     "name": "СЗ Стройстандарт",
-    "projects": [
-      "oktyabrskiy-novocherkassk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "stroystandart",
@@ -2061,9 +1995,7 @@
   {
     "id": "donyug-bataysk",
     "name": "СЗ Донюг",
-    "projects": [
-      "krasnyy-bataysk"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "donyug",
@@ -2136,9 +2068,7 @@
   {
     "id": "teatralstroy",
     "name": "СЗ ТеатралСтрой",
-    "projects": [
-      "proyavlenie"
-    ],
+    "projects": [],
     "legalEntities": [
       {
         "id": "teatralstroy",

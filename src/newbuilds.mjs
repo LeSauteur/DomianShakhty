@@ -1,7 +1,24 @@
 // Publication and availability are independent. Missing verification fails closed.
 export const constructionLabels = Object.freeze({ building: 'Строится', ready: 'Сдан', mixed: 'Есть сданные и строящиеся корпуса', suspended: 'Строительство приостановлено', cancelled: 'Проект отменён', unknown: 'Статус уточняется' });
 export const salesLabels = Object.freeze({ confirmed: 'Продажи от застройщика подтверждены', unknown: 'Наличие уточняется', completed: 'Продажи завершены', secondary_only: 'Только вторичный рынок' });
-export const isPublishedNewbuild = item => item.verified === true;
+const validHttpUrl = value => { try { return ['http:', 'https:'].includes(new URL(value).protocol); } catch { return false; } };
+// Fact verification is retained when visual material is missing. Approval belongs
+// to this exact local image, not merely to a project or a nonempty cover field.
+export const hasApprovedCover = item => {
+  const c = item.cover, r = c?.publicationReview;
+  return !!(c && r?.status === 'approved' && r.imageSrc === c.src &&
+    r.projectSlug === item.slug && /^\d{4}-\d{2}-\d{2}$/.test(r.checkedAt || '') &&
+    /^[a-f0-9]{64}$/.test(r.sha256 || '') &&
+    c.src?.startsWith(`assets/images/newbuilds/${item.slug}/`) && c.src.endsWith('.webp') && !c.src.includes('..') &&
+    c.width >= 640 && c.height >= 360 && c.alt?.trim() &&
+    c.srcset?.length && c.srcset.some(v => v.src === c.src) &&
+    c.srcset.every(v => v.src.startsWith(`assets/images/newbuilds/${item.slug}/`) && !v.src.includes('..') && v.src.endsWith('.webp') && /^[a-f0-9]{64}$/.test(r.variantHashes?.[v.src] || '')) &&
+    validHttpUrl(c.source_url) && validHttpUrl(r.sourcePage) &&
+    ((c.source_type === 'official' && r.rightsBasis === 'official_project_material') ||
+     (r.rightsBasis === 'documented_permission' && validHttpUrl(r.permissionUrl))));
+};
+export const isPublishedNewbuild = item => item.verified === true && hasApprovedCover(item);
+export const reviewNewbuilds = catalog => (catalog?.items || []).filter(i => !isPublishedNewbuild(i) && i.legacyPublished === true);
 export const isActiveNewbuild = item => isPublishedNewbuild(item) && !['completed', 'secondary_only'].includes(item.sales?.status) && !['suspended', 'cancelled'].includes(item.construction?.status);
 export const publishedNewbuilds = catalog => (catalog?.items || []).filter(isPublishedNewbuild);
 export const activeNewbuilds = catalog => (catalog?.items || []).filter(isActiveNewbuild);
