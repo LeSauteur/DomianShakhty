@@ -214,7 +214,7 @@ test("public output omits removed social channels and uses the updated review st
     assert.doesNotMatch(contents, /instagram|instagram\.com/iu, file);
     assert.doesNotMatch(contents, /Требует проверки/iu, file);
   }
-  assert.match(read("newbuilds.html"), /Актуализируется/u);
+  assert.match(read("newbuilds.html"), /Наличие уточняется/u);
 });
 
 test("team page keeps the owner first and publishes both agent profiles", () => {

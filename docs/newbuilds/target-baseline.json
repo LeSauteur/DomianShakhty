@@ -1,0 +1,4029 @@
+{
+  "commit": "ff9bfa24d24973c79624977d7081ce3d567cd093",
+  "checkedAt": "2026-12-14",
+  "itemCount": 78,
+  "items": [
+    {
+      "id": "newbuild-001",
+      "slug": "dvizhenie-61",
+      "title": "Движение 61",
+      "city": "Ростов-на-Дону",
+      "district": "Первомайский район, пр-т Шолохова",
+      "address": "Первомайский район, пр-т Шолохова",
+      "developer": "ЮгСтройИнвест",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Движение 61 — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ЮгСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://dvizhenie61.ru/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://dvizhenie61.ru/",
+          "domain": "dvizhenie61.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/dvizhenie-61/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-002",
+      "slug": "levoberezhe",
+      "title": "Левобережье",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Левобережная, 6/6",
+      "developer": "ЮгСтройИнвест",
+      "class": null,
+      "status": "Строительство завершено; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Левобережье — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строительство завершено; квартиры в продаже. Застройщик: ЮгСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://levoberezhe.ru/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://levoberezhe.ru/",
+          "domain": "levoberezhe.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 90,
+        "missing": [
+          "gallery_3"
+        ]
+      },
+      "cover": "assets/images/newbuilds/levoberezhe/cover-1440.webp",
+      "imageCount": 2,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-003",
+      "slug": "siyanie",
+      "title": "Сияние (Ростов-на-Дону)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пр-кт Шолохова",
+      "developer": "ЮгСтройИнвест",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Сияние (Ростов-на-Дону) — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ЮгСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://kvartal-siyanie.ru/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://kvartal-siyanie.ru/",
+          "domain": "kvartal-siyanie.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/siyanie/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-004",
+      "slug": "smartpolet",
+      "title": "Умный квартал «Смартполет»",
+      "city": "Ростов-на-Дону",
+      "district": "Первомайский район",
+      "address": "Ростов-на-Дону, ул. Берберовская",
+      "developer": "ГК «ЮгСтройИнвест»",
+      "class": "комфорт+",
+      "status": "Строится; продажи открыты",
+      "deadline": "Уточняется по литеру",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": 31.3,
+        "max": 84.9,
+        "unit": "m2"
+      },
+      "features": [
+        "закрытые дворы",
+        "детский сад",
+        "сквер",
+        "умные технологии"
+      ],
+      "description": "Умный квартал «Смартполет» — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; продажи открыты. Застройщик: ГК «ЮгСтройИнвест». Особенности: закрытые дворы, детский сад, сквер, умные технологии. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://poletsmart.ru/",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://poletsmart.ru/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://poletsmart.ru/stroyashhiesya-obekty/klaster-1/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://poletsmart.ru/stroyashhiesya-obekty/klaster-3/",
+          "domain": "poletsmart.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/smartpolet/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-005",
+      "slug": "oktyabr-park",
+      "title": "Октябрь Парк",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, территория в границах пер. Элеваторного, пер. Нефтяного и ул. Таганрогской",
+      "developer": "СЗ «Ростовстрой-Дон» (ССК)",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "IV квартал 2026",
+      "price": {
+        "value": 2900000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная стоимость студии на официальном сайте проекта на дату проверки."
+      },
+      "areas": {
+        "min": 18.57,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [
+        "закрытая территория",
+        "школа",
+        "детские сады",
+        "паркинг"
+      ],
+      "description": "Октябрь Парк — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: СЗ «Ростовстрой-Дон» (ССК). Особенности: закрытая территория, школа, детские сады, паркинг. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://www.ssk-oktyabr-park.ru/",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://www.ssk-oktyabr-park.ru/",
+          "domain": "ssk-oktyabr-park.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://apiv2.sskuban.ru/storage/4372/%D0%A2%D0%B0%D0%B3%D0%B0%D0%BD%D1%80%D0%BE%D0%B3%D1%81%D0%BA%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B7.-1.1%2C-%D0%BF%D0%BE%D0%B7.-1.2.pdf",
+          "domain": "apiv2.sskuban.ru",
+          "type": "official_document",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/oktyabr-park/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-006",
+      "slug": "royal-towers",
+      "title": "РОЯЛ ТАУЭРС",
+      "city": "Ростов-на-Дону",
+      "district": "Железнодорожный район",
+      "address": "Ростов-на-Дону, ул. Привокзальная, 9",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "I квартал 2027",
+      "price": {
+        "value": 3789450,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость доступной студии в официальном подборе квартир на дату проверки."
+      },
+      "areas": {
+        "min": 24,
+        "max": 72,
+        "unit": "m2"
+      },
+      "features": [
+        "закрытый двор",
+        "подземный паркинг",
+        "торговый центр",
+        "воркаут-зона"
+      ],
+      "description": "РОЯЛ ТАУЭРС — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ГК «МСК». Особенности: закрытый двор, подземный паркинг, торговый центр, воркаут-зона. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/zhk-royal-towers",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/zhk-royal-towers-studii",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/royal-towers/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-007",
+      "slug": "four-premiers",
+      "title": "ФОР ПРЕМЬЕРС",
+      "city": "Ростов-на-Дону",
+      "district": "Ленинский район",
+      "address": "Ростов-на-Дону, ул. Мечникова, 110Г",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Часть домов сдана; строительство и продажи продолжаются",
+      "deadline": "По литерам: сдан и IV квартал 2028",
+      "price": {
+        "value": 5859240,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 35,
+        "max": 110,
+        "unit": "m2"
+      },
+      "features": [
+        "фитнес-зал",
+        "кафе",
+        "подземный паркинг",
+        "обзорная площадка"
+      ],
+      "description": "ФОР ПРЕМЬЕРС — жилой комплекс: Ростов-на-Дону. Заявленный статус: Часть домов сдана; строительство и продажи продолжаются. Застройщик: ГК «МСК». Особенности: фитнес-зал, кафе, подземный паркинг, обзорная площадка. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/four-premiers",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/four-premiers",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=four-premiers",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/four-premiers/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-008",
+      "slug": "akvatoriya",
+      "title": "Акватория",
+      "city": "Ростов-на-Дону",
+      "district": "Ворошиловский район",
+      "address": "Ростов-на-Дону, пр-т Космонавтов, 1В",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 3356700,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость студии в официальном подборе квартир на дату проверки."
+      },
+      "areas": {
+        "min": 16.6,
+        "max": 77,
+        "unit": "m2"
+      },
+      "features": [
+        "закрытый двор",
+        "подземный паркинг",
+        "вид на водохранилище",
+        "магазины в доме"
+      ],
+      "description": "Акватория — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: ГК «МСК». Особенности: закрытый двор, подземный паркинг, вид на водохранилище, магазины в доме. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/aquatoria",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/aquatoria",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/aquatoria",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/akvatoriya/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-009",
+      "slug": "gorod-u-reki",
+      "title": "Город у реки",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. 23-я Линия, 54",
+      "developer": "Московская строительная компания",
+      "class": "комфорт+",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": 29,
+        "max": 78,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Город у реки — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: Московская строительная компания. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/gorod-u-reki",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/gorod-u-reki",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/gorod-u-reki/cover-1422.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-010",
+      "slug": "green-park",
+      "title": "Грин Парк",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Раздорская, 2А",
+      "developer": "Московская строительная компания",
+      "class": "комфорт",
+      "status": "Сдан",
+      "deadline": "2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Грин Парк — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан. Застройщик: Московская строительная компания. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/green-park",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/green-park",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/green-park/cover-1422.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-011",
+      "slug": "donskoy-arbat",
+      "title": "ДОНСКОЙ АРБАТ",
+      "city": "Ростов-на-Дону",
+      "district": "Кировский район",
+      "address": "Ростов-на-Дону, пр-т Кировский, 89",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 6006000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 27,
+        "max": 77,
+        "unit": "m2"
+      },
+      "features": [
+        "центр города",
+        "благоустроенные дворы",
+        "многоуровневые паркинги",
+        "коммерческие помещения"
+      ],
+      "description": "ДОНСКОЙ АРБАТ — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: ГК «МСК». Особенности: центр города, благоустроенные дворы, многоуровневые паркинги, коммерческие помещения. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/donskoi-arbat",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/donskoi-arbat",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=donskoi-arbat",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/donskoy-arbat/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-012",
+      "slug": "donskoy-arbat-2",
+      "title": "ДОНСКОЙ АРБАТ 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр-т Кировский, 89А",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III квартал 2026",
+      "price": {
+        "value": 4160500,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 28,
+        "max": 77,
+        "unit": "m2"
+      },
+      "features": [
+        "центр города",
+        "благоустроенная территория",
+        "коммерческие помещения",
+        "закрытая территория"
+      ],
+      "description": "ДОНСКОЙ АРБАТ 2 — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ГК «МСК». Особенности: центр города, благоустроенная территория, коммерческие помещения, закрытая территория. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/donskoi-arbat2",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=donskoi-arbat2",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/donskoy-arbat-2/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-013",
+      "slug": "kristall-2",
+      "title": "КРИСТАЛЛ-2",
+      "city": "Ростов-на-Дону",
+      "district": "Кировский район",
+      "address": "Ростов-на-Дону, пр-т Ворошиловский, 82/4",
+      "developer": "ГК «МСК»",
+      "class": "бизнес",
+      "status": "Сдан; наличие квартир уточняется",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": 58,
+        "max": 76,
+        "unit": "m2"
+      },
+      "features": [
+        "подземный паркинг",
+        "терраса на стилобате",
+        "коммерческие помещения",
+        "центр города"
+      ],
+      "description": "КРИСТАЛЛ-2 — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; наличие квартир уточняется. Застройщик: ГК «МСК». Особенности: подземный паркинг, терраса на стилобате, коммерческие помещения, центр города. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/kristall2",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/kristall2",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats/kristall2",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/kristall-2/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-014",
+      "slug": "legenda-rostova",
+      "title": "ЛЕГЕНДА РОСТОВА",
+      "city": "Ростов-на-Дону",
+      "district": "Ворошиловский район",
+      "address": "Ростов-на-Дону, пр-т Михаила Нагибина, 40",
+      "developer": "ГК «МСК»",
+      "class": null,
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III квартал 2026",
+      "price": {
+        "value": 3463260,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная полная стоимость квартиры в официальном подборе по проекту на дату проверки."
+      },
+      "areas": {
+        "min": 23,
+        "max": 87,
+        "unit": "m2"
+      },
+      "features": [
+        "детский сад",
+        "подземный паркинг",
+        "футбольное поле",
+        "детские площадки"
+      ],
+      "description": "ЛЕГЕНДА РОСТОВА — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ГК «МСК». Особенности: детский сад, подземный паркинг, футбольное поле, детские площадки. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://msk-development.ru/projects/flats/legenda-rostova",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/legenda-rostova",
+          "domain": "msk-development.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://msk-development.ru/property/flats?project=legenda-rostova",
+          "domain": "msk-development.ru",
+          "type": "official_inventory",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/legenda-rostova/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-015",
+      "slug": "academia",
+      "title": "ACADEMIA",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр-т Стачки, 196",
+      "developer": "ГК «АльфаСтройИнвест»",
+      "class": "комфорт+",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "По этапам: II–IV кварталы 2028",
+      "price": {
+        "value": 5800000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная стоимость квартиры «от 5,8 млн ₽» на официальной странице застройщика на дату проверки."
+      },
+      "areas": {
+        "min": 33,
+        "max": 144,
+        "unit": "m2"
+      },
+      "features": [
+        "дворы без машин",
+        "подземный паркинг",
+        "коворкинг",
+        "закрытая территория"
+      ],
+      "description": "ACADEMIA — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ГК «АльфаСтройИнвест». Особенности: дворы без машин, подземный паркинг, коворкинг, закрытая территория. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://alfastroyinvest.com/zhk-academia/",
+      "checkedAt": "2026-07-16",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://alfastroyinvest.com/zhk-academia/",
+          "domain": "alfastroyinvest.com",
+          "type": "official_developer",
+          "checked_at": "2026-07-16"
+        },
+        {
+          "url": "https://academia-dom.ru/",
+          "domain": "academia-dom.ru",
+          "type": "official",
+          "checked_at": "2026-07-16"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/academia/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 3
+    },
+    {
+      "id": "newbuild-016",
+      "slug": "frame-freym",
+      "title": "Frame (Фрейм)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Зорге",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Frame (Фрейм) — жилой комплекс: Ростов-на-Дону. Указанный срок: 2027; текущий статус актуализируется. Застройщик: АльфаСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/frame-frejjm-12318/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/frame-freym/d033872d771d914b30bd7010642b09b2b40bd8d3-262.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-017",
+      "slug": "gray",
+      "title": "Грей (GRAY)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Маршала Жукова, 18",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 5500000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Минимальная опубликованная цена доступного типа квартиры; студии на официальной странице отмечены как распроданные."
+      },
+      "areas": {
+        "min": 33,
+        "max": 68,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Грей (GRAY) — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: АльфаСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://grayhome.ru/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://grayhome.ru/",
+          "domain": "grayhome.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/gray/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 2
+    },
+    {
+      "id": "newbuild-018",
+      "slug": "botanika-botanika",
+      "title": "Ботаника (Botanika)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Курская",
+      "developer": "АльфаСтройИнвест",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Ботаника (Botanika) — жилой комплекс: Ростов-на-Дону. Указанный срок: 2028; текущий статус актуализируется. Застройщик: АльфаСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/botanika-botanika-50419/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/botanika-botanika/686b30a823aab88106120cacc8104173adae581e-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-019",
+      "slug": "zapadnye-allei",
+      "title": "Западные Аллеи",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Маршала Жукова / ул. Ткачёва",
+      "developer": "ГК Доннефтестрой",
+      "class": "комфорт+",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Проект сдан",
+      "price": {
+        "value": 3500000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 23,
+        "max": 69.4,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Западные Аллеи — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: ГК Доннефтестрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zapadnye-allei",
+          "domain": "xn--d1acaqraferjjcw.xn--p1ai",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/zapadnye-allei/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-020",
+      "slug": "zvezda-stolicy-2",
+      "title": "Звезда столицы 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, жилой комплекс Звезда Столицы 2",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Звезда столицы 2 — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2028; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/zvezdy-stolicy-2-50445/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zvezda-stolicy-2/dc03587b12885e0c95ac83dec12d04936a629088-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-021",
+      "slug": "panorama-na-teatralnom",
+      "title": "Панорама на Театральном",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Театральный проспект, 62",
+      "developer": "ДонНефтеСтрой",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Панорама на Театральном — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2026; текущий статус актуализируется. Застройщик: ДонНефтеСтрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/panorama-na-teatralnom-50187/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/panorama-na-teatralnom/1474f43729b5b51d9ceeb7b758d28a52fa4ae0f9-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-022",
+      "slug": "prityazhenie",
+      "title": "Притяжение",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Советская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Притяжение — жилой комплекс: Ростов-на-Дону. Указанный срок: 3 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/prityazhenie-50068/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/prityazhenie/ea873aec5083a7ebe207df8e6c8958ba04c91ee2-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-023",
+      "slug": "flora",
+      "title": "Флора",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай, ул. Александра Невского",
+      "developer": "ДонНефтеСтрой",
+      "class": "комфорт+",
+      "status": null,
+      "deadline": "2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Флора — жилой комплекс: Аксай. Указанный срок: 2025; текущий статус актуализируется. Застройщик: ДонНефтеСтрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/flora-13792/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/flora/64d4cab6bebc13945f50041df302e5cd4677667f-318.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-024",
+      "slug": "bulgakov",
+      "title": "Булгаков",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Булгакова",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Булгаков — жилой комплекс: Батайск. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/bulgakov-16551/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/bulgakov/070b9151e17a20fa2698d2f34609529bf8edbacf-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-025",
+      "slug": "luna",
+      "title": "Луна",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. переулок Луначарского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Луна — жилой комплекс: Ростов-на-Дону. Указанный срок: 3 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/luna-16851/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/luna/2d916abe4ee1fb3cf2063a4f2d9f7a873dd32fa9-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-026",
+      "slug": "palmira-2-0",
+      "title": "Пальмира 2.0",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Ушинского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Пальмира 2.0 — жилой комплекс: Батайск. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/palmira-2-0-9381/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/palmira-2-0/42223f4d294913eaa028730072c7730a1ec2ede4-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-027",
+      "slug": "1799",
+      "title": "1799",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Сиверса",
+      "developer": "Неометрия",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "1799 — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Застройщик: Неометрия. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/jk-14632/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/1799/89fd7ffeae2ededfbbe31157c186989fceb2edc4-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-028",
+      "slug": "v53",
+      "title": "В53",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Воровского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "В53 — жилой комплекс: Батайск. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/v53-52484/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/v53/69816ad6d1e446dbcd3bbb3c5cbd1ab7a409798b-240.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-029",
+      "slug": "ilovayskiy",
+      "title": "Иловайский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Иловайская",
+      "developer": "Юг-Стройфорт",
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Иловайский — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2028; текущий статус актуализируется. Застройщик: Юг-Стройфорт. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ilovajjskijj-52409/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/ilovayskiy/468fa3cd6b10a57f6c6e04eecc4f4451fa9c5af5-240.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-030",
+      "slug": "yantarnyy",
+      "title": "Янтарный",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Янтарный — жилой комплекс: Аксай. Указанный срок: 4 кв. 2028; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/yantarnyjj-52293/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/yantarnyy/a4000af3d9cb62e4b79c7cb7fb419b7c16f909cf-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-031",
+      "slug": "azov-grad",
+      "title": "Азов Град",
+      "city": "Азов",
+      "district": null,
+      "address": "Азов, ул. Инзенская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "1 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Азов Град — жилой комплекс: Азов. Указанный срок: 1 кв. 2028; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/azov-grad-52101/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/azov-grad/829a14f2c49a68e543a80b861c0b0f5a19595f9f-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-032",
+      "slug": "truda-12-3",
+      "title": "Труда 12/3",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Труда",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Труда 12/3 — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2027; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/truda-12-3-51886/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/truda-12-3/889ad83594e645c0b03f8044943c185bded48dcc-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-033",
+      "slug": "pridone",
+      "title": "Придонье",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2028",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Придонье — жилой комплекс: Аксай. Указанный срок: 2 кв. 2028; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/pridone-51846/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/pridone/c7a2c21b2960e5f95e754a5eb69abab963da2088-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-034",
+      "slug": "vysota",
+      "title": "Высота",
+      "city": "Батайск",
+      "district": "Батайск, микрорайон Авиагородок",
+      "address": "Батайск, микрорайон Авиагородок",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Высота — жилой комплекс: Батайск. Указанный срок: 3 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vysota-51355/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/vysota/192d19e3e241b2c1a790935057a44547f4a827e5-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-035",
+      "slug": "vysotka",
+      "title": "Высотка",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Штахановского",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Высотка — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vysotka-51120/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/vysotka/25b42888175e22d15f736c1fe01ff84072748d7c-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-036",
+      "slug": "rezidencii-bereg",
+      "title": "Резиденции \"Берег\"",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Береговая, 16",
+      "developer": "НСК-Дон",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Резиденции \"Берег\" — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026; текущий статус актуализируется. Застройщик: НСК-Дон. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rezidencii-bereg-51049/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/rezidencii-bereg/111aa1a213f37d4ad86d1f2261d2274796bf5bc9-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-037",
+      "slug": "estet",
+      "title": "Эстет",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ЖК Эстет",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026 - 2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Эстет — жилой комплекс: Ростов-на-Дону. Указанный срок: 3 кв. 2026 - 2 кв. 2027; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ehstet-50877/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/estet/7dc0303f9e1ee7637137170b0009c57931485d10-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-038",
+      "slug": "aviator",
+      "title": "Авиатор",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Добровольского, 9",
+      "developer": "Вертол-Девелопмент",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Авиатор — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026; текущий статус актуализируется. Застройщик: Вертол-Девелопмент. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/aviator-50754/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/aviator/e07e59fa55457d7d8f871c3d6eb9c6ffa911b4d3-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-039",
+      "slug": "temp",
+      "title": "Темп",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026 - 4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Темп — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026 - 4 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/temp-50584/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/temp/dd7b0fc317a4a7ea067a5724c81387fbae05f95f-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-040",
+      "slug": "stolicyno",
+      "title": "Столицыно",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Аксай",
+      "developer": "ГК Точно",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Столицыно — жилой комплекс: Ростов-на-Дону. Указанный срок: 2026; текущий статус актуализируется. Застройщик: ГК Точно. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/stolicyno-50470/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/stolicyno/93646a3dd93beed5ca618c3fd35880ec1725e869-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-041",
+      "slug": "sosedi",
+      "title": "Соседи",
+      "city": "посёлок Темерницкий",
+      "district": null,
+      "address": "посёлок Темерницкий, ул. Ростовский бульвар",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026 - 1 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Соседи — жилой комплекс: посёлок Темерницкий. Указанный срок: 3 кв. 2026 - 1 кв. 2027, есть сданные; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sosedi-50453/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sosedi/673141827fe40c83e847934c65fc719c90b87d50-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-042",
+      "slug": "manhetten-2-0-novaya-vysota",
+      "title": "Манхэттен 2.0 Новая высота",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Шолохова",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Манхэттен 2.0 Новая высота — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2026; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mankhehtten-2-0-novaya-vysota-50452/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/manhetten-2-0-novaya-vysota/ec204fe6bfbfe2b065594d862bc9cdd42b8addb5-310.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-043",
+      "slug": "leventsovka-park",
+      "title": "Концепт-проект «Левенцовка Парк»",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "проспект Маршала Жукова",
+      "developer": "ТЭН девелопмент",
+      "class": null,
+      "status": "Строится; часть домов сдана",
+      "deadline": "III–IV кв. 2026; есть сданные дома",
+      "price": {
+        "value": 2821932,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 21.2,
+        "max": 58.4,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Концепт-проект «Левенцовка Парк» — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; часть домов сдана. Застройщик: ТЭН девелопмент. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://rostov.ten-stroy.ru/proekty/koncept-zhk-leventsovka-park/",
+          "domain": "rostov.ten-stroy.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/leventsovka-park/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-044",
+      "slug": "orion",
+      "title": "Орион",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Стачки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Орион — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2027, есть сданные; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/orion-50069/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/orion/e22584fab20ba01ad7bb88c8a9b2273b656c327e-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-045",
+      "slug": "rechnoy-zhemchug",
+      "title": "Речной Жемчуг",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Половинко",
+      "developer": "Твой дом",
+      "class": null,
+      "status": null,
+      "deadline": "2029",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Речной Жемчуг — жилой комплекс: Батайск. Указанный срок: 2029; текущий статус актуализируется. Застройщик: Твой дом. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rechnojj-zhemchug-17463/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/rechnoy-zhemchug/70c9c26314087715107569532104642a2c3f8f3a-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-046",
+      "slug": "dom-rezidenciya-sobranie",
+      "title": "ДОМ-РЕЗИДЕНЦИЯ \"СОБРАНИЕ\"",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Социалистическая, 118",
+      "developer": "ГК Альянс",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "ДОМ-РЕЗИДЕНЦИЯ \"СОБРАНИЕ\" — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026; текущий статус актуализируется. Застройщик: ГК Альянс. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/dom-rezidenciya-sobranie-17184/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/dom-rezidenciya-sobranie/f18c9a9d15e1d965a17dd7f70f6f13ea13775301-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-047",
+      "slug": "rivera",
+      "title": "Ривьера",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Донская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Ривьера — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2027; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/rivera-17150/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/rivera/c8877bb0ce45650e2d615a5908b9d785ec07d1d4-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-048",
+      "slug": "park-pleven",
+      "title": "Парк Плевен",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Стачки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Парк Плевен — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/park-pleven-16593/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/park-pleven/7b14a72eee335f829040a1af6493dc18d0631ac1-259.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-049",
+      "slug": "proyavlenie",
+      "title": "Проявление",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пер. Чувашский",
+      "developer": "Театралстрой",
+      "class": null,
+      "status": null,
+      "deadline": "4 кв. 2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Проявление — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2025; текущий статус актуализируется. Застройщик: Театралстрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/proyavlenie-16379/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/proyavlenie/fa7d6a6ec2dfaa644392c1863b96b7447c4dbd33-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-050",
+      "slug": "sokolniki",
+      "title": "Сокольники",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Ерёменко",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026 - 4 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Сокольники — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026 - 4 кв. 2027; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sokolniki-15802/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sokolniki/b0597f458b973191626e6a12ff28c682de0a0a27-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-051",
+      "slug": "donskoy",
+      "title": "Донской",
+      "city": "посёлок Койсуг",
+      "district": null,
+      "address": "посёлок Койсуг",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Донской — жилой комплекс: посёлок Койсуг. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/donskojj-15643/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/donskoy/5bf2b39a20a66a4bd5d191c3c29c3c20e99995d1-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-052",
+      "slug": "dva-kapitana",
+      "title": "Два Капитана",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Чехова / ул. Седова",
+      "developer": "СЗ Два Капитана",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Два Капитана — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2025; текущий статус актуализируется. Застройщик: СЗ Два Капитана. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/dva-kapitana-15557/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/dva-kapitana/2f4508759bea5a9ab8a9611657fd92465b427d79-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-053",
+      "slug": "nasledie",
+      "title": "Наследие",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Буйнакская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Наследие — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/nasledie-15331/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/nasledie/d33b3a2c4a52a4a34eede84fd5232ea754b5b42a-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-054",
+      "slug": "regata",
+      "title": "Регата",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Сиверса",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Регата — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/regata-14627/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/regata/eab4ca961abb7e78caaf14e43ed27535353bf243-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-055",
+      "slug": "vishnevyy-sad",
+      "title": "Вишневый сад",
+      "city": "Аксай",
+      "district": null,
+      "address": "Аксай, жилой комплекс Вишнёвый Сад",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Вишневый сад — жилой комплекс: Аксай. Указанный срок: 3 кв. 2026, есть сданные; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/vishnevyjj-sad-14568/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/vishnevyy-sad/3009ebeede73572ab06e8bfc178e58bf1f79b020-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-056",
+      "slug": "sostoyanie",
+      "title": "Состояние",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Благодатная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Состояние — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sostoyanie-14358/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sostoyanie/8b9043226e30f1e2448891d82b009d6ea077cc83-402.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-057",
+      "slug": "nord-premer",
+      "title": "Норд-Премьер",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Орбитальная",
+      "developer": "СТСУ",
+      "class": null,
+      "status": null,
+      "deadline": "2 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Норд-Премьер — жилой комплекс: Ростов-на-Дону. Указанный срок: 2 кв. 2026, есть сданные; текущий статус актуализируется. Застройщик: СТСУ. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/nord-premer-14344/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/nord-premer/fada71ea408dd0066df40294acecadf99cb422de-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-058",
+      "slug": "sozvezdie-rostov-na-donu",
+      "title": "Созвездие (Ростов-на-Дону)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Штахановского",
+      "developer": "Донстрой",
+      "class": null,
+      "status": null,
+      "deadline": "2025",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Созвездие (Ростов-на-Дону) — жилой комплекс: Ростов-на-Дону. Указанный срок: 2025; текущий статус актуализируется. Застройщик: Донстрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sozvezdie-14229/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sozvezdie-rostov-na-donu/4b8c505d5d3e1c1c5a281902313212c52fc70d5f-240.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-059",
+      "slug": "lime-city-laym-siti",
+      "title": "LIME CITY (Лайм Сити)",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. проспект Михаила Нагибина",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "LIME CITY (Лайм Сити) — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/limecity-14213/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/lime-city-laym-siti/31c569da52aea3077954025ac1512287d8149504-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-060",
+      "slug": "brusnika",
+      "title": "Брусника",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Димитрова, 63",
+      "developer": "СК Победа",
+      "class": null,
+      "status": null,
+      "deadline": "2022",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Брусника — жилой комплекс: Ростов-на-Дону. Указанный срок: 2022; текущий статус актуализируется. Застройщик: СК Победа. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/brusnika-12644/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/brusnika/eadfde13a50bab1827ea8b5e96f97d6c4a2c81ce-240.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-061",
+      "slug": "mechta",
+      "title": "Мечта",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. 1-й Пятилетки",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "3 кв. 2027, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Мечта — жилой комплекс: Батайск. Указанный срок: 3 кв. 2027, есть сданные; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mechta-12311/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/mechta/afca66db36b3d0ceabde6b1bfdbff69cd2dd4ab7-426.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-062",
+      "slug": "teatral",
+      "title": "Театрал",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Максима Горького",
+      "developer": "ЮгСпецСтрой",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Театрал — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Застройщик: ЮгСпецСтрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/teatral-11459/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/teatral/d712cfd95b21d328a075021019c61a473cafc9d8-360.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-063",
+      "slug": "severnyy-bulvar",
+      "title": "Северный бульвар",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Комарова",
+      "developer": "Вертол-Девелопмент",
+      "class": "бизнес",
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Северный бульвар — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Застройщик: Вертол-Девелопмент. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/severnyjj-bulvar-11268/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/severnyy-bulvar/939c9b29ea9abe49d0086ecd8034b6ad67d8496c-245.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-064",
+      "slug": "puls",
+      "title": "Пульс",
+      "city": null,
+      "district": null,
+      "address": "ДНТ Исток, ул. Родная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Пульс — жилой комплекс: география уточняется. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/puls-10826/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 20,
+        "missing": [
+          "city",
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/puls/78e4e5d3141f6c196324d37d040029d6048acfc5-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-065",
+      "slug": "na-shkolnoy",
+      "title": "На Школьной",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Школьная",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "На Школьной — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/na-shkolnojj-10820/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/na-shkolnoy/639c570858889c4dbc2ce18583d0e2f9f0b7b96e-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-066",
+      "slug": "5-element-aske",
+      "title": "5 элемент Аске",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Солженицына",
+      "developer": "ТЭН девелопмент",
+      "class": "комфорт",
+      "status": "Строится; квартиры в продаже",
+      "deadline": "III кв. 2026",
+      "price": {
+        "value": 4264311,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": null
+      },
+      "areas": {
+        "min": 29.5,
+        "max": 55.3,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "5 элемент Аске — жилой комплекс: Ростов-на-Дону. Заявленный статус: Строится; квартиры в продаже. Застройщик: ТЭН девелопмент. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+          "domain": "rostov.ten-stroy.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/5-element-aske/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-067",
+      "slug": "eko-kvartal-novyy-gorizont",
+      "title": "ЭКО Квартал Новый Горизонт",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Тибетская",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "ЭКО Квартал Новый Горизонт — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/ehko-kvartal-novyjj-gorizont-8695/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/eko-kvartal-novyy-gorizont/88cb5cd23e85aedd7f78528bff814468f2623902-305.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-068",
+      "slug": "sirenevyy-kvartal",
+      "title": "Сиреневый квартал",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "ул. Вересаева",
+      "developer": "РСК",
+      "class": "комфорт+",
+      "status": null,
+      "deadline": "3 кв. 2027",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Сиреневый квартал — жилой комплекс: Ростов-на-Дону. Указанный срок: 3 кв. 2027; текущий статус актуализируется. Застройщик: РСК. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sirenevyjj-kvartal-8415/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sirenevyy-kvartal/0cdaa4ea8bf3d30116184a87ebe652ff6c528ff6-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-069",
+      "slug": "sokol-grad",
+      "title": "Сокол Градъ",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "пр. 40-летия Победы",
+      "developer": "СЗ Галактика",
+      "class": "комфорт",
+      "status": null,
+      "deadline": "2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Сокол Градъ — жилой комплекс: Ростов-на-Дону. Указанный срок: 2023; текущий статус актуализируется. Застройщик: СЗ Галактика. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/sokol-grad-7636/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/sokol-grad/48fdf01982fb56f5c4bfd0b5c3bc6c276b47420a-308.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-070",
+      "slug": "serdce-rostova-2",
+      "title": "Сердце Ростова 2",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Ларина",
+      "developer": null,
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Сердце Ростова 2 — жилой комплекс: Ростов-на-Дону. Указанный срок: ЖК сдан; текущий статус актуализируется. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/serdce-rostova-2-4152/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 30,
+        "missing": [
+          "developer",
+          "status",
+          "description",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/serdce-rostova-2/77d9c9e9ff1b2de8c9c63966c92dee3a58e7dca8-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-071",
+      "slug": "mikrorayon-pribrezhnyy",
+      "title": "Микрорайон Прибрежный",
+      "city": "Батайск",
+      "district": null,
+      "address": "Батайск, ул. Леонова",
+      "developer": "Жилстрой",
+      "class": null,
+      "status": null,
+      "deadline": "ЖК сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Микрорайон Прибрежный — жилой комплекс: Батайск. Указанный срок: ЖК сдан; текущий статус актуализируется. Застройщик: Жилстрой. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/mikrorajjon-pribrezhnyjj-2284/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/mikrorayon-pribrezhnyy/d490c1a35f8f688c280455d53e0be1b5f99317b9-360.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-072",
+      "slug": "suvorovskiy",
+      "title": "Суворовский",
+      "city": "Ростов-на-Дону",
+      "district": "Ростов-на-Дону, жилой район Суворовский",
+      "address": "Ростов-на-Дону, жилой район Суворовский",
+      "developer": "ВКБ-Новостройки",
+      "class": null,
+      "status": "Продажи от застройщика; часть литеров сдана",
+      "deadline": "Уточняется по литеру",
+      "price": {
+        "value": 3690000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Официальная страница указывает дату обновления списка квартир 21.11.2025; актуальность конкретного лота нужно подтвердить."
+      },
+      "areas": {
+        "min": 25.49,
+        "max": 86.15,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Суворовский — жилой комплекс: Ростов-на-Дону. Заявленный статус: Продажи от застройщика; часть литеров сдана. Застройщик: ВКБ-Новостройки. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://suvorovski.ru/sales_by_liter/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://suvorovski.ru/sales_by_liter/",
+          "domain": "suvorovski.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/suvorovskiy/cover-1440.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-073",
+      "slug": "platovskiy",
+      "title": "Платовский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Теряева",
+      "developer": "ВКБ-Новостройки",
+      "class": "эконом, комфорт",
+      "status": null,
+      "deadline": "4 кв. 2026, есть сданные",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Платовский — жилой комплекс: Ростов-на-Дону. Указанный срок: 4 кв. 2026, есть сданные; текущий статус актуализируется. Застройщик: ВКБ-Новостройки. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": null,
+      "sourceType": "aggregator",
+      "sources": [
+        {
+          "url": "https://rostov-na-donu.etagi.com/zastr/jk/platovskijj-1144/",
+          "domain": "rostov-na-donu.etagi.com",
+          "type": "aggregator",
+          "checked_at": null
+        }
+      ],
+      "completeness": {
+        "state": "needs_review",
+        "score": 50,
+        "missing": [
+          "status",
+          "official_url",
+          "checked_at",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/platovskiy/f3098237f847c479009e211d737f152d5ceefa1d-320.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-074",
+      "slug": "grinside",
+      "title": "Гринсайд",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Нансена, 109",
+      "developer": "СК10",
+      "class": "комфорт",
+      "status": "Сдан; квартиры в продаже",
+      "deadline": "Сдан",
+      "price": {
+        "value": 3600000,
+        "currency": "RUB",
+        "type": "minimum_total",
+        "verified": true,
+        "note": "Рекламная цена квартир с ремонтом «от» на официальной странице проекта."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Гринсайд — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; квартиры в продаже. Застройщик: СК10. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://sk10greenside.ru/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://sk10greenside.ru/",
+          "domain": "sk10greenside.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "complete",
+        "score": 100,
+        "missing": []
+      },
+      "cover": "assets/images/newbuilds/grinside/cover-500.webp",
+      "imageCount": 3,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-075",
+      "slug": "zhk-krasnyy-aksay-rostov",
+      "title": "Красный Аксай",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, Нахичевань, ул. Богданова",
+      "developer": "ЮгСтройИнвест",
+      "class": "комфорт",
+      "status": "Проект существует; наличие первичных продаж уточняется",
+      "deadline": "Уточняется",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Красный Аксай — жилой комплекс: Ростов-на-Дону. Заявленный статус: Проект существует; наличие первичных продаж уточняется. Застройщик: ЮгСтройИнвест. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://gk-usi.ru/territoriya-komforta/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://gk-usi.ru/territoriya-komforta/",
+          "domain": "gk-usi.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-krasnyy-aksay-rostov/cover-user-1280.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-076",
+      "slug": "zhk-lenina-46-rostov",
+      "title": "Ленина, 46",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, пр. Ленина, 46",
+      "developer": "СК10",
+      "class": "комфорт",
+      "status": "Сдан; наличие квартир уточняется",
+      "deadline": "Сдан в 2023",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Ленина, 46 — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; наличие квартир уточняется. Застройщик: СК10. Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://sk10.ru/blog/48",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://sk10.ru/blog/48",
+          "domain": "sk10.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-lenina-46-rostov/cover-user-800.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-077",
+      "slug": "zhk-belyy-angel-rostov",
+      "title": "Белый Ангел",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Береговая, 6",
+      "developer": "АО «СЗ «СМУ-1»",
+      "class": null,
+      "status": "Сдан; объект распродан застройщиком",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Белый Ангел — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; объект распродан застройщиком. Застройщик: АО «СЗ «СМУ-1». Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+      "checkedAt": "2026-07-13",
+      "sourceType": "official",
+      "sources": [
+        {
+          "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-beliy-angel/",
+          "domain": "smu1rostov.ru",
+          "type": "official",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 80,
+        "missing": [
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-belyy-angel-rostov/cover-user-978.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    },
+    {
+      "id": "newbuild-078",
+      "slug": "zhk-ekaterininskiy-rostov",
+      "title": "Екатерининский",
+      "city": "Ростов-на-Дону",
+      "district": null,
+      "address": "Ростов-на-Дону, ул. Магнитогорская",
+      "developer": "АСО «Комстрой»",
+      "class": null,
+      "status": "Сдан; наличие предложений уточняется",
+      "deadline": "Сдан",
+      "price": {
+        "value": null,
+        "currency": "RUB",
+        "type": "on_request",
+        "verified": false,
+        "note": "Актуальная минимальная цена уточняется."
+      },
+      "areas": {
+        "min": null,
+        "max": null,
+        "unit": "m2"
+      },
+      "features": [],
+      "description": "Екатерининский — жилой комплекс: Ростов-на-Дону. Заявленный статус: Сдан; наличие предложений уточняется. Застройщик: АСО «Комстрой». Наличие квартир и условия покупки уточняются на дату обращения.",
+      "officialUrl": null,
+      "checkedAt": "2026-07-13",
+      "sourceType": "industry_registry",
+      "sources": [
+        {
+          "url": "https://erzrf.ru/novostroyki/zhk-ekaterininskij-3850716001",
+          "domain": "erzrf.ru",
+          "type": "industry_registry",
+          "checked_at": "2026-07-13"
+        }
+      ],
+      "completeness": {
+        "state": "partial",
+        "score": 70,
+        "missing": [
+          "official_url",
+          "gallery_3",
+          "detail_page"
+        ]
+      },
+      "cover": "assets/images/newbuilds/zhk-ekaterininskiy-rostov/cover-user-1200.webp",
+      "imageCount": 0,
+      "floorplanCount": 0
+    }
+  ]
+}

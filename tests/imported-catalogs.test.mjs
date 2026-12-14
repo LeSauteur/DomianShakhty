@@ -1,3 +1,4 @@
+import { activeNewbuilds, publishedNewbuilds } from '../src/newbuilds.mjs';
 import { assertPublishedInventory } from './helpers/catalog-integrity.mjs';
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -28,7 +29,11 @@ function countBy(items, selector) {
 }
 
 test("import manifest and catalog counts remain exact", () => {
-  assert.equal(newbuilds.items.length, manifest.newbuilds.importedCount);
+  const baseline = readJson('docs/newbuilds/target-baseline.json');
+  assert.equal(baseline.itemCount, manifest.newbuilds.importedCount);
+  assert.equal(baseline.itemCount, 78);
+  assert.equal(newbuilds.items.length, readJson('docs/newbuilds/audit-summary.json').records);
+  for (const old of baseline.items) assert.equal(newbuilds.items.find(i=>i.slug===old.slug)?.id, old.id, old.slug);
   assert.equal(construction.items.length, manifest.construction.importedCount);
   assert.equal(manifest.newbuilds.sourceCount, manifest.newbuilds.importedCount);
   assert.ok(manifest.newbuilds.importedCount > 0);
@@ -40,9 +45,9 @@ test("import manifest and catalog counts remain exact", () => {
 
 test("newbuild truthfulness states and prices are preserved", () => {
   const completeness = countBy(newbuilds.items, (item) => item.completeness.state);
-  assert.deepEqual(completeness, manifest.newbuilds.completeness);
-  assert.equal(newbuilds.items.filter((item) => item.price.verified === true).length, manifest.newbuilds.verifiedPrices);
-  assert.equal(newbuilds.items.filter((item) => item.price.verified === false).length, manifest.newbuilds.unverifiedPrices);
+  assert.deepEqual(completeness, readJson('docs/newbuilds/audit-summary.json').completeness);
+  assert.equal(newbuilds.items.filter((item) => item.price.verified === true).length, readJson('docs/newbuilds/audit-summary.json').verifiedPrices);
+  assert.equal(newbuilds.items.filter((item) => item.price.verified === false).length, readJson('docs/newbuilds/audit-summary.json').unverifiedPrices);
   for (const item of newbuilds.items) {
     if (!item.price.verified) {
       assert.equal(item.price.type, "on_request", item.slug);
@@ -78,7 +83,11 @@ test("published concrete inventory count is exact and separate from catalogs", (
     assert.ok(!construction.items.some(x=>x.id===item.id));
     assert.ok(fs.existsSync(path.join(dist,'listings',item.id+'.html')));
   }
-  assert.equal(newbuilds.items.length, manifest.newbuilds.importedCount);
+  const baseline = readJson('docs/newbuilds/target-baseline.json');
+  assert.equal(baseline.itemCount, manifest.newbuilds.importedCount);
+  assert.equal(baseline.itemCount, 78);
+  assert.equal(newbuilds.items.length, readJson('docs/newbuilds/audit-summary.json').records);
+  for (const old of baseline.items) assert.equal(newbuilds.items.find(i=>i.slug===old.slug)?.id, old.id, old.slug);
   assert.equal(construction.items.length, manifest.construction.importedCount);
 });
 
@@ -104,7 +113,7 @@ test("construction project URLs are neutral and customer-facing", () => {
 
 test("public catalog pages omit internal source and presentation notes", () => {
   const pages = [
-    ...newbuilds.items.map((item) => readDist(`newbuilds/${item.slug}.html`)),
+    ...newbuilds.items.filter(i=>i.verified || i.legacyPublished).map((item) => readDist(`newbuilds/${item.slug}.html`)),
     ...construction.items.map((item) => readDist(`construction/projects/${item.slug}.html`))
   ].join("\n");
   assert.doesNotMatch(pages, /Обезличенная партнёрская презентация|Партнёрская презентация|Происхождение данных|Материалы проекта, не оферта|Источник и актуальность|Официальный источник|Документ:\s|по данным источника|первичном источнике|по расчёту презентации|Ориентир из презентации/iu);
@@ -167,7 +176,7 @@ test("all imported responsive media is local WebP and exists", () => {
   }
   const generatedFiles = ["assets/images/newbuilds", "assets/images/construction-projects"]
     .flatMap((directory) => fs.readdirSync(path.join(repo, directory), { recursive: true }).filter((file) => file.endsWith(".webp")));
-  assert.equal(generatedFiles.length, manifest.media.generatedResponsiveWebpFiles);
+  assert.equal(generatedFiles.length, readJson('docs/newbuilds/audit-summary.json').responsiveWebpFiles);
   const references=[];
   const visit=value=>{if(typeof value==="string" && /^assets\/images\/(newbuilds|construction-projects)\/.+\.webp$/.test(value))references.push(value);else if(value&&typeof value==="object")Object.values(value).forEach(visit);};
   visit(newbuilds);visit(construction);
@@ -177,9 +186,9 @@ test("all imported responsive media is local WebP and exists", () => {
 });
 
 test("catalog and detail pages are generated with production SEO", () => {
-  assert.equal((readDist("newbuilds.html").match(/data-product-card/gu) || []).length, newbuilds.items.length);
+  assert.equal((readDist("newbuilds.html").match(/data-product-card/gu) || []).length, activeNewbuilds(newbuilds).length);
   assert.equal((readDist("construction.html").match(/data-product-card/gu) || []).length, construction.items.length);
-  for (const item of newbuilds.items) {
+  for (const item of publishedNewbuilds(newbuilds)) {
     const file = `newbuilds/${item.slug}.html`;
     assert.ok(fs.existsSync(path.join(dist, file)), file);
     const html = readDist(file);

@@ -1,0 +1,2101 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-14",
+  "items": [
+    {
+      "id": "yugstroyinvest",
+      "slug": "yugstroyinvest",
+      "name": "ЮгСтройИнвест",
+      "website": "https://gk-usi.ru/territoriya-komforta/",
+      "description": "Группа развивает жилые кварталы и социальную инфраструктуру. В Ростове-на-Дону представлены проекты на левом берегу Дона, в Первомайском и Пролетарском районах. Юридическое лицо определяется по декларации выбранного корпуса.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://gk-usi.ru/territoriya-komforta/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "msk",
+      "slug": "msk",
+      "name": "Московская Строительная Компания",
+      "website": "https://msk-development.ru/projects/flats/four-premiers",
+      "description": "Девелопер жилых комплексов в Ростове-на-Дону. В каталоге компании представлены как готовые дома, так и новые очереди. Наличие квартир и условия различаются по проектам; реквизиты юридического застройщика проверяются для конкретного корпуса.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://msk-development.ru/projects/flats/four-premiers",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "ssk",
+      "slug": "ssk",
+      "name": "ССК",
+      "website": "https://www.ssk-oktyabr-park.ru/",
+      "description": "Группа компаний развивает жилые кварталы в Ростове-на-Дону и Аксае. В региональном каталоге представлены Октябрь Парк и Придонье. Юридические застройщики и условия покупки различаются по корпусам.",
+      "legalEntities": [
+        {
+          "id": "pravovoy-standart",
+          "name": "ООО СЗ «ГРУППА КОМПАНИЙ ПРАВОВОЙ СТАНДАРТ»",
+          "inn": "2312165185",
+          "ogrn": "1092312007336",
+          "sources": [
+            {
+              "url": "https://www.pridonye.ru/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_page"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.ssk-oktyabr-park.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://www.pridonye.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону",
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "alfastroyinvest",
+      "slug": "alfastroyinvest",
+      "name": "АльфаСтройИнвест",
+      "website": "https://alfastroyinvest.com/zhk-academia/",
+      "description": "Девелопер жилой недвижимости. В Ростове-на-Дону представлены комплексы ACADEMIA и Грей. Эти проекты связаны общим брендом, но юридические лица и документы каждого дома проверяются отдельно.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://alfastroyinvest.com/zhk-academia/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "donneftestroy",
+      "slug": "donneftestroy",
+      "name": "ДОННЕФТЕСТРОЙ",
+      "website": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+      "description": "Девелопер жилых комплексов Ростова-на-Дону и Аксая. Официальный каталог включает Притяжение, Панораму на Театральном, Флору, Звезду Столицы 2 и Западные Аллеи. У группы несколько проектов и юридических застройщиков.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону",
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "logo": {
+        "src": "assets/images/developers/donneftestroy/regional-logo-209.webp",
+        "width": 209,
+        "height": 67,
+        "srcset": [
+          {
+            "src": "assets/images/developers/donneftestroy/regional-logo-209.webp",
+            "width": 209
+          }
+        ],
+        "alt": "Логотип ДОННЕФТЕСТРОЙ",
+        "source_url": "https://xn--d1acaqraferjjcw.xn--p1ai/_next/static/images/logo-028585621f48e010c29e1cf73b5c3cf2.svg",
+        "source_page": "https://xn--d1acaqraferjjcw.xn--p1ai/",
+        "source_type": "official",
+        "checkedAt": "2026-12-14",
+        "sha256": "5c7784ad14cafb97009c6a40cfd1cf954c00f3ac84422e9b9a486a3682b1a439",
+        "type": "logo"
+      }
+    },
+    {
+      "id": "ten",
+      "slug": "ten",
+      "name": "ТЭН девелопмент",
+      "website": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+      "description": "Девелопер, представленный в Ростове-на-Дону проектами Левенцовка Парк и арт-кварталом 5 элемент Аске. На официальных страницах размещены сведения о корпусах, ходе работ и вариантах отделки.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://rostov.ten-stroy.ru/proekty/zhk-5-element-kvartal-aske/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "sk10",
+      "slug": "sk10",
+      "name": "СК10",
+      "website": "https://sk10.ru/",
+      "description": "Компания ведёт историю с 1955 года. В Ростове-на-Дону её официальный каталог объединяет Культуру, Космос, Малина Парк, Гринсайд и Сезоны. Ниже отдельно приведены юридические застройщики из опубликованных компанией реквизитов.",
+      "legalEntities": [
+        {
+          "id": "kp5",
+          "name": "ООО «Специализированный застройщик КП №5»",
+          "inn": "6163222120",
+          "ogrn": "1216100005550",
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/76f3ab91b4131354374e435251dae59a3b8fff4e.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "sk10-12",
+          "name": "ООО «Специализированный застройщик СК10 №12»",
+          "inn": "6163230185",
+          "ogrn": "1236100024313",
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/2778730e0cdf9945f6f11c43f6af7ea861d19b74.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "sk10-9",
+          "name": "ООО «Специализированный застройщик СК10 №9»",
+          "inn": "6163222610",
+          "ogrn": "1216100011522",
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/30ac2fe20ac89094a5fa5a3ba04ff7af98664d00.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "kp4",
+          "name": "ООО «Специализированный застройщик КП №4»",
+          "inn": "6163222138",
+          "ogrn": "1216100005593",
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/57fd6de19ac3cd8ce3d8f0ce550b1cfdb5745b53.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "kp2",
+          "name": "ООО «Специализированный застройщик КП №2»",
+          "inn": "6163222522",
+          "ogrn": "1216100010510",
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/b06835a724b783bf1651834c26d4f7a3a7025157.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "kp3",
+          "name": "ООО «Специализированный застройщик КП №3»",
+          "inn": "6163222530",
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://storage.yandexcloud.net/sk10-media-site/p/p/doc/b06835a724b783bf1651834c26d4f7a3a7025157.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sk10.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "sova",
+      "slug": "sova",
+      "name": "СОВА",
+      "website": "https://sk-sova.ru/proekty/puls",
+      "description": "Компания предлагает квартиры в Батайске в комплексах Пульс и Темп. Пульс включает несколько сданных очередей; Темп развивается отдельно. На официальном сайте юридическим застройщиком этих проектов названо ООО СЗ «Восход».",
+      "legalEntities": [
+        {
+          "id": "voskhod",
+          "name": "ООО СЗ «Восход»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://sk-sova.ru/proekty",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://sk-sova.ru/proekty/puls",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "anastasia",
+      "slug": "anastasia",
+      "name": "СК Анастасия",
+      "website": "https://sk-anastasia.ru/luna",
+      "description": "Строительная компания Батайска. На официальном сайте представлены Луна, Булгаков и Пальмира 2.0. Бренд компании и юридическое лицо в договоре необходимо различать.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://sk-anastasia.ru/luna",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "fortcity",
+      "slug": "fortcity",
+      "name": "ФОРТСИТИ / ГК ФОРТ",
+      "website": "https://zhk-ataman.ru/",
+      "description": "На официальном сайте ЖК Атаман компания представлена как ГК ФОРТСИТИ; в подвале сайта также используется обозначение ГК ФОРТ. Проекты и юридические застройщики внутри группы не объединяются в одно юридическое лицо.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://zhk-ataman.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск",
+        "Новочеркасск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "admiral",
+      "slug": "admiral",
+      "name": "СЗ Адмирал",
+      "website": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "description": "Специализированный застройщик клубного дома Усадьба Платова в историческом центре Новочеркасска, на Платовском проспекте, 108. Официальная страница проекта содержит описание, документы и варианты покупки.",
+      "legalEntities": [
+        {
+          "id": "admiral",
+          "name": "ООО «СЗ Адмирал»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Новочеркасск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "lebed",
+      "slug": "lebed",
+      "name": "СЗ ЖК Лебедь",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+      "description": "Застройщик жилого комплекса Лебедь на улице имени генерала А. И. Лебедя, 50 в Новочеркасске. На сайте проекта опубликованы планировки и сведения о ходе строительства. Юридические реквизиты уточняются по декларации.",
+      "legalEntities": [
+        {
+          "id": "lebed",
+          "name": "ООО СЗ «ЖК Лебедь»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Новочеркасск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "konkrit",
+      "slug": "konkrit",
+      "name": "СЗ Конкрит",
+      "website": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+      "description": "Юридический застройщик комплекса Империя в Батайске. Официальный сайт указывает адрес проекта на улице Энгельса, 243, и реквизиты ООО СЗ «Конкрит».",
+      "legalEntities": [
+        {
+          "id": "konkrit",
+          "name": "ООО СЗ «Конкрит»",
+          "inn": "6164144605",
+          "ogrn": "1246100013785",
+          "sources": [
+            {
+              "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn----jtbbjbiqyk5m.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "zapadny-park",
+      "slug": "zapadny-park",
+      "name": "СЗ Западный парк",
+      "website": "https://jk-tochka.ru/",
+      "description": "Застройщик жилого комплекса Точка в центральной части Батайска. Официальная страница описывает 24-этажный дом и варианты планировок. Связь с другими проектами не устанавливается только по сходству названий.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://jk-tochka.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "rsk",
+      "slug": "rsk",
+      "name": "Ростовская Строительная Компания",
+      "website": "https://rskdevelopment.ru/",
+      "description": "Компания работает в Батайске. В её официальном каталоге представлен ЖК Близкий в микрорайоне Авиагородок. Сведения о юридическом застройщике проверяются по документам выбранного дома.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://rskdevelopment.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "ug-stroy-bataysk",
+      "slug": "ug-stroy-bataysk",
+      "name": "Юг-Строй (Батайск)",
+      "website": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "description": "Строительная компания с проектами в Батайске. Официальный сайт содержит каталог комплексов, планировки и фотографии. Бренд Юг-Строй не отождествляется с ЮгСтройИнвест или одноимёнными организациями других регионов.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "smu1",
+      "slug": "smu1",
+      "name": "СМУ1 Ростов",
+      "website": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+      "description": "Девелопер жилой недвижимости Ростова-на-Дону. Официальный каталог включает Текучев и реализованные комплексы, в том числе Белый Ангел. Юридический застройщик ЖК Текучев — отдельная организация.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "pokolenie",
+      "slug": "pokolenie",
+      "name": "Поколение Девелопмент",
+      "website": "https://donskie-legendy.ru/",
+      "description": "Девелопер жилого района Донские Легенды на левом берегу Дона. Проект развивается кварталами; первым представлен квартал Чехова. Сроки и юридическое лицо определяются для конкретного корпуса.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://donskie-legendy.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "su5aksay",
+      "slug": "su5aksay",
+      "name": "СУ-5 Аксай",
+      "website": "https://su5aksay.ru/",
+      "description": "Застройщик жилой недвижимости Аксая. Официальный сайт представляет Авиатор и содержит контакт офиса Самоцветы. Аксайский Авиатор рассматривается отдельно от одноимённого ростовского проекта Вертол-Девелопмент.",
+      "legalEntities": [
+        {
+          "id": "su5aksay",
+          "name": "ООО СЗ «СУ-5 Аксай»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://su5aksay.ru/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://su5aksay.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "ava-aksay",
+      "slug": "ava-aksay",
+      "name": "СЗ АВА",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+      "description": "Юридический застройщик комплекса Атмосфера в Аксае. Совпадение аббревиатуры с названиями других групп не служит основанием для объединения компаний.",
+      "legalEntities": [
+        {
+          "id": "ava-aksay",
+          "name": "ООО СЗ «АВА»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "ds-group",
+      "slug": "ds-group",
+      "name": "СЗ ДС ГРУПП",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+      "description": "Застройщик комплекса Дом Роз в Азове. В ЕИСЖС размещены отдельные дома проекта по адресу бульвар Роз, 5. Наличие квартир требует самостоятельного подтверждения.",
+      "legalEntities": [
+        {
+          "id": "ds-group",
+          "name": "ООО СЗ «ДС ГРУПП»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Азов"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "leningradskiy-azov",
+      "slug": "leningradskiy-azov",
+      "name": "СЗ ЖК Ленинградский",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+      "description": "Юридический застройщик дома на Ленинградской улице в Азове. Реквизиты и сроки следует сверять с документами конкретного дома.",
+      "legalEntities": [
+        {
+          "id": "leningradskiy-azov",
+          "name": "ООО СЗ «ЖК Ленинградский»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Азов"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "stroyproekt-vostok",
+      "slug": "stroyproekt-vostok",
+      "name": "СЗ Стройпроект-Восток",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+      "description": "Застройщик комплекса Молодёжный в Волгодонске. Секции 2 и 3 зарегистрированы как отдельные дома одного проекта; для них различаются плановые сроки ввода.",
+      "legalEntities": [
+        {
+          "id": "stroyproekt-vostok",
+          "name": "ООО СЗ «Стройпроект-Восток»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Волгодонск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "mir-kamensk",
+      "slug": "mir-kamensk",
+      "name": "СЗ Мир",
+      "website": "https://korolev1a.ru/",
+      "description": "Застройщик дома Королёв в Каменске-Шахтинском. Официальная страница указывает адрес на улице Королёва, 1А, и реквизиты ООО СЗ «Мир».",
+      "legalEntities": [
+        {
+          "id": "mir-kamensk",
+          "name": "ООО СЗ «Мир»",
+          "inn": "6147043029",
+          "ogrn": "1256100021198",
+          "sources": [
+            {
+              "url": "https://korolev1a.ru/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://korolev1a.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Каменск-Шахтинский"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "edinstvo-taganrog",
+      "slug": "edinstvo-taganrog",
+      "name": "СЗ Единство (Таганрог)",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+      "description": "Застройщик жилого комплекса Единство в Таганроге на Транспортной улице. Компания рассматривается отдельно от одноимённых девелоперов других регионов.",
+      "legalEntities": [
+        {
+          "id": "edinstvo-taganrog",
+          "name": "ООО СЗ «Единство»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Таганрог"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "yugzhilstroy",
+      "slug": "yugzhilstroy",
+      "name": "СЗ Югжилстрой",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+      "description": "Юридический застройщик комплекса Маяк в Таганроге. По проекту требуется дополнительная проверка текущего состояния и наличия квартир; сведения о доме не означают рекомендацию к покупке.",
+      "legalEntities": [
+        {
+          "id": "yugzhilstroy",
+          "name": "ООО СЗ «Югжилстрой»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "address",
+                "construction",
+                "sales",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "address",
+            "construction",
+            "sales",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Таганрог"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "nosta",
+      "slug": "nosta",
+      "name": "ГК НОСТА",
+      "website": "https://mankhetten.ru/",
+      "description": "Группа развивает жилые и коммерческие проекты. В Ростовской области представлены Манхэттен 2.0 и Соседи. Лесной квартал. Юридические застройщики этих комплексов — отдельные компании, приведённые ниже.",
+      "legalEntities": [
+        {
+          "id": "manhetten",
+          "name": "ООО СЗ «Манхэттен»",
+          "inn": "6167201918",
+          "ogrn": "1216100026339",
+          "sources": [
+            {
+              "url": "https://mankhetten.ru/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        },
+        {
+          "id": "uralskaya87",
+          "name": "ООО СЗ «УРАЛЬСКАЯ 87»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/60860",
+              "type": "registry",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_search_snapshot"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://mankhetten.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        },
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/60860",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ],
+      "cities": [
+        "посёлок Темерницкий",
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "maksimum",
+      "slug": "maksimum",
+      "name": "СК Максимум",
+      "website": "https://zhk-orion.ru/",
+      "description": "Бренд застройщика жилого комплекса Орион в Ростове-на-Дону. Юридическое лицо конкретного дома определяется по проектной декларации. Одноимённые организации других городов в профиль не объединяются.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://zhk-orion.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "maksimum-2",
+      "slug": "maksimum-2",
+      "name": "СЗ Максимум 2",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+      "description": "Юридический застройщик комплекса Парк Плевен в Ростове-на-Дону. Профиль ведётся отдельно от других юридических лиц со словом Максимум в названии.",
+      "legalEntities": [
+        {
+          "id": "maksimum2",
+          "name": "ООО СЗ «Максимум 2»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/43496",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "alyance",
+      "slug": "alyance",
+      "name": "Альянс Групп",
+      "website": "https://alyance-group.ru/projects/riviera",
+      "description": "Девелопер жилых проектов в Ростове-на-Дону. В официальный каталог входит курортный квартал Ривьера. Юридические застройщики разных объектов группы проверяются отдельно.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://alyance-group.ru/projects/riviera",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "yugspecstroy",
+      "slug": "yugspecstroy",
+      "name": "ЮгСпецСтрой",
+      "website": "https://www.yugspecstroy.ru/",
+      "description": "Застройщик жилой недвижимости Ростова-на-Дону и Аксая. Официальный каталог включает Театрал, Труда 12/3, Новый Горизонт и Вишнёвый сад. Наличие и условия различаются по корпусам.",
+      "legalEntities": [
+        {
+          "id": "stroy-yug",
+          "name": "ООО Специализированный Застройщик «Строй ЮГ»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://teatral.center/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_page"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.yugspecstroy.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону",
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "tochki",
+      "slug": "tochki",
+      "name": "Точки",
+      "website": "https://tochki.group/projects",
+      "description": "Девелоперский бренд, официальный каталог которого включает Высотку в Ростове-на-Дону и В53 в Батайске. Юридические лица СЗ Спутник и СЗ Монолит Групп рассматриваются отдельно.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://tochki.group/projects",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск",
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "fenix-aksay",
+      "slug": "fenix-aksay",
+      "name": "СЗ Феникс",
+      "website": "https://szfenix.ru/yantarniy",
+      "description": "Застройщик жилого комплекса Янтарный в Аксае. На официальной странице опубликованы реквизиты компании; их следует сверять с документами конкретного дома.",
+      "legalEntities": [
+        {
+          "id": "fenix",
+          "name": "ООО «Специализированный застройщик Феникс»",
+          "inn": "6168007590",
+          "ogrn": "1056168087568",
+          "sources": [
+            {
+              "url": "https://szfenix.ru/yantarniy",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://szfenix.ru/yantarniy",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "vechno",
+      "slug": "vechno",
+      "name": "ВЕЧНО Девелопмент",
+      "website": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+      "description": "Девелопер жилой и коммерческой недвижимости юга России, работающий с 2014 года. Официальный сайт Наследия указывает, что строительство ведёт дочернее ООО «СЗ Завод».",
+      "legalEntities": [
+        {
+          "id": "zavod",
+          "name": "ООО «СЗ Завод»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn----7sbhgebuvqrawgip.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "develug",
+      "slug": "develug",
+      "name": "Девелопмент-Юг",
+      "website": "https://www.develug.ru/projects/zhk-sostoyaniye",
+      "description": "Девелопер жилой недвижимости. В Ростове-на-Дону компания представлена комплексом бизнес-класса Состояние. На официальной странице размещены документы, сведения о комплексе и варианты покупки.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://www.develug.ru/projects/zhk-sostoyaniye",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "sk-rds",
+      "slug": "sk-rds",
+      "name": "СЗ СК-РДС",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+      "description": "Юридический застройщик комплекса Регата в Ростове-на-Дону на проспекте Сиверса. Компания указана в карточке ЕИСЖС; реквизиты и наличие квартир уточняются по документам дома.",
+      "legalEntities": [
+        {
+          "id": "sk-rds",
+          "name": "ООО СЗ «СК-РДС»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/51880",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "tochno",
+      "slug": "tochno",
+      "name": "ГК ТОЧНО",
+      "website": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+      "description": "Девелопер жилого микрорайона Столицыно в городе Аксае. В составе проекта несколько кварталов и корпусов. Юридическим застройщиком выступает отдельное ООО СЗ «Столицыно».",
+      "legalEntities": [
+        {
+          "id": "stolicyno",
+          "name": "ООО СЗ «Столицыно»",
+          "inn": "2366024462",
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://tochno.life/file/documents/files/1746426222386.pdf",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://tochno.life/rostov-na-donu/stolicyno/kvartiri/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Аксай"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "vertol",
+      "slug": "vertol",
+      "name": "Вертол-Девелопмент",
+      "website": "https://vertoldevelopment.ru/kontakty",
+      "description": "Компания работает в Ростове-на-Дону с 2004 года и занимается жилой и коммерческой недвижимостью. Ростовский Авиатор связан с офисом на Казахстанском переулке; его следует отличать от аксайского проекта СУ-5 Аксай.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://vertoldevelopment.ru/kontakty",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "inpk",
+      "slug": "inpk",
+      "name": "ИНПК Девелопмент",
+      "website": "https://xn--d1adkcbrgcz.xn--p1ai/",
+      "description": "Девелопер жилого комплекса Донской в посёлке Койсуг Азовского района. Маркетинговое указание Батайска на сайте не заменяет административный адрес. Для очередей используются отдельные юридические застройщики.",
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://xn--d1adkcbrgcz.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "посёлок Койсуг"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "gradstroy-azov",
+      "slug": "gradstroy-azov",
+      "name": "СЗ Градстрой (Азовград)",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+      "description": "Юридический застройщик комплекса Азовград на Инзенской улице Азова. Профиль относится к этому проекту; одноимённые компании других территорий отдельно не присоединяются.",
+      "legalEntities": [
+        {
+          "id": "gradstroy",
+          "name": "ООО СЗ «Градстрой»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Азов"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "talalikhina",
+      "slug": "talalikhina",
+      "name": "СЗ Талалихина",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779",
+      "description": "Юридический застройщик одного из домов Авиа Парка в Батайске. Девелоперский бренд проекта — Юг-Строй; юридический застройщик дома установлен по ЕИСЖС, а не заменён названием бренда.",
+      "legalEntities": [
+        {
+          "id": "talalikhina",
+          "name": "ООО СЗ «Талалихина»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "stroygarant-novocherkassk",
+      "slug": "stroygarant-novocherkassk",
+      "name": "СЗ Стройгарант (Новочеркасск)",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+      "description": "Юридический застройщик комплекса Уют в Новочеркасске, переулок Рощинский, 28А. Наименование подтверждено карточкой ЕИСЖС. Сведения о других одноимённых компаниях в профиль не включаются.",
+      "legalEntities": [
+        {
+          "id": "stroygarant-novocherkassk",
+          "name": "ООО СЗ «Стройгарант»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Новочеркасск"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "su5-kamensk",
+      "slug": "su5-kamensk",
+      "name": "СЗ СУ-5 Каменск",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+      "description": "Юридический застройщик комплекса Богатырь в Каменске-Шахтинском. Профиль ведётся отдельно от СУ-5 Аксай.",
+      "legalEntities": [
+        {
+          "id": "su5-kamensk",
+          "name": "ООО СЗ «СУ-5 Каменск»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14"
+        }
+      ],
+      "cities": [
+        "Каменск-Шахтинский"
+      ],
+      "verified": true,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "id": "stroy-don-bataysk",
+      "slug": "stroy-don-bataysk",
+      "name": "СЗ СтройДон",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+      "description": "Юридический застройщик ЖК Высота в Батайске. Дом идентифицирован по карточке ЕИСЖС ID 64636. Организации с похожими названиями рассматриваются отдельно.",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "legalEntities": [
+        {
+          "id": "stroydon",
+          "name": "ООО СЗ «СТРОЙДОН»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+              "type": "registry",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_search_snapshot"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/64636",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ]
+    },
+    {
+      "id": "sokol",
+      "slug": "sokol",
+      "name": "ГК Сокол",
+      "website": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+      "description": "Группа строит и управляет недвижимостью с 1997 года. В Ростове-на-Дону представлены жилой парк Сокольники, Сокол Градъ и Сокол на Оганова. Для Сокольников официальный сайт указывает ООО СЗ «Галактика 4».",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "legalEntities": [
+        {
+          "id": "galaktika4",
+          "name": "ООО СЗ «ГАЛАКТИКА 4»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_page"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn-----8kcwiacidbhcgvmbjuuc9u.xn--p1ai/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ],
+      "cities": [
+        "Ростов-на-Дону"
+      ]
+    },
+    {
+      "id": "stroystandart-novocherkassk",
+      "slug": "stroystandart-novocherkassk",
+      "name": "СЗ Стройстандарт",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+      "description": "Застройщик дома Октябрьский в Новочеркасске. В ЕИСЖС дом зарегистрирован под ID 63580. Подтверждение наличия квартир запрашивается отдельно.",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "legalEntities": [
+        {
+          "id": "stroystandart",
+          "name": "ООО СЗ «СТРОЙСТАНДАРТ»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+              "type": "registry",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_search_snapshot"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ],
+      "cities": [
+        "Новочеркасск"
+      ]
+    },
+    {
+      "id": "donyug-bataysk",
+      "slug": "donyug-bataysk",
+      "name": "СЗ Донюг",
+      "website": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+      "description": "Застройщик дома Красный в Батайске, на улице Энгельса, 412Г. Профиль относится к юридическому лицу из карточки ЕИСЖС ID 62312.",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "legalEntities": [
+        {
+          "id": "donyug",
+          "name": "ООО СЗ «ДОНЮГ»",
+          "inn": null,
+          "ogrn": null,
+          "sources": [
+            {
+              "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+              "type": "registry",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_search_snapshot"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312",
+          "type": "registry",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_search_snapshot"
+        }
+      ],
+      "cities": [
+        "Батайск"
+      ]
+    },
+    {
+      "id": "neometria",
+      "slug": "neometria",
+      "name": "Неометрия",
+      "website": "https://neometria.ru/rostov-na-donu/complex-1799",
+      "description": "Федеральный девелопер, представленный в Ростове-на-Дону клубным кварталом 1799. Компания сообщила о вводе и начале заселения квартала в июне 2026 года. Реквизиты застройщика выбранного корпуса уточняются по декларации.",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "legalEntities": [],
+      "sources": [
+        {
+          "url": "https://neometria.ru/rostov-na-donu/complex-1799",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ]
+    },
+    {
+      "id": "teatralstroy",
+      "slug": "teatralstroy",
+      "name": "СЗ ТеатралСтрой",
+      "website": "https://domproyavlenie.ru/",
+      "description": "Застройщик клубного дома Проявление в центре Ростова-на-Дону. На официальном сайте размещены юридические реквизиты компании, фотографии сданного дома и варианты квартир.",
+      "verified": true,
+      "checkedAt": "2026-12-14",
+      "cities": [
+        "Ростов-на-Дону"
+      ],
+      "legalEntities": [
+        {
+          "id": "teatralstroy",
+          "name": "ООО «СЗ «ТеатралСтрой»",
+          "inn": "6167200791",
+          "ogrn": "1216100011049",
+          "sources": [
+            {
+              "url": "https://domproyavlenie.ru/",
+              "type": "official",
+              "fields": [
+                "city",
+                "developer",
+                "description"
+              ],
+              "checkedAt": "2026-12-14",
+              "method": "official_page"
+            }
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://domproyavlenie.ru/",
+          "type": "official",
+          "fields": [
+            "city",
+            "developer",
+            "description"
+          ],
+          "checkedAt": "2026-12-14",
+          "method": "official_page"
+        }
+      ]
+    }
+  ]
+}

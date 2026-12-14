@@ -1,3 +1,4 @@
+import { validateNewbuilds, publishedNewbuilds, developerPath } from '../src/newbuilds.mjs';
 import { collectionPreview, propertyToolPages } from "../src/property-tools.mjs";
 import sharp from "sharp";
 import { buildPromoAssets } from '../src/promo-render.mjs';
@@ -21,6 +22,7 @@ import {
   renderHome,
   renderNewbuild,
   renderNewbuilds,
+  renderDeveloper,
   renderConstruction,
   renderConstructionBuilder,
   renderConstructionProject,
@@ -111,6 +113,8 @@ const builders = readJson("src/data/builders.json");
 const team = readJson("src/data/team.json");
 const showcase = readJson("src/data/showcase.json");
 const newbuilds = readJson("src/data/newbuilds.json");
+const developers = readJson("src/data/developers.json");
+validateNewbuilds(newbuilds, developers);
 const constructionProjects = readJson("src/data/construction-projects.json");
 const teamLife = readJson("src/data/team-life.json");
 const pricing = readJson("src/data/pricing.json");
@@ -118,7 +122,7 @@ const rentalDraft = readJson("src/data/rental-draft.json");
 const localZhk = readJson("src/data/zhk/aleksandrovskiy-park.json");
 const localComplexes = fs.readdirSync(path.join(root, "src/data/zhk")).filter(file => file.endsWith(".json")).map(file => readJson(`src/data/zhk/${file}`));
 const legacyRedirects = readJson("src/data/legacy-construction-urls.json");
-const ctx = createContext(site, { locations, locationContent, guides, pages, listings, projects, builders, team, teamLife, pricing, showcase, newbuilds, constructionProjects, localComplexes, rentalDraft });
+const ctx = createContext(site, { locations, locationContent, guides, pages, listings, projects, builders, team, teamLife, pricing, showcase, newbuilds, developers, constructionProjects, localComplexes, rentalDraft });
 const outputs = [];
 
 function publish(relativePath, html) {
@@ -137,7 +141,11 @@ for (const page of pages.filter((item) => item.path !== "construction.html" && (
 for (const complex of localComplexes.filter(item => item.publish === true && item.officeSells === true && item.page)) publish(complex.page.path, renderCommercialPage(ctx, complex.page));
 if (rentalDraft.publish === true && rentalDraft.officeRents === true) publish(rentalDraft.page.path, renderCommercialPage(ctx, rentalDraft.page));
 publish("newbuilds.html", renderNewbuilds(ctx));
-for (const item of newbuilds.items) publish(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+for (const item of publishedNewbuilds(newbuilds)) publish(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+// Preserve historical URLs without publishing unverified project facts.
+for (const item of newbuilds.items.filter(i => i.verified !== true && i.legacyPublished)) write(`newbuilds/${item.slug}.html`, renderNewbuild(ctx, item));
+publish('developers/index.html', renderDeveloper(ctx));
+for (const item of developers.items.filter(d => d.verified && publishedNewbuilds(newbuilds).some(i => i.developerId === d.id))) publish(developerPath(item), renderDeveloper(ctx, item));
 publish("construction.html", renderConstruction(ctx));
 publish("construction/builders/postroim-dom.html", renderConstructionBuilder(ctx));
 for (const item of [...constructionProjects.items, ...(constructionProjects.builtExamples || [])]) publish(`construction/projects/${item.slug}.html`, renderConstructionProject(ctx, item));

@@ -1,0 +1,721 @@
+{
+  "checkedAt": "2026-12-14",
+  "scope": "Discovery ledger, not a census of every house in EIS",
+  "items": [
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Культура",
+      "slug": "kultura",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk10.ru/projects/zhk-kultura"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Сезоны",
+      "slug": "sezony",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk10.ru/projects/zhk-sezony"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Малина Парк",
+      "slug": "malina-park",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk10.ru/projects/malinovskogo"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Космос",
+      "slug": "kosmos",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk10.ru/projects/zhk-kosmos"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Донские Легенды",
+      "slug": "donskie-legendy",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://donskie-legendy.ru/"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Персона",
+      "slug": "persona",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "unknown",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://dom-persona.ru/"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "61 квартал",
+      "slug": "61-kvartal",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://61-kvartal.ru/"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Текучев",
+      "slug": "tekuchev",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://smu1rostov.ru/zhilye-kompleksy/zhk-tekuchev/"
+      ]
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Гринсайд",
+      "slug": "grinside",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk10greenside.ru/"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Атаман",
+      "slug": "ataman-novocherkassk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://zhk-ataman.ru/"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Усадьба Платова",
+      "slug": "usadba-platova",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn----7sbabackl0e5aisve2l.xn--p1ai/"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Лебедь",
+      "slug": "lebed-novocherkassk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://lebedhouse.ru/",
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/61645"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Уют",
+      "slug": "uyut-novocherkassk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/69148"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Октябрьский",
+      "slug": "oktyabrskiy-novocherkassk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63580"
+      ]
+    },
+    {
+      "city": "Таганрог",
+      "title": "Маяк",
+      "slug": "mayak-taganrog",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/63651"
+      ]
+    },
+    {
+      "city": "Таганрог",
+      "title": "Единство",
+      "slug": "edinstvo-taganrog",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/73052"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Империя",
+      "slug": "imperiya-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn----jtbbjbiqyk5m.xn--p1ai/"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Точка",
+      "slug": "tochka-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://jk-tochka.ru/"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Близкий",
+      "slug": "blizkiy-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://www.zhk-blizkiy.com/"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Красный",
+      "slug": "krasnyy-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/62312"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Авиа Парк",
+      "slug": "avia-park-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "unknown",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/55779"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Комсомольский",
+      "slug": "komsomolskiy-bataysk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "unknown",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://ugstroy.info/insale/zhk-komsomolskiy.html"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Луна",
+      "slug": "luna",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk-anastasia.ru/luna"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Темп",
+      "slug": "temp",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk-sova.ru/proekty/temp"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Пальмира 2.0",
+      "slug": "palmira-2-0",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk-anastasia.ru/proj-palmira-2-0"
+      ]
+    },
+    {
+      "city": "Батайск",
+      "title": "Пульс",
+      "slug": "puls",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://sk-sova.ru/proekty/puls"
+      ]
+    },
+    {
+      "city": "Азов",
+      "title": "Дом Роз",
+      "slug": "dom-roz-azov",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/72898"
+      ]
+    },
+    {
+      "city": "Азов",
+      "title": "Ленинградский",
+      "slug": "leningradskiy-azov",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/65342"
+      ]
+    },
+    {
+      "city": "Азов",
+      "title": "Азов Град",
+      "slug": "azov-grad",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/68459"
+      ]
+    },
+    {
+      "city": "Волгодонск",
+      "title": "Молодёжный",
+      "slug": "molodezhny-volgodonsk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "mixed",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71213",
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/71466"
+      ]
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Королёв",
+      "slug": "korolev-kamensk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://korolev1a.ru/"
+      ]
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Богатырь",
+      "slug": "bogatyr-kamensk",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/58147"
+      ]
+    },
+    {
+      "city": "Аксай",
+      "title": "Самоцветы",
+      "slug": "aksay-samotsvety",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/40962"
+      ]
+    },
+    {
+      "city": "Аксай",
+      "title": "Атмосфера",
+      "slug": "aksay-atmosfera",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "ready",
+      "sales": "unknown",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/сервисы/каталог-новостроек/объект/39969"
+      ]
+    },
+    {
+      "city": "Аксай",
+      "title": "Новый Аксай",
+      "slug": "aksay-novyy",
+      "decision": "pending",
+      "checkedAt": "2026-12-14",
+      "construction": "unknown",
+      "sales": "unknown",
+      "reason": "Первичное подтверждение конкретных домов не получено; агрегатор сообщает о завершении продаж.",
+      "sources": [
+        "https://m2.ru/aksay/novostroyki/zhk-novii-aksai-3755/"
+      ]
+    },
+    {
+      "city": "Аксай",
+      "title": "Придонье",
+      "slug": "pridone",
+      "decision": "included",
+      "checkedAt": "2026-12-14",
+      "construction": "building",
+      "sales": "confirmed",
+      "reason": "Подтверждена идентичность проекта по первичному источнику; наличие указано отдельно.",
+      "sources": [
+        "https://www.pridonye.ru/"
+      ]
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Клубный",
+      "decision": "merged",
+      "reason": "Клубный дом на Платовском проспекте, 108 сопоставлен с Усадьбой Платова; отдельная карточка создаст дубль.",
+      "sources": [
+        "https://xn----7sbabackl0e5aisve2l.xn--p1ai/"
+      ],
+      "slug": "usadba-platova",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Новочеркасск",
+      "title": "Весна",
+      "decision": "pending",
+      "reason": "ЕРЗ связывает проект со Стройфорт-2 / ФОРТСИТИ. Требуются актуальная первичная карточка дома, документы и подтверждение наличия.",
+      "sources": [
+        "https://erzrf.ru/novostroyki/zhk-vesna-23592974001"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Азов",
+      "title": "Новый Азов",
+      "decision": "excluded",
+      "reason": "Не найдено первичное подтверждение возобновления строительства и продаж. Не представлен как действующий объект.",
+      "sources": [],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Центральный",
+      "decision": "pending",
+      "reason": "Обнаружен дом на улице Халтурина. Нельзя смешивать местную компанию ЮгСтройИнвест с федеральной группой ЮСИ; нужна декларация конкретного дома.",
+      "sources": [
+        "https://kamensk-shakhtinskiy.cian.ru/novostroyki/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Береговой квартал",
+      "decision": "excluded",
+      "reason": "Первичные документы, адрес дома и компания не установлены. Одного упоминания названия в региональном каталоге недостаточно.",
+      "sources": [],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Южные сады",
+      "decision": "excluded",
+      "reason": "Первичные документы, адрес дома и компания не установлены. Одного упоминания названия в региональном каталоге недостаточно.",
+      "sources": [],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Каменск-Шахтинский",
+      "title": "Сосновый двор",
+      "decision": "excluded",
+      "reason": "Первичные документы, адрес дома и компания не установлены. Одного упоминания названия в региональном каталоге недостаточно.",
+      "sources": [],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Таганрог",
+      "title": "Приморский парк",
+      "decision": "pending",
+      "reason": "Обнаружен проект МонтажЖилСтроя на Инструментальной улице. Нужны первичные документы, отдельные очереди и актуальность первичных продаж.",
+      "sources": [
+        "https://rnd.ndvx.ru/taganrog"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Таганрог",
+      "title": "Чеховский / С. Шило, 265Д",
+      "decision": "pending",
+      "reason": "Кандидат Перспективы. Нужна проверка по ЕИСЖС; не смешивать рекламное название и адрес разных домов.",
+      "sources": [
+        "https://rnd.ndvx.ru/taganrog"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Таганрог",
+      "title": "Дом у моря / Адмирала Крюйса",
+      "decision": "pending",
+      "reason": "Кандидат МонтажЖилСтроя: уточнить корпус, юридическое лицо и остатки первичных квартир.",
+      "sources": [
+        "https://rnd.ndvx.ru/taganrog"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Аксай",
+      "title": "Авиатор (СУ-5 Аксай)",
+      "decision": "pending",
+      "reason": "На официальном сайте СУ-5 Аксай найден отдельный одноимённый проект. Ростовский Авиатор Вертол-Девелопмента сохранён отдельно; для новой карточки нужны корпус, статус и наличие.",
+      "sources": [
+        "https://su5aksay.ru/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Шахты",
+      "title": "Шахтинский проспект, 67",
+      "decision": "pending",
+      "reason": "Официальный сайт Стройинвеста найден; локальная база уже содержит этот дом. Не дублируется новой региональной записью. Статус на сайте требует актуализации после планового II квартала 2026.",
+      "sources": [
+        "https://www.szsinvest.ru/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Шахты",
+      "title": "Александровск-Грушевский проспект, 20",
+      "decision": "pending",
+      "reason": "Дом уже есть в локальной базе. У сайта Стройинвеста плановый срок в прошлом, а статус Строится; нужна актуальная декларация.",
+      "sources": [
+        "https://www.szsinvest.ru/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Каменоломни",
+      "title": "Крупской, 45",
+      "decision": "pending",
+      "reason": "Дом сохранён в локальной базе, отдельный дубль не создаётся. Свободные первичные квартиры не подтверждены.",
+      "sources": [
+        "https://gid.house/shahty/novostrojki"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Персиановский",
+      "title": "Мичурина, 15А",
+      "decision": "pending",
+      "reason": "Обнаружен в обзоре ЕРЗ за январь 2026. Этот срез не подтверждает наличие в декабре.",
+      "sources": [
+        "https://erzrf.ru/images/repfle/29124701001REPFLE.pdf"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Миллерово",
+      "title": "Amylco Residence",
+      "decision": "pending",
+      "reason": "В Restate найден сданный объект; не подтверждены первичный остаток и юридический застройщик.",
+      "sources": [
+        "https://rostovskaya-oblast.restate.ru/novostroy/loc-millerovo/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Белая Калитва",
+      "title": "Солнечный №2 / Светлая, 7А",
+      "decision": "pending",
+      "reason": "ЕИСЖС показывает сданные дома Домстроя. Свободное первичное наличие не установлено.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/новостройки/сданные/белая-калитва/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Морозовск",
+      "title": "Дома М-ТАСТРОЙ-19",
+      "decision": "pending",
+      "reason": "Найдены сданные блокированные дома в ЕИСЖС. Нужны первичные предложения и проверка соответствия разделу квартир.",
+      "sources": [
+        "https://xn--80az8a.xn--d1aqf.xn--p1ai/новостройки/эконом-класса/морозовск/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Сальск",
+      "title": "Магистральная, 18Е",
+      "decision": "pending",
+      "reason": "Найден исторический сданный дом Стройгаранта; действующие продажи не подтверждены.",
+      "sources": [
+        "https://www.domostroydon.ru/novostroyki/zhk-po-ul-magistralnaya"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Цимлянск",
+      "title": "Дома по улице Лазо",
+      "decision": "pending",
+      "reason": "В агрегаторе найдены сданные дома ПСК (2018). Без подтверждения остатка не представлены как действующее предложение.",
+      "sources": [
+        "https://pervichki.ru/city/volgodonsk/zhk-po-ul-lazo/"
+      ],
+      "slug": null,
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Смартполёт 2.0",
+      "decision": "included",
+      "reason": "Самостоятельно найденный проект сверх исходного каталога.",
+      "sources": [
+        "https://poletsmart.ru/"
+      ],
+      "slug": "smarpolet-2",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Свобода",
+      "decision": "included",
+      "reason": "Самостоятельно найденный проект сверх исходного каталога.",
+      "sources": [
+        "https://xn--d1acaqraferjjcw.xn--p1ai/projects/zhk-svoboda"
+      ],
+      "slug": "svoboda",
+      "checkedAt": "2026-12-14"
+    },
+    {
+      "city": "Ростов-на-Дону",
+      "title": "Клубный дом на Мечникова",
+      "decision": "included",
+      "reason": "Самостоятельно найденный проект сверх исходного каталога.",
+      "sources": [
+        "https://xn--d1acaqraferjjcw.xn--p1ai/projects/klubnyj-dom-na-mechnikova"
+      ],
+      "slug": "klubny-dom-mechnikova",
+      "checkedAt": "2026-12-14"
+    }
+  ]
+}

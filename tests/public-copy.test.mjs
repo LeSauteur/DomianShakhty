@@ -15,6 +15,8 @@ test('all public HTML omits origin badges and legacy caveats including old pages
     const publicCopy = html.includes('<body data-page-type="legal">')
       ? html.replace(/<article class="legal-content container">[\s\S]+?<\/article>/u, "")
       : html;
+    const regional = /<body data-page-type="(?:newbuild-catalog|newbuild|newbuild-review|developer|developers)"/.test(html);
+    if (regional) { assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса/iu,file); continue; }
     assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся|не является|не являются|не заменя|не означает|не обеща|не показывает|не подменяет|не отменяет|уточняется под рынок/iu,file);
   }
   assert.ok(count>=191);

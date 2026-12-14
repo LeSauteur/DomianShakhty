@@ -1,0 +1,94 @@
+{
+  "items": [
+    {
+      "slug": "donskie-legendy",
+      "key": "phase3-1",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fit:1200:1200/plain/s3://idalite-media/media/images/cd3f75458fe2499b89ee0dcb617b67bf.jpg@jpg",
+      "sourcePage": "https://donskie-legendy.ru/",
+      "role": "cover",
+      "alt": "ЖК Донские Легенды — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "donskie-legendy",
+      "key": "phase3-2",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:1920:1265/g:ce/bl:0/c:0/plain/s3://idalite-media/media/projects/8d68eb9e-5745-4f26-bc39-192f7a28d637/sites/success1460/winter-poster.jpg@jpg",
+      "sourcePage": "https://donskie-legendy.ru/",
+      "role": "gallery",
+      "alt": "ЖК Донские Легенды — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "donskie-legendy",
+      "key": "phase3-3",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:1920:1265/g:ce/bl:0/c:0/plain/s3://idalite-media/media/projects/8d68eb9e-5745-4f26-bc39-192f7a28d637/sites/blocks/9bb56415b6e2443ab99622d5da01d348.png@png",
+      "sourcePage": "https://donskie-legendy.ru/",
+      "role": "gallery",
+      "alt": "ЖК Донские Легенды — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "lebed-novocherkassk",
+      "key": "phase3-3",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:1920:1304/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/37375b0a-fcad-4559-8e77-830b4369dee2/fcfc5a2ff6c6404483264e9f15201db1.jpg@jpg",
+      "sourcePage": "https://lebedhouse.ru/",
+      "role": "cover",
+      "alt": "ЖК Лебедь — входная группа 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "lebed-novocherkassk",
+      "key": "phase3-4",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:1920:1304/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/37375b0a-fcad-4559-8e77-830b4369dee2/ce654b0bc00a4c129f11ccdbd8740856.jpg@jpg",
+      "sourcePage": "https://lebedhouse.ru/",
+      "role": "gallery",
+      "alt": "ЖК Лебедь — входная группа 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "lebed-novocherkassk",
+      "key": "phase3-5",
+      "url": "https://cdn.idalite.ru/i/insecure/q:85/rs:fill:1920:1304/g:ce/bl:0/c:0/plain/s3://idalite-media/media/sites/context/gallery/37375b0a-fcad-4559-8e77-830b4369dee2/cc79cf3f1e2b499db5a96e6967767517.jpg@jpg",
+      "sourcePage": "https://lebedhouse.ru/",
+      "role": "gallery",
+      "alt": "ЖК Лебедь — входная группа 5",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "malina-park",
+      "key": "phase3-1",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/d94fcbc0b9e8a38c96660679ec8e358be4ba18d3.webp",
+      "sourcePage": "https://sk10.ru/projects/malinovskogo",
+      "role": "cover",
+      "alt": "ЖК Малина Парк — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "malina-park",
+      "key": "phase3-2",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/9149623a50de8e8d2b51b3ed11d1c356635de254.webp",
+      "sourcePage": "https://sk10.ru/projects/malinovskogo",
+      "role": "gallery",
+      "alt": "ЖК Малина Парк — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "malina-park",
+      "key": "phase3-3",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/b35081c6f2853e33818f30d9bf9d7a85ccf91baa.webp",
+      "sourcePage": "https://sk10.ru/projects/malinovskogo",
+      "role": "gallery",
+      "alt": "ЖК Малина Парк — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    }
+  ]
+}

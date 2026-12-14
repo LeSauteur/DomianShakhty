@@ -7502,3 +7502,31 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
   .home-hot-offers__grid .listing-card { grid-template-columns: minmax(0, .55fr) minmax(0, 1fr); }
   .home-hot-offers__grid .listing-card__body { padding: 12px; }
 }
+.regional-intro { background: #e8eee8; padding: 28px 0; }
+.regional-intro .container { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.regional-intro p { flex: 1 1 500px; margin: 0; }
+.product-filters--regional { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.product-filters--regional .regional-search { grid-column: span 2; }
+.regional-sources { padding-left: 20px; }
+.regional-sources li { margin: 14px 0; overflow-wrap: anywhere; }
+.regional-sources p { font-size: .9rem; margin-top: 5px; }
+.regional-availability { padding: 12px 16px; border-left: 3px solid #5b7766; background: #e8eee8; }
+.regional-archive { border: 1px solid #cad5cd; padding: 22px; border-radius: 20px; }
+.regional-archive summary { font-size: 1.15rem; font-weight: 650; cursor: pointer; }
+.regional-archive li { margin: 12px 0; }
+.regional-no-photo { display: flex; align-items: center; justify-content: center; min-height: 260px; background: #e8eee8; color: #3a5146; padding: 30px; text-align: center; }
+.regional-developer { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; align-items: center; }
+.regional-developer picture img { max-height: 160px; object-fit: contain; }
+.regional-developers-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.regional-developers-grid picture img { width: 100%; max-height: 120px; object-fit: contain; }
+.regional-company-hero { background: #e8eee8; padding-top: 96px; }
+.regional-company-hero .container > p { max-width: 760px; }
+.catalog-gallery figcaption, .catalog-plan-grid figcaption { padding: 12px 0; font-size: .85rem; overflow-wrap: anywhere; }
+@media(max-width: 900px) { .regional-developers-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 760px) {
+ .product-filters--regional { grid-template-columns: repeat(2,minmax(0,1fr)); }
+ .product-filters--regional .regional-search { grid-column: 1/-1; }
+ .regional-developer { grid-template-columns: 1fr; }
+ .regional-developers-grid { grid-template-columns: 1fr; }
+}
+@media(max-width: 420px) { .product-filters--regional { grid-template-columns: 1fr; } }

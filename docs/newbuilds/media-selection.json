@@ -1,0 +1,397 @@
+{
+  "checkedAt": "2026-12-14",
+  "items": [
+    {
+      "slug": "temp",
+      "sourcePage": "https://sk-sova.ru/proekty/temp",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/ar01-c.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Темп — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "temp",
+      "sourcePage": "https://sk-sova.ru/proekty/temp",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/ar03-c.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Темп — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "temp",
+      "sourcePage": "https://sk-sova.ru/proekty/temp",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/bl01.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Темп — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "temp",
+      "sourcePage": "https://sk-sova.ru/proekty/temp",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/vho01.webp",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "ЖК Темп — визуализация проекта 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "temp",
+      "sourcePage": "https://sk-sova.ru/proekty/temp",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/gend.webp",
+      "role": "masterplan",
+      "key": "masterplan-5",
+      "alt": "ЖК Темп — генеральный план 5",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "puls",
+      "sourcePage": "https://sk-sova.ru/proekty/puls",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/arhi01.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Пульс — фотография комплекса 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "puls",
+      "sourcePage": "https://sk-sova.ru/proekty/puls",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/arhi02.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Пульс — фотография комплекса 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "puls",
+      "sourcePage": "https://sk-sova.ru/proekty/puls",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/blag01.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Пульс — фотография комплекса 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "puls",
+      "sourcePage": "https://sk-sova.ru/proekty/puls",
+      "url": "https://sk-sova.ru/wp-content/themes/custom-theme/images/vg01.webp",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "ЖК Пульс — фотография комплекса 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "usadba-platova",
+      "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/wp-content/themes/custom-theme/images/fg01.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Усадьба Платова — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "usadba-platova",
+      "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/wp-content/themes/custom-theme/images/fg02.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Усадьба Платова — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "usadba-platova",
+      "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/wp-content/themes/custom-theme/images/fg03.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Усадьба Платова — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "usadba-platova",
+      "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/wp-content/themes/custom-theme/images/fg04.webp",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "ЖК Усадьба Платова — визуализация проекта 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "usadba-platova",
+      "sourcePage": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/",
+      "url": "https://xn----7sbabackl0e5aisve2l.xn--p1ai/wp-content/themes/custom-theme/images/fg05.webp",
+      "role": "gallery",
+      "key": "gallery-5",
+      "alt": "ЖК Усадьба Платова — визуализация проекта 5",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "ataman-novocherkassk",
+      "sourcePage": "https://zhk-ataman.ru/",
+      "url": "https://zhk-ataman.ru/wp-content/themes/custom-theme/images/oso1.webp",
+      "role": "cover",
+      "key": "gallery-3",
+      "alt": "ЖК Атаман — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "ataman-novocherkassk",
+      "sourcePage": "https://zhk-ataman.ru/",
+      "url": "https://zhk-ataman.ru/wp-content/themes/custom-theme/images/oso2.webp",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "ЖК Атаман — визуализация проекта 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "komsomolskiy-bataysk",
+      "sourcePage": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "url": "https://ugstroy.info/wp-content/uploads/2024/04/topco.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Комсомольский — фотография комплекса 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "blizkiy-bataysk",
+      "sourcePage": "https://www.zhk-blizkiy.com/",
+      "url": "https://cdn.prod.website-files.com/6a1bff350e10b16f67898b06/6a1bff777682ee1bfcfb87a5_2%D0%BA%20-%2047.8%20-%201%20%D1%8D%D1%82%D0%B0%D0%B6.jpg",
+      "role": "floorplan",
+      "key": "floorplan-1",
+      "alt": "ЖК Близкий — пример планировки квартиры 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "blizkiy-bataysk",
+      "sourcePage": "https://www.zhk-blizkiy.com/",
+      "url": "https://cdn.prod.website-files.com/6a1bff350e10b16f67898b06/6a1bff777682ee1bfcfb87a9_4%D0%BA%20-%2075.4%20-%201%20%D1%8D%D1%82%D0%B0%D0%B6.jpg",
+      "role": "floorplan",
+      "key": "floorplan-2",
+      "alt": "ЖК Близкий — пример планировки квартиры 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "blizkiy-bataysk",
+      "sourcePage": "https://www.zhk-blizkiy.com/",
+      "url": "https://cdn.prod.website-files.com/6a1bff350e10b16f67898b06/6a1bff777682ee1bfcfb8795_3%D0%BA%20-%2063.9%20-%201%20%D1%8D%D1%82%D0%B0%D0%B6.jpg",
+      "role": "floorplan",
+      "key": "floorplan-3",
+      "alt": "ЖК Близкий — пример планировки квартиры 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "blizkiy-bataysk",
+      "sourcePage": "https://www.zhk-blizkiy.com/",
+      "url": "https://cdn.prod.website-files.com/6a1bff350e10b16f67898b06/6a1bff777682ee1bfcfb8775_3%D0%BA%20-%2060.4%20-%201%20%D1%8D%D1%82%D0%B0%D0%B6.jpg",
+      "role": "floorplan",
+      "key": "floorplan-4",
+      "alt": "ЖК Близкий — пример планировки квартиры 4",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kultura",
+      "sourcePage": "https://sk10.ru/projects/zhk-kultura",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/cde0f522acfa6683214e61018699f49fa1fec03d.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Культура — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kultura",
+      "sourcePage": "https://sk10.ru/projects/zhk-kultura",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/082b40edd1d4bce5c48b06d1587d224f5d16edb6.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Культура — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kultura",
+      "sourcePage": "https://sk10.ru/projects/zhk-kultura",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/0792c74ce06f0bf7d3291969273d01f80a5d0b86.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Культура — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "sezony",
+      "sourcePage": "https://sk10.ru/projects/zhk-sezony",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/cca8ec571ea48a9f6e4e69c00933a8a669a54d40.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Сезоны — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "sezony",
+      "sourcePage": "https://sk10.ru/projects/zhk-sezony",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/e465b6b2a48691f2568114302b8f312cbb7de31b.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Сезоны — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "sezony",
+      "sourcePage": "https://sk10.ru/projects/zhk-sezony",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/e9e055801d17d92f0369a1e5f55b54ec81b85dea.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Сезоны — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kosmos",
+      "sourcePage": "https://sk10.ru/projects/zhk-kosmos",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/0343037dbece35af8d06ecdd56fb4bb842ae5ecd.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ЖК Космос — визуализация проекта 1",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kosmos",
+      "sourcePage": "https://sk10.ru/projects/zhk-kosmos",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/d64b65004a34961c862b5d41d39a48340e18d008.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ЖК Космос — визуализация проекта 2",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "slug": "kosmos",
+      "sourcePage": "https://sk10.ru/projects/zhk-kosmos",
+      "url": "https://storage.yandexcloud.net/sk10-media-site/p/pg/gl/0909c90162591aad23f647f8dfe54b768d21fd28.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "ЖК Космос — визуализация проекта 3",
+      "reviewed": true,
+      "reviewedAt": "2026-12-14"
+    }
+  ],
+  "rejected": [
+    {
+      "slug": "ataman-novocherkassk",
+      "sourcePage": "https://zhk-ataman.ru/",
+      "url": "https://zhk-ataman.ru/wp-content/themes/custom-theme/images/sekt.webp",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "ataman-novocherkassk",
+      "reviewed": false,
+      "reason": "Материал не загрузился."
+    },
+    {
+      "slug": "ataman-novocherkassk",
+      "sourcePage": "https://zhk-ataman.ru/",
+      "url": "https://zhk-ataman.ru/wp-content/themes/custom-theme/images/holl1.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "ataman-novocherkassk",
+      "reviewed": false,
+      "reason": "Материал не загрузился."
+    },
+    {
+      "slug": "komsomolskiy-bataysk",
+      "sourcePage": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "url": "https://ugstroy.info/wp-content/uploads/2024/04/kogal01.webp",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "komsomolskiy-bataysk",
+      "reviewed": false,
+      "reason": "Сертификат награды вместо фотографии комплекса."
+    },
+    {
+      "slug": "komsomolskiy-bataysk",
+      "sourcePage": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "url": "https://ugstroy.info/wp-content/uploads/2024/04/kogal02.webp",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "komsomolskiy-bataysk",
+      "reviewed": false,
+      "reason": "Сертификат награды вместо фотографии комплекса."
+    },
+    {
+      "slug": "komsomolskiy-bataysk",
+      "sourcePage": "https://ugstroy.info/insale/zhk-komsomolskiy.html",
+      "url": "https://ugstroy.info/wp-content/uploads/2024/04/kogal03.webp",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "komsomolskiy-bataysk",
+      "reviewed": false,
+      "reason": "Сертификат награды вместо фотографии комплекса."
+    },
+    {
+      "slug": "tochka-bataysk",
+      "sourcePage": "https://jk-tochka.ru/",
+      "url": "https://static.tildacdn.com/tild6163-3663-4239-b432-303939616539/logo_max_1200x1200.png",
+      "role": "cover",
+      "key": "cover-1",
+      "alt": "tochka-bataysk",
+      "reviewed": false,
+      "reason": "Логотип вместо фотографии или наложенный логотип на рендере."
+    },
+    {
+      "slug": "tochka-bataysk",
+      "sourcePage": "https://jk-tochka.ru/",
+      "url": "https://static.tildacdn.com/tild3637-3131-4065-a339-303763346338/favicon.svg",
+      "role": "gallery",
+      "key": "gallery-2",
+      "alt": "tochka-bataysk",
+      "reviewed": false,
+      "reason": "Логотип вместо фотографии или наложенный логотип на рендере."
+    },
+    {
+      "slug": "tochka-bataysk",
+      "sourcePage": "https://jk-tochka.ru/",
+      "url": "https://static.tildacdn.com/tild6436-6534-4239-b537-613736326539/web-app-manifest-192.png",
+      "role": "gallery",
+      "key": "gallery-3",
+      "alt": "tochka-bataysk",
+      "reviewed": false,
+      "reason": "Логотип вместо фотографии или наложенный логотип на рендере."
+    },
+    {
+      "slug": "tochka-bataysk",
+      "sourcePage": "https://jk-tochka.ru/",
+      "url": "https://static.tildacdn.com/tild3765-3463-4932-b766-303135393762/1_00002.jpg",
+      "role": "gallery",
+      "key": "gallery-4",
+      "alt": "tochka-bataysk",
+      "reviewed": false,
+      "reason": "Логотип вместо фотографии или наложенный логотип на рендере."
+    }
+  ]
+}
