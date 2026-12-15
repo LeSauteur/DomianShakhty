@@ -348,6 +348,9 @@
     revealPassedTargets();
   }
 
+  // Only the regional catalog owns a live territory; other pages keep context restoration.
+  var regionalLeadTerritory = null;
+
   function readLeadContext() {
     try {
       var parsed = JSON.parse(window.sessionStorage.getItem("domian_lead_context") || "{}");
@@ -360,6 +363,7 @@
   }
 
   function writeLeadContext(context) {
+    if (regionalLeadTerritory) context.territory = regionalLeadTerritory.value;
     try { window.sessionStorage.setItem("domian_lead_context", JSON.stringify(context)); } catch (_error) { /* optional */ }
   }
 
@@ -418,7 +422,8 @@
       if (goal && context.goal) goal.value = context.goal;
       if (propertyType && context.property_type) propertyType.value = context.property_type;
       if (market && context.market) market.value = context.market;
-      if (territory && form.dataset.defaultTerritory) territory.value = form.dataset.defaultTerritory;
+      if (territory && regionalLeadTerritory && regionalLeadTerritory.form === form) territory.value = regionalLeadTerritory.value;
+      else if (territory && form.dataset.defaultTerritory) territory.value = form.dataset.defaultTerritory;
       else if (territory && context.territory) territory.value = context.territory;
       var contextMatchesTerritory = !form.dataset.defaultTerritory || !context.territory || context.territory === form.dataset.defaultTerritory;
       if (message && context.message && contextMatchesTerritory && (!message.value.trim() || message.dataset.criteriaPrefilled === "true")) {
@@ -903,24 +908,35 @@
       if (root.dataset.productCatalog === "newbuilds") {
         var territory = document.querySelector("#lead-form-section [data-lead-form] select[name=territory]");
         if (territory) {
-          var previousTerritory = territory.value;
-          var automaticTerritory = null;
-          var manuallySelected = false;
-          territory.addEventListener("change", function () { manuallySelected = true; });
+          var defaultOption = Array.from(territory.options).find(function (option) { return option.defaultSelected; }) || territory.options[0];
+          var defaultTerritory = territory.form.dataset.defaultTerritory || defaultOption.value;
+          regionalLeadTerritory = { form: territory.form, value: territory.value, manual: false };
 
-          function syncCity() {
-            if (manuallySelected) return;
-            var city = field("city");
-            if (city && Array.from(territory.options).some(function (option) { return option.value === city; })) {
-              if (automaticTerritory === null) previousTerritory = territory.value;
-              territory.value = automaticTerritory = city;
-            } else if (automaticTerritory !== null) {
-              if (territory.value === automaticTerritory) territory.value = previousTerritory;
-              automaticTerritory = null;
-            }
+          function saveTerritory() {
+            territory.value = regionalLeadTerritory.value;
+            var context = readLeadContext();
+            context.captured_at = Date.now();
+            writeLeadContext(context);
           }
-          form.elements.city.addEventListener("change", syncCity);
-          form.addEventListener("reset", function () { window.setTimeout(syncCity, 0); });
+          territory.addEventListener("change", function () {
+            regionalLeadTerritory.manual = true;
+            regionalLeadTerritory.value = territory.value;
+            saveTerritory();
+          });
+
+          function syncCity(city) {
+            if (!regionalLeadTerritory.manual) {
+              var matched = Array.from(territory.options).some(function (option) { return option.value === city; });
+              regionalLeadTerritory.value = city && matched ? city : defaultTerritory;
+            }
+            saveTerritory();
+          }
+          form.elements.city.addEventListener("change", function () { syncCity(field("city")); });
+          // reset fires before native controls reset: use their declared default directly.
+          form.addEventListener("reset", function () {
+            var defaultCity = Array.from(form.elements.city.options).find(function (option) { return option.defaultSelected; });
+            syncCity(defaultCity ? defaultCity.value : form.elements.city.options[0].value);
+          });
         }
       }
 
