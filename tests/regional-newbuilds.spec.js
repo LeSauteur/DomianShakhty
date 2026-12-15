@@ -45,3 +45,78 @@ test('regional filters combine and reset; empty results keep a contact path',asy
   await expect(page.locator('[data-product-empty]')).toBeHidden();
   await expect(page.locator('a[href="#lead-form-section"]').first()).toBeVisible();
 });
+
+for (const width of [390, 1440]) {
+  test(`city selection reaches the regional enquiry at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route(/^https:\/\//, route => route.abort());
+    await page.addInitScript(() => localStorage.setItem('domian_analytics_consent', 'declined'));
+    const endpoint = 'https://api.web3forms.com/submit';
+    await page.route('**/assets/js/site-config.js*', route => route.fulfill({
+      contentType: 'text/javascript',
+      body: 'window.DOMIAN_SITE_CONFIG=' + JSON.stringify({
+        analyticsTestMode: true, web3formsAccessKey: 'test-only-placeholder', endpoint
+      })
+    }));
+    await page.route(endpoint, route => route.fulfill({ json: { success: true } }));
+    await page.goto('newbuilds.html');
+    const city = page.locator('[data-product-filters] select[name=city]');
+    const territory = page.locator('#lead-form-section select[name=territory]');
+    const projectCity = catalog.items.find(project => project.slug === 'ataman-novocherkassk').city;
+    const reset = page.getByRole('button', { name: 'Сбросить' });
+    for (const value of await city.locator('option').evaluateAll(options => options.map(o => o.value).filter(Boolean))) {
+      await city.selectOption(value);
+      await expect(territory).toHaveValue(value);
+    }
+    await city.selectOption(projectCity);
+    await page.getByRole('link', { name: 'Помочь с выбором' }).press('Enter');
+    await expect(page).toHaveURL(/#lead-form-section$/);
+    await expect(territory).toHaveValue(projectCity);
+    await city.selectOption('Батайск');
+    await expect(territory).toHaveValue('Батайск');
+    await reset.press('Enter');
+    await expect(territory).toHaveValue('');
+    await city.selectOption('Батайск');
+    await city.press('Home');
+    await expect(territory).toHaveValue('');
+    await city.evaluate(select => select.add(new Option('Без соответствия', 'unmapped')));
+    await city.selectOption('Батайск');
+    await city.selectOption('unmapped');
+    await expect(territory).toHaveValue('');
+    await city.selectOption(projectCity);
+    await territory.selectOption('Батайск');
+    await reset.click();
+    await city.selectOption(projectCity);
+    await expect(territory).toHaveValue('Батайск');
+    await page.locator('[data-product-card]:visible h3 a').first().click();
+    await expect(territory).toHaveValue(projectCity);
+
+    await page.goto('newbuilds.html');
+    await city.selectOption(projectCity);
+    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    const form = page.locator('#lead-form-section [data-lead-form]');
+    await form.locator('[name=name]').fill('Тест');
+    await form.locator('[name=phone]').fill('8 900 000-00-01');
+    await form.locator('[name=privacy_consent]').check();
+    const pending = page.waitForRequest(endpoint);
+    await form.locator('[type=submit]').click();
+    const request = await pending;
+    const payload = await new Response(request.postDataBuffer(), {
+      headers: { 'Content-Type': request.headers()['content-type'] }
+    }).formData();
+    expect(payload.get('territory')).toBe(projectCity);
+    expect(payload.get('territory_context')).toBe(projectCity);
+  });
+}
+
+test.describe('regional enquiry without JavaScript', () => {
+  test.use({ javaScriptEnabled: false });
+  test('help link reaches the form and direct contact', async ({ page }) => {
+    await page.goto('newbuilds.html');
+    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await expect(page).toHaveURL(/#lead-form-section$/);
+    const section = page.locator('#lead-form-section');
+    await expect(section.locator('[name=territory]')).toHaveValue('');
+    await expect(section.locator('a[href^="tel:"]').first()).toBeVisible();
+  });
+});

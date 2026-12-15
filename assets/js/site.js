@@ -900,6 +900,30 @@
         return form.elements[name] ? String(form.elements[name].value || "").trim() : "";
       }
 
+      if (root.dataset.productCatalog === "newbuilds") {
+        var territory = document.querySelector("#lead-form-section [data-lead-form] select[name=territory]");
+        if (territory) {
+          var previousTerritory = territory.value;
+          var automaticTerritory = null;
+          var manuallySelected = false;
+          territory.addEventListener("change", function () { manuallySelected = true; });
+
+          function syncCity() {
+            if (manuallySelected) return;
+            var city = field("city");
+            if (city && Array.from(territory.options).some(function (option) { return option.value === city; })) {
+              if (automaticTerritory === null) previousTerritory = territory.value;
+              territory.value = automaticTerritory = city;
+            } else if (automaticTerritory !== null) {
+              if (territory.value === automaticTerritory) territory.value = previousTerritory;
+              automaticTerritory = null;
+            }
+          }
+          form.elements.city.addEventListener("change", syncCity);
+          form.addEventListener("reset", function () { window.setTimeout(syncCity, 0); });
+        }
+      }
+
       function matches(card) {
         var query = field("query").toLocaleLowerCase("ru-RU");
         var city = field("city");
