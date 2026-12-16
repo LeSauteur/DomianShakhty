@@ -178,7 +178,7 @@
     } catch (_error) { /* optional */ }
     if (!sentAt || Date.now() - sentAt > 5 * 60 * 1000) return;
     title.textContent = "Спасибо за обращение";
-    message.textContent = "Ваше обращение отправлено. Мы свяжемся с вами по указанному номеру.";
+    message.textContent = "Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.";
     document.title = "Спасибо за обращение — Домиан Шахты";
   }
 
@@ -518,14 +518,15 @@
       form.addEventListener("change", updateContext);
       // Prepare criteria before the shared form handler validates and sends this form.
       form.addEventListener("submit", function (event) {
+        event.preventDefault();
         updateContext();
         if (typeField.value) track("catalog_filter_use", { filter_name: "home_request", filter_value: typeField.value, page_type: "home" });
         if (!form.hasAttribute("data-lead-form")) {
-          event.preventDefault();
           var status = form.querySelector("[data-home-request-status]");
           if (status) { status.hidden = false; status.textContent = "Критерии собраны. Свяжитесь с офисом напрямую, чтобы обсудить актуальные варианты."; }
         }
       }, true);
+      form.setAttribute("data-home-request-ready", "");
     });
   }
 
