@@ -11,11 +11,15 @@
 
   function normalizePhone(value) {
     var raw = text(value);
+    if (!/^\+?[0-9 ().‐‑-]+$/u.test(raw)) return "";
     var digits = raw.replace(/\D/gu, "");
+    if (raw.charAt(0) === "+") {
+      if (digits.charAt(0) === "7") return digits.length === 11 ? "+" + digits : "";
+      return /^[1-9]\d{9,14}$/u.test(digits) ? "+" + digits : "";
+    }
     if (digits.length === 10) return "+7" + digits;
     if (digits.length === 11 && digits.charAt(0) === "8") return "+7" + digits.slice(1);
     if (digits.length === 11 && digits.charAt(0) === "7") return "+" + digits;
-    if (raw.charAt(0) === "+" && digits.length >= 10 && digits.length <= 15) return "+" + digits;
     return "";
   }
 
@@ -71,7 +75,7 @@
     }
     var normalized = phone ? normalizePhone(phone.value) : "";
     if (!normalized) {
-      if (phone) error(phone, "Укажите номер из 10 или 11 цифр.");
+      if (phone) error(phone, "Введите российский номер из 10 или 11 цифр либо международный с «+» и кодом страны.");
       first = first || phone;
     }
     if (!goal || !goal.value) {
@@ -122,54 +126,46 @@
     }
   }
 
-  function hidden(form, name, value) {
-    var node = form.querySelector('input[type="hidden"][name="' + name + '"]');
+  function hidden(fields, name, value) {
+    var node = fields.querySelector('input[type="hidden"][name="' + name + '"]');
     if (!node) {
       node = document.createElement("input");
       node.type = "hidden";
       node.name = name;
-      form.appendChild(node);
+      fields.appendChild(node);
     }
     node.value = text(value);
   }
 
-  function buildPayload(form) {
+  function buildPayload(form, fields) {
+    var comment;
     if (form.hasAttribute("data-viewing-form") && form.elements.message) {
       var date = form.elements.viewing_date.value;
       var time = form.elements.viewing_time.value;
-      var message = form.elements.message;
-      var previous = message.dataset.viewingComment || "";
-      if (previous) message.value = message.value.replace(previous, "").trim();
-      var comment = "Просмотр: " + date + ", время: " + time + ".";
-      message.value = (message.value.trim() + "\n" + comment).trim();
-      message.dataset.viewingComment = comment;
+      comment = "Просмотр: " + date + ", время: " + time + ".";
     }
     if (form.hasAttribute("data-catalog-alert") && form.elements.message) {
       var type = form.elements.property_type;
       var district = form.elements.territory;
       var budget = form.elements.notify_budget;
-      var message = form.elements.message;
-      var previous = message.dataset.notifyComment || "";
-      if (previous) message.value = message.value.replace(previous, "").trim();
-      var criteria = "Сообщите, когда появится. Тип: " + type.options[type.selectedIndex].text + "; район: " + (district.value || "любой") + "; бюджет до: " + (budget.value ? Number(budget.value).toLocaleString("ru-RU") + " ₽" : "обсудить") + ".";
-      message.value = (message.value.trim() + "\n" + criteria).trim();
-      message.dataset.notifyComment = criteria;
+      comment = "Сообщите, когда появится. Тип: " + type.options[type.selectedIndex].text + "; район: " + (district.value || "любой") + "; бюджет до: " + (budget.value ? Number(budget.value).toLocaleString("ru-RU") + " ₽" : "обсудить") + ".";
     }
     var context = leadContext();
-    hidden(form, "access_key", config.web3formsAccessKey || "");
-    hidden(form, "subject", "Новая заявка: Домиан · Шахты на Маяковского");
-    hidden(form, "from_name", "Домиан · Шахты на Маяковского — сайт");
-    hidden(form, "page_title", document.title);
-    hidden(form, "lead_type", form.elements.service ? form.elements.service.value : "service");
-    hidden(form, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
-    hidden(form, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
-    hidden(form, "market_context", form.elements.market ? form.elements.market.value : "");
-    hidden(form, "territory_context", form.elements.territory ? form.elements.territory.value : "");
-    hidden(form, "origin_page", form.getAttribute("data-origin-page") || window.location.pathname);
+    hidden(fields, "access_key", config.web3formsAccessKey);
+    hidden(fields, "subject", "Новая заявка: Домиан · Шахты на Маяковского");
+    hidden(fields, "from_name", "Домиан · Шахты на Маяковского — сайт");
+    hidden(fields, "page_title", document.title);
+    hidden(fields, "lead_type", form.elements.service ? form.elements.service.value : "service");
+    hidden(fields, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
+    hidden(fields, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
+    hidden(fields, "market_context", form.elements.market ? form.elements.market.value : "");
+    hidden(fields, "territory_context", form.elements.territory ? form.elements.territory.value : "");
+    hidden(fields, "origin_page", form.getAttribute("data-origin-page") || window.location.pathname);
     var ownContext = form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
-    hidden(form, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
-    if (context.criteria && !ownContext) hidden(form, "lead_context", context.criteria);
+    hidden(fields, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
+    if (context.criteria && !ownContext) hidden(fields, "lead_context", context.criteria);
     var payload = new FormData(form);
+    if (comment) payload.set("message", ((payload.get("message") || "").trim() + "\n" + comment).trim());
     payload.set("page_url", window.location.origin + window.location.pathname);
     var referrer = referrerOrigin();
     if (referrer) payload.set("referrer", referrer);
@@ -180,9 +176,7 @@
   }
 
   function providerError(category) {
-    if (category === "config" && document.body.dataset.pageType === "listing") return "Форма пока не подключена. Свяжитесь с администратором через кнопку «Показать телефон».";
     var messages = {
-      config: "Форма пока не подключена. Позвоните по номеру " + (config.phoneLabel || "офиса") + " или напишите на " + (config.email || "email офиса") + ".",
       offline: "Нет подключения к интернету. Данные остались в полях — используйте телефон или email.",
       timeout: "Сервис не ответил вовремя. Статус отправки неизвестен; чтобы избежать повтора, свяжитесь с офисом напрямую. Данные остались в полях.",
       rejected: "Сервис не подтвердил отправку. Данные остались в полях — свяжитесь с офисом напрямую.",
@@ -192,20 +186,15 @@
   }
 
   function submit(form, state) {
-    if (state.busy || state.completed) return;
+    if (state.fields.disabled || state.busy || state.completed) return;
     if (!validate(form)) { track("lead_form_error", formContext(form, "validation")); return; }
     track("lead_form_submit_attempt", formContext(form));
-    if (!text(config.web3formsAccessKey) || !text(endpoint)) {
-      status(form, providerError("config"), "error");
-      track("lead_form_error", formContext(form, "config"));
-      return;
-    }
     if (window.navigator && window.navigator.onLine === false) {
       status(form, providerError("offline"), "error");
       track("lead_form_error", formContext(form, "offline"));
       return;
     }
-    var payload = buildPayload(form);
+    var payload = buildPayload(form, state.fields);
     var controller = new AbortController();
     var didTimeout = false;
     var timer = window.setTimeout(function () { didTimeout = true; controller.abort(); }, timeoutMs);
@@ -225,7 +214,11 @@
         try {
           window.sessionStorage.removeItem("domian_lead_context");
           window.sessionStorage.setItem("domian_form_success", String(Date.now()));
-        } catch (_error) { /* optional */ }
+        } catch (_error) {
+          status(form, "Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.", "success");
+          form.querySelector("[data-lead-fallback]").hidden = false;
+          return;
+        }
         window.location.assign(config.redirectUrl || "/thanks.html");
       })
       .catch(function (reason) {
@@ -243,9 +236,21 @@
   }
 
   function initForm(form) {
-    var button = form.querySelector('button[type="submit"]');
-    var state = { busy: false, button: button, label: button ? button.textContent : "Отправить" };
-    if (!button) return;
+    var fields = form.querySelector("fieldset[data-lead-fields]");
+    var fallback = form.querySelector("[data-lead-fallback]");
+    var button = fields && fields.querySelector('button[type="submit"]');
+    if (!fields || !button || !fallback) return;
+    var state = { busy: false, fields: fields, button: button, label: button.textContent };
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      if (form.elements.botcheck && form.elements.botcheck.checked) return;
+      submit(form, state);
+    });
+    if (!text(config.web3formsAccessKey) || endpoint !== "https://api.web3forms.com/submit" ||
+        typeof window.fetch !== "function" || typeof window.FormData !== "function" ||
+        typeof window.AbortController !== "function") return;
+    if (form.hasAttribute("data-home-request-builder") && !form.hasAttribute("data-home-request-ready")) return;
+    if (form.hasAttribute("data-viewing-form") && !form.elements.viewing_date.value) return;
     var requiredNote = document.createElement("p");
     requiredNote.className = "form-note";
     requiredNote.textContent = form.hasAttribute("data-home-request-builder") ? "Обязательные поля: тип недвижимости, телефон и согласие." : form.hasAttribute("data-lead-compact") ? "Обязательные поля: телефон и согласие." : "Обязательные поля: имя, телефон, цель обращения, тип недвижимости и согласие.";
@@ -260,11 +265,6 @@
     form.addEventListener("focusin", markOpen);
     form.addEventListener("input", function (event) { markOpen(); if (event.target.name) clearError(event.target); });
     form.addEventListener("change", function (event) { if (event.target.name) clearError(event.target); });
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      if (form.elements.botcheck && form.elements.botcheck.checked) return;
-      submit(form, state);
-    });
     if ("IntersectionObserver" in window) {
       var observer = new IntersectionObserver(function (entries) {
         if (viewed || !entries.some(function (entry) { return entry.isIntersecting; })) return;
@@ -276,6 +276,8 @@
     } else {
       track("lead_form_view", { page_type: document.body.dataset.pageType || "" });
     }
+    fields.disabled = false;
+    fallback.hidden = true;
   }
 
   window.domianLeadForm = Object.freeze({ normalizePhone: normalizePhone });

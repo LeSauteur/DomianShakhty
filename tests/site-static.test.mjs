@@ -51,6 +51,59 @@ test("sitemap breadcrumbs use the root, visible intermediate links and the canon
   assert.ok(chains > 0);
 });
 
+test("all generated phone forms keep personal and hidden fields disabled until submission is initialized", () => {
+  const expectedFields = {
+    home: "botcheck goal message phone privacy_consent property_type requestBudget requestLocation requestType service territory",
+    lead: "botcheck goal market message name phone privacy_consent property_type service territory",
+    viewing: "botcheck goal message phone privacy_consent property_type service viewing_date viewing_time",
+    alert: "botcheck goal message notify_budget phone privacy_consent property_type service territory",
+    preview: "botcheck goal message name phone privacy_consent property_type service territory",
+  };
+  const counts = { home: 0, lead: 0, viewing: 0, alert: 0, preview: 0 };
+  for (const file of fs.readdirSync(root, { recursive: true }).filter(file => file.endsWith(".html"))) {
+    for (const [, attributes, form] of read(file).matchAll(/<form\b([^>]*)>([\s\S]*?)<\/form>/gu)) {
+      if (!/\bdata-lead-form\b/u.test(attributes) && !/<input\b[^>]*\b(?:name="phone"|type="tel")/u.test(form)) continue;
+      const family = attributes.includes("data-viewing-form") ? "viewing"
+        : attributes.includes("data-catalog-alert") ? "alert"
+        : attributes.includes("data-home-request-builder") ? "home"
+        : attributes.includes('data-source-cta="evening-home"') ? "preview" : "lead";
+      counts[family]++;
+      assert.match(attributes, /\bdata-lead-form\b/u, file);
+      assert.match(attributes, /\bmethod="post"/u, file);
+      assert.doesNotMatch(attributes, /\baction=/u, file);
+      const fieldset = form.match(/<fieldset data-lead-fields disabled>([\s\S]+)<\/fieldset>/u);
+      assert.ok(fieldset, file);
+      const outside = form.replace(fieldset[0], "");
+      assert.doesNotMatch(outside, /<(?:input|select|textarea|button|fieldset)\b/u, file);
+      assert.match(outside, /<p data-lead-fallback>/u, file);
+      assert.doesNotMatch(fieldset[1], /^\s*<legend\b/u, file);
+      const names = [...fieldset[1].matchAll(/<(?:input|select|textarea)\b[^>]*\bname="([^"]+)"/gu)]
+        .map(([, name]) => name).sort();
+      assert.deepEqual(names, expectedFields[family].split(" "), file);
+      const consent = fieldset[1].match(/<input\b[^>]*\bname="privacy_consent"[^>]*>/u)?.[0];
+      assert.match(consent, /\brequired\b/u, file);
+      assert.doesNotMatch(consent, /\bchecked\b/u, file);
+      assert.match(fieldset[1], /<button\b[^>]*\btype="submit"/u, file);
+      if (family === "viewing") {
+        assert.match(outside, /href="\/contacts\.html"[^>]*>[^<]+<\/a> · Код /u, file);
+        assert.doesNotMatch(outside, /tel:/u, file);
+      } else if (family === "preview") {
+        assert.match(read(file), /class="contact__phone" href="tel:/u, file);
+      } else {
+        assert.ok(outside.includes(`href="${config.phoneHref}"`), file);
+      }
+    }
+  }
+  assert.equal(counts.preview, 1);
+  if (config.web3formsAccessKey) {
+    assert.equal(counts.home, 1);
+    assert.ok(counts.lead > 0 && counts.alert > 0);
+    assert.equal(counts.viewing, fs.readdirSync(path.join(root, "listings")).filter(file => file.endsWith(".html")).length);
+  } else {
+    assert.deepEqual(counts, { home: 0, lead: 0, viewing: 0, alert: 0, preview: 1 });
+  }
+});
+
 test("critical styles and scripts use one content-derived cache version", () => {
   const html = read("index.html");
   const versions = [...html.matchAll(/(?:site\.css|site-config\.js|attribution\.js|site\.js|form-handler\.js)\?v=([a-f0-9]{12})/gu)]

@@ -14,10 +14,159 @@ async function setup(page, consent = 'accepted') {
   }, consent);
 }
 
+for (const mode of ['JavaScript off', 'form handler blocked']) test.describe(mode, () => {
+  test.use({ javaScriptEnabled: mode !== 'JavaScript off' });
+
+  test('lead fields cannot be sent by clicking or pressing Enter', async ({ page, baseURL }) => {
+    test.setTimeout(60_000);
+    const unsafeRequests = [];
+    const origin = new URL(baseURL).origin;
+    await page.route('**/*', route => {
+      const request = route.request();
+      if (new URL(request.url()).origin !== origin || request.method() !== 'GET' ||
+          request.postData() || /79000000000|LeadFixtureOnly/u.test(request.url())) {
+        unsafeRequests.push({ url: request.url(), method: request.method(), body: request.postData() });
+        return route.abort();
+      }
+      if (mode === 'form handler blocked' && new URL(request.url()).pathname.endsWith('/form-handler.js')) return route.abort();
+      return route.continue();
+    });
+
+    for (const [path, selector, contact] of [
+      ['/', '[data-home-request-builder]', '[data-lead-fallback] a[href^="tel:"]'],
+      ['/newbuilds.html', '#lead-form-section form', '[data-lead-fallback] a[href^="tel:"]'],
+      ['/catalog.html?type=houses&district=hbk&priceMax=100000', '[data-catalog-alert]', '[data-lead-fallback] a[href^="tel:"]'],
+      ['/listings/shk-a01-studio-olymp.html', '[data-viewing-form]', '[data-lead-fallback] a[href="/contacts.html"]'],
+      ['/previews/evening-home.html', '.contact-form', '#contact-form .contact__phone[href^="tel:"]'],
+    ]) {
+      await page.goto(path);
+      const form = page.locator(selector);
+      const phone = form.locator('[name=phone]');
+      const button = form.locator('button[type=submit]');
+      const contactLink = selector === '.contact-form' ? page.locator(contact) : form.locator(contact);
+      await expect(contactLink).toBeVisible();
+      await expect(form.locator('[data-lead-fallback]')).toBeVisible();
+      if (selector === '[data-viewing-form]') {
+        await expect(form.locator('[data-lead-fallback]')).toContainText('Ш-К01');
+        await expect(page.locator('[data-phone-control] a[href^="tel:"]').first()).toBeHidden();
+      }
+      await expect(phone).toBeDisabled();
+      await expect(button).toBeDisabled();
+      const before = await page.evaluate(() => ({ url: location.href, historyLength: history.length, state: history.state }));
+      const payload = await form.evaluate(node => {
+        node.elements.phone.value = '+79000000000';
+        node.elements.privacy_consent.checked = true;
+        if (node.elements.name) node.elements.name.value = 'LeadFixtureOnly';
+        if (node.elements.message) node.elements.message.value = 'LeadFixtureOnly';
+        return [...new FormData(node)];
+      });
+      expect(payload, path).toEqual([]);
+      await button.click({ force: true });
+      await phone.press('Enter');
+      expect(await page.evaluate(() => ({ url: location.href, historyLength: history.length, state: history.state })), path).toEqual(before);
+      expect(unsafeRequests, path).toEqual([]);
+    }
+  });
+});
+
+test('invalid configuration keeps the form disabled and the office contact available', async ({ page }) => {
+  const providerCalls = [];
+  await page.route('https://api.web3forms.com/**', route => { providerCalls.push(route.request().method()); return route.abort(); });
+  let runtime;
+  await page.route('**/assets/js/site-config.js*', route => route.fulfill({
+    contentType: 'text/javascript', body: `window.DOMIAN_SITE_CONFIG=${JSON.stringify(runtime)}`,
+  }));
+  for (const [web3formsAccessKey, endpoint] of [
+    ['', 'https://api.web3forms.com/submit'],
+    ['test-only-placeholder', '/catalog.html'],
+  ]) {
+    runtime = { web3formsAccessKey, endpoint };
+    await page.goto('/');
+    const form = page.locator('[data-home-request-builder]');
+    await expect(form.locator('[name=phone]')).toBeDisabled();
+    await expect(form.locator('[data-lead-fallback] a[href^="tel:"]')).toBeVisible();
+    expect(await form.evaluate(node => node.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })))).toBe(false);
+    expect(providerCalls).toEqual([]);
+  }
+});
+
+test('missing criteria or calendar script keeps the dependent form closed', async ({ page }) => {
+  let blockedScript;
+  await page.route('**/assets/js/**', route => {
+    const script = new URL(route.request().url()).pathname.split('/').pop();
+    return script === blockedScript ? route.abort() : route.continue();
+  });
+  const providerCalls = [];
+  await page.route('https://api.web3forms.com/**', route => { providerCalls.push(route.request().method()); return route.abort(); });
+  for (const [path, script, selector] of [
+    ['/', 'site.js', '[data-home-request-builder]'],
+    ['/listings/shk-a01-studio-olymp.html', 'listing-pump.js', '[data-viewing-form]'],
+  ]) {
+    blockedScript = script;
+    await page.goto(path);
+    const form = page.locator(selector);
+    await expect(form.locator('[name=phone]')).toBeDisabled();
+    await expect(form.locator('[data-lead-fallback] a')).toBeVisible();
+    expect(await form.evaluate(node => node.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })))).toBe(false);
+    expect(providerCalls).toEqual([]);
+  }
+});
+
+test('phone normalization preserves international country codes and rejects malformed numbers', async ({ page }) => {
+  await setup(page, 'declined');
+  let requests = 0;
+  await page.route('https://api.web3forms.com/submit', route => {
+    requests++;
+    return route.fulfill({ status: 200, json: { success: requests === 2 } });
+  });
+  await page.goto('/newbuilds.html');
+  const cases = [
+    ['+7900000000', ''], ['+79000000000', '+79000000000'], ['+44 1234-5678', '+4412345678'],
+    ['8 (900) 000-00-00', '+79000000000'], ['9000000000', '+79000000000'], ['79000000000', '+79000000000'],
+    ['9OO0000000', ''], ['++79000000000', ''], ['900+0000000', ''],
+    ['+123456789012345', '+123456789012345'], ['+1234567890123456', ''],
+  ];
+  expect(await page.evaluate(values => values.map(value => window.domianLeadForm.normalizePhone(value)), cases.map(([value]) => value)))
+    .toEqual(cases.map(([, expected]) => expected));
+  const form = page.locator('#lead-form-section form');
+  const phone = form.locator('[name=phone]');
+  const consent = form.locator('[name=privacy_consent]');
+  const submit = form.locator('button[type=submit]');
+  const status = form.locator('[data-form-status]');
+  await expect(form.locator('[data-lead-fallback]')).toBeHidden();
+  await expect(consent).not.toBeChecked();
+  await form.locator('[name=name]').fill('Проверка');
+  await phone.fill('+7900000000');
+  await submit.click();
+  await expect(phone).toHaveAttribute('aria-invalid', 'true');
+  await expect(consent).toHaveAttribute('aria-invalid', 'true');
+  await phone.fill('+44 1234-5678');
+  await submit.click();
+  await expect(consent).toHaveAttribute('aria-invalid', 'true');
+  expect(requests).toBe(0);
+  await consent.check();
+  await page.evaluate(() => Object.defineProperty(navigator, 'onLine', { value: false, configurable: true }));
+  await submit.click();
+  await expect(status).toContainText('Нет подключения к интернету');
+  await expect(phone).toHaveValue('+4412345678');
+  await expect(consent).toBeChecked();
+  expect(requests).toBe(0);
+  await page.evaluate(() => { delete navigator.onLine; });
+  await submit.click();
+  await expect(status).toContainText('не подтвердил');
+  await expect(phone).toHaveValue('+4412345678');
+  expect(requests).toBe(1);
+  await submit.click();
+  await expect(page).toHaveURL(/thanks\.html$/u);
+  await expect(page.locator('[data-thanks-message]')).toHaveText('Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.');
+  await expect(page.getByRole('link', { name: 'Контакты офиса' })).toBeVisible();
+  expect(requests).toBe(2);
+});
+
 test('validation, rejection and pending submit produce safe events once in both transports', async ({ page }) => {
   await setup(page);
   let release; const gate = new Promise(resolve => { release = resolve; }); let requests = 0;
-  await page.route('https://api.web3forms.com/submit', async route => { requests++; await gate; await route.fulfill({status:422,contentType:'application/json',body:'{"success":false}'}); });
+  await page.route('https://api.web3forms.com/submit', async route => { requests++; await gate; await route.fulfill({status:422,contentType:'application/json',body:'{"success":true}'}); });
   await page.goto('construction.html');
   const form = page.locator('form[data-lead-form]');
   await form.locator('button[type=submit]').click();
@@ -261,7 +410,10 @@ for (const width of [390, 1440]) for (const [path, selector] of [
 ]) test(`form ${selector} remains usable at ${width}px`, async ({ page }) => {
   await page.setViewportSize({width,height:900}); await setup(page);
   let requests = 0;
-  await page.route('https://api.web3forms.com/submit', route => { requests++; return route.fulfill({status:422,contentType:'application/json',body:'{"success":false}'}); });
+  await page.route('https://api.web3forms.com/submit', route => {
+    const success = ++requests === 2;
+    return route.fulfill({ status: success ? 200 : 422, json: { success } });
+  });
   const errors = []; page.on('pageerror', error => errors.push(error.message));
   await page.goto(path);
   const form = page.locator(selector); await expect(form).toBeVisible();
@@ -275,4 +427,7 @@ for (const width of [390, 1440]) for (const [path, selector] of [
   await expect(form.locator('[data-form-status]')).toContainText('не подтвердил');
   expect(requests).toBe(1); expect(errors).toEqual([]);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1)).toBe(true);
+  await form.locator('button[type=submit]').click();
+  await expect(page).toHaveURL(/thanks\.html$/u);
+  expect(requests).toBe(2);
 });
