@@ -7537,3 +7537,35 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
  .regional-developers-grid { grid-template-columns: 1fr; }
 }
 @media(max-width: 420px) { .product-filters--regional { grid-template-columns: 1fr; } }
+
+/* Переезд в Шахтах */
+.move, .move-summary { margin-block: clamp(32px,5vw,72px); scroll-margin-top: 110px; }
+.move h2, .move-summary h2 { max-width: 24em; font-size: clamp(1.7rem,3.2vw,3rem); line-height: 1.12; margin: 0 0 .45em; }
+.move > p:not(.eyebrow) { max-width: 74ch; margin-block: 1em; }
+.move-grid, .move-pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 16px; }
+.move-grid { align-items: start; margin-block: 24px; }
+.move-grid > *, .move-summary .move-pair > div { background: var(--paper-mint); padding: clamp(18px,2.4vw,36px); border-radius: 22px; overflow-wrap: anywhere; }
+.move-entry, .move-link, .move-inputs p, .move-summary p { margin-block: 12px; }
+.move-entry p, .move-source, .move-summary p, .move small { font-size: .9rem; line-height: 1.5; }
+.move small, .move-summary strong { display: block; margin-bottom: 10px; }
+.move a, .move-summary a, .move-link, .move-entry a { text-decoration: underline; text-underline-offset: .2em; }
+.move input, .move select { margin-top: 6px; padding: 10px; width: 100%; max-width: 100%; min-width: 0; border-radius: 10px; background: white; border: 1px solid var(--mint); font-size: 16px; color: var(--ink-deep); min-height: 46px; }
+.move [aria-invalid=true] { border-color: #b34a2e; }
+.move label { display: block; min-width: 0; font-size: .94rem; font-weight: 600; margin-bottom: 12px; }
+.move-inputs .move-pair { gap: 0 12px; margin-top: 12px; }
+.move button { cursor: pointer; white-space: normal; height: auto; }
+.move button.text-link { background: transparent; padding: 8px 0; border: none; text-decoration: underline; }
+.move [hidden] { display: none; }
+.move .move-result { background: var(--ink-deep); color: white; }
+.move-result :is(p,a,span,small) { color: inherit; }
+.move-result b { display: block; font-size: clamp(1.75rem,3vw,2.45rem); color: var(--champagne-soft); }
+.move-result [data-total], .move-result p { margin-block: 8px 14px; }
+.move-result { scroll-margin-top: 110px; }
+.move [data-show-result] { display: none; }
+@media(max-width:820px) { .move [data-show-result]:not([hidden]) { display: block; margin-top: 16px; width: 100%; } }
+.move-result [data-request] { background: var(--champagne-soft); color: var(--ink-deep); margin-block: 18px 12px; padding: 14px 18px; }
+.move-result :is([data-choices],[data-picked]) > div { border-top: 1px solid #ffffff40; padding-block: 12px; display: grid; gap: 6px; }
+.move-result :is([data-choices],[data-picked]) button { justify-self: start; background: transparent; border: 1px solid var(--mint); color: white; padding: 10px 18px; border-radius: 32px; }
+.move summary { font-weight: 650; cursor: pointer; }
+.move details p { margin-top: 12px; }
+@media(max-width: 820px) { .move-grid, .move-pair { grid-template-columns: minmax(0,1fr); } }

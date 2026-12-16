@@ -82,6 +82,7 @@ site.assetVersion = assetHash
   .update(fs.readFileSync(path.join(root, "assets/css/site.css")))
   .update(fs.readFileSync(path.join(root, "assets/css/listing-pump.css")))
   .update(fs.readFileSync(path.join(root, "assets/js/site.js")))
+  .update(fs.readFileSync(path.join(root, "assets/js/move.js")))
   .update(fs.readFileSync(path.join(root, "assets/js/attribution.js")))
   .update(fs.readFileSync(path.join(root, "assets/js/form-handler.js")))
   .update(fs.readFileSync(path.join(root, "assets/js/listing-pump.js")))
