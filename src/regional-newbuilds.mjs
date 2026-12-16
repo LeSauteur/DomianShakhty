@@ -3,7 +3,7 @@ import { activeNewbuilds, publishedNewbuilds, isPublishedNewbuild, constructionL
 const esc = (v = '') => String(v ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
 const projectPath = item => `newbuilds/${item.slug}.html`;
 const money = v => `${new Intl.NumberFormat('ru-RU').format(v)} ₽`;
-const price = i => hasCurrentPrice(i) ? `от ${money(i.price.value)}` : 'Уточняйте стоимость';
+const price = currentPrice => currentPrice ? `от ${money(currentPrice.value)}` : 'Уточняйте стоимость';
 const date = v => v ? new Intl.DateTimeFormat('ru-RU', {day:'numeric', month:'long', year:'numeric'}).format(new Date(`${v}T12:00:00Z`)) : 'уточняется';
 const company = (ctx, i) => ctx.developers?.items.find(d => d.id === i.developerId && d.verified);
 const companyLink = (ctx, i) => {const d = company(ctx, i); return d ? `<a href="${ctx.href(developerPath(d))}">${esc(d.name)}</a>` : esc(i.developer || 'Уточняется');};
@@ -12,10 +12,14 @@ const image = (ctx, media, api, opts = {}) => media?.src ? api.catalogPicture(ct
 
 export function renderRegionalCard(ctx, i, api, { compact = false } = {}) {
   if (!isPublishedNewbuild(i)) throw new Error(`Cannot render unpublished newbuild card: ${i.slug}`);
+  const currentPrice = hasCurrentPrice(i) ? i.price : null;
+  const priceNote = currentPrice?.validUntil
+    ? `<small>Акция до ${date(currentPrice.validUntil)} включительно.</small><small>${esc(currentPrice.scope || 'Цена действует на отдельные предложения. Условия уточняются.')}</small>`
+    : currentPrice ? `<small>На ${date(currentPrice.checkedAt)}</small>` : '';
   const facts = [['Застройщик',companyLink(ctx,i),true],['Строительство',constructionLabels[i.construction.status],i.construction.status!=='unknown'],['Срок сдачи',esc(i.deadline || 'Уточняется'),!!i.deadline && i.deadline!=='Уточняется'],['Класс',esc(i.class || 'Уточняется'),!!i.class]].filter(([, , known])=>!compact || known);
   return `<article class="product-card" data-product-card data-city="${esc(i.city)}" data-builder="${esc(i.developerId)}" data-status="${esc(i.construction.status)}" data-sales="${esc(i.sales.status)}" data-class="${esc(i.class || 'unknown')}" data-completeness="${esc(i.completeness.state)}" data-search="${esc([i.title, i.city, i.address, i.developer].filter(Boolean).join(' ').toLocaleLowerCase('ru-RU'))}">
     <a class="product-card__media" href="${ctx.href(projectPath(i))}">${image(ctx, i.cover, api, {sizes:'(max-width: 760px) calc(100vw - 32px), (max-width: 1100px) 46vw, 31vw'})}<span class="product-quality ${i.sales.status === 'confirmed' ? 'is-complete' : 'is-review'}">${i.sales.status === 'confirmed' ? 'Продажи подтверждены' : salesLabels[i.sales.status]}</span></a>
-    <div class="product-card__body"><p class="product-card__eyebrow">${esc(i.city)}</p><h3><a href="${ctx.href(projectPath(i))}">${esc(i.title)}</a></h3><div class="product-card__price-row"><strong class="product-card__price">${price(i)}</strong>${hasCurrentPrice(i) ? `<small>На ${date(i.price.checkedAt)}</small>` : ''}</div>
+    <div class="product-card__body"><p class="product-card__eyebrow">${esc(i.city)}</p><h3><a href="${ctx.href(projectPath(i))}">${esc(i.title)}</a></h3><div class="product-card__price-row"><strong class="product-card__price">${price(currentPrice)}</strong>${priceNote}</div>
     <dl class="product-card__facts">${facts.map(([label,value])=>`<div><dt>${label}</dt><dd>${value}</dd></div>`).join('')}</dl><a class="product-card__cta" href="${ctx.href(projectPath(i))}">О жилом комплексе <span aria-hidden="true">↗</span></a></div></article>`;
 }
 
@@ -40,18 +44,40 @@ export function renderRegionalNewbuild(ctx,i,api) {
     const page={path:projectPath(i),pageType:'newbuild-review',noindex:true,title:`${i.title} — информация уточняется | Домиан Шахты`,description:`Сведения о жилом комплексе ${i.title} проходят проверку. Обратитесь в офис Домиан в Шахтах за актуальным подбором.`,h1:i.title};
     return api.layout(ctx,page,`<section class="section"><div class="container prose"><p class="eyebrow">Информация уточняется</p><h1>${esc(i.title)}</h1><p>Сведения о комплексе проходят проверку. Офис уточнит расположение, застройщика и актуальное наличие квартир перед подбором.</p><a class="button button--primary" href="${ctx.href('newbuilds.html')}">Проверенные жилые комплексы</a><a class="text-link" href="${ctx.href('contacts.html')}">Связаться с офисом</a></div></section>`,{active:'newbuilds',breadcrumbs:[{label:'Главная',href:''},{label:'Новостройки',href:'newbuilds.html'},{label:i.title,href:page.path}]});
   }
-  const page={path:projectPath(i),pageType:'newbuild',title:`${i.title} — ${i.city}: фото и планировки | Домиан Шахты`,description:`${i.title}, ${i.city}: ${constructionLabels[i.construction.status].toLowerCase()}, ${salesLabels[i.sales.status].toLowerCase()}. Фотографии, планировки, застройщик и подбор квартиры.`,h1:i.title,ogImage:i.cover?.src,ogWidth:i.cover?.width,ogHeight:i.cover?.height,ogAlt:i.cover?.alt};
   const d=company(ctx,i);
+  const floorplans = (i.floorplans || []).filter(plan => plan.src);
+  const hasFloorplans = floorplans.length > 0;
+  const currentPrice = hasCurrentPrice(i) ? i.price : null;
+  const projectName = /^ЖК\s/iu.test(i.title) ? i.title : `ЖК ${i.title}`;
+  const projectPlace = i.title.toLocaleLowerCase('ru').includes(i.city.toLocaleLowerCase('ru'))
+    ? projectName : `${projectName}, ${i.city}`;
+  const developerName = d?.name || i.developer;
+  const address = i.address?.split(', ').filter(part => part.toLocaleLowerCase('ru') !== i.city.toLocaleLowerCase('ru')).join(', ');
+  const addressOrDeveloper = address || `Застройщик ${developerName}`;
+  const titleFact = i.deadline === 'Сдан' ? constructionLabels.ready
+    : i.deadlineEvidence && /^(?:От )?[IVX]+ квартала? \d{4}(?:, [^;]+)?$/u.test(i.deadline) ? i.deadline
+    : addressOrDeveloper;
+  const construction = constructionLabels[i.construction.status];
+  const availability = salesLabels[i.sales.status];
+  const page = {
+    path: projectPath(i), pageType: 'newbuild', h1: i.title,
+    title: `${projectPlace} | ${hasFloorplans ? 'Планировки и условия покупки' : titleFact} | Домиан`,
+    description: `${projectPlace}. ${construction}. ${availability}. ${addressOrDeveloper}. ${hasFloorplans ? 'Планировки квартир. ' : ''}Подбор квартиры через Домиан.`,
+    serviceName: `Подбор квартиры — ${projectName}`, serviceCity: i.city,
+    ogImage: i.cover?.src, ogWidth: i.cover?.width, ogHeight: i.cover?.height, ogAlt: i.cover?.alt
+  };
+  const availabilityAction = ['completed','secondary_only'].includes(i.sales.status) ? 'Подобрать другой комплекс'
+    : i.sales.status === 'unknown' ? 'Уточнить наличие' : 'Уточнить квартиры';
   const legalEntities=(d?.legalEntities || []).filter(e=>(i.legalDeveloperIds || []).includes(e.id));
-  const facts=[['Город',i.city],['Район',i.district],['Адрес',i.address || 'Уточняется'],['Класс жилья',i.class || 'Уточняется'],['Строительство',constructionLabels[i.construction.status]],['Наличие',salesLabels[i.sales.status]],['Срок сдачи',i.deadline || 'Уточняется']];
+  const facts=[['Город',i.city],['Район',i.district],['Адрес',i.address || 'Уточняется'],['Класс жилья',i.class || 'Уточняется'],['Строительство',construction],['Наличие',availability],['Срок сдачи',i.deadline || 'Уточняется']];
   const gallery=[...new Map((i.images||[]).filter(m=>m.src!==i.cover?.src && m.type!=='masterplan').map(m=>[m.src,m])).values()];
-  const figure=(m,idx,plan=false)=>`<figure><a href="${ctx.href(m.src)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(m.alt)} — открыть крупнее">${image(ctx,m,api,{sizes:'(max-width: 760px) calc(100vw - 32px), 45vw',fit:plan?'contain':'cover'})}</a><figcaption>${esc(m.alt)}${m.source_url?` · <a href="${esc(m.source_url)}" target="_blank" rel="noopener noreferrer">Источник изображения</a>`:''}</figcaption></figure>`;
-  const body=`<header class="catalog-detail__hero"><div class="container catalog-detail__hero-layout"><div><p class="eyebrow">${esc(i.city)} · ${constructionLabels[i.construction.status]}</p><h1>${esc(i.title)}</h1><p>${esc(i.description)}</p><p class="regional-availability">${salesLabels[i.sales.status]}</p><div class="catalog-detail__price"><span>Стоимость квартиры</span><strong>${price(i)}</strong><small>${hasCurrentPrice(i) ? `Проверено ${date(i.price.checkedAt)}. ${esc(i.price.scope || 'Условия конкретной квартиры уточняются.')}` : 'Актуальная цена проверяется перед предложением.'}</small></div><div class="hero-actions"><a class="button button--primary" href="#lead-form-section">${['completed','secondary_only'].includes(i.sales.status)?'Подобрать другой комплекс':'Уточнить квартиры'}</a><a class="button button--ghost" href="${ctx.href('newbuilds.html')}">К каталогу</a></div></div><div class="catalog-detail__media">${image(ctx,i.cover,api,{priority:true,sizes:'(max-width: 820px) calc(100vw - 32px), 52vw'})}</div></div></header>
+  const figure=(m,plan=false)=>`<figure><a href="${ctx.href(m.src)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(m.alt)} — открыть крупнее">${image(ctx,m,api,{sizes:'(max-width: 760px) calc(100vw - 32px), 45vw',fit:plan?'contain':'cover'})}</a><figcaption>${esc(m.alt)}${m.source_url?` · <a href="${esc(m.source_url)}" target="_blank" rel="noopener noreferrer">Источник изображения</a>`:''}</figcaption></figure>`;
+  const body=`<header class="catalog-detail__hero"><div class="container catalog-detail__hero-layout"><div><p class="eyebrow">${esc(i.city)} · ${construction}</p><h1>${esc(i.title)}</h1><p>${esc(i.description)}</p><p class="regional-availability">${availability}</p><div class="catalog-detail__price"><span>Стоимость квартиры</span><strong>${price(currentPrice)}</strong><small>${currentPrice ? `Проверено ${date(currentPrice.checkedAt)}. ${esc(currentPrice.scope || 'Условия конкретной квартиры уточняются.')}` : 'Актуальная цена проверяется перед предложением.'}</small>${currentPrice ? '' : '<a class="text-link" href="#lead-form-section">Уточнить цену</a>'}</div><div class="hero-actions"><a class="button button--primary" href="#lead-form-section">${availabilityAction}</a><a class="button button--ghost" href="${ctx.href('newbuilds.html')}">К каталогу</a></div></div><div class="catalog-detail__media">${image(ctx,i.cover,api,{priority:true,sizes:'(max-width: 820px) calc(100vw - 32px), 52vw'})}</div></div></header>
   <section class="section"><div class="container catalog-detail__facts"><div><p class="eyebrow">Характеристики</p><h2>О жилом комплексе</h2><p>Проверено ${date(i.checkedAt)}. Срок ввода дома и срок передачи ключей могут различаться. Для нескольких очередей сроки уточняются по корпусу.</p></div><dl>${facts.map(([k,v])=>v?`<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`:'').join('')}<div><dt>Застройщик</dt><dd>${companyLink(ctx,i)}</dd></div>${legalEntities.map(e=>`<div><dt>Юридический застройщик</dt><dd>${esc(e.name)}${e.inn?` · ИНН ${esc(e.inn)}`:''}</dd></div>`).join('')}${i.areas?.min?`<div><dt>Площади квартир</dt><dd>${esc(i.areas.min)}${i.areas.max?`–${esc(i.areas.max)}`:''} м²</dd></div>`:''}</dl></div></section>
   ${i.features?.length?`<section class="section section--stone"><div class="container"><h2>Особенности комплекса</h2><ul class="product-feature-list">${i.features.map(f=>`<li>${esc(f)}</li>`).join('')}</ul></div></section>`:''}
-  ${gallery.length?`<section class="section catalog-gallery"><div class="container"><p class="eyebrow">Галерея</p><h2>Архитектура и территория</h2><p>Рендеры показывают замысел проекта; состояние выбранного корпуса уточняется отдельно.</p><div class="catalog-gallery__grid">${gallery.map((m,n)=>figure(m,n)).join('')}</div></div></section>`:''}
-${(i.images||[]).some(m=>m.type==='masterplan')?`<section class="section"><div class="container"><h2>Генеральный план</h2><div class="catalog-plan-grid">${i.images.filter(m=>m.type==='masterplan').map((m,n)=>figure(m,n,true)).join('')}</div></div></section>`:''}
-  <section class="section section--stone"><div class="container"><p class="eyebrow">Планировки</p><h2>Планировочные решения</h2><p>Примеры планировок не подтверждают наличие конкретной квартиры.</p>${i.floorplans?.length?`<div class="catalog-plan-grid">${i.floorplans.map((m,n)=>figure(m,n,true)).join('')}</div>`:'<p>Планировки уточняются. Поможем запросить варианты под ваш бюджет.</p>'}</div></section>
+  ${gallery.length?`<section class="section catalog-gallery"><div class="container"><p class="eyebrow">Галерея</p><h2>Архитектура и территория</h2><p>Рендеры показывают замысел проекта; состояние выбранного корпуса уточняется отдельно.</p><div class="catalog-gallery__grid">${gallery.map(m => figure(m)).join('')}</div></div></section>`:''}
+${(i.images||[]).some(m=>m.type==='masterplan')?`<section class="section"><div class="container"><h2>Генеральный план</h2><div class="catalog-plan-grid">${i.images.filter(m=>m.type==='masterplan').map(m => figure(m, true)).join('')}</div></div></section>`:''}
+  <section class="section section--stone"><div class="container"><h2>Планировки квартир</h2>${hasFloorplans ? `<p>Примеры планировок не подтверждают наличие конкретной квартиры.</p><div class="catalog-plan-grid">${floorplans.map(m => figure(m, true)).join('')}</div>` : '<p>Подбор планировки зависит от корпуса и наличия квартир.</p><a class="text-link" href="#lead-form-section">Запросить планировку</a>'}</div></section>
   ${d?`<section class="section"><div class="container regional-developer"><div><p class="eyebrow">О застройщике</p><h2>${esc(d.name)}</h2><p>${esc(d.description)}</p><a class="button button--ghost" href="${ctx.href(developerPath(d))}">Профиль и проекты компании</a></div>${d.logo?image(ctx,d.logo,api,{fit:'contain'}):''}</div></section>`:''}
   <section class="section section--stone"><div class="container prose"><h2>Сведения и документы</h2>${i.officialUrl?`<p><a href="${esc(i.officialUrl)}" target="_blank" rel="noopener noreferrer">Сайт проекта или застройщика ↗</a></p>`:''}${sourceLinks(i.sources || [])}${i.reviewNotes?.length?`<p>${esc(i.reviewNotes.join(' '))}</p>`:''}</div></section>
   ${api.leadForm(ctx,{territories:[i.city,...ctx.locations.map(l=>l.name).filter(n=>n!==i.city)],territory:i.city,type:'apartment-newbuild',goal:'buy',propertyType:'apartment',market:'primary',originPage:page.path,title:`Обсудить покупку квартиры: ${i.title}`,text:'Уточним актуальное наличие, стоимость и условия выбранной квартиры. Подбор без дополнительной комиссии агентству.'})}`;

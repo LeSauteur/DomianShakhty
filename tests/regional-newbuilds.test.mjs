@@ -1,12 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { validateNewbuilds, activeNewbuilds, publishedNewbuilds, isPublishedNewbuild, reviewNewbuilds, hasApprovedCover, hasCurrentPrice } from '../src/newbuilds.mjs';
+import { validateNewbuilds, activeNewbuilds, publishedNewbuilds, isPublishedNewbuild, reviewNewbuilds, hasApprovedCover, hasCurrentPrice, constructionLabels, salesLabels } from '../src/newbuilds.mjs';
 import { maskApprovedRegionalGeography } from '../_tools/approved-regional-content.mjs';
 import { homeSpecials } from '../src/home-pump.mjs';
 import { renderRegionalCard } from '../src/regional-newbuilds.mjs';
+import { publicCopy } from '../src/public-copy.mjs';
 const read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
 const catalog=read('src/data/newbuilds.json'), developers=read('src/data/developers.json');
+const site=read('site.config.json');
 
 test('homepage promotes verified primary availability and excludes unverified or archived projects',()=>{
   const first=catalog.items.find(i=>i.verified && i.cover && i.sales.status==='confirmed');
@@ -47,6 +49,10 @@ test('construction completion does not imply primary availability; expired promo
   const archived={...publishedNewbuilds(catalog)[0],sales:{status:'completed'}};
   const html=renderRegionalCard({href:p=>'/'+p,developers},archived,{catalogPicture:()=>''});
   assert.match(html,/product-quality[^>]*>Продажи завершены<\/span>/);
+  const expired = { ...ready, price: { ...i.price, validUntil: '2000-01-01', scope: 'Условия завершённой акции' } };
+  const expiredCard = renderRegionalCard({href:p=>'/'+p,developers},expired,{catalogPicture:()=>''});
+  assert.match(expiredCard, /Уточняйте стоимость/u);
+  assert.doesNotMatch(expiredCard, /2\s687\s500|Акция до|Условия завершённой акции/u);
 });
 
 test('every project and company has a canonical route, while research never enters the sitemap',()=>{
@@ -68,6 +74,81 @@ test('every project and company has a canonical route, while research never ente
     if(!projects.length)assert.match(html,/noindex,follow/);
     for(const i of projects)assert.ok(html.includes('/newbuilds/'+i.slug+'.html'));
     for(const i of reviewNewbuilds(catalog))assert.ok(!html.includes('/newbuilds/'+i.slug+'.html'),i.slug);
+  }
+});
+
+test('published projects describe real floorplans, local service and current price terms', () => {
+  const readHtml = route => fs.readFileSync(`dist/${route}`, 'utf8');
+  const regionalCatalog = readHtml('newbuilds.html');
+  const escapeHtml = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;').replaceAll("'", '&#39;');
+  for (const project of publishedNewbuilds(catalog)) {
+    const route = `newbuilds/${project.slug}.html`;
+    const html = readHtml(route);
+    const title = html.match(/<title>([^<]+)<\/title>/u)?.[1];
+    const description = html.match(/<meta name="description" content="([^"]+)">/u)?.[1];
+    const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/u)[1])['@graph'];
+    const service = graph.find(node => node['@type'] === 'Service');
+    const office = graph.find(node => node['@type'] === 'RealEstateAgent');
+    const floorplanSection = html.match(/<h2>Планировки квартир<\/h2>([\s\S]*?)<\/section>/u)?.[1];
+    const plans = (project.floorplans || []).filter(plan => plan.src);
+    assert.ok(title?.includes(escapeHtml(project.title)) && title.includes(project.city), route);
+    const city = project.city.replace(/[\\^$.*+?()[\]{}|]/gu, '\\$&');
+    assert.equal([...title.matchAll(new RegExp(`(?<![\\p{L}\\p{N}])${city}(?![\\p{L}\\p{N}])`, 'giu'))].length, 1, route);
+    assert.ok(description?.includes(constructionLabels[project.construction.status]), route);
+    assert.ok(description.includes(salesLabels[project.sales.status]), route);
+    for (const tag of ['property="og:title"', 'name="twitter:title"']) {
+      assert.ok(html.includes(`<meta ${tag} content="${title}">`), route);
+    }
+    for (const tag of ['property="og:description"', 'name="twitter:description"']) {
+      assert.ok(html.includes(`<meta ${tag} content="${description}">`), route);
+    }
+    assert.deepEqual(service.areaServed, [{ '@type': 'Place', name: project.city }], route);
+    assert.ok(service.name.startsWith('Подбор квартиры') && service.name.includes(project.title), route);
+    assert.equal(escapeHtml(service.description), publicCopy(description), route);
+    assert.deepEqual(office.areaServed.map(place => place.name), site.serviceAreas, route);
+    assert.equal(office.address.addressLocality, 'Шахты', route);
+    assert.ok(!graph.some(node => ['Offer', 'AggregateRating', 'FAQPage'].includes(node['@type'])), route);
+
+    assert.ok(floorplanSection, route);
+    assert.equal((floorplanSection.match(/<figure>/gu) || []).length, plans.length, route);
+    if (plans.length) {
+      assert.match(title, /\| Планировки и условия покупки \| Домиан$/u, route);
+      assert.match(description, /Планировки квартир/u, route);
+      assert.match(floorplanSection, /Примеры планировок/u, route);
+      for (const plan of plans) assert.ok(floorplanSection.includes(`href="/${plan.src}"`), route);
+    } else {
+      assert.doesNotMatch(`${title} ${description}`, /планиров/iu, route);
+      assert.doesNotMatch(floorplanSection, /Примеры планировок/u, route);
+      assert.match(floorplanSection, /href="#lead-form-section">Запросить планировку<\/a>/u, route);
+    }
+
+    const lead = html.match(/<section class="lead-section" id="lead-form-section">([\s\S]*?)<\/section>/u)?.[1];
+    assert.ok(lead?.includes(escapeHtml(project.title)), route);
+    if (site.web3formsAccessKey) {
+      assert.ok(lead.includes(`data-origin-page="${route}"`), route);
+      assert.ok(lead.includes(`<option value="${project.city}" selected>${project.city}</option>`), route);
+      assert.match(lead, /name="privacy_consent"[^>]+required/u, route);
+    }
+    if (project.sales.status === 'unknown') {
+      assert.match(html, /href="#lead-form-section">Уточнить наличие<\/a>/u, route);
+    }
+    if (!hasCurrentPrice(project)) {
+      assert.match(html, /href="#lead-form-section">Уточнить цену<\/a>/u, route);
+    } else if (project.price.validUntil) {
+      const developer = developers.items.find(item => item.id === project.developerId);
+      const surfaces = [readHtml(`developers/${developer.slug}.html`)];
+      if (activeNewbuilds(catalog).includes(project)) surfaces.push(regionalCatalog);
+      const promoDate = new Intl.DateTimeFormat('ru-RU', { day: 'numeric', month: 'long', year: 'numeric' })
+        .format(new Date(`${project.price.validUntil}T12:00:00Z`));
+      for (const surface of surfaces) {
+        const cards = [...surface.matchAll(/<article class="product-card"[\s\S]*?<\/article>/gu)];
+        const card = cards.find(([markup]) => markup.includes(`href="/${route}"`))?.[0];
+        assert.ok(card?.includes(`Акция до ${promoDate} включительно.`), route);
+        assert.ok(card.includes(escapeHtml(project.price.scope)), route);
+      }
+      assert.ok(html.includes(escapeHtml(project.price.scope)), route);
+      assert.doesNotMatch(`${title} ${description}`, /₽|акци[яию]/iu, route);
+    }
   }
 });
 

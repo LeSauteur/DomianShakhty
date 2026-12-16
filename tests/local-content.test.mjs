@@ -116,6 +116,23 @@ test("expanded buyer blocks retain honest geography, sourced conditions and inve
   }
 });
 
+test("Shakhty offers three direct task links before the search results", () => {
+  const label = 'aria-label="Задачи по недвижимости в Шахтах"';
+  const html = read("dist/locations/shakhty.html");
+  const main = html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/u)[1];
+  const nav = main.match(/<nav\b[^>]*aria-label="Задачи по недвижимости в Шахтах"[^>]*>([\s\S]*?)<\/nav>/u)?.[1];
+  assert.ok(nav);
+  assert.ok(main.indexOf(label) < main.indexOf('id="location-search"'));
+  assert.deepEqual([...nav.matchAll(/href="([^"]+)">([^<]+)<\/a>/gu)].map(match => match.slice(1)), [
+    ["/novostroyki-shakhty.html", "Сравнить новостройки Шахт и Каменоломен"],
+    ["/guides/podrabotannye-territorii-shahty.html", "Проверить дом на подработанной территории"],
+    ["/valuation.html", "Оценить недвижимость перед продажей"],
+  ]);
+  for (const file of fs.readdirSync("dist/locations").filter(file => file.endsWith(".html") && file !== "shakhty.html")) {
+    assert.ok(!read(`dist/locations/${file}`).includes(label), file);
+  }
+});
+
 test("three buyer guides have original substance, editorial authorship, FAQs and dated official sources", () => {
   const slugs = ["podrabotannye-territorii-shahty", "mezhevanie-pered-pokupkoy", "proverka-doma-s-gazom"];
   const allGuides = json("src/data/guides.json");
@@ -132,6 +149,7 @@ test("three buyer guides have original substance, editorial authorship, FAQs and
       assert.match(new URL(source.url).hostname, /^(?:www\.)?(?:gursh\.ru|rosreestr\.tatarstan\.ru|rostovoblgaz\.ru)$/u);
     }
     const output = read(`dist/guides/${slug}.html`);
+    assert.equal(output.match(/<p class="guide-answer">([^<]+)<\/p>/u)?.[1], guide.answer, slug);
     assert.match(output, /Автор: Редакция офиса/u);
     assert.match(output, /id="guide-faq"/u);
     assert.match(output, /"@type":"Article"/u);

@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
-import { createContext, renderHome, renderLocation, renderLegalPage } from "../src/templates.mjs";
+import { createContext, esc, renderHome, renderLocation, renderLegalPage } from "../src/templates.mjs";
 
 const root = path.resolve("dist");
 const config = JSON.parse(fs.readFileSync("site.config.json", "utf8"));
@@ -22,6 +22,33 @@ test("production publishes indexable pages and required files", () => {
   assert.match(read("thanks.html"), /name="robots" content="noindex,follow"/u);
   assert.doesNotMatch(read("thanks.html"), /Ваше обращение отправлено/u);
   for (const file of [".nojekyll", "favicon.ico", "manifest.webmanifest", "assets/icons/favicon.svg", "assets/icons/apple-touch-icon.png"]) assert.ok(fs.existsSync(path.join(root, file)), file);
+});
+
+test("sitemap breadcrumbs use the root, visible intermediate links and the canonical page", () => {
+  const urls = [...read("sitemap.xml").matchAll(/<loc>(.*?)<\/loc>/gu)];
+  let chains = 0;
+  for (const [, url] of urls) {
+    const pathname = new URL(url).pathname;
+    const html = read(pathname.endsWith("/") ? `${pathname.slice(1)}index.html` : pathname.slice(1));
+    const canonical = html.match(/<link rel="canonical" href="([^"]+)">/u)?.[1];
+    assert.equal(canonical, url);
+    const schema = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/u)[1]);
+    const chain = schema["@graph"].find(item => item["@type"] === "BreadcrumbList");
+    const nav = html.match(/<nav class="breadcrumbs container"[^>]*>(.*?)<\/nav>/u)?.[1];
+    assert.equal(Boolean(chain), Boolean(nav), url);
+    if (!chain) continue;
+
+    chains++;
+    const links = [...nav.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/gu)];
+    const currentPage = nav.match(/<span aria-current="page">([^<]+)<\/span>/u)?.[1];
+    const items = chain.itemListElement;
+    assert.equal(items[0].name, "Главная", url);
+    assert.equal(items[0].item, new URL("/", canonical).href, url);
+    assert.deepEqual(items.map(item => item.item), [...links.map(([, href]) => new URL(href, canonical).href), canonical], url);
+    assert.deepEqual(items.map(item => esc(item.name)), [...links.map(([, , label]) => label), currentPage], url);
+    assert.deepEqual(items.map(item => item.position), items.map((_, index) => index + 1), url);
+  }
+  assert.ok(chains > 0);
 });
 
 test("critical styles and scripts use one content-derived cache version", () => {
