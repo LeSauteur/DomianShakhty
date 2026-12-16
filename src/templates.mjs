@@ -728,12 +728,13 @@ function schemaFor(ctx, page, breadcrumbsItems) {
     nodes.push({'@type':'RealEstateListing','@id':ctx.absolute(page.path)+'#listing',url:ctx.absolute(page.path),name:page.listing.title,description:page.listing.description,...(page.listing.pageUpdatedAt?{dateModified:page.listing.pageUpdatedAt}:{}),mainEntity:{'@id':property['@id']},offers:{'@id':ctx.absolute(page.path)+'#offer'}});
     offer['@id']=ctx.absolute(page.path)+'#offer';
   } else if (["construction", "construction-catalog", "construction-project", "newbuild-catalog", "newbuild", "service", "mortgage", "catalog", "location"].includes(page.pageType)) {
-    const service = { "@type": "Service", name: page.h1, description: page.description, areaServed: ctx.site.serviceAreas.map((name) => ({ "@type": "Place", name })), provider: { "@id": organization["@id"] } };
+    const serviceAreas = page.pageType === "newbuild" ? [page.serviceCity] : ctx.site.serviceAreas;
+    const service = { "@type": "Service", name: page.serviceName ?? page.h1, description: page.description, areaServed: serviceAreas.map((name) => ({ "@type": "Place", name })), provider: { "@id": organization["@id"] } };
     service.url = ctx.absolute(page.path);
     nodes.push(service);
   }
   if (breadcrumbsItems?.length) {
-    nodes.push({ "@type": "BreadcrumbList", itemListElement: breadcrumbsItems.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.label, item: ctx.absolute(item.href || page.path) })) });
+    nodes.push({ "@type": "BreadcrumbList", itemListElement: breadcrumbsItems.map((item, index) => ({ "@type": "ListItem", position: index + 1, name: item.label, item: ctx.absolute(item.href ?? page.path) })) });
   }
   return `<script type="application/ld+json">${JSON.stringify({ "@context": "https://schema.org", "@graph": nodes }, (key, value) => typeof value === "string" ? publicCopy(value) : value).replaceAll("<", "\\u003c")}</script>`;
 }
@@ -1127,7 +1128,12 @@ export function renderLocation(ctx, location) {
   const page = { path: `locations/${location.slug}.html`, pageType: "location", title: `Недвижимость в ${location.namePrepositional} — поиск объектов | Домиан`, description: `${seoName}: подтверждённые объекты, фильтры по типу и цене, предложения в соседних локациях и практический разбор выбора недвижимости.`, eyebrow: location.kicker, h1: `Недвижимость в ${location.namePrepositional}`, lead: location.intro, primaryCta: { label: "Найти объект", href: "#location-search" }, secondaryCta: { label: "Оставить запрос", href: "#lead-form-section" }, heroFacts: [location.administrativeName, ...location.types.slice(0, 2)], heroImage: locationMedia[location.slug].hero, heroImageAlt: locationMedia[location.slug].heroAlt };
   if (location.slug === "kamenolomni") { page.title = "Купить дом в Каменоломнях — дома и участки | Домиан"; page.h1 = "Купить дом в Каменоломнях"; page.lead = "Сравните предложения домов и участков в Каменоломнях. Уточним адрес, состояние, коммуникации и документы; при необходимости подключим кадастрового инженера."; }
   const cadastre = location.slug === "kamenolomni" ? editorialSection(ctx, { title: "Кадастровые работы в Каменоломнях", items: [{ title: "Границы земли и документы на дом", paragraphs: ["Перед покупкой или продажей обсудите с Ольгой Черненко сведения ЕГРН, границы участка и характеристики построек. Стоимость зависит от задачи и исходных документов."], links: [{ label: "Межевание и кадастровые работы", href: "kadastrovye-raboty.html" }] }] }) : "";
-  const body = `${hero(ctx, page)}${locationSearchSection(ctx, location)}${cadastre}${locationArticle(content)}${(content.extraSections || []).map(section => renderSection(ctx, section)).join("")}${locationRelatedGuides(ctx, content)}${locationFaq(content, location)}${leadForm(ctx, { type: "service", goal: "buy", territory: location.name, title: `Подбор недвижимости в ${location.namePrepositional}`, text: "Выбранная территория, тип и цена уже сохраняются. Добавьте контакт и важные детали запроса." })}`;
+  const taskLinks = location.slug === "shakhty" ? `<nav class="container hero-actions" aria-label="Задачи по недвижимости в Шахтах">
+    <a class="button button--ghost" href="${ctx.href("novostroyki-shakhty.html")}">Сравнить новостройки Шахт и Каменоломен</a>
+    <a class="button button--ghost" href="${ctx.href("guides/podrabotannye-territorii-shahty.html")}">Проверить дом на подработанной территории</a>
+    <a class="button button--ghost" href="${ctx.href("valuation.html")}">Оценить недвижимость перед продажей</a>
+  </nav>` : "";
+  const body = `${hero(ctx, page)}${taskLinks}${locationSearchSection(ctx, location)}${cadastre}${locationArticle(content)}${(content.extraSections || []).map(section => renderSection(ctx, section)).join("")}${locationRelatedGuides(ctx, content)}${locationFaq(content, location)}${leadForm(ctx, { type: "service", goal: "buy", territory: location.name, title: `Подбор недвижимости в ${location.namePrepositional}`, text: "Выбранная территория, тип и цена уже сохраняются. Добавьте контакт и важные детали запроса." })}`;
   return layout(ctx, page, body, { active: location.slug, breadcrumbs: [{ label: "Главная", href: "" }, { label: "Города и районы", href: "locations/index.html" }, { label: location.name, href: page.path }] });
 }
 
