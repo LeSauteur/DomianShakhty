@@ -9,8 +9,9 @@
     type: ["all", "apartments", "houses", "lands", "commercial", "parking"],
     district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy"]
   };
-  var safeHashes = ["", "#request", "#lead-form-section", "#hot-offers", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
+  var safeHashes = ["", "#move", "#request", "#lead-form-section", "#hot-offers", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
   var allowedEvents = [
+    "move_open", "move_result", "move_request",
     "catalog_filter_use", "property_card_open", "construction_interest", "project_open",
     "guide_to_catalog", "guide_to_lead", "location_to_construction", "map_click",
     "phone_click", "phone_reveal", "promo_open", "promo_download", "promo_copy_text", "promo_copy_link", "promo_qr_download", "email_click", "telegram_click", "max_click",

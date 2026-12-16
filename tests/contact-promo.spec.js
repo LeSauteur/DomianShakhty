@@ -118,8 +118,17 @@ test('text, link and QR actions fire once and a short link forwards only allowed
   expect(link).toContain('/s/h11.html?utm_source=agent');
   const qrPromise = page.waitForEvent('download'); await page.locator('[data-promo-qr]').click(); await qrPromise;
   for (const name of ['promo_open', 'promo_copy_text', 'promo_copy_link', 'promo_qr_download']) expect((await events(page)).filter(call => call.name === name)).toHaveLength(1);
+  // Keep the real redirect and its query intact, but serve the target from this build.
+  const { productionOrigin } = JSON.parse(await fs.readFile('site.config.json', 'utf8'));
+  const destination = new URL('listings/' + agentObject + '.html', productionOrigin);
+  await page.route(destination.origin + '/**', route => {
+    const url = new URL(route.request().url());
+    if (url.pathname !== destination.pathname) return route.abort();
+    return route.fulfill({ path: 'dist/listings/' + agentObject + '.html', contentType: 'text/html' });
+  });
   await page.goto('s/h11.html?utm_source=telegram&utm_medium=status&phone=123&other=secret');
   await page.waitForURL('**/listings/shk-h11-cottage-50.html?**');
+  expect(new URL(page.url()).origin).toBe(destination.origin);
   expect(page.url()).toContain('utm_source=telegram'); expect(page.url()).not.toMatch(/phone=|other=/);
 });
 for (const width of [390, 1440]) test(`header administrator reveal remains clickable at ${width}px`, async ({ page }) => {
