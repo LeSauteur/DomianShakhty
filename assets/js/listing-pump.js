@@ -1,6 +1,28 @@
 (function () {
   'use strict';
   var form = document.querySelector('[data-viewing-form]');
+  if (form && form.elements.listing_request) {
+    var request = form.elements.listing_request;
+    function changeRequest() {
+      var similar = request.value === 'similar';
+      form.dataset.sourceCta = similar ? 'listing_similar' : 'listing_viewing';
+      form.querySelector('.viewing-days').hidden = similar;
+      form.elements.viewing_time.closest('label').hidden = similar;
+      form.elements.viewing_time.disabled = form.elements.viewing_date.disabled = similar;
+      var title = similar ? 'Подобрать похожие варианты' : 'Записаться на просмотр';
+      var section = form.closest('.lead-section');
+      section.querySelector('h2').textContent = title;
+      section.querySelector('h2 + p').textContent = similar ? 'Укажите, что важно сохранить в подборке.' : 'Выберите удобный день и время. Позвоним, чтобы согласовать встречу.';
+      form.querySelector('button[type=submit]').textContent = title;
+    }
+    request.addEventListener('change', changeRequest);
+    document.querySelectorAll('a[href="#lead-form-section"]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        request.value = link.hasAttribute('data-similar-request') ? 'similar' : 'viewing';
+        changeRequest();
+      });
+    });
+  }
   if (form) {
     function refreshDays() {
       var parts = new Intl.DateTimeFormat('en', { timeZone: 'Europe/Moscow', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date());

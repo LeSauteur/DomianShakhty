@@ -553,6 +553,16 @@
     });
   }
 
+  function updateRequest(link, count, type, place) {
+    if (!link) return;
+    link.hidden = !count;
+    var action = { houses: "Подобрать дом", apartments: "Получить подборку квартир", lands: "Подобрать участок", commercial: "Подобрать коммерческую недвижимость", parking: "Подобрать парковочное место", house: "Подобрать дом", apartment: "Получить подборку квартир" };
+    link.textContent = (action[type] || "Подобрать жильё") + (place ? " в " + place : "");
+    var grid = link.closest(".listing-grid") || link.parentElement.querySelector(".listing-grid");
+    if (grid && count > 6) grid.querySelectorAll(":scope > article:not([hidden])")[5]?.after(link);
+    else if (grid) grid.after(link);
+  }
+
   function initInteractionTracking() {
     document.addEventListener("click", function (event) {
       var link = event.target.closest("a[href]");
@@ -580,7 +590,8 @@
       }
       var category = link.getAttribute("data-lead-category") || "";
       if (href.indexOf("#lead-form-section") !== -1 || category) {
-        if (document.querySelector("form[data-guide-topic]")) {
+        if (link.hasAttribute("data-similar-request") || link.hasAttribute("data-place")) return;
+        if (document.body.dataset.pageType === "guide" && href === "#lead-form-section") {
           track("guide_to_lead", { page_type: "guide" });
           return;
         }
@@ -596,7 +607,7 @@
         });
         writeLeadContext(context);
         applyLeadContext(context);
-        if (document.body.dataset.pageType === "guide") track("guide_to_lead", context);
+
         if (document.body.dataset.pageType === "location") track("location_to_construction", context);
       }
       if (link.matches(".location-card") && href.indexOf("construction") !== -1) {
@@ -724,6 +735,9 @@
       var threshold = Number(root.dataset.nearbyThreshold) || 6;
       var currentLocation = root.dataset.location || "";
       var currentLocationName = root.dataset.locationName || "";
+      document.querySelectorAll("form[data-lead-form] select").forEach(function (select) {
+        select.addEventListener("change", function () { select.dataset.manual = "true"; });
+      });
       var nearbyExpanded = false;
       var validTypes = ["all", "apartments", "houses", "lands", "commercial", "parking"];
       if (!form) return;
@@ -797,8 +811,8 @@
           captured_at: Date.now()
         };
         queryAll("form[data-lead-form]").forEach(function (leadForm) {
-          if (leadForm.elements.territory) leadForm.elements.territory.value = currentLocationName;
-          if (leadForm.elements.property_type) leadForm.elements.property_type.value = context.property_type;
+          if (leadForm.elements.territory && !leadForm.elements.territory.dataset.manual) leadForm.elements.territory.value = currentLocationName;
+          if (leadForm.elements.property_type && !leadForm.elements.property_type.dataset.manual) leadForm.elements.property_type.value = context.property_type;
           if (leadForm.elements.service) leadForm.elements.service.value = context.service;
           if (leadForm.elements.message && (!leadForm.elements.message.value.trim() || leadForm.elements.message.dataset.criteriaPrefilled === "true")) {
             leadForm.elements.message.value = message;
@@ -821,6 +835,8 @@
         matchingNearby.forEach(function (card, index) { card.hidden = index >= 6; });
         nearbyCards.filter(function (card) { return matchingNearby.indexOf(card) === -1; }).forEach(function (card) { card.hidden = true; });
         var showNearby = matchingNearby.length > 0 && (nearbyExpanded || visibleLocal.length < threshold);
+        var request = root.querySelector(".inventory-request");
+        updateRequest(request, visibleLocal.length, state.type, request?.dataset.place);
         if (localCount) localCount.textContent = String(visibleLocal.length);
         if (localEmpty) localEmpty.hidden = visibleLocal.length > 0;
         if (nearbySection) nearbySection.hidden = !showNearby;
@@ -990,9 +1006,19 @@
         });
         if (count) count.textContent = String(visible.length);
         if (empty) empty.hidden = visible.length > 0;
+        var request = root.querySelector("[data-places]");
+        var city = root.querySelector("select[name=city]")?.selectedOptions[0];
+        updateRequest(request, visible.length, field("type") || request?.dataset.type, request && JSON.parse(request.dataset.places)[city?.value]);
         var alertForm = root.closest(".catalog-shell")?.querySelector("[data-catalog-alert]");
         if (alertForm) {
           var types = { apartments: "apartment", houses: "house", lands: "land", commercial: "commercial", parking: "garage-parking" };
+          var criteria = alertForm.querySelector("[name=catalog_filters]");
+          if (!criteria) {
+            criteria = document.createElement("input");
+            criteria.type = "hidden"; criteria.name = "catalog_filters"; alertForm.querySelector("[data-lead-fields]").append(criteria);
+          }
+          criteria.value = Array.from(root.querySelectorAll("select")).filter(function (el) { return el.value; })
+            .map(function (el) { return el.selectedOptions[0].text; }).join(", ");
           var districtOption = Array.from(alertForm.elements.territory.options).find(function (o) { return o.dataset.key === field("district"); });
           [["property_type", types[field("type")] || alertForm.elements.property_type.dataset.initialType], ["territory", districtOption ? districtOption.value : ""], ["notify_budget", field("priceMax")]].forEach(function (pair) {
             var control = alertForm.elements[pair[0]];

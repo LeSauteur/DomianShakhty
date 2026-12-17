@@ -20,7 +20,7 @@ test('homepage quick search and catalog use the same inventory predicates', () =
   assert.equal(repair.test({ features: ['Дизайнерский ремонт'] }), true);
   assert.equal(QUICK_FILTERS.find(f => f.key === 'center').test({ features: ['Центральная вода'] }), false);
 });
-test('newest objects use dates, exclude unavailable/unverified listings and sort deterministically', () => {
+test('newest objects use intake order, exclude unavailable/unverified listings and sort deterministically', () => {
   const source = [{ id: 'b', verified: true, status: 'available', updatedAt: '2026-01-01' }, { id: 'c', verified: true, status: 'sold', updatedAt: '2026-12-31' }, { id: 'a', verified: true, status: 'available', updatedAt: '2026-02-01' }, { id: 'd', verified: false, status: 'available', updatedAt: '2026-12-31' }];
   assert.deepEqual(newestListings(source).map(i => i.id), ['a', 'b']);
   const section = home().match(/data-home-section="new-objects"[\s\S]*?<\/section>/u)[0];

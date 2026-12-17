@@ -22,18 +22,27 @@ const travel = [...heading, 'Новочеркасск ближе к Шахтам
   'на линии из Ростова есть Новочеркасск, Каменоломни и Шахтная.',
   'Для сравнения жилья в Новочеркасске и Ростове', 'Main Transport. Маршрут Шахты → Новочеркасск'];
 const directions = ['проверьте и четвёртый вариант, Новочеркасск.', 'Сравнить Новочеркасск и Ростов'];
+const comparisonOffers = [
+  'Новостройки Новочеркасска и Ростова-на-Дону',
+  'Получить подборку жилья в Новочеркасске или Ростове',
+  'Новочеркасск · ЖК'
+];
 const option = '<option value="Новочеркасск">Новочеркасск</option>';
 function maskPhrases(text, phrases) {
   return phrases.reduce((value, phrase) => value.replaceAll(phrase, '[guide geography]'), text);
 }
 export function maskGuideGeography(file, text) {
-  if (file === 'src/templates.mjs') return text.replace('["Ростов-на-Дону", "Новочеркасск"].includes(city)', '[guide city choices]');
+  if (file === 'src/guide-offers.mjs') return text.replace("['Ростов-на-Дону','Новочеркасск'].includes(city)", '[guide city choices]');
+  if (file === 'src/data/guide-offers.json') {
+    return Object.entries(JSON.parse(text)).map(([slug, rule]) => maskPhrases(JSON.stringify(rule),
+      slug === comparison ? [...comparisonOffers, '"location":"Новочеркасск"'] : [])).join('\n');
+  }
   if (file === 'src/data/guides.json') {
     return JSON.parse(text).map(guide => maskPhrases(JSON.stringify(guide),
       guide.slug === comparison ? travel : guide.slug === relocation ? directions : [])).join('\n');
   }
   if (file === 'dist/guides/index.html') return maskPhrases(text, heading);
-  if (file === 'dist/guides/' + comparison + '.html') return maskPhrases(text, [...travel, option]);
+  if (file === 'dist/guides/' + comparison + '.html') return maskPhrases(text, [...travel, option, ...comparisonOffers]);
   if (file === 'dist/guides/' + relocation + '.html') return maskPhrases(text, [...directions, option]);
   return text;
 }

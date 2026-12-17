@@ -55,7 +55,7 @@ test("all generated phone forms keep personal and hidden fields disabled until s
   const expectedFields = {
     home: "botcheck goal message phone privacy_consent property_type requestBudget requestLocation requestType service territory",
     lead: "botcheck goal market message name phone privacy_consent property_type service territory",
-    viewing: "botcheck goal message phone privacy_consent property_type service viewing_date viewing_time",
+    viewing: "botcheck goal listing_id listing_request message phone privacy_consent property_type service viewing_date viewing_time",
     alert: "botcheck goal message notify_budget phone privacy_consent property_type service territory",
     preview: "botcheck goal message name phone privacy_consent property_type service territory",
   };
@@ -79,7 +79,7 @@ test("all generated phone forms keep personal and hidden fields disabled until s
       assert.doesNotMatch(fieldset[1], /^\s*<legend\b/u, file);
       const names = [...fieldset[1].matchAll(/<(?:input|select|textarea)\b[^>]*\bname="([^"]+)"/gu)]
         .map(([, name]) => name).sort();
-      assert.deepEqual(names, expectedFields[family].split(" "), file);
+      assert.deepEqual(names, (expectedFields[family] + (attributes.includes("data-guide-topic") ? " guide_topic" : "")).split(" ").sort(), file);
       const consent = fieldset[1].match(/<input\b[^>]*\bname="privacy_consent"[^>]*>/u)?.[0];
       assert.match(consent, /\brequired\b/u, file);
       assert.doesNotMatch(consent, /\bchecked\b/u, file);
@@ -384,7 +384,7 @@ test("homepage uses the editorial composition with catalog offers", () => {
   assert.equal((home.match(/class="home-property-card"/gu) || []).length, 0);
   assert.match(home, /<h1>Недвижимость в Шахтах<\/h1>/u);
   assert.match(home, /href="#hot-offers">Смотреть объекты</u);
-  assert.match(home, /Подобрать недвижимость/u);
+  assert.match(home, /Получить индивидуальную подборку/u);
   assert.match(home, /Продать недвижимость/u);
   assert.doesNotMatch(home, /class="new-homes-feature"/u);
   assert.match(home, /id="hot-offers"/u);

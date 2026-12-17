@@ -18,11 +18,11 @@ test('spoken listing codes are stable and unique across property types', () => {
   const codes = listings.map(listingCode);
   assert.equal(new Set(codes).size, codes.length);
 });
-test('similar objects exclude the current one and unavailable inventory; district precedes price distance', () => {
+test('similar objects exclude the current one and unavailable inventory; within the same location', () => {
   const current = listings.find(i => i.id === 'shk-a05-center-renovated-1k');
   const items = similarListings([...listings, { ...current, id: 'sold', status: 'sold' }], current);
-  assert.ok(items.length > 0 && items.length <= 4);
-  assert.ok(items.every(i => i.id !== current.id && i.id !== 'sold'));
+  assert.ok(items.length > 0 && items.length <= 3);
+  assert.ok(items.every(i => i.location === current.location && i.id !== current.id && i.id !== 'sold'));
   assert.ok(items.every(i => districtFor(i) === districtFor(current) || Math.abs(i.price - current.price) <= current.price * .3));
 });
 test('object questions keep office messenger contacts unpublished until confirmed', () => {

@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { priceStats } from '../src/move.mjs';
-import { createContext, renderGuide } from '../src/templates.mjs';
+import { createContext, renderGuide, renderLocation } from '../src/templates.mjs';
 
 const read = file => fs.readFileSync(file, 'utf8');
 const data = key => JSON.parse(read('src/data/' + key + '.json'));
@@ -23,11 +23,11 @@ test('price reference uses unique public local offers and valid dates', () => {
 
 test('article examples disappear on withdrawal while the guide and request stay', () => {
   const guide = guides.find(g => g.slug === 'kvartira-ili-dom-v-shakhtah');
-  const item = data('listings').find(i => i.id === guide.exampleIds[0]);
+  const item = data('listings').find(i => i.location === 'shakhty' && i.type.startsWith('apartment') && i.price > 0 && i.price <= 3000000);
   const site = JSON.parse(read('site.config.json'));
   const render = status => renderGuide(createContext(site, {
     locations:data('locations'), team:data('team'), pages:data('pages'), guides,
-    listings:[{...item,id:guide.exampleIds[0],verified:true,status,title:'Пример'}]
+    listings:[{...item,verified:true,status,title:'Пример'}]
   }),guide);
   assert.match(render('available'), /data-guide-examples/);
   const hidden = render('sold');
@@ -53,4 +53,62 @@ test('topic pages are linked, canonical and retain editorial sections and source
     for(const source of g.sources) assert.ok(html.includes(source.url.replaceAll('&','&amp;')),g.slug);
     assert.ok(read('dist/sitemap.xml').includes('/'+path+'</loc>'));
   }
+});
+
+import { guideOffers } from '../src/guide-offers.mjs';
+import { newestListings } from '../src/catalog-pump.mjs';
+import { categoryForListing } from '../src/listing-search.mjs';
+
+function fixture(listings) {
+  return createContext(JSON.parse(read('site.config.json')), {
+    locations:data('locations'), locationContent:data('location-content'), team:data('team'),
+    pages:data('pages'), newbuilds:data('newbuilds'), guides, listings
+  });
+}
+const links = html => Array.from(html.matchAll(/class="offer-card"[^>]+href="([^"]+)"/g), m => m[1]);
+
+test('every guide contains a single numbered contents list and exact public offer links', () => {
+  const ctx = fixture(data('listings'));
+  for (const guide of guides) {
+    const html = read('dist/guides/'+guide.slug+'.html');
+    const result = guideOffers(ctx,guide,newestListings(ctx.listings,Infinity));
+    assert.equal(html.split('class="guide-toc"').length,2);
+    assert.doesNotMatch(html.match(/class="guide-toc".*?<\/nav>/)[0], /<a [^>]+>\d+[.)]\s/);
+    assert.equal(html.split('id="lead-form-section"').length,2);
+    assert.equal(html.split('data-guide-topic').length,ctx.site.web3formsAccessKey ? 2 : 1);
+    assert.ok(html.includes(result.action),guide.slug);
+    assert.deepEqual(links(html), [...result.visible,...result.rest].map(({x,complex}) =>
+      complex ? '/newbuilds/'+x.slug+'.html' : '/listings/'+x.id+'.html'));
+    for (const href of links(html)) assert.ok(fs.existsSync('dist'+href));
+    for (const source of guide.publicationStyle === 'agency' ? [] : guide.sources) assert.ok(html.includes(source.url.replaceAll('&','&amp;')),guide.slug);
+  }
+});
+
+test('append, withdrawal, move, price edit and same-day batch update generated offers', () => {
+  const rows = newestListings(data('listings'),Infinity).filter(x=>x.location==='kamenolomni' && categoryForListing(x)==='houses').reverse();
+  const base = rows.at(-1);
+  const ctx = fixture(rows);
+  const location = ctx.locations.find(l=>l.slug==='kamenolomni');
+  const render = prefix => renderGuide(ctx,guides.find(g=>g.slug.startsWith(prefix)));
+  const visible = prefix => links(render(prefix).split('<details>')[0]);
+  const home = () => visible('dom-v-kamenolomnyah');
+  const initial = home();
+  const add = id => rows.push({...base,id});
+  const path = id => '/listings/'+id+'.html';
+  add('fresh');
+  assert.equal(home()[0],path('fresh'));
+  assert.ok(visible('iz-persianovki').includes(path('fresh')));
+  assert.ok(renderLocation(ctx,location).includes('data-local-grid><article class="listing-card" data-location-listing data-search-scope="local" data-listing-id="fresh"'));
+  for (const prefix of ['kvartira-','mezhevanie','dom-i-uchastok']) assert.ok(!links(render(prefix)).includes(path('fresh')));
+  rows.at(-1).status='sold';
+  assert.deepEqual(home(),initial);
+  assert.ok(!links(render('dom-v-kamenolomnyah')).includes(path('fresh')));
+  Object.assign(rows.at(-1),{status:'available',location:'shakhty'});
+  assert.deepEqual(home(),initial);
+  assert.ok(visible('podrabotannye').includes(path('fresh')));
+  for (const id of ['one','two','three','four']) add(id);
+  Object.assign(rows[0],{updatedAt:'2099-01-01',price:1});
+  assert.deepEqual(home(),['four','three','two'].map(path));
+  assert.ok(links(render('dom-v-kamenolomnyah')).includes(path('one')));
+  assert.equal(render('dom-v-kamenolomnyah'),render('dom-v-kamenolomnyah'));
 });
