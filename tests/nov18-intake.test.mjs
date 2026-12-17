@@ -19,7 +19,7 @@ test('November 18 email intake preserves prices, photo provenance and separate a
     assert.deepEqual([item.image,...item.gallery].map(x=>x.src.split('/').at(-1)),source.photos.map(x=>x.publishedName));
     const page=fs.readFileSync(`dist/listings/${item.id}.html`,'utf8');
     const phones=[...page.matchAll(/<a[^>]*href="tel:[^"]+"[^>]*>/gu)].map(x=>x[0]);
-    assert.equal(phones.length,6,item.id);
+    assert.equal(phones.length,7,item.id);
     assert.ok(phones.every(x=>x.includes('tel:+79188504488') && /\bhidden\b/u.test(x)),item.id);
   }
   const house=records.find(x=>x.id==='shk-h17-gazetny-90');

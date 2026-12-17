@@ -156,3 +156,24 @@ test('guide district links select one-room apartments and preserve the district'
     }
   }
 });
+
+test('office trust and expert profiles are visible and linked on mobile',async({page})=>{
+  await page.setViewportSize({width:360,height:800});
+  await page.goto('/');
+  await expect(page.getByText(/В топ-10 офисов по продажам · 60\+ сделок в месяц/)).toHaveCount(1);
+  await expect(page.locator('.home-office a[href*="yandex.ru/maps"]').first()).toBeVisible();
+  for(const [url,selector,slug] of [
+    ['/','.home-office','maria-voronina'],
+    [kamen,'.expert-link','olga-chernenko'],
+    ['/construction.html','.expert-link','roman-roslyakov']
+  ]) {
+    if(url!=='/') await page.goto(url);
+    const block=page.locator(selector).first();
+    if(url!=='/') await expect(block).toHaveAttribute('href','/team/'+slug+'.html');
+    const img=block.locator('img').first();
+    await img.scrollIntoViewIfNeeded();
+    await expect.poll(()=>img.evaluate(el=>el.naturalWidth)).toBeGreaterThan(0);
+    if(url==='/') expect(await img.evaluate(el=>el.currentSrc)).toContain(slug);
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  }
+});

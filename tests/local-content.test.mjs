@@ -30,7 +30,7 @@ test("local hub has six projects, eight distinct buildings, sourced facts and in
   assert.match(hub, /data-source-cta="newbuilds_shakhty"/u);
   assert.ok(sitemap.includes("/novostroyki-shakhty.html</loc>"));
   for (const route of ["index.html", "apartments.html", "newbuilds.html", "zhk-aleksandrovskiy-park.html", "locations/kamenolomni.html"]) assert.ok(read(`dist/${route}`).includes('href="/novostroyki-shakhty.html"'), route);
-  assert.match(read("dist/newbuilds.html"), /<h1>Ваш новый адрес — в любом городе области<\/h1>/u);
+  assert.match(read("dist/newbuilds.html"), /<h1>Новостройки Ростовской области<\/h1>/u);
 });
 
 test("unconfirmed complex pages remain absent from clean output and can be reviewed from data", () => {
