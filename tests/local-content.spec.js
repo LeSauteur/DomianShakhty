@@ -17,13 +17,13 @@ for (const width of [390, 1440]) {
       if (route === "novostroyki-shakhty.html") {
         await expect(page.locator("[data-local-complex]")).toHaveCount(6);
         await expect(page.locator("[data-local-building]")).toHaveCount(6);
-        await expect(page.locator("main details")).toHaveCount(6);
+        await expect(page.locator("main details:not(.wishes)")).toHaveCount(6);
         await expect(page.locator('[data-lead-form]')).toHaveAttribute("data-source-cta", "newbuilds_shakhty");
       }
       if (route === "zhk-aleksandrovskiy-park.html") await expect(page.locator('main a[href="/listings/shk-a13-aleksandrovskiy-park.html"]').first()).toBeVisible();
       if (route === "kvartiry-v-centre-shakhty.html") {
         await expect(page.locator('[data-lead-form]')).toHaveAttribute("data-source-cta", "center_apartments");
-        await expect(page.locator("main details")).toHaveCount(6);
+        await expect(page.locator("main details:not(.wishes)")).toHaveCount(6);
         for (const image of await page.locator("main .listing-grid img").all()) {
           await image.scrollIntoViewIfNeeded();
           await expect.poll(() => image.evaluate(node => node.complete && node.naturalWidth > 0)).toBe(true);

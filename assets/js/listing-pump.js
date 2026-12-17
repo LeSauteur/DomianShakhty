@@ -12,8 +12,8 @@
       var title = similar ? 'Подобрать похожие варианты' : 'Записаться на просмотр';
       var section = form.closest('.lead-section');
       section.querySelector('h2').textContent = title;
-      section.querySelector('h2 + p').textContent = similar ? 'Укажите, что важно сохранить в подборке.' : 'Выберите удобный день и время. Позвоним, чтобы согласовать встречу.';
-      form.querySelector('button[type=submit]').textContent = title;
+      section.querySelector('h2 + p').textContent = similar ? 'Укажите, что важно сохранить в подборке.' : 'Оставьте телефон. Агент уточнит, когда вам удобно посмотреть объект';
+      form.querySelector('button[type=submit]').textContent = similar ? 'Получить подборку' : 'Запросить просмотр';
     }
     request.addEventListener('change', changeRequest);
     document.querySelectorAll('a[href="#lead-form-section"]').forEach(function (link) {
@@ -39,11 +39,12 @@
         button.textContent = (i === 0 ? 'Сегодня' : i === 1 ? 'Завтра' : new Intl.DateTimeFormat('ru', { weekday: 'short', timeZone: 'UTC' }).format(date)) + ' · ' + label;
         root.appendChild(button);
       }
-      if (!Array.from(root.children).some(function (b) { return b.dataset.viewingDate === selected; })) selected = root.firstElementChild.dataset.viewingDate;
+      if (!Array.from(root.children).some(function (b) { return b.dataset.viewingDate === selected; })) selected = '';
       form.elements.viewing_date.value = selected;
       Array.from(root.children).forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.viewingDate === selected)); });
     }
     refreshDays();
+    form.dataset.viewingReady = 'true';
     document.addEventListener('visibilitychange', function () { if (!document.hidden) refreshDays(); });
     form.querySelector('[data-viewing-days]').addEventListener('click', function (event) {
       var button = event.target.closest('[data-viewing-date]'); if (!button) return;
@@ -60,6 +61,7 @@
         field.value = next + (manual ? '\n' + manual : ''); field.dataset.quickText = next;
         field.dispatchEvent(new Event('input', { bubbles: true }));
         form.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+        field.closest('details').open = true;
         field.focus({ preventScroll: true });
       });
     });

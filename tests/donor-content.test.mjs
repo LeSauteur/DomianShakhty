@@ -24,6 +24,10 @@ test('guide comparison permits the specific travel question only on relevant rou
   assert.ok(!maskGuideGeography(page,guide.title).includes(city));
   assert.equal(maskGuideGeography('dist/contacts.html',guide.title),guide.title);
   assert.ok(maskGuideGeography(page,guide.title + ' Офис: ' + city).endsWith(city));
+  const link = `<a class="text-link offer-more" href="/newbuilds.html?city=${encodeURIComponent(city)}">ЖК · ${city} в каталоге</a>`;
+  assert.ok(!maskGuideGeography(page,link).includes(city));
+  assert.ok(maskGuideGeography(page,link.replace(encodeURIComponent(city),'other')).includes(city));
+  assert.equal(maskGuideGeography('dist/contacts.html',link),link);
   const other = JSON.stringify([{slug:'other',title:guide.title}]);
   assert.ok(maskGuideGeography('src/data/guides.json',other).includes(city));
 });

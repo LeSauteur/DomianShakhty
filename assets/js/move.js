@@ -115,6 +115,14 @@
     request.textContent = selected ? 'Проверить цену продажи и доплату' : 'Подобрать варианты без доплаты';
   }
   let inserted = '';
+  let filledCity = false;
+  form?.addEventListener('leave-move', () => {
+    const msg = form.elements.message;
+    if (inserted) msg.value = msg.value.split('\n').filter(line => line !== inserted).join('\n');
+    if (filledCity && !territoryEdited) form.elements.territory.value = '';
+    inserted = '';
+    filledCity = false;
+  });
   request.addEventListener('click', () => {
     const selected = items.find(o => !o.disabled && o.value === target.value);
     const msg = form.elements.message;
@@ -127,13 +135,14 @@
     msg.value = manual.join('\n').trim();
     inserted = line;
     msg.dataset.criteriaPrefilled = 'false';
-    form.dataset.moveRequest = 'true';
-    form.dataset.sourceCta = 'move';
-    form.elements.service.value = 'sell';
-    form.elements.goal.value = 'sell';
-    if (!form.elements.territory.value && !territoryEdited) form.elements.territory.value = 'Шахты';
+    form.dispatchEvent(new Event('move-request'));
+    if (!form.elements.territory.value && !territoryEdited) {
+      form.elements.territory.value = 'Шахты';
+      filledCity = true;
+    }
     track('request');
     document.getElementById('lead-form-section').scrollIntoView();
+    msg.closest('details').open = true;
     msg.focus();
   });
   let territoryEdited = false;

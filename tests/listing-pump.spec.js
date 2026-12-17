@@ -17,7 +17,7 @@ test('viewing dates use Moscow calendar; quick question, day, time and manual co
   await form.locator('[name="viewing_time"]').selectOption('Вечер');
   await form.locator('[name="phone"]').fill('89991234567');
   await form.locator('[name="privacy_consent"]').check();
-  await form.getByRole('button', { name: 'Записаться на просмотр', exact: true }).click();
+  await form.getByRole('button', { name: 'Запросить просмотр', exact: true }).click();
   await expect.poll(() => payload || '').toContain('2026-10-23');
   expect(payload).toContain('Вечер'); expect(payload).toContain('Торг уместен?'); expect(payload).toContain('Нужна парковка.'); expect(payload).toContain('Ш-К05');
   await expect(form.locator('[name="message"]')).toHaveValue(/Нужна парковка/u);

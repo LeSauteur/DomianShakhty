@@ -77,7 +77,8 @@ test('every guide contains a single numbered contents list and exact public offe
     assert.equal(html.split('id="lead-form-section"').length,2);
     assert.equal(html.split('data-guide-topic').length,ctx.site.web3formsAccessKey ? 2 : 1);
     assert.ok(html.includes(result.action),guide.slug);
-    assert.deepEqual(links(html), [...result.visible,...result.rest].map(({x,complex}) =>
+    assert.ok(links(html).length <= 3);
+    assert.deepEqual(links(html), result.visible.map(({x,complex}) =>
       complex ? '/newbuilds/'+x.slug+'.html' : '/listings/'+x.id+'.html'));
     for (const href of links(html)) assert.ok(fs.existsSync('dist'+href));
     for (const source of guide.publicationStyle === 'agency' ? [] : guide.sources) assert.ok(html.includes(source.url.replaceAll('&','&amp;')),guide.slug);
@@ -109,6 +110,32 @@ test('append, withdrawal, move, price edit and same-day batch update generated o
   for (const id of ['one','two','three','four']) add(id);
   Object.assign(rows[0],{updatedAt:'2099-01-01',price:1});
   assert.deepEqual(home(),['four','three','two'].map(path));
-  assert.ok(links(render('dom-v-kamenolomnyah')).includes(path('one')));
+  assert.deepEqual(links(render('dom-v-kamenolomnyah')), home());
   assert.equal(render('dom-v-kamenolomnyah'),render('dom-v-kamenolomnyah'));
+});
+
+import { listingFacts, similarListings } from '../src/catalog-pump.mjs';
+
+test('guide facts require positive evidence and respect explicit negatives', () => {
+  for (const description of ['Газ по меже','Газ отключён','Газ на улице','Возможно подключение газа','Нет газа']) {
+    assert.equal(listingFacts({description}).connected,false);
+  }
+  assert.equal(listingFacts({description:'Дом газифицирован',gasConnected:false}).connected,false);
+  assert.equal(listingFacts({description:'От застройщика',developerSale:false}).developer,false);
+  assert.equal(listingFacts({type:'house-new'}).developer,false);
+  assert.equal(listingFacts({heating:'individual'}).aogv,false);
+  assert.equal(listingFacts({heatingEquipment:'aogv',heating:'central'}).individual,false);
+  assert.equal(listingFacts({heating:'individual-gas',gasConnected:false}).individual,false);
+  assert.equal(listingFacts({description:'Газ подключён'}).connected,true);
+  assert.equal(listingFacts({description:'Индивидуальное отопление'}).individual,true);
+});
+
+test('budget and similar homes exclude unknown prices, other towns and implausible matches', () => {
+  const base = {id:'base',type:'house-secondary',location:'shakhty',area:80,price:3000000,status:'available',verified:true};
+  const items = [base, ...[{price:null},{price:0},{price:4500000},{location:'kamenolomni'},{area:300,price:3300000},{price:3100000}].map((o,i)=>({...base,...o,id:String(i)}))];
+  const ctx=fixture(items);
+  const guide=guides.find(g=>g.slug==='kvartira-ili-dom-v-shakhtah');
+  const offers=guideOffers(ctx,guide,newestListings(items,Infinity));
+  assert.deepEqual(offers.visible.map(c=>c.x.id),['base']);
+  assert.deepEqual(similarListings(items,base).map(r=>r.id),['5']);
 });

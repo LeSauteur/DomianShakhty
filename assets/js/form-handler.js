@@ -78,11 +78,11 @@
       if (phone) error(phone, "Введите российский номер из 10 или 11 цифр либо международный с «+» и кодом страны.");
       first = first || phone;
     }
-    if (!goal || !goal.value) {
+    if (!compact && (!goal || !goal.value)) {
       if (goal) error(goal, "Выберите цель обращения.");
       first = first || goal;
     }
-    if ((!compact || form.hasAttribute("data-home-request-builder")) && (!propertyType || !propertyType.value)) {
+    if (!compact && (!propertyType || !propertyType.value)) {
       if (propertyType) error(propertyType, "Выберите тип недвижимости.");
       first = first || propertyType;
     }
@@ -96,6 +96,7 @@
     }
     if (first) {
       status(form, "Проверьте отмеченные поля.", "error");
+      if (first.closest("details")) first.closest("details").open = true;
       first.focus();
       return false;
     }
@@ -115,17 +116,6 @@
     return "";
   }
 
-  function leadContext() {
-    try {
-      var parsed = JSON.parse(window.sessionStorage.getItem("domian_lead_context") || "{}");
-      if (!parsed || typeof parsed !== "object") return {};
-      if (parsed.captured_at && Date.now() - Number(parsed.captured_at) > 30 * 60 * 1000) return {};
-      return parsed;
-    } catch (_error) {
-      return {};
-    }
-  }
-
   function hidden(fields, name, value) {
     var node = fields.querySelector('input[type="hidden"][name="' + name + '"]');
     if (!node) {
@@ -142,15 +132,14 @@
     if (form.hasAttribute("data-viewing-form") && form.elements.message) {
       var date = form.elements.viewing_date.value;
       var time = form.elements.viewing_time.value;
-      comment = form.elements.listing_request?.value === "similar" ? "Нужны похожие варианты." : "Просмотр: " + date + ", время: " + time + ".";
+      comment = form.elements.listing_request?.value === "similar" ? "Нужны похожие варианты." : ["Запрос просмотра", date, time].filter(Boolean).join(" · ");
     }
     if (form.hasAttribute("data-catalog-alert") && form.elements.message) {
       var type = form.elements.property_type;
       var district = form.elements.territory;
       var budget = form.elements.notify_budget;
-      comment = "Сообщите, когда появится. Тип: " + type.options[type.selectedIndex].text + "; район: " + (district.value || "любой") + "; бюджет до: " + (budget.value ? Number(budget.value).toLocaleString("ru-RU") + " ₽" : "обсудить") + ".";
+      comment = (form.elements.service.value === "catalog_notify" ? "Сообщите, когда появится. " : "") + "Тип: " + (type.value ? type.options[type.selectedIndex].text : "обсудить") + "; территория: " + (district.value || "обсудить") + "; бюджет до: " + (budget.value ? Number(budget.value).toLocaleString("ru-RU") + " ₽" : "обсудить") + ".";
     }
-    var context = leadContext();
     hidden(fields, "access_key", config.web3formsAccessKey);
     hidden(fields, "subject", "Новая заявка: Домиан · Шахты на Маяковского");
     hidden(fields, "from_name", "Домиан · Шахты на Маяковского — сайт");
@@ -158,13 +147,16 @@
     hidden(fields, "lead_type", form.elements.service ? form.elements.service.value : "service");
     hidden(fields, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
     hidden(fields, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
-    hidden(fields, "market_context", form.elements.market ? form.elements.market.value : "");
+    hidden(fields, "market_context", form.elements.market && !form.elements.market.disabled ? form.elements.market.value : "");
     hidden(fields, "territory_context", form.elements.territory ? form.elements.territory.value : "");
     hidden(fields, "origin_page", form.getAttribute("data-origin-page") || window.location.pathname);
-    var ownContext = form.hasAttribute("data-guide-topic") || form.dataset.moveRequest === "true" || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
-    hidden(fields, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
-    if (context.criteria && !ownContext) hidden(fields, "lead_context", context.criteria);
+    hidden(fields, "source_cta", form.dataset.sourceCta || "form");
     var payload = new FormData(form);
+    if (!payload.has("market")) payload.set("market", "");
+    if (!payload.get("viewing_date")) payload.delete("viewing_date");
+    if (!payload.get("viewing_time")) payload.delete("viewing_time");
+    const situations = Array.from(document.querySelectorAll(".seller-case input:checked"), input => input.value);
+    if (situations.length) payload.set("seller_situation", situations.join(", "));
     if (comment) payload.set("message", ((payload.get("message") || "").trim() + "\n" + comment).trim());
     payload.set("page_url", window.location.origin + window.location.pathname);
     var referrer = referrerOrigin();
@@ -188,12 +180,13 @@
   function submit(form, state) {
     if (state.fields.disabled || state.busy || state.completed) return;
     if (!validate(form)) { track("lead_form_error", formContext(form, "validation")); return; }
-    track("lead_form_submit_attempt", formContext(form));
+    state.label = state.button.textContent;
     if (window.navigator && window.navigator.onLine === false) {
       status(form, providerError("offline"), "error");
       track("lead_form_error", formContext(form, "offline"));
       return;
     }
+    track("lead_form_submit_attempt", formContext(form));
     var payload = buildPayload(form, state.fields);
     var controller = new AbortController();
     var didTimeout = false;
@@ -215,7 +208,7 @@
           window.sessionStorage.removeItem("domian_lead_context");
           window.sessionStorage.setItem("domian_form_success", String(Date.now()));
         } catch (_error) {
-          status(form, "Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.", "success");
+          status(form, "Сервис принял заявку. Если вопрос срочный, позвоните в офис", "success");
           form.querySelector("[data-lead-fallback]").hidden = false;
           return;
         }
@@ -224,6 +217,7 @@
       .catch(function (reason) {
         var category = didTimeout || reason.name === "AbortError" ? "timeout" : (reason.message === "rejected" ? "rejected" : "network");
         status(form, providerError(category), "error");
+        form.querySelector("[data-lead-fallback]").hidden = false;
         track("lead_form_error", formContext(form, category));
       })
       .finally(function () {
@@ -250,10 +244,10 @@
         typeof window.fetch !== "function" || typeof window.FormData !== "function" ||
         typeof window.AbortController !== "function") return;
     if (form.hasAttribute("data-home-request-builder") && !form.hasAttribute("data-home-request-ready")) return;
-    if (form.hasAttribute("data-viewing-form") && form.elements.listing_request?.value !== "similar" && !form.elements.viewing_date.value) return;
+    if (form.hasAttribute("data-viewing-form") && !form.hasAttribute("data-viewing-ready")) return;
     var requiredNote = document.createElement("p");
     requiredNote.className = "form-note";
-    requiredNote.textContent = form.hasAttribute("data-home-request-builder") ? "Обязательные поля: тип недвижимости, телефон и согласие." : form.hasAttribute("data-lead-compact") ? "Обязательные поля: телефон и согласие." : "Обязательные поля: имя, телефон, цель обращения, тип недвижимости и согласие.";
+    requiredNote.textContent = form.hasAttribute("data-lead-compact") ? "Обязательные поля: телефон и согласие." : "Обязательные поля: имя, телефон, цель обращения, тип недвижимости и согласие.";
     button.parentNode.insertBefore(requiredNote, button);
     var opened = false;
     var viewed = false;

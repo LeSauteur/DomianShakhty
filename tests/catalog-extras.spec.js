@@ -29,11 +29,12 @@ test('empty catalog offers notification; criteria and manual comment reach mocke
  await expect(form.locator('[name="property_type"]')).toHaveValue('house');
  await expect(form.locator('[name="territory"]')).toHaveValue('ХБК');
  await expect(form.locator('[name="notify_budget"]')).toHaveValue('100000');
+ await form.locator('.wishes summary').click();
  await form.locator('[name="notify_budget"]').fill('3500000');
  await form.locator('[name="phone"]').fill('89991234567');
  await form.locator('[name="message"]').fill('Нужен гараж.');
  await form.locator('[name="privacy_consent"]').check();
- await form.getByRole('button',{name:'Сообщить о подходящем объекте'}).click();
+ await form.getByRole('button',{name:'Запросить подборку'}).click();
  await expect.poll(()=>payload||'').toContain('catalog_notify');
  expect(payload).toContain('ХБК');expect(payload).toContain('Дом');expect(payload).toContain('3 500 000 ₽');expect(payload).toContain('Нужен гараж.');
  const analytics=JSON.stringify(await page.evaluate(()=>window.__notifyEvents));expect(analytics).not.toContain("89991234567");expect(analytics).not.toContain("Нужен гараж");

@@ -7,7 +7,7 @@ import { formConsent, legalDocument, legalLinks, legalPages } from "./legal.mjs"
 import { listingAgent, listingContact, phoneControl } from './listing-contact.mjs';
 import { promoPage } from './promo-page.mjs';
 import { promoPath } from './promo.mjs';
-import { catalogScenarios, scenarioTiles, catalogAlert } from "./catalog-extras.mjs";
+import { catalogScenarios, scenarioTiles } from "./catalog-extras.mjs";
 import { ACTIVE_LABEL, listingFacts } from './listing-publication.mjs';
 import { listingNumbers, listingQuestions, districtLink, listingCalculator, listingShare, viewingForm } from "./listing-pump.mjs";
 import { guideOffers } from "./guide-offers.mjs";
@@ -315,7 +315,7 @@ function footer(ctx) {
       <div><h2>Недвижимость</h2><a href="${ctx.href("apartments.html")}">Квартиры</a><a href="${ctx.href("houses.html")}">Дома</a><a href="${ctx.href("lands.html")}">Участки</a><a href="${ctx.href("commercial.html")}">Коммерческая</a><a href="${ctx.href("garages-parking.html")}">Гаражи и парковка</a></div>
       <div><h2>Клиентам</h2><a href="${ctx.href("sell.html")}">Продать</a><a href="${ctx.href("valuation.html")}">Оценка</a><a href="${ctx.href("mortgage.html")}">Ипотечный сценарий</a><a href="${ctx.href("guides/index.html")}">Полезные материалы</a></div>
       <div><h2>Офис</h2><a href="${ctx.href("team/index.html")}">Команда</a><a href="${ctx.href("team/maria-voronina.html")}">Мария Воронина</a><a href="${ctx.href("team/olga-chernenko.html")}">Ольга Черненко</a><a href="${ctx.href("team/yana-efimchenko.html")}">Яна Ефимченко</a><a href="${ctx.href("contacts.html")}">Контакты</a>${legalLinks(ctx)}</div>
-      <address><h2>Связаться</h2>${ctx.currentListing ? phoneControl(ctx, ctx.currentListing, listingAgent(ctx, ctx.currentListing), "footer") : `<a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a>`}<a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a><span>${esc(ctx.site.address)} · этаж 2</span>${ctx.site.officeHours ? `<span>${esc(ctx.site.officeHours.label)}</span>` : ""}${ctx.site.maps ? `<a href="${esc(ctx.site.maps.yandex.url)}" target="_blank" rel="noopener noreferrer">Оставить отзыв в Яндекс Картах</a>` : ""}${socialLinks(ctx, "social-links social-links--footer")}</address>
+      <address><h2>Связаться</h2>${ctx.currentListing ? phoneControl(ctx, ctx.currentListing, listingAgent(ctx, ctx.currentListing), "footer") : `<a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a>`}<a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a><span>${esc(ctx.site.address)} · этаж 2</span>${ctx.site.officeHours ? `<span>${esc(ctx.site.officeHours.label)}</span>` : ""}${ctx.site.maps ? `<a href="${esc(ctx.site.maps.yandex.url)}" target="_blank" rel="noopener noreferrer">Читать отзывы об офисе на Яндекс Картах</a>` : ""}${socialLinks(ctx, "social-links social-links--footer")}</address>
     </div>
     <div class="container footer-bottom"><span>© ${new Date().getFullYear()} ${esc(ctx.site.displayName)}</span><span>Обсудите подбор и условия покупки с офисом Домиан на Маяковского</span></div>
   </footer>`;
@@ -407,14 +407,16 @@ function homeHotOffersSection(ctx) {
   return `<section class="section home-hot-offers" id="hot-offers" data-home-section="hot-offers"><div class="container"><div class="section-heading"><div><p class="eyebrow">Предложения в Шахтах</p><h2>Свежие предложения в Шахтах</h2></div><p>Выберите квартиру, дом или участок и запишитесь на просмотр.</p></div><div class="home-hot-offers__grid listing-grid" data-reveal-group>${items.map((item) => listingCard(ctx, item)).join("")}</div></div></section>`;
 }
 
+const nextStep = "Агент позвонит, уточнит задачу и предложит следующий шаг";
+
 function homeRequestSection(ctx) {
   const typeOptions = requestTypes.map(([value, label]) => `<option value="${value}">${label}</option>`).join("");
   const locationOptions = ctx.locations.map((location) => `<option value="${esc(location.name)}">${esc(location.name)}</option>`).join("");
-  return `<section class="section home-request" id="request" data-home-section="request"><div class="container home-request__shell"><div class="home-request__intro" id="lead-form-section"><p class="eyebrow">Подбор под ваш запрос</p><h2>Что обязательно должно быть в новом жилье?</h2><p>${ctx.site.web3formsAccessKey ? "Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины." : "Выберите критерии, затем свяжитесь с офисом напрямую для подбора актуальных вариантов."}</p>${!ctx.site.web3formsAccessKey ? `<div class="direct-contact"><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></div>` : ""}</div><form class="home-request__form" data-home-request-builder${ctx.site.web3formsAccessKey ? ' method="post" data-lead-form data-lead-compact data-source-cta="home-request"' : ""} novalidate>${ctx.site.web3formsAccessKey ? `<p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p><fieldset data-lead-fields disabled><div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>` : ""}<input type="hidden" name="goal" value="buy"><input type="hidden" name="service"><input type="hidden" name="property_type"><input type="hidden" name="territory"><input type="hidden" name="message"><label><span>Что ищете</span><select name="requestType" required><option value="">Выберите тип</option>${typeOptions}</select></label><label><span>Территория</span><select name="requestLocation"><option value="">Несколько территорий</option>${locationOptions}</select></label><label><span>Бюджет</span><select name="requestBudget"><option value="">Обсудить</option><option>до 2 млн ₽</option><option>2–4 млн ₽</option><option>4–7 млн ₽</option><option>7–10 млн ₽</option><option>10–15 млн ₽</option><option>свыше 15 млн ₽</option></select></label>${ctx.site.web3formsAccessKey ? `<label><span>Обязательное условие</span><input data-requirement placeholder="Например, спальня внизу"></label><label><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>` : ""}${ctx.site.web3formsAccessKey ? formConsent(ctx) : ""}<button class="button button--primary" type="submit">${ctx.site.web3formsAccessKey ? "Получить актуальную подборку" : "Обсудить подбор"}</button><p class="home-request__status" data-home-request-status data-form-status role="status" hidden></p>${ctx.site.web3formsAccessKey ? "</fieldset>" : ""}</form><ol class="home-request__steps"><li><span>01</span><strong>Получаем критерии</strong><p>Тип, территория, бюджет и важные детали.</p></li><li><span>02</span><strong>Проверяем актуальность</strong><p>Уточняем предложения, цены и характеристики.</p></li><li><span>03</span><strong>Сравниваем варианты</strong><p>По условиям, документам и полному бюджету.</p></li></ol></div></section>`;
+  return `<section class="section home-request" id="request" data-home-section="request"><div class="container home-request__shell"><div class="home-request__intro" id="lead-form-section"><p class="eyebrow">Подбор под ваш запрос</p><h2>Что обязательно должно быть в новом жилье?</h2><p>${ctx.site.web3formsAccessKey ? nextStep : "Выберите критерии, затем свяжитесь с офисом напрямую для подбора актуальных вариантов."}</p>${!ctx.site.web3formsAccessKey ? `<div class="direct-contact"><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></div>` : ""}</div><form class="home-request__form" data-home-request-builder${ctx.site.web3formsAccessKey ? ' method="post" data-lead-form data-lead-compact data-source-cta="home-request"' : ""} novalidate>${ctx.site.web3formsAccessKey ? `<p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p><fieldset data-lead-fields disabled><div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>` : ""}<input type="hidden" name="goal" value="buy"><input type="hidden" name="service"><input type="hidden" name="property_type"><input type="hidden" name="territory"><input type="hidden" name="message"><details class="wishes"><summary>Уточнить пожелания</summary><label><span>Что ищете</span><select name="requestType"><option value="">Выберите тип</option>${typeOptions}</select></label><label><span>Территория</span><select name="requestLocation"><option value="">Несколько территорий</option>${locationOptions}</select></label><label><span>Бюджет</span><select name="requestBudget"><option value="">Обсудить</option><option>до 2 млн ₽</option><option>2–4 млн ₽</option><option>4–7 млн ₽</option><option>7–10 млн ₽</option><option>10–15 млн ₽</option><option>свыше 15 млн ₽</option></select></label>${ctx.site.web3formsAccessKey ? `<label><span>Обязательное условие</span><input data-requirement placeholder="Например, спальня внизу"></label></details><label><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>` : "</details>"}${ctx.site.web3formsAccessKey ? formConsent(ctx) : ""}<button class="button button--primary" type="submit">${ctx.site.web3formsAccessKey ? "Запросить подборку" : "Обсудить подбор"}</button><p class="home-request__status" data-home-request-status data-form-status role="status" hidden></p>${ctx.site.web3formsAccessKey ? "</fieldset>" : ""}</form><ol class="home-request__steps"><li><span>01</span><strong>Получаем критерии</strong><p>Тип, территория, бюджет и важные детали.</p></li><li><span>02</span><strong>Проверяем актуальность</strong><p>Уточняем предложения, цены и характеристики.</p></li><li><span>03</span><strong>Сравниваем варианты</strong><p>По условиям, документам и полному бюджету.</p></li></ol></div></section>`;
 }
 
 function homeSellerSection(ctx) {
-  return `<section class="section home-seller" data-home-section="seller"><div class="container home-seller__layout"><div><p class="eyebrow">Собственникам</p><h2>За сколько выставить жильё и сколько останется на следующую покупку?</h2><p>Начнём с похожих объявлений в вашем районе. Обсудим состояние, срок освобождения и сумму, которая нужна после продажи.</p><div class="hero-actions"><a class="button button--primary" href="${ctx.href("valuation.html")}">Запросить оценку недвижимости в Шахтах</a><a class="button button--ghost" href="${ctx.href("sell.html#move")}">Посчитать доплату</a><a class="text-link" href="${ctx.href("guides/" + saleGuide + ".html")}">Как выбрать цену квартиры</a></div></div><div class="home-seller__media">${editorialImage(ctx, "sell-property-cta", "Светлый интерьер подготовленной к продаже квартиры", { sizes: "(max-width: 820px) calc(100vw - 32px), 48vw" })}</div></div></section>`;
+  return `<section class="section home-seller" data-home-section="seller"><div class="container home-seller__layout"><div><p class="eyebrow">Собственникам</p><h2>Сколько останется после продажи?</h2><p>Начнём с похожих объявлений в вашем районе. Обсудим состояние, срок освобождения и сумму, которая нужна после продажи.</p><div class="hero-actions"><a class="button button--primary" href="${ctx.href("valuation.html")}">Запросить оценку</a><a class="text-link" href="${ctx.href("sell.html#move")}">Посчитать доплату за переезд</a></div></div><div class="home-seller__media">${editorialImage(ctx, "sell-property-cta", "Светлый интерьер подготовленной к продаже квартиры", { sizes: "(max-width: 820px) calc(100vw - 32px), 48vw" })}</div></div></section>`;
 }
 
 function homeLocationsSection(ctx) {
@@ -451,7 +453,7 @@ function teamLifeSection(ctx, { limit = 0, teaser = false } = {}) {
 }
 
 function homeOfficeSection(ctx) {
-  return `<section class="section owner-section home-office" data-home-section="team"><div class="container home-office__layout">${ownerPortrait(ctx)}<div><p class="eyebrow">Команда на Маяковского</p><h2>Мария Воронина — собственник офиса</h2><p>Мария принимает обращения по объектам и работе агентства. Ольга Черненко — агент по продаже недвижимости и кадастровый инженер: помогает с оценкой, подготовкой документов и сопровождением продажи.</p><address><strong>${esc(ctx.site.address)}</strong><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></address><div class="owner-actions"><a class="button button--primary" href="${ctx.href("team/index.html")}">Вся команда</a><a class="button button--ghost" href="${ctx.href("contacts.html")}">Контакты офиса</a></div>${socialLinks(ctx, "social-links social-links--owner")}</div></div></section>`;
+  return `<section class="section owner-section home-office" data-home-section="team"><div class="container home-office__layout">${ownerPortrait(ctx)}<div><p class="eyebrow">Команда на Маяковского</p><h2>Мария Воронина — собственник офиса</h2><p>Обсудить покупку или продажу можно в офисе на Маяковского, 18А.</p><p>Ольга Черненко — агент по продаже недвижимости и кадастровый инженер.</p><address><strong>${esc(ctx.site.address)}</strong><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></address><div class="owner-actions"><a class="button button--primary" href="${ctx.href("team/index.html")}">Вся команда</a><a class="button button--ghost" href="${ctx.href("contacts.html")}">Контакты офиса</a></div>${ctx.site.maps?.yandex?.url ? `<a class="text-link" href="${esc(ctx.site.maps.yandex.url)}" target="_blank" rel="noopener noreferrer">Читать отзывы об офисе на Яндекс Картах</a>` : ""}${socialLinks(ctx, "social-links social-links--owner")}</div></div></section>`;
 }
 
 function cardsSection(ctx, section) {
@@ -611,12 +613,12 @@ function catalogSection(ctx, section) {
   })[showcaseTypes[0]] || "";
   const defaultMarket = showcaseTypes.some((type) => ["apartment-secondary", "secondary-house"].includes(type)) ? "secondary" : (showcaseTypes.some((type) => ["apartment-newbuild", "new-house", "builder-house"].includes(type)) ? "primary" : "");
   const anchor = section.anchor ? ` id="${esc(section.anchor)}"` : "";
-  const listingResult = realListings.length ? `<div${anchor} data-product-catalog="inventory"><form class="product-filters inventory-filters" data-product-filters role="search"><label><span>Район или адрес</span><input type="search" name="query" placeholder="Например, центр, Майский или Артём"></label><label><span>Территория</span><select name="city"><option value="">Все территории</option>${[...new Set(realListings.map((item) => item.location))].map((slug) => `<option value="${esc(slug)}">${esc(catalogLocationName(ctx, slug))}</option>`).join("")}</select></label>${defaultType === "apartment" ? `<label><span>Комнатность</span><select name="rooms"><option value="">Любая</option><option value="0">Студия</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3plus">3 и более</option></select></label>` : ""}<label><span>Подборка</span><select name="scenario"><option value="">Все предложения</option>${catalogScenarios(realListings).map(s => `<option value="${s.key}">${s.label}</option>`).join("")}</select></label><label><span>Тип недвижимости</span><select name="type"><option value="">Все типы</option>${Object.entries(SEARCH_CATEGORIES).filter(([key]) => key !== "all").map(([key, label]) => `<option value="${key}">${label}</option>`).join("")}</select></label><label><span>Быстрый поиск</span><select name="quick"><option value="">Все варианты</option>${QUICK_FILTERS.map(f => `<option value="${f.key}">${f.label}</option>`).join("")}</select></label><label><span>Район на карте</span><select name="district"><option value="">Все районы</option>${districtConfig.districts.map(d => `<option value="${d.key}">${esc(d.name)}</option>`).join("")}</select></label><label><span>Цена до, ₽</span><input type="number" name="priceMax" min="0" step="1" inputmode="numeric"></label><button class="button button--ghost" type="reset">Сбросить</button></form><p class="catalog-count">В каталоге: <strong data-product-count>${realListings.length}</strong> объектов. Выберите вариант и договоритесь о просмотре.</p><div class="listing-grid" data-reveal-group>${realListings.map((item) => listingCard(ctx, item, { filterable: true })).join("")}</div><a class="inventory-request text-link" data-type="${defaultType}" data-places="${esc(JSON.stringify(catalogPlaces(ctx)))}" href="#catalog-alert">Получить индивидуальную подборку</a><p data-product-empty hidden>По выбранным фильтрам предложений нет. <a href="#catalog-alert">Что обязательно должно быть в новом жилье?</a> Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины.</p></div>` : `<div${anchor} class="catalog-honesty"><span aria-hidden="true">↗</span><div><h3>${esc(section.emptyTitle)}</h3><p>${esc(section.emptyText)}</p></div></div>`;
+  const listingResult = realListings.length ? `<div${anchor} data-product-catalog="inventory"><form class="product-filters inventory-filters" data-product-filters role="search"><label><span>Район или адрес</span><input type="search" name="query" placeholder="Например, центр, Майский или Артём"></label><label><span>Территория</span><select name="city"><option value="">Все территории</option>${[...new Set(realListings.map((item) => item.location))].map((slug) => `<option value="${esc(slug)}">${esc(catalogLocationName(ctx, slug))}</option>`).join("")}</select></label>${(defaultType === "apartment" || !showcaseTypes.length) ? `<label><span>Комнатность</span><select name="rooms"><option value="">Любая</option><option value="0">Студия</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3plus">3 и более</option></select></label>` : ""}<label><span>Подборка</span><select name="scenario"><option value="">Все предложения</option>${catalogScenarios(realListings).map(s => `<option value="${s.key}">${s.label}</option>`).join("")}</select></label><label><span>Тип недвижимости</span><select name="type"><option value="">Все типы</option>${Object.entries(SEARCH_CATEGORIES).filter(([key]) => key !== "all").map(([key, label]) => `<option value="${key}">${label}</option>`).join("")}</select></label><label><span>Быстрый поиск</span><select name="quick"><option value="">Все варианты</option>${QUICK_FILTERS.map(f => `<option value="${f.key}">${f.label}</option>`).join("")}</select></label><label><span>Район на карте</span><select name="district"><option value="">Все районы</option>${districtConfig.districts.map(d => `<option value="${d.key}">${esc(d.name)}</option>`).join("")}</select></label><label><span>Цена до, ₽</span><input type="number" name="priceMax" min="0" step="1" inputmode="numeric"></label><button class="button button--ghost" type="reset">Сбросить</button></form><p class="catalog-count">В каталоге: <strong data-product-count>${realListings.length}</strong> объектов. Выберите вариант и договоритесь о просмотре.</p><div class="listing-grid" data-reveal-group>${realListings.map((item) => listingCard(ctx, item, { filterable: true })).join("")}</div><a class="inventory-request text-link" data-type="${defaultType}" data-places="${esc(JSON.stringify(catalogPlaces(ctx)))}" href="#lead-form-section">Получить индивидуальную подборку</a><p data-product-empty hidden>По выбранным фильтрам предложений нет. <a href="#lead-form-section">Что обязательно должно быть в новом жилье?</a> Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины.</p></div>` : `<div${anchor} class="catalog-honesty"><span aria-hidden="true">↗</span><div><h3>${esc(section.emptyTitle)}</h3><p>${esc(section.emptyText)}</p></div></div>`;
   return `<section class="section section--stone"><div class="container">
     ${sectionHeading(section)}${scenarioTiles(realListings)}
     <div class="catalog-shell">
       ${requestBuilder(ctx, { defaultType, defaultMarket, compact: true })}
-      ${listingResult}${catalogAlert(ctx, defaultType)}
+      ${listingResult}
       <div class="catalog-directions"><p class="eyebrow">${realListings.length ? "Другие направления" : "Направления подбора"}</p></div>
       ${showcaseGrid(ctx, items)}
       <div class="catalog-followup"><p>Расскажите о приоритетах — офис уточнит актуальные варианты и предложит следующий шаг.</p><a class="button button--primary" href="#lead-form-section" data-lead-category="${esc(showcaseTypes[0] || defaultType)}">${esc(section.cta)}</a></div>
@@ -688,35 +690,47 @@ function renderSection(ctx, section) {
   return "";
 }
 
+function expertLink(ctx, form) {
+  const construction = ["house-builder", "house-new"].includes(form.type);
+  if (!construction && !["land", "house"].includes(form.propertyType || form.type)) return "";
+  const person = ctx.team.find(p => p.id === (construction ? "roman-roslyakov" : "olga-chernenko"));
+  if (!person?.image) return "";
+  return `<a class="expert-link" href="${ctx.href("team/" + person.id + ".html")}">${personPicture(ctx, person, "56px")}<span>${construction ? "Что входит в стоимость строительства? Обсудить со специалистом" : "Есть вопрос о границах участка? Обсудить с кадастровым инженером"}</span></a>`;
+}
+
 function leadForm(ctx, form = {}) {
+  const catalog = form.catalog;
+  const submit = form.submit || (form.goal === "valuation" ? "Запросить оценку" : form.goal === "buy" && form.type !== "house-builder" ? "Запросить подборку" : "Заказать звонок");
   const directPhone = form.phone || ctx.site.phone;
   const directPhoneHref = form.phoneHref || ctx.site.phoneHref;
   const directEmail = form.email === false ? null : form.email || ctx.site.email;
   const directSocials = form.socials === false ? "" : socialLinks(ctx);
   const directPhoneMarkup = form.phoneMarkup || `<a href="${esc(directPhoneHref)}" data-analytics="phone_click">${esc(directPhone)}</a>`;
-  if (!ctx.site.web3formsAccessKey) return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout"><div><p class="eyebrow">${esc(form.kicker || "Связаться с офисом")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || "Расскажите, что нужно решить.")}</p></div><div class="direct-contact">${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}${directSocials}</div></div></section>`;
+  if (!ctx.site.web3formsAccessKey) return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout"><div><p class="eyebrow">${esc(form.kicker || "Связаться с офисом")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || nextStep)}</p></div><div class="direct-contact">${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}${directSocials}</div></div></section>`;
   const goals = [["buy", "Купить"], ["sell", "Продать"], ["valuation", "Предварительно оценить"], ["consultation", "Обсудить другую задачу"]];
   const locationOptions = (form.territories || ctx.locations.map(location => location.name)).map(name => `<option value="${esc(name)}"${name === form.territory ? " selected" : ""}>${esc(name)}</option>`).join("");
-  const defaultGoal = form.goal || ({ sell: "sell", valuation: "valuation" })[form.type] || "buy";
+  const defaultGoal = form.goal || ({ sell: "sell", valuation: "valuation" })[form.type] || "consultation";
   const defaultPropertyType = form.propertyType || ({ apartment: "apartment", "apartment-secondary": "apartment", "apartment-newbuild": "apartment", house: "house", "house-new": "house", "house-secondary": "house", "house-builder": "house", land: "land", commercial: "commercial", "garage-parking": "garage-parking" })[form.type] || "";
   return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout">
-    <div><p class="eyebrow">${esc(form.kicker || "Короткий первый шаг")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || "Расскажите, что нужно решить.")}</p><div class="direct-contact"><span>Можно также связаться напрямую.</span>${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}</div></div>
-    <form class="lead-form" data-lead-form${form.guideTopic ? " data-guide-topic" : ""} data-source-cta="${esc(form.sourceCta || form.type || "contact")}" data-origin-page="${esc(form.originPage || "")}"${form.territory ? ` data-default-territory="${esc(form.territory)}"` : ""} method="post" novalidate>
+    <div><p class="eyebrow">${esc(form.kicker || "Короткий первый шаг")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || nextStep)}</p>${expertLink(ctx, form)}<div class="direct-contact"><span>Можно также связаться напрямую.</span>${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}</div></div>
+    <form class="lead-form" data-lead-form data-lead-compact${catalog ? ' id="catalog-alert" data-catalog-alert' : ""}${form.guideTopic ? " data-guide-topic" : ""} data-source-cta="${esc(form.sourceCta || form.title || submit)}" data-origin-page="${esc(form.originPage || "")}"${form.territory ? ` data-default-territory="${esc(form.territory)}"` : ""} method="post" novalidate>
     <p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p>
     <fieldset data-lead-fields disabled>
       <div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
       <input type="hidden" name="service" value="${esc(form.type || "service")}">
       ${form.guideTopic ? `<input type="hidden" name="guide_topic" value="${esc(form.guideTopic)}">` : ""}
-      <label>Имя<input name="name" type="text" autocomplete="name" minlength="2" required placeholder="Как к вам обращаться"></label>
-      <label>Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>
-      <label>Цель обращения<select name="goal" required>${goals.map(([value, label]) => `<option value="${value}"${value === defaultGoal ? " selected" : ""}>${label}</option>`).join("")}</select></label>
-      <label>Тип недвижимости<select name="property_type" required><option value="">Выберите тип</option>${requestTypes.map(([value, label]) => `<option value="${value}"${value === defaultPropertyType ? " selected" : ""}>${label}</option>`).join("")}</select></label>
+      <label class="lead-phone">Телефон<input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>
+      <details class="wishes"><summary>Уточнить пожелания</summary>
+      <label>Имя<input name="name" type="text" autocomplete="name" placeholder="Как к вам обращаться"></label>
+      <label>Цель обращения<select name="goal">${goals.map(([value, label]) => `<option value="${value}"${value === defaultGoal ? " selected" : ""}>${label}</option>`).join("")}</select></label>
+      <label>Тип недвижимости<select name="property_type"><option value="">Выберите тип</option>${requestTypes.map(([value, label]) => `<option value="${value}"${value === defaultPropertyType ? " selected" : ""}>${label}</option>`).join("")}</select></label>
       <label data-lead-market>Рынок<select name="market"><option value="">Не определено</option><option value="secondary"${form.market === "secondary" ? " selected" : ""}>Вторичный</option><option value="primary"${form.market === "primary" ? " selected" : ""}>Первичный / новый объект</option></select></label>
-      <label>Территория<select name="territory"><option value="">Несколько территорий</option>${locationOptions}</select></label>
-      <label class="lead-form__message">Комментарий <span>необязательно</span><textarea name="message" rows="4" placeholder="${esc(form.placeholder || "Бюджет, площадь, комнаты или ваша ситуация")}"></textarea></label>
+      <label>Территория<select name="territory"><option value="">Несколько территорий</option>${locationOptions}${catalog ? districtConfig.districts.map(d => `<option data-key="${d.key}">${esc(d.name)}</option>`).join("") : ""}</select></label>
+      ${catalog ? `<label>Бюджет до, ₽<input name="notify_budget" type="number" min="1" step="1" inputmode="numeric"></label>` : ""}
+      <label class="lead-form__message">Комментарий <span>необязательно</span><textarea name="message" rows="4" placeholder="${esc(form.placeholder || "Бюджет, площадь, комнаты или ваша ситуация")}"></textarea></label></details>
       ${formConsent(ctx)}
       <p class="form-status" data-form-status role="status" hidden></p>
-      <button class="button button--primary" type="submit">${form.guideTopic ? "Отправить заявку" : "Передать обращение"}</button>
+      <button class="button button--primary" type="submit">${esc(submit)}</button>
       <p class="form-note">Не отправляйте паспортные, банковские и иные чувствительные сведения.</p>
     </fieldset>
     </form>
@@ -821,6 +835,19 @@ function documentHead(ctx, page, breadcrumbsItems) {
   ${schemaFor(ctx, page, breadcrumbsItems)}`;
 }
 
+function mobileContacts(ctx, page) {
+  const listing = ctx.currentListing;
+  const phone = listing ? phoneControl(ctx, listing, listingAgent(ctx, listing), "mobile_bar").replace("Показать телефон", "Позвонить")
+    : `<a href="${esc(page.person?.phoneHref || ctx.site.phoneHref)}" data-analytics="phone_click">Позвонить</a>`;
+  const seller = ["sell.html","valuation.html"].includes(page.path) || page.form?.goal === "valuation";
+  const label = listing ? "Просмотр" : seller ? "Оценка" : page.path.startsWith("newbuilds") ? "Цены ЖК" : "Подбор";
+  const channels = socialLinks(ctx, "bar-channels");
+  return `<nav class="mobile-contacts" aria-label="Быстрая связь" hidden>
+    <a class="bar-action" href="${page.pageType === "home" ? "#request" : "#lead-form-section"}" data-lead-label="${esc(page.primaryCta?.label || label)}">${label}</a>
+    ${phone}${channels ? `<details class="bar-messengers"><summary>Написать</summary>${channels}</details>` : ""}
+  </nav>`;
+}
+
 function layout(ctx, page, body, { active = "", breadcrumbs: crumbs = [] } = {}) {
   const shellCtx = page.listing ? { ...ctx, currentListing: page.listing } : ctx;
   return `<!doctype html><html lang="ru"><head>${documentHead(ctx, page, crumbs)}</head><body data-page-type="${esc(page.pageType || "standard")}"${page.listing ? ` data-listing-object-id="${esc(page.listing.id)}"` : ""}>
@@ -828,6 +855,7 @@ function layout(ctx, page, body, { active = "", breadcrumbs: crumbs = [] } = {})
   ${header(shellCtx, active)}
   ${breadcrumbs(ctx, crumbs)}
   <main id="main-content">${body}</main>
+  ${!page.tool && !page.noindex && body.includes('id="lead-form-section"') ? mobileContacts(shellCtx, page) : ""}
   ${comparisonTray(ctx)}
   ${footer(shellCtx)}
   </body></html>`;
@@ -838,15 +866,60 @@ export function renderPropertyTool(ctx, toolPage) {
   return layout(ctx, page, propertyToolBody(ctx, page), { active: page.pageType });
 }
 
+function sellerPlan() {
+  const cases = [
+    ["Продаю, чтобы купить другое жильё", "Сопоставим сроки освобождения двух объектов и посчитаем, сколько нужно доплатить."],
+    ["Недвижимость получена в наследство", "Обсудим, какие документы уже есть и что предстоит уточнить до выхода на продажу."],
+    ["Есть доли или участвуют дети", "Уточним состав собственников и вопросы, которые нужно разобрать со специалистом до сделки."],
+    ["Квартира в залоге", "Обсудим остаток долга и какие условия расчётов нужно уточнить у банка."],
+    ["Продаю дом с участком", "Разберём, какие строения входят в продажу и какие вопросы по границам стоит адресовать кадастровому инженеру."]
+  ];
+  return `<section class="section"><div class="container prose">
+    <h2>Как определим цену</h2>
+    <p>Посмотрим, с какими домами или квартирами покупатель сравнит ваш объект. Учтём район, состояние, ремонт и срок освобождения. Отдельно обсудим запас для торга и сумму, которая нужна вам после продажи.</p>
+    <p>Цены в объявлениях показывают, сколько запрашивают собственники. Итоговая сумма становится известна после переговоров.</p>
+    </div></section><section class="section"><div class="container prose"><h2>Что обсудим до начала работы</h2>
+    <p>Согласуем, как подготовить объект к показам, где его разместить и кто будет вести переговоры. До заключения договора уточните размер вознаграждения, состав услуг, срок договора и порядок его прекращения. Комиссию, состав услуги и порядок взаимодействия фиксируем в договоре.</p>
+    <ol><li>Оценка и план продажи</li><li>Подготовка объявления и показы</li><li>Переговоры и условия расчётов</li><li>Подготовка к сделке и передаче ключей</li></ol>
+    <a class="text-link" href="#lead-form-section" data-seller-action>Обсудить продажу</a>
+    </div></section><section class="section section--stone"><div class="container prose"><h2>Что важно в вашей ситуации?</h2>
+    ${cases.map(([title, text]) => `<label class="seller-case"><input type="checkbox" value="${title}"><span><strong>${title}</strong><br>${text}</span></label>`).join("")}
+    <a class="button button--primary" href="#lead-form-section" data-seller-action>Обсудить мою ситуацию</a></div></section>`;
+}
+
 export function renderCommercialPage(ctx, page) {
+  const catalog = page.sections.some(s => s.kind === "catalog");
+  const seller = page.slug === "sell";
+  const valuation = page.slug === "valuation";
+  const form = { ...page.form, catalog };
+  page = { ...page };
+  if (catalog) {
+    form.goal = "buy";
+    form.sourceCta = "Подобрать по моим условиям";
+    form.text = nextStep;
+    page.primaryCta = { label: form.sourceCta, href: "#lead-form-section" };
+  } else if (seller || valuation) {
+    if (seller) Object.assign(page, {
+      h1: "За сколько можно продать вашу недвижимость в Шахтах?",
+      lead: "Сравним ваш объект с похожими предложениями, объясним, что влияет на цену, и обсудим, с какой суммы начать продажу",
+      primaryCta: { label: "Получить предварительную оценку", href: "#lead-form-section" },
+      secondaryCta: { label: "Рассчитать доплату за новое жильё", href: "#move" }
+    });
+    Object.assign(form, { type: "valuation", goal: "valuation", sourceCta: page.primaryCta.label,
+      title: "Оценить мою недвижимость", text: seller ? "Оставьте телефон. Для первого разговора достаточно знать район, тип объекта и его состояние. Точный адрес и документы пока не нужны" : "Оставьте телефон. Агент объяснит, с какими предложениями сравнить объект и что повлияет на стартовую цену." });
+  } else if (["service", "cadastre", "mortgage"].includes(form.type)) {
+    const key = page.primaryCta.href === "#lead-form-section" ? "primaryCta" : "secondaryCta";
+    page[key] = { label: "Обсудить с агентом", href: "#lead-form-section" };
+    Object.assign(form, { goal: "consultation", text: nextStep, sourceCta: form.sourceCta || page[key].label });
+  }
   const crumbs = [{ label: "Главная", href: "" }, { label: page.h1, href: page.path }];
-  const body = `${hero(ctx, page)}${decisionLinks(ctx, page.path)}${page.path === "sell.html" ? movePanel(ctx, esc) : ""}${page.sections.map((section) => renderSection(ctx, section)).join("")}${page.slug === "services" ? pricingSection(ctx) : ""}${page.slug === "construction" ? darkHouseCta(ctx) : ""}${leadForm(ctx, page.form)}`;
+  const body = `${hero(ctx, page)}${decisionLinks(ctx, page.path)}${seller ? sellerPlan() + movePanel(ctx, esc) : ""}${seller ? "" : page.sections.map((section) => renderSection(ctx, section)).join("")}${page.slug === "services" ? pricingSection(ctx) : ""}${page.slug === "construction" ? darkHouseCta(ctx) : ""}${leadForm(ctx, form)}`;
   const active = page.slug;
   return layout(ctx, page, body, { active, breadcrumbs: crumbs });
 }
 
 export function renderHome(ctx, guides) {
-  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Покупаете жильё? Сравним, сколько останется на ремонт и переезд. Продаёте? Подберём похожие предложения и обсудим цену старта.", primaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, secondaryCta: { label: "Получить индивидуальную подборку", href: "#request" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
+  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Покупаете жильё? Сравним, сколько останется на ремонт и переезд. Продаёте? Подберём похожие предложения и обсудим цену старта.", primaryCta: { label: "Получить индивидуальную подборку", href: "#request" }, secondaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
   const body = [
     hero(ctx, page), homeQuickSearch(ctx), homeNewest(ctx, listingCard), homeFeaturedNewbuilds(ctx),
     homeBuyerPaths(ctx), homeFeaturedConstruction(ctx), homeSpecials(ctx, listingCard, newbuildCard),
@@ -1228,7 +1301,7 @@ function offerBlock(ctx, offer, kamen) {
     ${offer.visible.length ? `<p>Цены в тексте приведены на дату разбора. Ниже — текущие предложения.</p>
     <div class="offer-grid">${offer.visible.map(card).join("")}</div>` : `<p>Сейчас в открытом каталоге нет подходящих предложений по теме «${esc(offer.title)}».</p>`}
     ${missing.length && offer.visible.length ? `<p>По запросу — ${esc(missing.map(g => g.label).join(", "))}.</p>` : ""}
-    ${offer.rest.length ? `<details><summary>Посмотреть остальные предложения (${offer.rest.length})</summary><div class="offer-grid">${offer.rest.map(card).join("")}</div></details>` : ""}
+    ${offer.groups.filter(g => g.cards.length).map(g => `<a class="text-link offer-more" href="${esc(ctx.href(g.href))}">${esc(g.caption)}</a>`).join("")}
     ${kamen ? "<h3>Какой дом в Каменоломнях подойдёт вашей семье?</h3>" : ""}
     <p>${esc(offer.hint)}</p><a class="button button--primary" href="#lead-form-section">${esc(offer.action)}</a>
     ${kamen ? `<a class="text-link" href="${ctx.href("locations/kamenolomni.html")}">Все предложения в Каменоломнях</a>` : ""}
@@ -1249,10 +1322,10 @@ export function renderGuide(ctx, guide) {
   const cities = [...new Set(offer.groups.map(g => g.city))];
   const form = {
     type: valuation ? "valuation" : "service", goal: offer.goal, propertyType: offer.propertyType,
-    territory: cities.length === 1 ? cities[0] : "", territories: [...new Set([...ctx.locations.map(l => l.name), ...cities])],
+    market: offer.market || "", territory: cities.length === 1 ? cities[0] : "", territories: [...new Set([...ctx.locations.map(l => l.name), ...cities])],
     title: kamen ? "Индивидуальный подбор дома в Каменоломнях" : offer.action,
     placeholder: kamen ? "Например, до 6 млн ₽, спальня на первом этаже, место для двух машин" : "",
-    text: kamen ? "Оставьте телефон и укажите пожелания к дому и двору." : note ? offer.hint : guide.localContext, guideTopic: guide.title, sourceCta: offer.action
+    text: nextStep, guideTopic: guide.title, sourceCta: offer.action
   };
 
   const body = `<article class="guide-article"><header class="guide-hero"><div class="container guide-hero__layout">
@@ -1298,8 +1371,8 @@ export function renderListing(ctx, listing) {
   const gallerySection = gallery ? `<section class="section section--stone listing-gallery"><div class="container"><div class="section-heading"><div><p class="eyebrow">Фотографии объекта</p><h2>Галерея</h2></div></div><div class="listing-gallery__grid">${gallery}</div></div></section>` : "";
   const similar = similarListings(ctx.listings, listing);
   const place = catalogPlaces(ctx)[listing.location];
-  const objectName = { houses: "похожий дом", apartments: "похожую квартиру", lands: "похожий участок", commercial: "похожий коммерческий объект", parking: "похожее парковочное место" }[categoryForListing(listing)];
-  const related = similar.length ? `<section class="section" data-similar-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Сравните варианты</p><h2>Похожие объекты</h2></div></div><div class="listing-grid pump-cards">${similar.map(item => listingCard(ctx, item)).join("")}</div><a class="text-link inventory-request" data-similar-request href="#lead-form-section">Подобрать ${objectName}${place ? ` в ${esc(place)}` : ""}</a></div></section>` : "";
+  const similarLink = `<a class="text-link inventory-request" data-similar-request href="#lead-form-section">Подобрать похожие варианты</a>`;
+  const related = similar.length ? `<section class="section" data-similar-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Сравните варианты</p><h2>Похожие объекты</h2></div></div><div class="listing-grid pump-cards">${similar.map(item => listingCard(ctx, item)).join("")}</div>${similarLink}</div></section>` : `<div class="container">${similarLink}</div>`;
   const fullDescription = listing.description?.length > 300 ? `<section class="section listing-description"><div class="container"><h2>Подробнее об объекте</h2><div>${listing.description.split(/(?<=[.!?])\s+(?=[А-ЯЁA-Z])/u).map(paragraph => `<p>${esc(paragraph)}</p>`).join("")}</div></div></section>` : "";
   const body = `<article class="listing-detail"><header class="listing-detail__hero"><div class="container listing-detail__hero-layout"><div class="listing-detail__copy"><p class="eyebrow">${esc(section.label)} · ${esc(listing.status === "available" ? ACTIVE_LABEL : "Статус объекта")}</p><h1>${esc(listing.title)}</h1><p class="listing-detail__address">${esc(listing.address || "Шахты")}</p><div class="listing-detail__price">${Number.isFinite(listing.price) ? formatPrice(listing.price) : "Цена по запросу"}</div>${entry(ctx, "", esc, listing)}${listingNumbers(listing)}${listingQuestions(listing)}<p>${esc(fullDescription ? description : listing.description || "")}</p><div class="hero-actions"><a class="button button--primary" href="#lead-form-section">Записаться на просмотр</a>${phoneControl(ctx, listing, agent, "hero")}${compareToggle(esc(listing.id))}</div></div><div class="listing-detail__media">${listingPicture(ctx, listing.image, { priority: true, sizes: "(max-width: 820px) calc(100vw - 32px), 52vw" })}</div></div></header><section class="section listing-detail__facts"><div class="container listing-detail__facts-layout"><div><p class="eyebrow">Характеристики</p><h2>Об объекте</h2><ul>${factList}</ul></div><ul>${featureList}</ul></div></section>${fullDescription}${agentContact}<div class="container listing-promo-link"><a class="button button--ghost" href="${ctx.href(promoPath(listing))}">Рекламный комплект <span aria-hidden="true">↗</span></a></div>${gallerySection}${Number.isFinite(listing.price) ? listingCalculator(listing) : ""}<div class="container">${districtLink(ctx, listing)}${listingShare(ctx, listing)}</div></article>${ctx.site.web3formsAccessKey ? viewingForm(contactCtx, listing, { phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form") }) : leadForm(ctx, { type: listing.type, goal: "buy", propertyType: isCommercial ? "commercial" : isLand ? "land" : isApartment ? "apartment" : "house", market: isNewbuild ? "primary" : "secondary", originPage: page.path, title: `Записаться на просмотр: ${listing.title}`, text: "Оставьте телефон, чтобы согласовать просмотр объекта.", phone: administrator.phone, phoneHref: administrator.phoneHref, phoneMarkup: phoneControl(ctx, listing, agent, "viewing_form"), email: false, socials: false })}${related}`;
   return layout(ctx, page, body, { active: section.active, breadcrumbs: [{ label: "Главная", href: "" }, { label: section.label, href: section.href }, { label: listing.title, href: page.path }] });
@@ -1383,7 +1456,7 @@ export function renderLegalPage(ctx, path) {
 
 export function renderThanks(ctx) {
   const page = { path: "thanks.html", pageType: "thanks", title: "Статус обращения — Домиан Шахты", description: "Информация об отправке обращения в офис Домиан в Шахтах и прямые контакты.", h1: "Обращение" };
-  const body = `<section class="status-page"><div class="container status-card"><span class="status-code">✓</span><p class="eyebrow">Статус обращения</p><h1 data-thanks-title>Обращение</h1><p data-thanks-message>Подтверждение отправки доступно только после ответа сервиса. Если вы хотите связаться с офисом, используйте прямые контакты.</p><div class="hero-actions"><a class="button button--primary" href="${ctx.href("")}">На главную</a><a class="button button--ghost" href="${ctx.href("contacts.html")}">Контакты офиса</a></div></div></section>`;
+  const body = `<section class="status-page"><div class="container status-card"><span class="status-code">i</span><p class="eyebrow">Статус обращения</p><h1 data-thanks-title>Обращение</h1><p data-thanks-message>Подтверждение отправки доступно только после ответа сервиса. Если вы хотите связаться с офисом, используйте прямые контакты.</p><a class="text-link" href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><div class="hero-actions"><a class="button button--primary" href="${ctx.href("")}">На главную</a><a class="button button--ghost" href="${ctx.href("contacts.html")}">Контакты офиса</a></div></div></section>`;
   return layout(ctx, page, body);
 }
 

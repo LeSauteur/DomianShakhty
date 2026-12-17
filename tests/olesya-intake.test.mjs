@@ -15,7 +15,7 @@ test('nine email properties retain exact prices, photo sets, attribution and mis
     if (!['shk-h13-krasina-brick-58','shk-a18-gorod-budushchego-4k-100'].includes(item.id)) assert.equal(item.area, undefined);
     const html = fs.readFileSync(`dist/listings/${item.id}.html`,'utf8');
     const phones = [...html.matchAll(/<a[^>]*href="(tel:[^"]+)"[^>]*>/gu)].map(x=>x[0]);
-    assert.equal(phones.length,6,item.id);
+    assert.equal(phones.length,7,item.id);
     assert.ok(phones.every(x=>x.includes('tel:+79188504488') && /\bhidden\b/u.test(x)),item.id);
   }
   assert.equal(records.find(x=>x.id==='shk-h15-razdorskaya-don-dacha').location,'razdorskaya');

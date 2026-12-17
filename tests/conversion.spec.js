@@ -135,6 +135,7 @@ test('phone normalization preserves international country codes and rejects malf
   const status = form.locator('[data-form-status]');
   await expect(form.locator('[data-lead-fallback]')).toBeHidden();
   await expect(consent).not.toBeChecked();
+  await form.locator('.wishes summary').click();
   await form.locator('[name=name]').fill('Проверка');
   await phone.fill('+7900000000');
   await submit.click();
@@ -158,7 +159,7 @@ test('phone normalization preserves international country codes and rejects malf
   expect(requests).toBe(1);
   await submit.click();
   await expect(page).toHaveURL(/thanks\.html$/u);
-  await expect(page.locator('[data-thanks-message]')).toHaveText('Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.');
+  await expect(page.locator('[data-thanks-message]')).toHaveText('Сервис принял заявку. Если вопрос срочный, позвоните в офис');
   await expect(page.getByRole('link', { name: 'Контакты офиса' })).toBeVisible();
   expect(requests).toBe(2);
 });
@@ -171,6 +172,7 @@ test('validation, rejection and pending submit produce safe events once in both 
   const form = page.locator('form[data-lead-form]');
   await form.locator('button[type=submit]').click();
   await expect(form.locator('[data-form-status]')).toContainText('Проверьте');
+  await form.locator('.wishes summary').click();
   await form.locator('[name=name]').fill('Проверка Имя');
   await form.locator('[name=phone]').fill('8 918 123-45-67');
   await form.locator('[name=privacy_consent]').check();
@@ -221,6 +223,7 @@ test('timeout preserves input and reports uncertain delivery without success', a
   await page.route('https://api.web3forms.com/submit', async route => { await new Promise(resolve => setTimeout(resolve, 800)); await route.abort().catch(() => {}); });
   await page.goto('/');
   const form=page.locator('[data-home-request-builder]');
+  await form.locator('.wishes summary').click();
   await form.locator('[name=requestType]').selectOption('apartment');
   await form.locator('[name=phone]').fill('8 918 123-45-67');
   await form.locator('[name=privacy_consent]').check();
@@ -367,6 +370,7 @@ for (const width of [390, 1440]) {
       await page.goto(pageUrl.href + scenario.suffix, referrer ? { referer: referrer.href } : {});
       if (referrer) expect(await page.evaluate(() => document.referrer)).toContain(referrer.pathname + referrer.search);
       const form = page.locator('form[data-lead-form]');
+      await form.locator('.wishes summary').click();
       await form.locator('[name=name]').fill('Тестовое имя');
       await form.locator('[name=phone]').fill('8 918 123-45-67');
       await form.locator('[name=message]').fill('Тестовый комментарий');
@@ -417,6 +421,7 @@ for (const width of [390, 1440]) for (const [path, selector] of [
   const errors = []; page.on('pageerror', error => errors.push(error.message));
   await page.goto(path);
   const form = page.locator(selector); await expect(form).toBeVisible();
+  await form.locator('.wishes summary').click();
   if (await form.locator('[name=name]').count()) await form.locator('[name=name]').fill('Тест');
   if (await form.locator('[name=requestType]').count()) await form.locator('[name=requestType]').selectOption('apartment');
   const type = form.locator('select[name=property_type]');
