@@ -75,3 +75,65 @@ test('one short request per page, validation and page-local intent', async ({ pa
   }
   expect(errors).toEqual([]);
 });
+
+for (const width of [360,390]) test('mobile consent, focus and contacts '+width, async ({page}) => {
+  test.setTimeout(80000);
+  await page.setViewportSize({width,height:844});
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
+  page.on('console', item => { if (item.type()==='error') errors.push(item.text()); });
+  const calls = [];
+  await page.route(/^https:\/\//, route => {
+    calls.push(new URL(route.request().url()).host);
+    return route.fulfill({ contentType:'text/javascript',body:'' });
+  });
+  await page.route('**/assets/js/site-config.js*',route=>route.fulfill({
+    contentType:'text/javascript',body:'window.DOMIAN_SITE_CONFIG='+JSON.stringify({
+      analyticsTestMode:true,basePath:'',ga4Id:'G-TEST123456',analyticsPaths:['/'],
+      web3formsAccessKey:'test-only-placeholder',endpoint
+    })
+  }));
+  const bar = page.locator('.mobile-contacts');
+  for (const choice of ['decline','accept']) {
+    await page.goto('/');
+    const banner = page.locator('.analytics-consent');
+    await expect(banner).toBeVisible();
+    expect((await banner.boundingBox()).y).toBeGreaterThanOrEqual((await page.locator('.site-header').boundingBox()).height);
+    expect(calls).toEqual([]);
+    if (choice==='decline' && width===390) await page.screenshot({path:'artifacts/home.png'});
+    await page.evaluate(()=>scrollTo(0,1600));
+    await expect(bar).toBeHidden();
+    await banner.locator('[data-analytics-'+choice+']').click();
+    await expect(banner).toHaveCount(0);
+    await page.evaluate(()=>scrollTo(0,1600));
+    await expect(bar).toBeVisible();
+    if (choice==='decline') expect(calls).toEqual([]);
+    const summary = bar.locator('summary');
+    await summary.focus();
+    await summary.press('Enter');
+    await expect(bar.locator('.bar-channels a')).toHaveCount(2);
+    await summary.press('Escape');
+    await expect(summary).toBeFocused();
+    await expect(bar.locator('details')).not.toHaveAttribute('open','');
+    await page.locator('[data-menu-toggle]').click();
+    await expect(bar).toBeHidden();
+    await page.keyboard.press('Escape');
+    await expect(bar).toBeVisible();
+    await bar.locator('.bar-action').click();
+    const form = page.locator('[data-home-request-builder]');
+    await expect(form).toBeInViewport();
+    await expect(bar).toBeHidden();
+    await form.locator('[name=phone]').focus();
+    await page.setViewportSize({width,height:460});
+    await expect(bar).toBeHidden();
+    await page.setViewportSize({width,height:844});
+    await form.locator('summary').click();
+    expect(await page.evaluate(()=>document.documentElement.scrollWidth <= innerWidth+1)).toBe(true);
+    expect(await form.locator('select,input[type=tel]').evaluateAll(nodes=>nodes.every(n=>parseFloat(getComputedStyle(n).fontSize)>=16))).toBe(true);
+    expect(await page.locator('.mobile-contacts > a, .mobile-contacts summary,.home-request .consent,.home-request [type=submit]').evaluateAll(nodes=>nodes.every(n=>n.getBoundingClientRect().height>=44 || !n.getClientRects().length))).toBe(true);
+    await page.evaluate(()=>{localStorage.removeItem('domian_analytics_consent');document.activeElement.blur();scrollTo(0,1600);});
+    await expect(bar).toBeVisible();
+    expect(await bar.locator('summary, .bar-action, a[href^="tel:"]').evaluateAll(nodes=>nodes.every(n=>n.offsetHeight>=44 && n.offsetWidth>=44))).toBe(true);
+  }
+  expect(errors).toEqual([]);
+});

@@ -18,7 +18,7 @@ test('administrator contacts reveal once, all duplicates stay in sync, and phone
   await analytics(page);
   await page.goto(`listings/${agentObject}.html`);
   const numbers = page.locator(`a[href="${phone}"]`);
-  expect(await numbers.count()).toBe(6);
+  expect(await numbers.count()).toBe(7);
   for (const number of await numbers.all()) await expect(number).toBeHidden();
   const control = page.locator('[data-phone-control][data-placement="hero"]');
   const before = await control.boundingBox();
@@ -35,12 +35,12 @@ test('administrator contacts reveal once, all duplicates stay in sync, and phone
     expect(call.params).not.toHaveProperty('contact_id');
   }
   expect(JSON.stringify(calls)).not.toMatch(/79188504488|44-88|@/);
-  await expect(page.locator('a[href^="tel:"]')).toHaveCount(6);
+  await expect(page.locator('a[href^="tel:"]')).toHaveCount(7);
 });
 
 test('unassigned objects default to hidden administrator and specialist profiles keep their own phones open', async ({ page }) => {
   await page.goto('listings/shk-a01-studio-olymp.html');
-  await expect(page.locator('[data-phone-reveal]')).toHaveCount(6);
+  await expect(page.locator('[data-phone-reveal]')).toHaveCount(7);
   for (const number of await page.locator('a[href^="tel:"]').all()) { await expect(number).toHaveAttribute('href', phone); await expect(number).toBeHidden(); }
   await page.locator('[data-placement="hero"] [data-phone-reveal]').click();
   await expect(page.locator('.listing-detail__copy a[href="' + phone + '"]')).toBeVisible();

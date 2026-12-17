@@ -7662,3 +7662,14 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
   .complex-compare { padding:12px; }
   .complex-compare .button { width:100%; white-space:normal; text-align:center; }
 }
+
+.page-hero--home .move-entry p { color:#f3f5ea; }
+.page-hero--home .move-entry a { color:#f3dfb5; }
+
+/* Keep the in-flow notice below the fixed header without separating breadcrumbs from main. */
+.analytics-consent { margin-top:calc(112px + env(safe-area-inset-top)); }
+body[data-page-type="home"] .analytics-consent + main .page-hero { padding-top:40px; }
+@media (max-width:820px) {
+  .analytics-consent { margin-top:calc(90px + env(safe-area-inset-top)); }
+  body[data-page-type="home"] .analytics-consent + main .page-hero { padding-top:24px; }
+}

@@ -153,7 +153,7 @@
     notice.className = "analytics-consent";
     notice.setAttribute("aria-label", "Аналитика сайта");
     notice.innerHTML = '<p>Разрешить аналитические cookies для улучшения сайта? Подробности — в <a href="' + config.basePath + '/cookies.html">политике cookie</a> и <a href="' + config.basePath + '/privacy.html">политике обработки данных</a>.</p><div><button type="button" data-analytics-accept>Разрешить</button><button type="button" data-analytics-decline>Отказаться</button></div>';
-    document.querySelector("main")?.before(notice);
+    document.querySelector("body > .breadcrumbs, main")?.before(notice);
     notice.addEventListener("click", function (event) {
       var accepted = event.target.hasAttribute("data-analytics-accept");
       if (!accepted && !event.target.hasAttribute("data-analytics-decline")) return;
@@ -604,6 +604,7 @@
       var category = link.getAttribute("data-lead-category") || "";
       if (href.indexOf("#lead-form-section") !== -1 || category) {
         if (document.querySelector(".seller-case") || link.closest("[data-complex-comparison]")) return;
+        if (link.closest(".mobile-contacts") && document.body.dataset.pageType !== "guide") return;
         if (link.hasAttribute("data-similar-request") || link.hasAttribute("data-place")) return;
         if (document.body.dataset.pageType === "guide" && href === "#lead-form-section") {
           track("guide_to_lead", { page_type: "guide" });
@@ -1212,20 +1213,20 @@
     const bar = document.querySelector(".mobile-contacts");
     if (!bar) return;
     const target = document.querySelector("#request.home-request, .lead-section#lead-form-section");
-    const hero = document.querySelector("main .hero-actions");
+    const hero = document.querySelector("main > :first-child .hero-actions");
     const popup = bar.querySelector("details");
     const mobile = matchMedia("(max-width: 820px)");
     const viewport = window.visualViewport;
     function close() { if (popup) popup.open = false; }
     function update() {
       const rect = target?.getBoundingClientRect();
-      const covered = document.querySelector(".analytics-consent, .drawer-open, dialog[open], [aria-modal=true]:not([hidden]):not(.mobile-drawer), [data-comparison-tray]:not([hidden]), .gallery-open");
+      const covered = document.querySelector(".analytics-consent, .drawer-open, dialog[open], [aria-modal=true]:not([hidden]):not(.mobile-drawer__panel):not([aria-hidden=true]), [data-comparison-tray]:not([hidden]), .gallery-open");
       const hide = !mobile.matches || !!covered || (hero ? hero.getBoundingClientRect().bottom > 0 : scrollY < 96)
         || (rect && rect.top < innerHeight && rect.bottom > 0) || target?.contains(document.activeElement)
         || document.activeElement.matches("input,textarea,select,[contenteditable=true]")
         || (viewport && viewport.height < innerHeight * .78);
       if (hide) close();
-      bar.hidden = Boolean(hide);
+      if (bar.hidden !== Boolean(hide)) bar.hidden = Boolean(hide);
     }
     bar.addEventListener("keydown", event => {
       if (event.key === "Escape" && popup?.open) { close(); popup.querySelector("summary").focus(); }

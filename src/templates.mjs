@@ -919,7 +919,7 @@ export function renderCommercialPage(ctx, page) {
 }
 
 export function renderHome(ctx, guides) {
-  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Покупаете жильё? Сравним, сколько останется на ремонт и переезд. Продаёте? Подберём похожие предложения и обсудим цену старта.", primaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, secondaryCta: { label: "Получить индивидуальную подборку", href: "#request" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
+  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Покупаете жильё? Сравним, сколько останется на ремонт и переезд. Продаёте? Подберём похожие предложения и обсудим цену старта.", primaryCta: { label: "Получить индивидуальную подборку", href: "#request" }, secondaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
   const body = [
     hero(ctx, page), homeQuickSearch(ctx), homeNewest(ctx, listingCard), homeFeaturedNewbuilds(ctx),
     homeBuyerPaths(ctx), homeFeaturedConstruction(ctx), homeSpecials(ctx, listingCard, newbuildCard),
