@@ -55,6 +55,7 @@ test('move: card to calculation to one editable seller request, failed delivery 
   await expect(options).toContainText(new RegExp('Остаток '+digits(76544)));
   const form=page.locator('form[data-lead-form]');
   const msg=form.locator('textarea');
+  await form.locator('.wishes summary').click();
   await msg.fill('Звонить вечером.');
   await page.locator('[data-request]').click();
   await page.locator('[data-request]').click();
@@ -70,6 +71,10 @@ test('move: card to calculation to one editable seller request, failed delivery 
   expect(sent[0].includes('123456')).toBe(false);
   expect(sent[0].includes(house.id)).toBe(true);
   await expect(msg).toHaveValue(comment);
+  await page.locator('.hero-actions a[href="#lead-form-section"]').first().click();
+  await expect(msg).toHaveValue('Звонить вечером.');
+  await expect(form.locator('[name=goal]')).toHaveValue('valuation');
+  await expect(page.locator('#move-debt')).toHaveValue('123456');
   await expect(form.locator('[type=submit]')).toBeEnabled();
 });
 test('move: stale target, zero matching offers and static fallback',async({page})=>{
@@ -80,4 +85,29 @@ test('move: stale target, zero matching offers and static fallback',async({page}
   await expect(page.locator('[data-choices]')).toContainText('пока нет');
   await expect(page.locator('[data-choices] a')).toHaveCount(1);
   expect(fs.readFileSync('dist/sell.html','utf8')).toContain('Из цены нового жилья вычтите');
+});
+
+test('seller situation is opt-in and survives rejected submission', async ({page}) => {
+  const values = [];
+  await page.route('https://api.web3forms.com/submit',async route=>{
+    const req = route.request();
+    const data = await new Response(req.postDataBuffer(),{headers:{'Content-Type':req.headers()['content-type']}}).formData();
+    values.push([data.get('goal'),data.get('seller_situation')]);
+    await route.fulfill({json:{success:false}});
+  });
+  await page.goto('/sell.html');
+  const form = page.locator('form[data-lead-form]');
+  const check = page.locator('.seller-case input').nth(1);
+  await check.check();
+  await page.locator('[data-seller-action]').last().click();
+  await form.locator('[name=phone]').fill('89991234567');
+  await form.locator('[name=privacy_consent]').check();
+  await form.locator('[type=submit]').click();
+  await expect(form.locator('[data-form-status]')).toContainText('не подтвердил');
+  await expect(check).toBeChecked();
+  await check.uncheck();
+  await page.locator('.hero-actions a[href="#lead-form-section"]').first().click();
+  await form.locator('[type=submit]').click();
+  await expect.poll(()=>values).toEqual([['sell','Недвижимость получена в наследство'],['valuation',null]]);
+  expect(await page.evaluate(()=>JSON.stringify([localStorage,sessionStorage,location.href]))).not.toContain('наследство');
 });

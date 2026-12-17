@@ -382,12 +382,13 @@
         if (!goal.dataset.manual) goal.value = sell ? "sell" : "valuation";
         form.elements.service.value = goal.value;
         form.dataset.sourceCta = label;
-        form.dataset.moveRequest = "false";
-        form.querySelector("[type=submit]").textContent = goal.value === "sell" ? "Обсудить продажу" : "Запросить оценку";
-        document.querySelector(".lead-section h2").textContent = goal.value === "sell" ? "Обсудить продажу" : "Оценить мою недвижимость";
+        if (label !== "move") form.dispatchEvent(new Event("leave-move"));
+        form.querySelector("[type=submit]").textContent = goal.value === "sell" ? "Обсудить продажу" : goal.value === "valuation" ? "Запросить оценку" : "Заказать звонок";
+        document.querySelector(".lead-section h2").textContent = goal.value === "sell" ? "Обсудить продажу" : goal.value === "valuation" ? "Оценить мою недвижимость" : "Обсудить задачу";
       }
       queryAll('a[href="#lead-form-section"]').forEach(link => link.addEventListener("click", () =>
         sellerAction(link.hasAttribute("data-seller-action"), link.dataset.leadLabel || link.textContent.trim())));
+      form.addEventListener("move-request", () => sellerAction(true, "move"));
       form.elements.goal.addEventListener("change", () => sellerAction(false, form.elements.goal.selectedOptions[0].text));
     });
   }

@@ -155,7 +155,6 @@
     if (!payload.has("market")) payload.set("market", "");
     if (!payload.get("viewing_date")) payload.delete("viewing_date");
     if (!payload.get("viewing_time")) payload.delete("viewing_time");
-    if (form.dataset.moveRequest === "true" && form.dataset.moveAmounts) payload.set("move_amounts", form.dataset.moveAmounts);
     const situations = Array.from(document.querySelectorAll(".seller-case input:checked"), input => input.value);
     if (situations.length) payload.set("seller_situation", situations.join(", "));
     if (comment) payload.set("message", ((payload.get("message") || "").trim() + "\n" + comment).trim());
