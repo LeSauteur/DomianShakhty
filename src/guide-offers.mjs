@@ -46,7 +46,7 @@ export function guideOffers(ctx, guide, inventory) {
     const params = new URLSearchParams({ city: location });
     if (!complex && category !== 'housing') params.set('type', category);
     if (criterion === 'budget') params.set('priceMax','3000000');
-    if (districts[criterion]) params.set('district',criterion);
+    if (districts[criterion]) { params.set('district',criterion); params.set('rooms','1'); }
     if (['developer','gas','heating'].includes(criterion)) params.set('quick', criterion === 'heating' ? 'individual' : criterion);
     const href = (complex ? 'newbuilds.html?' : 'catalog.html?') + params;
     const caption = location === 'kamenolomni' && category === 'houses' && !criterion ? 'Смотреть все дома в Каменоломнях'

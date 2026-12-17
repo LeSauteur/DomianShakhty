@@ -137,3 +137,22 @@ for (const width of [360,390]) test('mobile consent, focus and contacts '+width,
   }
   expect(errors).toEqual([]);
 });
+
+test('guide district links select one-room apartments and preserve the district', async ({page})=>{
+  await page.goto('/guides/odnokomnatnaya-kvartira-centr-hbk-shakhty.html');
+  const links=await page.locator('.offer-more').evaluateAll(nodes=>nodes.map(n=>n.href));
+  expect(links.length).toBeGreaterThan(0);
+  for (const href of links) {
+    await page.goto(href);
+    const params=new URL(href).searchParams;
+    expect(params.get('rooms')).toBe('1');
+    const cards=page.locator('[data-product-card]:visible');
+    expect(await cards.count()).toBeGreaterThan(0);
+    for(const card of await cards.all()){
+      await expect(card).toHaveAttribute('data-city','shakhty');
+      await expect(card).toHaveAttribute('data-rooms','1');
+      await expect(card).toHaveAttribute('data-district-key',params.get('district'));
+      await expect(card).toHaveAttribute('data-type','apartments');
+    }
+  }
+});
