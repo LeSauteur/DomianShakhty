@@ -26,6 +26,33 @@ export function entry(ctx, key, esc, item) {
     <a class="text-link" href="${url}" data-move-type="${key === 'apartments.html' ? 'apartment' : 'house'}">${label}</a></div>`;
 }
 
+export function priceStats(listings, type) {
+  const items = inventory(listings).filter(item => item.type === type);
+  const count = items.length;
+  const mid = Math.floor(count / 2);
+  const median = count < 5 ? null : count % 2 ? items[mid].price : (items[mid - 1].price + items[mid].price) / 2;
+  const date = items.map(i => i.updatedAt).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)
+    && Number.isFinite(Date.parse(d)) && new Date(d).toISOString().startsWith(d)).sort().at(-1);
+  return { count, median, date };
+}
+
+export function priceSummary(ctx, path) {
+  const groups = [
+    ['apartments.html', 'apartment-secondary', 'Вторичные квартиры'],
+    ['houses.html', 'house-secondary', 'Дома на вторичном рынке']
+  ].filter(([url]) => !path || path === url);
+  const stats = groups.map(([url, type, label]) => ({ url, label, ...priceStats(ctx.listings, type) }));
+  const rows = stats.map(({ url, label, count, median, date }) => {
+    const noun = new Intl.PluralRules('ru').select(count);
+    const unit = { one: 'предложение', few: 'предложения' }[noun] || 'предложений';
+    const link = path ? '#lead-form-section' : ctx.href(url);
+    return `<div><a class="text-link" href="${link}">${label} в Шахтах · ${count} ${unit}${median ? ' · медиана цены ' + money(median) : ' · Запросить подбор'}</a>
+      ${date ? `<small>Последнее обновление среди этих объявлений · ${date.split('-').reverse().join('.')}</small>` : ''}</div>`;
+  });
+  return `<div class="price-summary"><strong>Весь каталог офиса · без учёта фильтров</strong>
+    ${rows.join('')}<p>Цены объявлений офиса. ${stats.some(s => s.median) ? 'Как минимум у половины предложений цена не выше медианы и как минимум у половины не ниже. ' : ''}Итог сделки зависит от объекта.</p></div>`;
+}
+
 function source(items) {
   const date = items.map(i => i.updatedAt).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().at(-1);
   return `Домиан · Шахты на Маяковского. Вторичное жильё в каталоге офиса.${date ? ' Последнее обновление среди этих записей ' + date.split('-').reverse().join('.') + '.' : ''} Указаны цены предложений. Наличие и итоговую стоимость уточните у агента.`;
@@ -42,7 +69,7 @@ export function budgetSummary(ctx, esc) {
       : '<span>Уточните поступления у агента</span>'}</div>`;
   });
   return `<section class="container move-summary"><h2>Что можно купить в Шахтах до 3 млн ₽?</h2>
-    <div class="move-pair">${groups.join('')}</div><p>${source(items)}</p>
+    <div class="move-pair">${groups.join('')}</div><a class="text-link" href="#choice-guide">Дом или квартира в этом бюджете? Читать разбор ↓</a><p>${source(items)}</p>
     <a class="text-link" href="${ctx.href(movePath)}">Сравнить с деньгами от продажи своего жилья</a></section>`;
 }
 

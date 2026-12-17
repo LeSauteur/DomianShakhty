@@ -1,6 +1,6 @@
-import { entry, movePanel, budgetSummary } from "./move.mjs";
+import { entry, movePanel, budgetSummary, priceSummary } from "./move.mjs";
 import { renderRegionalNewbuilds, renderRegionalNewbuild, renderDevelopers, renderRegionalCard } from './regional-newbuilds.mjs';
-import { isPublishedNewbuild } from './newbuilds.mjs';
+import { activeNewbuilds, isPublishedNewbuild } from './newbuilds.mjs';
 import { comparisonPath } from "../assets/js/property-tool-model.js";
 import { compareToggle, comparisonTray, profileToolsMenu, propertyToolBody } from "./property-tools.mjs";
 import { formConsent, legalDocument, legalLinks, legalPages } from "./legal.mjs";
@@ -321,6 +321,27 @@ function breadcrumbs(ctx, items) {
   return `<nav class="breadcrumbs container" aria-label="Хлебные крошки"><ol>${items.map((item, index) => `<li>${index === items.length - 1 ? `<span aria-current="page">${esc(item.label)}</span>` : `<a href="${ctx.href(item.href)}">${esc(item.label)}</a>`}</li>`).join("")}</ol></nav>`;
 }
 
+const choiceGuide = "kvartira-ili-dom-v-shakhtah";
+const yardGuide = "dom-v-kamenolomnyah-dvor-i-planirovka";
+const saleGuide = "cena-prodazhi-kvartiry-v-shakhtah";
+const houseGuide = "dom-ot-zastroyshchika-ili-vtorichka-shakhty";
+const roomGuide = "odnokomnatnaya-kvartira-centr-hbk-shakhty";
+
+function decisionLinks(ctx, path) {
+  const slugs = {
+    "apartments.html": [choiceGuide, roomGuide], "houses.html": [choiceGuide],
+    "sell.html": [saleGuide], "valuation.html": [saleGuide],
+    "builder-houses.html": [houseGuide], "secondary-houses.html": [houseGuide],
+    "newbuilds.html": ["novocherkassk-ili-rostov-iz-shakht"],
+    "kvartiry-v-centre-shakhty.html": [roomGuide],
+    "secondary-apartments.html": ["kvartira-s-agv-shakhty"]
+  }[path];
+  if (!slugs) return "";
+  const links = (ctx.guides || []).filter(g => slugs.includes(g.slug)).map(g =>
+    `<a class="text-link" href="${ctx.href('guides/' + g.slug + '.html')}">${esc(g.title)} ↗</a>`);
+  return `<div class="container decision-links">${["apartments.html", "houses.html"].includes(path) ? priceSummary(ctx, path) : path === "valuation.html" ? priceSummary(ctx) : ""}${links.join("")}</div>`;
+}
+
 function hero(ctx, page) {
   const facts = (page.heroFacts || []).map((item) => `<li>${esc(item)}</li>`).join("");
   const heroImageKey = page.heroImage || ({
@@ -362,7 +383,6 @@ function hero(ctx, page) {
           ${page.tertiaryCta ? `<a class="button button--text" href="${ctx.href(page.tertiaryCta.href)}">${esc(page.tertiaryCta.label)}</a>` : ""}
         </div>
         ${entry(ctx, page.pageType === "home" ? "home" : page.path, esc)}
-        ${page.path === "sell.html" ? '<a class="text-link move-link" href="#move">Рассчитать доплату за переезд</a>' : ""}
         ${page.geoLinks ? `<nav class="hero-locations" aria-label="Территории работы">${ctx.locations.map((location) => `<a href="${ctx.href(`locations/${location.slug}.html`)}">${esc(location.name)}</a>`).join("")}</nav>` : page.geo ? `<p class="hero-geo">${esc(page.geo)}</p>` : ""}
         ${facts ? `<ul class="hero-facts">${facts}</ul>` : ""}
       </div>
@@ -385,11 +405,11 @@ function homeHotOffersSection(ctx) {
 function homeRequestSection(ctx) {
   const typeOptions = requestTypes.map(([value, label]) => `<option value="${value}">${label}</option>`).join("");
   const locationOptions = ctx.locations.map((location) => `<option value="${esc(location.name)}">${esc(location.name)}</option>`).join("");
-  return `<section class="section home-request" id="request" data-home-section="request"><div class="container home-request__shell"><div class="home-request__intro" id="lead-form-section"><p class="eyebrow">Подбор под ваш запрос</p><h2>Передайте критерии — соберём актуальные варианты</h2><p>${ctx.site.web3formsAccessKey ? "Оставьте критерии и телефон — подберём варианты и свяжемся с вами." : "Выберите критерии, затем свяжитесь с офисом напрямую для подбора актуальных вариантов."}</p>${!ctx.site.web3formsAccessKey ? `<div class="direct-contact"><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></div>` : ""}</div><form class="home-request__form" data-home-request-builder${ctx.site.web3formsAccessKey ? ' method="post" data-lead-form data-lead-compact data-source-cta="home-request"' : ""} novalidate>${ctx.site.web3formsAccessKey ? `<p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p><fieldset data-lead-fields disabled><div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>` : ""}<input type="hidden" name="goal" value="buy"><input type="hidden" name="service"><input type="hidden" name="property_type"><input type="hidden" name="territory"><input type="hidden" name="message"><label><span>Что ищете</span><select name="requestType" required><option value="">Выберите тип</option>${typeOptions}</select></label><label><span>Территория</span><select name="requestLocation"><option value="">Несколько территорий</option>${locationOptions}</select></label><label><span>Бюджет</span><select name="requestBudget"><option value="">Обсудить</option><option>до 2 млн ₽</option><option>2–4 млн ₽</option><option>4–7 млн ₽</option><option>7–10 млн ₽</option><option>10–15 млн ₽</option><option>свыше 15 млн ₽</option></select></label>${ctx.site.web3formsAccessKey ? `<label><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>` : ""}${ctx.site.web3formsAccessKey ? formConsent(ctx) : ""}<button class="button button--primary" type="submit">${ctx.site.web3formsAccessKey ? "Получить актуальную подборку" : "Обсудить подбор"}</button><p class="home-request__status" data-home-request-status data-form-status role="status" hidden></p>${ctx.site.web3formsAccessKey ? "</fieldset>" : ""}</form><ol class="home-request__steps"><li><span>01</span><strong>Получаем критерии</strong><p>Тип, территория, бюджет и важные детали.</p></li><li><span>02</span><strong>Проверяем актуальность</strong><p>Уточняем предложения, цены и характеристики.</p></li><li><span>03</span><strong>Сравниваем варианты</strong><p>По условиям, документам и полному бюджету.</p></li></ol></div></section>`;
+  return `<section class="section home-request" id="request" data-home-section="request"><div class="container home-request__shell"><div class="home-request__intro" id="lead-form-section"><p class="eyebrow">Подбор под ваш запрос</p><h2>Что обязательно должно быть в новом жилье?</h2><p>${ctx.site.web3formsAccessKey ? "Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины." : "Выберите критерии, затем свяжитесь с офисом напрямую для подбора актуальных вариантов."}</p>${!ctx.site.web3formsAccessKey ? `<div class="direct-contact"><a href="${ctx.site.phoneHref}" data-analytics="phone_click">${esc(ctx.site.phone)}</a><a href="mailto:${esc(ctx.site.email)}" data-analytics="email_click">${esc(ctx.site.email)}</a></div>` : ""}</div><form class="home-request__form" data-home-request-builder${ctx.site.web3formsAccessKey ? ' method="post" data-lead-form data-lead-compact data-source-cta="home-request"' : ""} novalidate>${ctx.site.web3formsAccessKey ? `<p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p><fieldset data-lead-fields disabled><div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>` : ""}<input type="hidden" name="goal" value="buy"><input type="hidden" name="service"><input type="hidden" name="property_type"><input type="hidden" name="territory"><input type="hidden" name="message"><label><span>Что ищете</span><select name="requestType" required><option value="">Выберите тип</option>${typeOptions}</select></label><label><span>Территория</span><select name="requestLocation"><option value="">Несколько территорий</option>${locationOptions}</select></label><label><span>Бюджет</span><select name="requestBudget"><option value="">Обсудить</option><option>до 2 млн ₽</option><option>2–4 млн ₽</option><option>4–7 млн ₽</option><option>7–10 млн ₽</option><option>10–15 млн ₽</option><option>свыше 15 млн ₽</option></select></label>${ctx.site.web3formsAccessKey ? `<label><span>Обязательное условие</span><input data-requirement placeholder="Например, спальня внизу"></label><label><span>Телефон</span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67"></label>` : ""}${ctx.site.web3formsAccessKey ? formConsent(ctx) : ""}<button class="button button--primary" type="submit">${ctx.site.web3formsAccessKey ? "Получить актуальную подборку" : "Обсудить подбор"}</button><p class="home-request__status" data-home-request-status data-form-status role="status" hidden></p>${ctx.site.web3formsAccessKey ? "</fieldset>" : ""}</form><ol class="home-request__steps"><li><span>01</span><strong>Получаем критерии</strong><p>Тип, территория, бюджет и важные детали.</p></li><li><span>02</span><strong>Проверяем актуальность</strong><p>Уточняем предложения, цены и характеристики.</p></li><li><span>03</span><strong>Сравниваем варианты</strong><p>По условиям, документам и полному бюджету.</p></li></ol></div></section>`;
 }
 
 function homeSellerSection(ctx) {
-  return `<section class="section home-seller" data-home-section="seller"><div class="container home-seller__layout"><div><p class="eyebrow">Собственникам</p><h2>Планируете продать квартиру или дом?</h2><p>Оценим вашу квартиру или дом по реальным сделкам в районе и подскажем, как продать быстрее и дороже.</p><div class="hero-actions"><a class="button button--primary" href="${ctx.href("valuation.html")}">Оценить недвижимость</a><a class="button button--ghost" href="${ctx.href("sell.html")}">Обсудить продажу</a></div></div><div class="home-seller__media">${editorialImage(ctx, "sell-property-cta", "Светлый интерьер подготовленной к продаже квартиры", { sizes: "(max-width: 820px) calc(100vw - 32px), 48vw" })}</div></div></section>`;
+  return `<section class="section home-seller" data-home-section="seller"><div class="container home-seller__layout"><div><p class="eyebrow">Собственникам</p><h2>За сколько выставить жильё и сколько останется на следующую покупку?</h2><p>Начнём с похожих объявлений в вашем районе. Обсудим состояние, срок освобождения и сумму, которая нужна после продажи.</p><div class="hero-actions"><a class="button button--primary" href="${ctx.href("valuation.html")}">Запросить оценку</a><a class="button button--ghost" href="${ctx.href("sell.html#move")}">Посчитать доплату</a><a class="text-link" href="${ctx.href("guides/" + saleGuide + ".html")}">Как выбрать цену квартиры</a></div></div><div class="home-seller__media">${editorialImage(ctx, "sell-property-cta", "Светлый интерьер подготовленной к продаже квартиры", { sizes: "(max-width: 820px) calc(100vw - 32px), 48vw" })}</div></div></section>`;
 }
 
 function homeLocationsSection(ctx) {
@@ -400,8 +420,9 @@ function homeLocationsSection(ctx) {
 }
 
 function homeExpertiseSection(ctx, guides) {
-  const items = guides.slice(0, 3);
-  return `<section class="section home-expertise" data-home-section="expertise"><div class="container">${sectionHeading({ kicker: "Локальная экспертиза", title: "Полезно перед покупкой", intro: "Разберитесь в документах, районах и расходах до выбора объекта." })}<div class="home-expertise__grid">${items.map((guide, index) => `<a href="${ctx.href(`guides/${guide.slug}.html`)}"><span>${String(index + 1).padStart(2, "0")}</span><h3>${esc(guide.title)}</h3><p>${esc(guide.answer)}</p><strong>Читать материал ↗</strong></a>`).join("")}</div><a class="text-link" href="${ctx.href("guides/index.html")}">Все полезные материалы ↗</a></div></section>`;
+  const selected = [choiceGuide, yardGuide, saleGuide].map(slug => guides.find(g => g.slug === slug)).filter(Boolean);
+  const items = [...new Set([...selected, ...guides])].slice(0, 3);
+  return `<section class="section home-expertise" data-home-section="expertise"><div class="container">${sectionHeading({ kicker: "Локальная экспертиза", title: "Что выбрать и за сколько продавать в Шахтах и рядом", intro: "Разберитесь в документах, районах и расходах до выбора объекта." })}<div class="home-expertise__grid">${items.map((guide, index) => `<a href="${ctx.href(`guides/${guide.slug}.html`)}"><span>${String(index + 1).padStart(2, "0")}</span><h3>${esc(guide.title)}</h3><p>${esc(guide.description)}</p><strong>Читать материал ↗</strong></a>`).join("")}</div><a class="text-link" href="${ctx.href("guides/index.html")}">Все полезные материалы ↗</a></div></section>`;
 }
 
 function teamLifePicture(ctx, item, sizes) {
@@ -585,7 +606,7 @@ function catalogSection(ctx, section) {
   })[showcaseTypes[0]] || "";
   const defaultMarket = showcaseTypes.some((type) => ["apartment-secondary", "secondary-house"].includes(type)) ? "secondary" : (showcaseTypes.some((type) => ["apartment-newbuild", "new-house", "builder-house"].includes(type)) ? "primary" : "");
   const anchor = section.anchor ? ` id="${esc(section.anchor)}"` : "";
-  const listingResult = realListings.length ? `<div${anchor} data-product-catalog="inventory"><form class="product-filters inventory-filters" data-product-filters role="search"><label><span>Район или адрес</span><input type="search" name="query" placeholder="Например, центр, Майский или Артём"></label><label><span>Территория</span><select name="city"><option value="">Все территории</option>${[...new Set(realListings.map((item) => item.location))].map((slug) => `<option value="${esc(slug)}">${esc(catalogLocationName(ctx, slug))}</option>`).join("")}</select></label>${defaultType === "apartment" ? `<label><span>Комнатность</span><select name="rooms"><option value="">Любая</option><option value="0">Студия</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3plus">3 и более</option></select></label>` : ""}<label><span>Подборка</span><select name="scenario"><option value="">Все предложения</option>${catalogScenarios(realListings).map(s => `<option value="${s.key}">${s.label}</option>`).join("")}</select></label><label><span>Тип недвижимости</span><select name="type"><option value="">Все типы</option>${Object.entries(SEARCH_CATEGORIES).filter(([key]) => key !== "all").map(([key, label]) => `<option value="${key}">${label}</option>`).join("")}</select></label><label><span>Быстрый поиск</span><select name="quick"><option value="">Все варианты</option>${QUICK_FILTERS.map(f => `<option value="${f.key}">${f.label}</option>`).join("")}</select></label><label><span>Район на карте</span><select name="district"><option value="">Все районы</option>${districtConfig.districts.map(d => `<option value="${d.key}">${esc(d.name)}</option>`).join("")}</select></label><label><span>Цена до, ₽</span><input type="number" name="priceMax" min="0" step="1" inputmode="numeric"></label><button class="button button--ghost" type="reset">Сбросить</button></form><p class="catalog-count">В каталоге: <strong data-product-count>${realListings.length}</strong> объектов. Выберите вариант и договоритесь о просмотре.</p><div class="listing-grid" data-reveal-group>${realListings.map((item) => listingCard(ctx, item, { filterable: true })).join("")}</div><p data-product-empty hidden>По выбранным фильтрам предложений нет. <a href="#catalog-alert">Сообщите, когда появится</a> — оставьте ваш запрос ниже.</p></div>` : `<div${anchor} class="catalog-honesty"><span aria-hidden="true">↗</span><div><h3>${esc(section.emptyTitle)}</h3><p>${esc(section.emptyText)}</p></div></div>`;
+  const listingResult = realListings.length ? `<div${anchor} data-product-catalog="inventory"><form class="product-filters inventory-filters" data-product-filters role="search"><label><span>Район или адрес</span><input type="search" name="query" placeholder="Например, центр, Майский или Артём"></label><label><span>Территория</span><select name="city"><option value="">Все территории</option>${[...new Set(realListings.map((item) => item.location))].map((slug) => `<option value="${esc(slug)}">${esc(catalogLocationName(ctx, slug))}</option>`).join("")}</select></label>${defaultType === "apartment" ? `<label><span>Комнатность</span><select name="rooms"><option value="">Любая</option><option value="0">Студия</option><option value="1">1 комната</option><option value="2">2 комнаты</option><option value="3plus">3 и более</option></select></label>` : ""}<label><span>Подборка</span><select name="scenario"><option value="">Все предложения</option>${catalogScenarios(realListings).map(s => `<option value="${s.key}">${s.label}</option>`).join("")}</select></label><label><span>Тип недвижимости</span><select name="type"><option value="">Все типы</option>${Object.entries(SEARCH_CATEGORIES).filter(([key]) => key !== "all").map(([key, label]) => `<option value="${key}">${label}</option>`).join("")}</select></label><label><span>Быстрый поиск</span><select name="quick"><option value="">Все варианты</option>${QUICK_FILTERS.map(f => `<option value="${f.key}">${f.label}</option>`).join("")}</select></label><label><span>Район на карте</span><select name="district"><option value="">Все районы</option>${districtConfig.districts.map(d => `<option value="${d.key}">${esc(d.name)}</option>`).join("")}</select></label><label><span>Цена до, ₽</span><input type="number" name="priceMax" min="0" step="1" inputmode="numeric"></label><button class="button button--ghost" type="reset">Сбросить</button></form><p class="catalog-count">В каталоге: <strong data-product-count>${realListings.length}</strong> объектов. Выберите вариант и договоритесь о просмотре.</p><div class="listing-grid" data-reveal-group>${realListings.map((item) => listingCard(ctx, item, { filterable: true })).join("")}</div><p data-product-empty hidden>По выбранным фильтрам предложений нет. <a href="#catalog-alert">Что обязательно должно быть в новом жилье?</a> Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины.</p></div>` : `<div${anchor} class="catalog-honesty"><span aria-hidden="true">↗</span><div><h3>${esc(section.emptyTitle)}</h3><p>${esc(section.emptyText)}</p></div></div>`;
   return `<section class="section section--stone"><div class="container">
     ${sectionHeading(section)}${scenarioTiles(realListings)}
     <div class="catalog-shell">
@@ -675,7 +696,7 @@ function leadForm(ctx, form = {}) {
   const defaultPropertyType = form.propertyType || ({ apartment: "apartment", "apartment-secondary": "apartment", "apartment-newbuild": "apartment", house: "house", "house-new": "house", "house-secondary": "house", "house-builder": "house", land: "land", commercial: "commercial", "garage-parking": "garage-parking" })[form.type] || "";
   return `<section class="lead-section" id="lead-form-section"><div class="container lead-layout">
     <div><p class="eyebrow">${esc(form.kicker || "Короткий первый шаг")}</p><h2>${esc(form.title || "Обсудить задачу")}</h2><p>${esc(form.text || "Расскажите, что нужно решить.")}</p><div class="direct-contact"><span>Можно также связаться напрямую.</span>${directPhoneMarkup}${directEmail ? `<a href="mailto:${esc(directEmail)}" data-analytics="email_click">${esc(directEmail)}</a>` : ""}</div></div>
-    <form class="lead-form" data-lead-form data-source-cta="${esc(form.sourceCta || form.type || "contact")}" data-origin-page="${esc(form.originPage || "")}"${form.territory ? ` data-default-territory="${esc(form.territory)}"` : ""} method="post" novalidate>
+    <form class="lead-form" data-lead-form${form.guideTopic ? " data-guide-topic" : ""} data-source-cta="${esc(form.sourceCta || form.type || "contact")}" data-origin-page="${esc(form.originPage || "")}"${form.territory ? ` data-default-territory="${esc(form.territory)}"` : ""} method="post" novalidate>
     <p data-lead-fallback><a class="text-link" href="${ctx.site.phoneHref}">Позвонить в офис</a></p>
     <fieldset data-lead-fields disabled>
       <div class="honeypot" aria-hidden="true"><label>Не заполняйте<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off"></label></div>
@@ -813,13 +834,13 @@ export function renderPropertyTool(ctx, toolPage) {
 
 export function renderCommercialPage(ctx, page) {
   const crumbs = [{ label: "Главная", href: "" }, { label: page.h1, href: page.path }];
-  const body = `${hero(ctx, page)}${page.path === "sell.html" ? movePanel(ctx, esc) : ""}${page.sections.map((section) => renderSection(ctx, section)).join("")}${page.slug === "services" ? pricingSection(ctx) : ""}${page.slug === "construction" ? darkHouseCta(ctx) : ""}${leadForm(ctx, page.form)}`;
+  const body = `${hero(ctx, page)}${decisionLinks(ctx, page.path)}${page.path === "sell.html" ? movePanel(ctx, esc) : ""}${page.sections.map((section) => renderSection(ctx, section)).join("")}${page.slug === "services" ? pricingSection(ctx) : ""}${page.slug === "construction" ? darkHouseCta(ctx) : ""}${leadForm(ctx, page.form)}`;
   const active = page.slug;
   return layout(ctx, page, body, { active, breadcrumbs: crumbs });
 }
 
 export function renderHome(ctx, guides) {
-  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Квартиры, дома и участки в Шахтах и рядом. Выберите район на карте или задайте параметры подбора.", primaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, secondaryCta: { label: "Подобрать недвижимость", href: "#request" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
+  const page = { path: "", pageType: "home", title: "Агентство недвижимости Домиан в Шахтах — ул. Маяковского 18А", description: "Покупка, продажа и предварительная оценка квартир, домов, новостроек, участков, коммерческой недвижимости, гаражей и парковочных мест в Шахтах и рядом.", eyebrow: "Домиан · офис на Маяковского, 18А", h1: "Недвижимость в Шахтах", lead: "Покупаете жильё? Сравним, сколько останется на ремонт и переезд. Продаёте? Подберём похожие предложения и обсудим цену старта.", primaryCta: { label: "Смотреть объекты", href: "#hot-offers" }, secondaryCta: { label: "Подобрать недвижимость", href: "#request" }, tertiaryCta: { label: "Продать недвижимость", href: "sell.html" }, geoLinks: true };
   const body = [
     hero(ctx, page), homeQuickSearch(ctx), homeNewest(ctx, listingCard), homeFeaturedNewbuilds(ctx),
     homeBuyerPaths(ctx), homeFeaturedConstruction(ctx), homeSpecials(ctx, listingCard, newbuildCard),
@@ -870,7 +891,7 @@ function areaRange(item) {
 
 function newbuildCard(ctx, item) { return renderRegionalCard(ctx, item, regionalApi(), {compact:true}); }
 
-const regionalApi = () => ({ hero, layout, leadForm, catalogPicture });
+const regionalApi = () => ({ hero: (ctx, page) => hero(ctx, page) + decisionLinks(ctx, page.path), layout, leadForm, catalogPicture });
 export function renderNewbuilds(ctx) { return renderRegionalNewbuilds(ctx, regionalApi()); }
 export function renderNewbuild(ctx, item) { return renderRegionalNewbuild(ctx, item, regionalApi()); }
 export function renderDeveloper(ctx, item = null) { return renderDevelopers(ctx, regionalApi(), item); }
@@ -1107,7 +1128,7 @@ function locationSearchSection(ctx, location) {
     </div>
     <div class="container location-results" aria-live="polite">
       <div class="location-results__heading"><div><p class="eyebrow">В выбранной территории</p><h2>Предложения в ${esc(location.namePrepositional)}</h2></div><p><strong data-local-count>${initial.local.length}</strong> ${initial.local.length === 1 ? "объект в каталоге" : "объектов в каталоге"}</p></div>
-      <p class="location-results__empty" data-local-empty${noResults ? "" : " hidden"}>По выбранным критериям в ${esc(location.namePrepositional)} доступных объектов каталога сейчас нет. Можно проверить предложения рядом или передать критерии для актуального подбора.</p>
+      <p class="location-results__empty" data-local-empty${noResults ? "" : " hidden"}>По выбранным критериям в ${esc(location.namePrepositional)} доступных объектов каталога сейчас нет. <strong>Что обязательно должно быть в новом жилье?</strong> Укажите бюджет, район и одно условие, без которого вариант не подойдёт. Например, спальня на первом этаже или дорога до работы без машины. <a href="#lead-form-section">Передать критерии</a></p>
       <div class="listing-grid location-listing-grid" data-local-grid>${localCards}</div>
       <button class="button button--ghost location-results__nearby-toggle" type="button" data-nearby-toggle${initial.local.length >= NEARBY_AUTO_THRESHOLD && initial.nearby.length ? "" : " hidden"}>Показать варианты в других локациях</button>
       <p class="location-results__all-empty" data-all-empty${noResults && initial.nearby.length === 0 ? "" : " hidden"}>Подходящих подтверждённых объектов нет и в указанных соседних локациях. Измените тип или цену либо оставьте запрос на подбор.</p>
@@ -1122,7 +1143,7 @@ function locationArticle(content) {
 
 function locationRelatedGuides(ctx, content) {
   const guides = content.relatedGuides.map((slug) => ctx.guides.find((guide) => guide.slug === slug)).filter(Boolean);
-  return `<section class="section section--stone location-guides"><div class="container">${sectionHeading({ kicker: "Полезные статьи", title: "Продолжить проверку", intro: "Материалы для подготовки к просмотру, сравнению и покупке конкретного объекта." })}<div class="location-guides__grid">${guides.map((guide) => `<article><p>${esc(guide.readTime)}</p><h3><a href="${ctx.href(`guides/${guide.slug}.html`)}">${esc(guide.title)}</a></h3><p>${esc(guide.description)}</p><a class="text-link" href="${ctx.href(`guides/${guide.slug}.html`)}">Читать статью ↗</a></article>`).join("")}</div></div></section>`;
+  return `<section class="section section--stone location-guides"><div class="container">${sectionHeading({ kicker: "Полезные статьи", title: "Продолжить проверку", intro: "Материалы для подготовки к просмотру, сравнению и покупке конкретного объекта." })}<div class="location-guides__grid">${guides.map((guide) => `<article${guide.slug === choiceGuide ? ' id="choice-guide"' : ""}><p>${esc(guide.readTime)}</p><h3><a href="${ctx.href(`guides/${guide.slug}.html`)}">${esc(guide.title)}</a></h3><p>${esc(guide.description)}</p><a class="text-link" href="${ctx.href(`guides/${guide.slug}.html`)}">Читать статью ↗</a></article>`).join("")}</div></div></section>`;
 }
 
 function locationFaq(content, location) {
@@ -1133,6 +1154,10 @@ export function renderLocation(ctx, location) {
   const content = ctx.locationContent[location.slug];
   const seoName = location.slug === "ayutinskiy" ? "Микрорайон Аютинский (Аюта)" : location.name;
   const page = { path: `locations/${location.slug}.html`, pageType: "location", title: `Недвижимость в ${location.namePrepositional} — поиск объектов | Домиан`, description: `${seoName}: подтверждённые объекты, фильтры по типу и цене, предложения в соседних локациях и практический разбор выбора недвижимости.`, eyebrow: location.kicker, h1: `Недвижимость в ${location.namePrepositional}`, lead: location.intro, primaryCta: { label: "Найти объект", href: "#location-search" }, secondaryCta: { label: "Оставить запрос", href: "#lead-form-section" }, heroFacts: [location.administrativeName, ...location.types.slice(0, 2)], heroImage: locationMedia[location.slug].hero, heroImageAlt: locationMedia[location.slug].heroAlt };
+  if (location.slug === "shakhty") {
+    page.title = "Недвижимость в Шахтах — квартиры и дома с ценами | Домиан";
+    page.lead = page.description = "Сравните квартиры и дома в Шахтах по району и бюджету. Посмотрите, что предлагают до 3 млн ₽, и рассчитайте доплату при продаже своего жилья.";
+  }
   if (location.slug === "kamenolomni") { page.title = "Купить дом в Каменоломнях — дома и участки | Домиан"; page.h1 = "Купить дом в Каменоломнях"; page.lead = "Сравните предложения домов и участков в Каменоломнях. Уточним адрес, состояние, коммуникации и документы; при необходимости подключим кадастрового инженера."; }
   const cadastre = location.slug === "kamenolomni" ? editorialSection(ctx, { title: "Кадастровые работы в Каменоломнях", items: [{ title: "Границы земли и документы на дом", paragraphs: ["Перед покупкой или продажей обсудите с Ольгой Черненко сведения ЕГРН, границы участка и характеристики построек. Стоимость зависит от задачи и исходных документов."], links: [{ label: "Межевание и кадастровые работы", href: "kadastrovye-raboty.html" }] }] }) : "";
   const taskLinks = location.slug === "shakhty" ? `<nav class="container hero-actions" aria-label="Задачи по недвижимости в Шахтах">
@@ -1144,9 +1169,42 @@ export function renderLocation(ctx, location) {
   return layout(ctx, page, body, { active: location.slug, breadcrumbs: [{ label: "Главная", href: "" }, { label: "Города и районы", href: "locations/index.html" }, { label: location.name, href: page.path }] });
 }
 
+function guideGroups(ctx, guides) {
+  const groups = [
+    ["Выбрать квартиру или дом", [choiceGuide, roomGuide, "kvartira-s-agv-shakhty"]],
+    ["Сравнить районы и города", ["shakhty-novoshakhtinsk-ili-krasnyy-sulin", "novocherkassk-ili-rostov-iz-shakht",
+      "iz-persianovki-kuda-pereehat", "krasnyy-sulin-dom-i-doroga-v-shakhty", "dom-v-ayute-shakhty-podezd-i-dvor"]],
+    ["Продать и переехать", [saleGuide, "kak-podgotovit-nedvizhimost-k-prodazhe-v-shakhtah"]],
+    ["Проверить дом и участок", []]
+  ];
+  const buckets = groups.map(() => []);
+  for (const guide of guides) {
+    const index = groups.findIndex(([, slugs]) => slugs.includes(guide.slug));
+    buckets.at(index).push(guide);
+  }
+  return groups.map(([title], i) => !buckets[i].length ? "" : `<div class="container guide-group"><h2>${title}</h2>
+    <div class="guide-grid">${buckets[i].map(g => `<article class="guide-card"><span>${esc(g.readTime)}</span>
+      <h3><a href="${ctx.href('guides/' + g.slug + '.html')}">${esc(g.title)}</a></h3><p>${esc(g.description)}</p></article>`).join("")}</div></div>`).join("");
+}
+
+function guideReferences(ctx, guide) {
+  const listings = visibleListings(ctx);
+  const examples = (guide.exampleIds || []).map(id => listings.find(item => item.id === id)).filter(Boolean);
+  const sources = (guide.leadLabel && guide.sources || []).filter(s => {
+    try { return new URL(s.url).protocol === "https:"; } catch { return false; }
+  });
+  const more = guide.slug === "shakhty-novoshakhtinsk-ili-krasnyy-sulin"
+    ? `<a class="text-link" href="${ctx.href("guides/iz-persianovki-kuda-pereehat.html")}">Куда переехать из Персиановки?</a>` : "";
+  return more + (examples.length ? `<section class="guide-section" data-guide-examples>
+    <h2>Проверить предложения из примера</h2><p>В статье указаны цены на дату разбора. В карточках условия могли измениться.</p>
+    <ul>${examples.map(item => `<li><a href="${ctx.href('listings/' + item.id + '.html')}">${esc(item.title)}</a></li>`).join("")}</ul></section>` : "")
+    + (sources.length ? `<section class="guide-section" data-guide-sources><h2>Источники</h2><ul>
+      ${sources.map(s => `<li><a href="${esc(s.url)}" rel="noopener noreferrer">${esc(s.label)}</a>${s.checkedAt ? ' · дата обращения ' + esc(s.checkedAt.split('-').reverse().join('.')) : ''}</li>`).join("")}</ul></section>` : "");
+}
+
 export function renderGuidesIndex(ctx, guides) {
   const page = { path: "guides/index.html", pageType: "guides", title: "Материалы о недвижимости и сделках в Шахтах — Домиан", description: "Информационные материалы о квартирах, домах, участках, территориях и подготовке разных типов недвижимости к продаже в Шахтах.", eyebrow: "Полезные материалы", h1: "Короткие ответы и рабочие чек-листы", lead: "Поможем выбрать квартиру, дом или участок и подготовить покупку. В статьях разберём просмотр, документы и будущие расходы; на встрече применим этот план к вашей недвижимости.", primaryCta: { label: "Выбрать материал", href: "#guide-list" }, secondaryCta: { label: "Виды недвижимости", href: "apartments.html" }, heroFacts: ["подбор жилья", "подготовка покупки", "помощь с документами"], heroImage: "client-meeting" };
-  const list = `<section class="section" id="guide-list"><div class="container guide-index-intro"><div class="guide-intro-media">${editorialImage(ctx, "architecture-detail", "Фрагмент фасада современной архитектуры", { sizes: "(max-width: 820px) 42vw, 280px" })}</div><p>Материалы помогают проверить качество строительства и подготовиться к разговору об объекте.</p></div><div class="container guide-grid">${guides.map((guide, index) => `<article class="guide-card"><span>${String(index + 1).padStart(2, "0")} · ${esc(guide.readTime)}</span><h2><a href="${ctx.href(`guides/${guide.slug}.html`)}">${esc(guide.title)}</a></h2><p>${esc(guide.answer)}</p><a class="text-link" href="${ctx.href(`guides/${guide.slug}.html`)}">Читать материал ↗</a></article>`).join("")}</div></section>`;
+  const list = `<section class="section" id="guide-list"><div class="container guide-index-intro"><div class="guide-intro-media">${editorialImage(ctx, "architecture-detail", "Фрагмент фасада современной архитектуры", { sizes: "(max-width: 820px) 42vw, 280px" })}</div><p>Материалы помогают проверить качество строительства и подготовиться к разговору об объекте.</p></div>${guideGroups(ctx, guides)}</section>`;
   const body = `${hero(ctx, page)}${list}${leadForm(ctx, { type: "service", title: "Нужен разбор после чтения?", text: "Опишите тип недвижимости и ситуацию — офис определит, какие данные нужны дальше." })}`;
   return layout(ctx, page, body, { active: "guides", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Гайды", href: page.path }] });
 }
@@ -1157,7 +1215,24 @@ export function renderGuide(ctx, guide) {
   const content = guide.sections.map((section) => `<section class="guide-section" id="${esc(section.id)}"><h2>${esc(section.title)}</h2>${section.paragraphs.map((paragraph) => `<p>${esc(paragraph)}</p>`).join("")}${section.checklist ? `<div class="guide-checklist"><h3>Проверить</h3><ul>${section.checklist.map((item) => `<li>${esc(item)}</li>`).join("")}</ul></div>` : ""}</section>`).join("");
   const faq = guide.faq?.length ? `<section class="guide-section" id="guide-faq"><h2>Вопросы и ответы</h2>${guide.faq.map(([question, answer]) => `<details><summary>${esc(question)}</summary><p>${esc(answer)}</p></details>`).join("")}</section>` : "";
   const related = guide.relatedLinks?.length ? `<section class="guide-section"><h2>Следующий шаг по вашему объекту</h2><ul>${guide.relatedLinks.map(link => `<li><a href="${ctx.href(link.href)}">${esc(link.label)}</a></li>`).join("")}</ul></section>` : "";
-  const body = `<article class="guide-article"><header class="guide-hero"><div class="container guide-hero__layout"><div><p class="eyebrow">Материал · ${esc(guide.readTime)}</p><h1>${esc(guide.title)}</h1><p class="guide-answer">${esc(guide.answer)}</p><div class="guide-meta">${guide.author ? `<span>Автор: ${esc(guide.author)}</span>` : ""}</div></div>${toc}</div></header><div class="container guide-layout"><div class="guide-content">${content}<aside class="local-note"><span>${guide.publicationStyle === "agency" ? "Обсудите покупку с нами" : "Локальный контекст"}</span><p>${esc(guide.localContext)}</p></aside>${related}${faq}</div><aside class="guide-rail"><p>${guide.publicationStyle === "agency" ? "Поможем подготовить покупку выбранной недвижимости." : "Примените чек-лист к реальному объекту."}</p><a class="button button--primary" href="${ctx.href(guide.cta.href)}" data-analytics="guide_to_catalog">${esc(guide.cta.label)}</a><a class="text-link" href="${ctx.href("guides/index.html")}">Все материалы</a></aside></div></article>${leadForm(ctx, { type: "service", title: "Обсудить конкретный объект", text: "Тип недвижимости, территория или короткое описание помогут начать предметно." })}`;
+  const primary = guide.leadLabel ? `<a class="button button--primary" href="#lead-form-section">${esc(guide.leadLabel)}</a>` : "";
+  const note = guide.leadLabel ? "" : `<aside class="local-note"><span>${guide.publicationStyle === "agency" ? "Обсудите покупку с нами" : "Локальный контекст"}</span><p>${esc(guide.localContext)}</p></aside>`;
+  const valuation = guide.cta.href === "valuation.html";
+  const form = guide.leadLabel
+    ? { type: valuation ? "valuation" : "service", title: guide.leadLabel, text: guide.localContext, guideTopic: true, sourceCta: guide.leadLabel }
+    : { type: "service", title: "Обсудить конкретный объект", text: "Тип недвижимости, территория или короткое описание помогут начать предметно." };
+  if (["novocherkassk-ili-rostov-iz-shakht", "iz-persianovki-kuda-pereehat"].includes(guide.slug)) {
+    const cities = activeNewbuilds(ctx.newbuilds).map(i => i.city).filter(city => ["Ростов-на-Дону", "Новочеркасск"].includes(city));
+    form.territories = [...new Set([...cities, ...ctx.locations.map(l => l.name)])];
+  }
+  const body = `<article class="guide-article"><header class="guide-hero"><div class="container guide-hero__layout">
+    <div><p class="eyebrow">Материал · ${esc(guide.readTime)}</p><h1>${esc(guide.title)}</h1>
+    <p class="guide-answer">${esc(guide.answer)}</p>${primary}
+    ${guide.author ? `<div class="guide-meta"><span>Автор: ${esc(guide.author)}</span></div>` : ""}</div>${toc}</div></header>
+    <div class="container guide-layout"><div class="guide-content">${content}${note}${guideReferences(ctx, guide)}${related}${faq}</div>
+    <aside class="guide-rail"><p>${valuation ? "Обсудите цену и условия продажи." : guide.publicationStyle === "agency" ? "Поможем подготовить покупку выбранной недвижимости." : "Примените чек-лист к реальному объекту."}</p>
+    <a class="button button--primary" href="${ctx.href(guide.cta.href)}" data-analytics="${valuation ? "guide_to_lead" : "guide_to_catalog"}">${esc(guide.cta.label)}</a>
+    <a class="text-link" href="${ctx.href("guides/index.html")}">Все материалы</a></aside></div></article>${leadForm(ctx, form)}`;
   return layout(ctx, page, body, { active: "guides", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Гайды", href: "guides/index.html" }, { label: guide.title, href: page.path }] });
 }
 

@@ -161,7 +161,7 @@
     hidden(fields, "market_context", form.elements.market ? form.elements.market.value : "");
     hidden(fields, "territory_context", form.elements.territory ? form.elements.territory.value : "");
     hidden(fields, "origin_page", form.getAttribute("data-origin-page") || window.location.pathname);
-    var ownContext = form.dataset.moveRequest === "true" || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
+    var ownContext = form.hasAttribute("data-guide-topic") || form.dataset.moveRequest === "true" || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert");
     hidden(fields, "source_cta", (ownContext ? "" : context.source_cta) || form.getAttribute("data-source-cta") || "form");
     if (context.criteria && !ownContext) hidden(fields, "lead_context", context.criteria);
     var payload = new FormData(form);
