@@ -70,7 +70,7 @@ for (const width of [390, 1440]) {
       await expect(territory).toHaveValue(value);
     }
     await city.selectOption(projectCity);
-    await page.getByRole('link', { name: 'Помочь с выбором' }).press('Enter');
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).press('Enter');
     await expect(page).toHaveURL(/#lead-form-section$/);
     await expect(territory).toHaveValue(projectCity);
     await city.selectOption('Батайск');
@@ -85,6 +85,7 @@ for (const width of [390, 1440]) {
     await city.selectOption('unmapped');
     await expect(territory).toHaveValue('');
     await city.selectOption(projectCity);
+    await page.locator('details.wishes summary').click();
     await territory.selectOption('Батайск');
     await reset.click();
     await city.selectOption(projectCity);
@@ -94,8 +95,9 @@ for (const width of [390, 1440]) {
 
     await page.goto('newbuilds.html');
     await city.selectOption(projectCity);
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     const form = page.locator('#lead-form-section [data-lead-form]');
+    await form.locator('details.wishes summary').click();
     await form.locator('[name=name]').fill('Тест');
     await form.locator('[name=phone]').fill('8 900 000-00-01');
     await form.locator('[name=privacy_consent]').check();
@@ -133,7 +135,7 @@ async function submitRegionalEnquiry(page, expectedTerritory) {
     territory: expectedTerritory, territory_context: expectedTerritory,
     name: 'Тест территории', phone: '+79000000001', privacy_consent: 'on',
     service: 'apartment-newbuild', goal: 'buy', property_type: 'apartment', market: 'primary',
-    access_key: 'test-only-placeholder', source_cta: 'Помочь с выбором',
+    access_key: 'test-only-placeholder', source_cta: 'Подобрать квартиру в новостройке',
     origin_page: '/newbuilds.html', market_context: 'primary', property_type_context: 'apartment'
   });
   // The provider response is mocked as rejected so the page and context remain available.
@@ -163,14 +165,15 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
       }));
     });
     await page.goto('newbuilds.html');
-    await expectTerritory(page, 'Шахты');
+    await page.locator('details.wishes summary').click();
+    await expectTerritory(page, '');
   });
   test.afterEach(() => expect(errors).toEqual([]));
 
   test('new city replaces saved territory through the help link and payload', async ({ page }) => {
     await page.locator('[data-product-filters] [name=city]').selectOption(projectCity);
     await expectTerritory(page, projectCity);
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     await expect(page).toHaveURL(/#lead-form-section$/);
     await expectTerritory(page, projectCity);
     await submitRegionalEnquiry(page, projectCity);
@@ -181,7 +184,7 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
     await page.locator('#lead-form-section [name=territory]').selectOption('Батайск');
     await expectTerritory(page, 'Батайск');
     await page.locator('#lead-form-section [name=message]').fill('Ручной комментарий');
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     await expectTerritory(page, 'Батайск');
     await expect(page.locator('#lead-form-section [name=message]')).toHaveValue('Ручной комментарий');
     await submitRegionalEnquiry(page, 'Батайск');
@@ -196,7 +199,7 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
     await page.getByRole('button', { name: 'Сбросить' }).click();
     await expect(city).toHaveValue('');
     await expectTerritory(page, 'Батайск');
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     await expectTerritory(page, 'Батайск');
     await submitRegionalEnquiry(page, 'Батайск');
   });
@@ -213,7 +216,7 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
     await expectTerritory(page, 'Батайск');
     await page.getByRole('button', { name: 'Сбросить' }).click();
     await expectTerritory(page, initialTerritory);
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     await expectTerritory(page, initialTerritory);
     await submitRegionalEnquiry(page, initialTerritory);
   });
@@ -227,7 +230,7 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
         await page.evaluate(() => sessionStorage.setItem('domian_lead_context', JSON.stringify({
           territory: 'Шахты', captured_at: Date.now()
         })));
-        await page.getByRole('link', { name: 'Помочь с выбором' }).press('Enter');
+        await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).press('Enter');
         await expectTerritory(page, value);
       }
     }
@@ -239,7 +242,8 @@ for (const width of [390, 1440]) test.describe(`regional territory with saved co
     await expectTerritory(page, 'Батайск');
     // The init script seeds the previous context again on each new document.
     await page.goto('apartments.html');
-    await expectTerritory(page, 'Шахты');
+    await expect(page.locator('#lead-form-section [name=territory]')).toHaveValue('');
+    expect(await page.evaluate(() => sessionStorage.getItem('domian_lead_context'))).toBeNull();
     const builder = page.locator('[data-request-builder]');
     await builder.locator('[name=requestLocation]').selectOption('Каменоломни');
     await builder.getByRole('button', { name: 'Передать критерии' }).click();
@@ -259,10 +263,40 @@ test.describe('regional enquiry without JavaScript', () => {
   for (const width of [390, 1440]) test(`help link reaches the form and direct contact at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto('newbuilds.html');
-    await page.getByRole('link', { name: 'Помочь с выбором' }).click();
+    await page.getByRole('link', { name: 'Подобрать квартиру в новостройке' }).click();
     await expect(page).toHaveURL(/#lead-form-section$/);
     const section = page.locator('#lead-form-section');
     await expect(section.locator('[name=territory]')).toHaveValue('');
     await expect(section.locator('a[href^="tel:"]').first()).toBeVisible();
   });
+});
+
+test('comparison survives filtering, caps selection and clears the request', async ({page}) => {
+  await page.setViewportSize({width:360,height:800});
+  await page.route(/^https:/,route=>route.abort());
+  await page.goto('newbuilds.html');
+  const panel = page.locator('[data-complex-comparison]');
+  const choices = page.locator('[data-complex]:visible');
+  const field = page.locator('[name=complexes]');
+  const city = await choices.first().locator('xpath=ancestor::article').getAttribute('data-city');
+  await choices.first().click();
+  await expect(field).toHaveCount(0);
+  await page.locator('article:not([data-city="'+city+'"]) [data-complex]').first().click();
+  await page.locator('[data-product-filters] [name=city]').selectOption(city);
+  await expect(panel.locator('article')).toHaveCount(2);
+  await expectTerritory(page,'');
+  await page.locator('[data-product-filters] [type=reset]').click();
+  await page.locator('[data-complex][aria-pressed=false]:visible').first().click();
+  await expect(panel.locator('article')).toHaveCount(3);
+  await expect(page.locator('[data-complex][aria-pressed=false]').first()).toBeDisabled();
+  expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
+  const title=await panel.locator('strong').first().innerText();
+  expect(await field.inputValue()).toContain(title);
+  await panel.locator('article button').first().click();
+  expect(await field.inputValue()).not.toContain(title+' (');
+  await panel.locator('[data-clear]').click();
+  await expect(field).toHaveCount(0);
+  await expect(panel).toBeHidden();
+  await expect(page.locator('.comparison-summary')).toBeHidden();
+  await expect(page.locator('[data-lead-form] [type=submit]')).toHaveText('Запросить подборку');
 });

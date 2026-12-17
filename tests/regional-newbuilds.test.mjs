@@ -119,7 +119,7 @@ test('published projects describe real floorplans, local service and current pri
     } else {
       assert.doesNotMatch(`${title} ${description}`, /планиров/iu, route);
       assert.doesNotMatch(floorplanSection, /Примеры планировок/u, route);
-      assert.match(floorplanSection, /href="#lead-form-section">Запросить планировку<\/a>/u, route);
+      assert.match(floorplanSection, /Планировки на сайте пока не опубликованы/u, route);
     }
 
     const lead = html.match(/<section class="lead-section" id="lead-form-section">([\s\S]*?)<\/section>/u)?.[1];
@@ -130,10 +130,10 @@ test('published projects describe real floorplans, local service and current pri
       assert.match(lead, /name="privacy_consent"[^>]+required/u, route);
     }
     if (project.sales.status === 'unknown') {
-      assert.match(html, /href="#lead-form-section">Уточнить наличие<\/a>/u, route);
+      assert.match(html, /href="#lead-form-section">Проверить наличие квартир<\/a>/u, route);
     }
     if (!hasCurrentPrice(project)) {
-      assert.match(html, /href="#lead-form-section">Уточнить цену<\/a>/u, route);
+      assert.match(html, /Цена уточняется у застройщика/u, route);
     } else if (project.price.validUntil) {
       const developer = developers.items.find(item => item.id === project.developerId);
       const surfaces = [readHtml(`developers/${developer.slug}.html`)];

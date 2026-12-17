@@ -354,6 +354,7 @@
 
   // Context belongs to the current document. Never persist free text.
   var pageContext = {};
+  try { window.sessionStorage.removeItem("domian_lead_context"); } catch (_error) { /* optional */ }
   function readLeadContext() { return pageContext; }
   function writeLeadContext(context) {
     if (regionalLeadTerritory) context.territory = regionalLeadTerritory.value;
@@ -1270,7 +1271,7 @@
         button.setAttribute("aria-pressed", String(chosen));
         button.textContent = chosen ? "Убрать из сравнения" : "Сравнить";
         let jump = button.nextElementSibling;
-        if (!jump.matches(".compare-jump")) {
+        if (!jump?.matches(".compare-jump")) {
           jump = document.createElement("a");
           jump.className = "compare-jump text-link";
           jump.href = "#complex-compare";
@@ -1318,9 +1319,10 @@
         input.value = rows.map(i => i.title + " (" + i.id + ")").join(", ");
         form.querySelector("fieldset").append(input);
       }
-      if (!regionalLeadTerritory.manual) {
+      if (regionalLeadTerritory && !regionalLeadTerritory.manual) {
         const city = ready ? (new Set(rows.map(i => i.city)).size === 1 ? rows[0].city : "") : filters.elements.city.value;
         regionalLeadTerritory.value = form.elements.territory.value = city;
+        writeLeadContext(readLeadContext());
       }
     }
     function focusPanel() { (panel.hidden ? buttons[0] : panel.querySelector("h3")).focus(); }
