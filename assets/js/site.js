@@ -370,6 +370,7 @@
 
   function initLeadCommentOwnership() {
     queryAll('form[data-lead-form] textarea[name="message"]').forEach(function (message) {
+      if (message.form.hasAttribute("data-guide-topic")) return;
       message.addEventListener("input", function () {
         var context = readLeadContext();
         message.dataset.criteriaPrefilled = "false";
@@ -412,7 +413,7 @@
   function applyLeadContext(context) {
     if (!context || typeof context !== "object") return;
     queryAll("form[data-lead-form]").forEach(function (form) {
-      if (form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert")) return;
+      if (form.hasAttribute("data-guide-topic") || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert")) return;
       var service = form.elements.service;
       var goal = form.elements.goal;
       var propertyType = form.elements.property_type;
@@ -512,6 +513,8 @@
           criteria: summary, message: "Критерии подбора: " + summary + ".", captured_at: Date.now()
         };
         writeLeadContext(context);
+        var requirement = form.querySelector("[data-requirement]")?.value.trim();
+        if (requirement) context.message += " Обязательно: " + requirement;
         ["service", "goal", "property_type", "territory", "message"].forEach(function (name) {
           form.elements[name].value = context[name] || "";
         });
@@ -568,7 +571,7 @@
       if (!explicit) {
         if (/^tel:/i.test(href)) track("phone_click", { page_type: document.body.dataset.pageType || "" });
         else if (/^mailto:/i.test(href)) track("email_click", { page_type: document.body.dataset.pageType || "" });
-        else if (!link.closest('.listing-share')) {
+        else if (!link.closest('.listing-share, [data-guide-sources]')) {
           var host = "";
           try { host = new URL(href, window.location.href).hostname.toLowerCase(); } catch (_error) { /* invalid link */ }
           var method = host === 't.me' ? 'telegram' : host === 'max.ru' ? 'max' : '';
@@ -577,6 +580,10 @@
       }
       var category = link.getAttribute("data-lead-category") || "";
       if (href.indexOf("#lead-form-section") !== -1 || category) {
+        if (document.querySelector("form[data-guide-topic]")) {
+          track("guide_to_lead", { page_type: "guide" });
+          return;
+        }
         var label = link.getAttribute("data-lead-label") || link.textContent.trim().slice(0, 64);
         var context = Object.assign({}, readLeadContext(), {
           page_type: document.body.dataset.pageType || "",

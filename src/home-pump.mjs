@@ -1,3 +1,4 @@
+import { priceSummary } from './move.mjs';
 import pricing from "./data/pricing.json" with { type: "json" };
 import pending from './data/office-pending.json' with { type: 'json' };
 import { activeNewbuilds } from './newbuilds.mjs';
@@ -17,7 +18,7 @@ export function homeBuyerPaths(ctx) {
     ['Проверить объект и документы', 'Разберём право, обременения и условия расчётов.', 'services.html#service-prices'],
     ['Построить дом', 'Проекты и построенные дома компании «Построим Дом».', 'construction/builders/postroim-dom.html']
   ];
-  return section('buyer-paths', 'С какой задачей вы пришли?', `<div class="pump-paths">${paths.map(([title, text, href], i) => `<a href="${ctx.href(href)}"><span class="eyebrow">0${i + 1}</span><h3>${title}</h3><p>${text}</p><strong>Выбрать направление ↗</strong></a>`).join('')}</div>`);
+  return section('buyer-paths', 'С какой задачей вы пришли?', `<div class="pump-paths">${paths.map(([title, text, href], i) => `<a href="${ctx.href(href)}"><span class="eyebrow">0${i + 1}</span><h3>${title}</h3><p>${text}</p><strong>Выбрать направление ↗</strong></a>`).join('')}</div>${priceSummary(ctx)}`);
 }
 export function homeNewest(ctx, card) {
   const items = newestListings(ctx.listings);

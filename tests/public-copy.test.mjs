@@ -12,9 +12,15 @@ test('all public HTML omits origin badges and legacy caveats including old pages
     if(html.includes('http-equiv="refresh"'))continue;
     count++;
     // Keep the site-wide check outside the legal text.
-    const publicCopy = html.includes('<body data-page-type="legal">')
+    let publicCopy = html.includes('<body data-page-type="legal">')
       ? html.replace(/<article class="legal-content container">[\s\S]+?<\/article>/u, "")
       : html;
+    // This sentence compares family commutes, not a disclaimer about a listing.
+    if (file.split(/[\\/]/u).at(-1) === 'iz-persianovki-kuda-pereehat.html') {
+      const sentence = 'В такой семье самый короткий маршрут одного человека ещё не означает, что удачно переехали все.';
+      assert.ok(publicCopy.includes(sentence), file);
+      publicCopy = publicCopy.replace(sentence, '');
+    }
     const regional = /<body data-page-type="(?:newbuild-catalog|newbuild|newbuild-review|developer|developers)"/.test(html);
     if (regional) { assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса/iu,file); continue; }
     assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся|не является|не являются|не заменя|не означает|не обеща|не показывает|не подменяет|не отменяет|уточняется под рынок/iu,file);
