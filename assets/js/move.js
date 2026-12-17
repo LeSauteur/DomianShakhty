@@ -127,6 +127,7 @@
     msg.value = manual.join('\n').trim();
     inserted = line;
     msg.dataset.criteriaPrefilled = 'false';
+    form.dataset.moveAmounts = fields.map((field, index) => field.value && ['Продажа', 'Долг', 'Расходы', 'Доплата'][index] + ' ' + field.value).filter(Boolean).join(', ');
     form.dataset.moveRequest = 'true';
     form.dataset.sourceCta = 'move';
     form.elements.service.value = 'sell';
@@ -134,6 +135,7 @@
     if (!form.elements.territory.value && !territoryEdited) form.elements.territory.value = 'Шахты';
     track('request');
     document.getElementById('lead-form-section').scrollIntoView();
+    msg.closest('details').open = true;
     msg.focus();
   });
   let territoryEdited = false;

@@ -1,21 +1,19 @@
 import rules from './data/guide-offers.json' with { type: 'json' };
 import { categoryForListing } from './listing-search.mjs';
-import { districtFor } from './catalog-pump.mjs';
+import { districtFor, listingFacts } from './catalog-pump.mjs';
 import { activeNewbuilds } from './newbuilds.mjs';
 
 const facts = x => [x.title, x.description, ...(x.features || [])].join('. ');
 const districts = { center: 'Центр', hbk: 'ХБК', mash: 'Машиносчётная' };
 const tests = {
-  developer: x => /от (?:аккредитованного )?застройщика/iu.test(facts(x)) && !/не от /iu.test(facts(x)),
+  developer: x => listingFacts(x).developer,
   new: x => ['house-new','new-house'].includes(x.type),
   ready: x => ['house-secondary','resale-house'].includes(x.type) && !/недостро|незаверш|под снос/iu.test(facts(x)),
   secondary: x => ['house-secondary','resale-house'].includes(x.type),
   land: x => Number.isFinite(x.landArea) && x.landArea > 0,
   budget: x => Number.isFinite(x.price) && x.price > 0 && x.price <= 3000000,
-  gas: x => /дом газифицирован|газовое отопление|в дом завед[её]н[ы]? газ|газ подключ[её]н/iu.test(facts(x))
-    && !/не подключ|отключ[её]н|газ по меже|газ на улице|возможн.{0,30}газ/iu.test(facts(x)),
-  heating: x => /индивидуальн(?:ое|ым) (?:газов(?:ое|ым) )?отоплен|аогв/iu.test(facts(x))
-    && !/нет индивидуального|без аогв|не установ/iu.test(facts(x)),
+  gas: x => listingFacts(x).connected,
+  heating: x => listingFacts(x).individual,
   ...Object.fromEntries(Object.keys(districts).map(key => [key, x => x.rooms === 1 && districtFor(x) === key && !/студи[яю]/iu.test(x.title)]))
 };
 const labels = { houses:'Дом', apartments:'Квартира', lands:'Участок', housing:'Жильё', complex:'ЖК' };
@@ -33,7 +31,8 @@ export function guideOffers(ctx, guide, inventory) {
       || (complex && (criterion || !['Ростов-на-Дону','Новочеркасск'].includes(city)))
       || Object.keys(group).some(k => !['category','location','criterion'].includes(k))) invalid();
     const label = [city, districts[criterion] || ({developer:'От застройщика',secondary:'Вторичный рынок'})[criterion] || labels[category]].join(' · ');
-    const rows = complex ? activeNewbuilds(ctx.newbuilds).reverse().filter(x => x.city === city)
+    const rows = complex ? activeNewbuilds(ctx.newbuilds).filter(x => x.city === city)
+        .sort((a,b) => Number(b.sales.status === 'confirmed') - Number(a.sales.status === 'confirmed') || Number(!!b.floorplans?.length) - Number(!!a.floorplans?.length) || a.slug.localeCompare(b.slug))
       : inventory.filter(x => x.location === location && (category === 'housing' ? ['apartments','houses'].includes(categoryForListing(x)) : categoryForListing(x) === category)
         && (!criterion || tests[criterion](x)));
     const cards = [];
@@ -41,11 +40,20 @@ export function guideOffers(ctx, guide, inventory) {
       const key = complex ? 'complex/'+x.slug : x.id;
       if (!key || used.has(key)) continue;
       used.add(key);
-      const detail = criterion === 'heating' ? (/аогв/iu.test(facts(x)) ? 'АОГВ' : 'Индивидуальное отопление, уточните оборудование') : '';
+      const detail = criterion === 'heating' ? (listingFacts(x).aogv ? 'АОГВ' : 'Индивидуальное отопление, уточните оборудование') : '';
       cards.push({ x, complex, label, detail });
     }
-    return { city, label, cards };
+    const params = new URLSearchParams({ city: location });
+    if (!complex && category !== 'housing') params.set('type', category);
+    if (criterion === 'budget') params.set('priceMax','3000000');
+    if (districts[criterion]) params.set('district',criterion);
+    if (['developer','gas','heating'].includes(criterion)) params.set('quick', criterion === 'heating' ? 'individual' : criterion);
+    const href = (complex ? 'newbuilds.html?' : 'catalog.html?') + params;
+    const caption = location === 'kamenolomni' && category === 'houses' && !criterion ? 'Смотреть все дома в Каменоломнях'
+      : (complex ? 'ЖК' : ({houses:'Дома',apartments:'Квартиры',housing:'Все объекты',lands:'Участки'})[category]) + ' · ' + city + (districts[criterion] ? ' · ' + districts[criterion] : '') + ' в каталоге';
+    return { city, label, cards, href, caption };
   });
   const limit = groups.length === 1 ? 3 : 1;
-  return { ...rule, groups, visible:groups.flatMap(g => g.cards.slice(0,limit)), rest:groups.flatMap(g => g.cards.slice(limit)) };
+  const markets = rule.groups.map(g => g.category === 'complex' || ['new','developer'].includes(g.criterion) ? 'primary' : ['secondary','ready'].includes(g.criterion) ? 'secondary' : '');
+  return { ...rule, market: new Set(markets).size === 1 ? markets[0] : '', groups, visible:groups.flatMap(g => g.cards.slice(0,limit)) };
 }

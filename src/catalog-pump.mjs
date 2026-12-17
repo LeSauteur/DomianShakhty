@@ -2,10 +2,26 @@ import { categoryForListing, isAvailableListing } from './listing-search.mjs';
 import { districtInventory } from './district-map.mjs';
 
 const text = item => [item.material, item.description, ...(item.features || [])].join(' ').toLocaleLowerCase('ru');
+// Only complete statements in the listing itself may supply legacy evidence.
+export function listingFacts(item) {
+  const sources = [item.title, item.description, ...(item.features || [])].filter(Boolean);
+  const claims = sources.flatMap(value => value.split(/[.;!\n]/).map(s => s.trim().toLowerCase().replaceAll('ё', 'е')));
+  const states = pattern => claims.some(s => pattern.test(s));
+  const negative = states(/отключ|по меже|возможн|не подключ|без газа|нет газа|газ на улице|не газифиц|нет отопления|без отопления/);
+  const connected = item.gasConnected ?? (!negative && states(/^(дом газифицирован|газ подключен|в дом заведен газ)$/));
+  const developer = item.developerSale ?? (!states(/не от застройщика|от собственника/) && states(/^(дом |продажа )?от (аккредитованного )?застройщика$/));
+  const heating = item.heating ?? (!states(/без отопления|нет отопления|отключ|не установ/) &&
+    (states(/^индивидуальное газовое отопление$/) ? 'individual-gas' : states(/^индивидуальное отопление$/) ? 'individual' : ''));
+  const aogv = item.heatingEquipment === 'aogv' && item.gasConnected !== false && !['central','none'].includes(heating);
+  const individual = aogv || heating === 'individual' || (heating === 'individual-gas' && item.gasConnected !== false);
+  return { connected, developer, individual, aogv };
+}
 export const QUICK_FILTERS = [
   { key: 'budget', label: 'До 2,5 млн', test: item => Number.isFinite(item.price) && item.price <= 2500000 },
   { key: 'renovated', label: 'С ремонтом', test: item => /(?:современн\S*|хорош\S*|качественн\S*|дизайнерск\S*) ремонт|(?:^|\s)ремонт(?:[.,\s]|$)/u.test(text(item)) && !/без ремонта|под ремонт|требует ремонта/u.test(text(item)) },
-  { key: 'gas', label: 'Своё газовое отопление', test: item => /индивидуальн\S* газов\S* отоплен|газов\S* отоплен|аогв/u.test(text(item)) },
+  { key: 'gas', label: 'Газ подключён', test: item => listingFacts(item).connected },
+  { key: 'individual', label: 'Индивидуальное отопление', test: item => listingFacts(item).individual },
+  { key: 'developer', label: 'От застройщика', test: item => listingFacts(item).developer },
   { key: 'brick', label: 'Кирпичный дом', test: item => /кирпич/u.test(text(item)) },
   { key: 'izhs', label: 'Участки ИЖС', test: item => categoryForListing(item) === 'lands' && /ижс/u.test(text(item)) },
   { key: 'center', label: 'Рядом с центром', test: item => /центре|центром|(?:район|р-н)\s+центр/iu.test(item.address || '') || (item.features || []).some(f => /^(?:центр$|центральн\S* локаци)/iu.test(f)) }
@@ -46,10 +62,18 @@ export function unitPrice(item) {
 }
 export function similarListings(listings, current, limit = 3) {
   const district = districtFor(current);
-  const nearby = item => district && districtFor(item) === district;
-  const distance = item => Math.abs(item.price - current.price);
+  const category = categoryForListing(current);
+  if (!category || !current.location || current.location === 'unspecified') return [];
+  const delta = (item, key) => item[key] > 0 && current[key] > 0 ? Math.abs(item[key] / current[key] - 1) : null;
+  const keys = category === 'apartments' ? ['rooms', 'area'] : category === 'houses' ? ['area', 'landArea'] : [category === 'lands' ? 'landArea' : 'area'];
   return newestListings(listings, Infinity)
-    .filter(item => item.location === current.location && item.id !== current.id && categoryForListing(item) === categoryForListing(current))
-    .filter(item => nearby(item) || (Number.isFinite(item.price) && Number.isFinite(current.price) && distance(item) <= current.price * .3))
-    .slice(0, limit);
+    .filter(item => item.location === current.location && item.id !== current.id && categoryForListing(item) === category)
+    .map(item => ({ item, near: Boolean(district && districtFor(item) === district), price: delta(item,'price'),
+      features: keys.reduce((score,key) => score + (delta(item,key) ?? 1), 0) }))
+    .filter(({ item, near, price }) => (price === null ? near : price <= .30 + Number.EPSILON)
+      && (delta(item, keys.at(-1)) ?? 0) <= 1
+      && (delta(item, 'area') ?? 0) <= .6
+      && (category !== 'apartments' || item.rooms == null || current.rooms == null || Math.abs(item.rooms - current.rooms) <= 1))
+    .sort((a,b) => b.near - a.near || (a.price ?? 1) - (b.price ?? 1) || a.features - b.features)
+    .slice(0, limit).map(row => row.item);
 }

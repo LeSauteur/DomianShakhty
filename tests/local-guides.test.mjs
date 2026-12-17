@@ -77,7 +77,8 @@ test('every guide contains a single numbered contents list and exact public offe
     assert.equal(html.split('id="lead-form-section"').length,2);
     assert.equal(html.split('data-guide-topic').length,ctx.site.web3formsAccessKey ? 2 : 1);
     assert.ok(html.includes(result.action),guide.slug);
-    assert.deepEqual(links(html), [...result.visible,...result.rest].map(({x,complex}) =>
+    assert.ok(links(html).length <= 3);
+    assert.deepEqual(links(html), result.visible.map(({x,complex}) =>
       complex ? '/newbuilds/'+x.slug+'.html' : '/listings/'+x.id+'.html'));
     for (const href of links(html)) assert.ok(fs.existsSync('dist'+href));
     for (const source of guide.publicationStyle === 'agency' ? [] : guide.sources) assert.ok(html.includes(source.url.replaceAll('&','&amp;')),guide.slug);
@@ -109,6 +110,6 @@ test('append, withdrawal, move, price edit and same-day batch update generated o
   for (const id of ['one','two','three','four']) add(id);
   Object.assign(rows[0],{updatedAt:'2099-01-01',price:1});
   assert.deepEqual(home(),['four','three','two'].map(path));
-  assert.ok(links(render('dom-v-kamenolomnyah')).includes(path('one')));
+  assert.deepEqual(links(render('dom-v-kamenolomnyah')), home());
   assert.equal(render('dom-v-kamenolomnyah'),render('dom-v-kamenolomnyah'));
 });

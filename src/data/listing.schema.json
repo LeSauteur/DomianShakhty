@@ -14,6 +14,10 @@
     "updatedAt"
   ],
   "properties": {
+    "gasConnected": { "type": "boolean" },
+    "heating": { "enum": ["individual", "individual-gas", "central", "none"] },
+    "heatingEquipment": { "enum": ["aogv", "other", "none"] },
+    "developerSale": { "type": "boolean" },
     "statusLabel": { "const": "Актуально" },
     "pageUpdatedAt": { "type": "string", "format": "date" },
     "publicationApproval": {

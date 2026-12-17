@@ -153,7 +153,7 @@
     notice.className = "analytics-consent";
     notice.setAttribute("aria-label", "Аналитика сайта");
     notice.innerHTML = '<p>Разрешить аналитические cookies для улучшения сайта? Подробности — в <a href="' + config.basePath + '/cookies.html">политике cookie</a> и <a href="' + config.basePath + '/privacy.html">политике обработки данных</a>.</p><div><button type="button" data-analytics-accept>Разрешить</button><button type="button" data-analytics-decline>Отказаться</button></div>';
-    document.body.appendChild(notice);
+    document.querySelector("main")?.before(notice);
     notice.addEventListener("click", function (event) {
       var accepted = event.target.hasAttribute("data-analytics-accept");
       if (!accepted && !event.target.hasAttribute("data-analytics-decline")) return;
@@ -179,7 +179,7 @@
     } catch (_error) { /* optional */ }
     if (!sentAt || Date.now() - sentAt > 5 * 60 * 1000) return;
     title.textContent = "Спасибо за обращение";
-    message.textContent = "Сервис принял обращение. Если вопрос срочный, свяжитесь с офисом.";
+    message.textContent = "Сервис принял заявку. Если вопрос срочный, позвоните в офис";
     document.title = "Спасибо за обращение — Домиан Шахты";
   }
 
@@ -352,33 +352,39 @@
   // Only the regional catalog owns a live territory; other pages keep context restoration.
   var regionalLeadTerritory = null;
 
-  function readLeadContext() {
-    try {
-      var parsed = JSON.parse(window.sessionStorage.getItem("domian_lead_context") || "{}");
-      if (!parsed || typeof parsed !== "object") return {};
-      if (parsed.captured_at && Date.now() - Number(parsed.captured_at) > 30 * 60 * 1000) return {};
-      return parsed;
-    } catch (_error) {
-      return {};
-    }
-  }
-
+  // Context belongs to the current document. Never persist free text.
+  var pageContext = {};
+  function readLeadContext() { return pageContext; }
   function writeLeadContext(context) {
     if (regionalLeadTerritory) context.territory = regionalLeadTerritory.value;
-    try { window.sessionStorage.setItem("domian_lead_context", JSON.stringify(context)); } catch (_error) { /* optional */ }
+    pageContext = context;
+    var snapshot = { territory: context.territory, captured_at: context.captured_at };
+    if (context.page_type === "location") snapshot.criteria = context.criteria;
+    try { window.sessionStorage.setItem("domian_lead_context", JSON.stringify(snapshot)); } catch (_error) { /* optional */ }
   }
 
   function initLeadCommentOwnership() {
-    queryAll('form[data-lead-form] textarea[name="message"]').forEach(function (message) {
-      if (message.form.hasAttribute("data-guide-topic")) return;
-      message.addEventListener("input", function () {
-        var context = readLeadContext();
-        message.dataset.criteriaPrefilled = "false";
-        context.message = message.value;
-        context.comment_is_manual = true;
-        context.captured_at = Date.now();
-        writeLeadContext(context);
+    queryAll("form[data-lead-form]").forEach(function (form) {
+      form.addEventListener("input", function ({ target }) {
+        target.dataset.manual = "true";
+        if (target.name === "message") target.dataset.criteriaPrefilled = "false";
+        if (["territory", "property_type", "market"].includes(target.name) && form.elements.message?.dataset.criteriaPrefilled === "true") {
+          form.elements.message.value = "";
+        }
       });
+      if (!document.querySelector(".seller-case")) return;
+      function sellerAction(sell, label) {
+        const goal = form.elements.goal;
+        if (!goal.dataset.manual) goal.value = sell ? "sell" : "valuation";
+        form.elements.service.value = goal.value;
+        form.dataset.sourceCta = label;
+        form.dataset.moveRequest = "false";
+        form.querySelector("[type=submit]").textContent = goal.value === "sell" ? "Обсудить продажу" : "Запросить оценку";
+        document.querySelector(".lead-section h2").textContent = goal.value === "sell" ? "Обсудить продажу" : "Оценить мою недвижимость";
+      }
+      queryAll('a[href="#lead-form-section"]').forEach(link => link.addEventListener("click", () =>
+        sellerAction(link.hasAttribute("data-seller-action"), link.dataset.leadLabel || link.textContent.trim())));
+      form.elements.goal.addEventListener("change", () => sellerAction(false, form.elements.goal.selectedOptions[0].text));
     });
   }
 
@@ -413,7 +419,8 @@
   function applyLeadContext(context) {
     if (!context || typeof context !== "object") return;
     queryAll("form[data-lead-form]").forEach(function (form) {
-      if (form.hasAttribute("data-guide-topic") || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-catalog-alert")) return;
+      if (form.hasAttribute("data-guide-topic") || form.hasAttribute("data-viewing-form") || form.hasAttribute("data-home-request-builder")) return;
+      if (context.source_cta && !form.dataset.comparing) form.dataset.sourceCta = context.source_cta;
       var service = form.elements.service;
       var goal = form.elements.goal;
       var propertyType = form.elements.property_type;
@@ -421,14 +428,15 @@
       var territory = form.elements.territory;
       var message = form.elements.message;
       if (service && context.service) service.value = context.service;
-      if (goal && context.goal) goal.value = context.goal;
-      if (propertyType && context.property_type) propertyType.value = context.property_type;
-      if (market && context.market) market.value = context.market;
-      if (territory && regionalLeadTerritory && regionalLeadTerritory.form === form) territory.value = regionalLeadTerritory.value;
+      if (goal && !goal.dataset.manual && context.goal) goal.value = context.goal;
+      if (propertyType && !propertyType.dataset.manual && context.property_type) propertyType.value = context.property_type;
+      if (market && !market.dataset.manual && context.market) market.value = context.market;
+      if (territory?.dataset.manual) { /* keep manual choice */ }
+      else if (territory && regionalLeadTerritory && regionalLeadTerritory.form === form) territory.value = regionalLeadTerritory.value;
       else if (territory && form.dataset.defaultTerritory) territory.value = form.dataset.defaultTerritory;
       else if (territory && context.territory) territory.value = context.territory;
       var contextMatchesTerritory = !form.dataset.defaultTerritory || !context.territory || context.territory === form.dataset.defaultTerritory;
-      if (message && context.message && contextMatchesTerritory && (!message.value.trim() || message.dataset.criteriaPrefilled === "true")) {
+      if (message && !message.dataset.manual && context.message && contextMatchesTerritory && (!message.value.trim() || message.dataset.criteriaPrefilled === "true")) {
         message.value = context.message;
         message.dataset.criteriaPrefilled = context.comment_is_manual === true ? "false" : "true";
       }
@@ -488,7 +496,7 @@
         };
         writeLeadContext(context);
         applyLeadContext(context);
-        if (status) { status.hidden = false; status.textContent = document.querySelector("form[data-lead-form]") ? "Критерии перенесены в форму. Добавьте имя и телефон." : "Критерии собраны. Свяжитесь с офисом напрямую, чтобы обсудить варианты."; }
+        if (status) { status.hidden = false; status.textContent = document.querySelector("form[data-lead-form]") ? "Критерии перенесены в форму. Добавьте телефон." : "Критерии собраны. Свяжитесь с офисом напрямую, чтобы обсудить варианты."; }
         track("catalog_filter_use", { filter_name: "request_builder", filter_value: type, page_type: document.body.dataset.pageType || "" });
         var lead = document.getElementById("lead-form-section");
         if (lead) lead.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
@@ -505,12 +513,12 @@
         var location = String(values.get("requestLocation") || "");
         var budget = String(values.get("requestBudget") || "");
         var typeLabel = typeField.options[typeField.selectedIndex].text;
-        var summary = ["Тип: " + typeLabel, location ? "Территория: " + location : "Несколько территорий", budget ? "Бюджет: " + budget : "Бюджет: обсудить"].join("; ");
+        var summary = [type && "Тип: " + typeLabel, location && "Территория: " + location, budget && "Бюджет: " + budget].filter(Boolean).join("; ");
         var context = {
           page_type: "home", source_cta: "Подбор под запрос",
-          service: serviceForCategory(type), goal: "buy",
+          service: serviceForCategory(type) || "selection", goal: "buy",
           property_type: propertyTypeForCategory(type), territory: location,
-          criteria: summary, message: "Критерии подбора: " + summary + ".", captured_at: Date.now()
+          criteria: summary, message: summary ? "Критерии подбора: " + summary + "." : "", captured_at: Date.now()
         };
         writeLeadContext(context);
         var requirement = form.querySelector("[data-requirement]")?.value.trim();
@@ -557,7 +565,7 @@
     if (!link) return;
     link.hidden = !count;
     var action = { houses: "Подобрать дом", apartments: "Получить подборку квартир", lands: "Подобрать участок", commercial: "Подобрать коммерческую недвижимость", parking: "Подобрать парковочное место", house: "Подобрать дом", apartment: "Получить подборку квартир" };
-    link.textContent = (action[type] || "Подобрать жильё") + (place ? " в " + place : "");
+    link.textContent = link.hasAttribute("data-places") && (!place || !action[type]) ? "Подобрать по моим условиям" : (action[type] || "Подобрать жильё") + (place ? " в " + place : "");
     var grid = link.closest(".listing-grid") || link.parentElement.querySelector(".listing-grid");
     if (grid && count > 6) grid.querySelectorAll(":scope > article:not([hidden])")[5]?.after(link);
     else if (grid) grid.after(link);
@@ -590,6 +598,7 @@
       }
       var category = link.getAttribute("data-lead-category") || "";
       if (href.indexOf("#lead-form-section") !== -1 || category) {
+        if (document.querySelector(".seller-case") || link.closest("[data-complex-comparison]")) return;
         if (link.hasAttribute("data-similar-request") || link.hasAttribute("data-place")) return;
         if (document.body.dataset.pageType === "guide" && href === "#lead-form-section") {
           track("guide_to_lead", { page_type: "guide" });
@@ -814,7 +823,7 @@
           if (leadForm.elements.territory && !leadForm.elements.territory.dataset.manual) leadForm.elements.territory.value = currentLocationName;
           if (leadForm.elements.property_type && !leadForm.elements.property_type.dataset.manual) leadForm.elements.property_type.value = context.property_type;
           if (leadForm.elements.service) leadForm.elements.service.value = context.service;
-          if (leadForm.elements.message && (!leadForm.elements.message.value.trim() || leadForm.elements.message.dataset.criteriaPrefilled === "true")) {
+          if (leadForm.elements.message && !leadForm.elements.message.dataset.manual && !leadForm.elements.territory.dataset.manual && !leadForm.elements.property_type.dataset.manual && (!leadForm.elements.message.value.trim() || leadForm.elements.message.dataset.criteriaPrefilled === "true")) {
             leadForm.elements.message.value = message;
             leadForm.elements.message.dataset.criteriaPrefilled = "true";
           } else if (leadForm.elements.message) {
@@ -931,6 +940,8 @@
       }
 
       if (root.dataset.productCatalog === "newbuilds") {
+        const requested = new URLSearchParams(location.search).get("city");
+        if (requested && Array.from(form.elements.city.options).some(option => option.value === requested)) form.elements.city.value = requested;
         var territory = document.querySelector("#lead-form-section [data-lead-form] select[name=territory]");
         if (territory) {
           var defaultOption = Array.from(territory.options).find(function (option) { return option.defaultSelected; }) || territory.options[0];
@@ -956,6 +967,7 @@
             }
             saveTerritory();
           }
+          syncCity(field("city"));
           form.elements.city.addEventListener("change", function () { syncCity(field("city")); });
           // reset fires before native controls reset: use their declared default directly.
           form.addEventListener("reset", function () {
@@ -1009,7 +1021,7 @@
         var request = root.querySelector("[data-places]");
         var city = root.querySelector("select[name=city]")?.selectedOptions[0];
         updateRequest(request, visible.length, field("type") || request?.dataset.type, request && JSON.parse(request.dataset.places)[city?.value]);
-        var alertForm = root.closest(".catalog-shell")?.querySelector("[data-catalog-alert]");
+        var alertForm = root.dataset.productCatalog === "inventory" && document.querySelector("[data-catalog-alert]");
         if (alertForm) {
           var types = { apartments: "apartment", houses: "house", lands: "land", commercial: "commercial", parking: "garage-parking" };
           var criteria = alertForm.querySelector("[name=catalog_filters]");
@@ -1017,10 +1029,11 @@
             criteria = document.createElement("input");
             criteria.type = "hidden"; criteria.name = "catalog_filters"; alertForm.querySelector("[data-lead-fields]").append(criteria);
           }
-          criteria.value = Array.from(root.querySelectorAll("select")).filter(function (el) { return el.value; })
+          criteria.value = Array.from(root.querySelectorAll("select")).filter(function (el) { return el.value && !alertForm.elements.property_type.dataset.manual && !alertForm.elements.territory.dataset.manual; })
             .map(function (el) { return el.selectedOptions[0].text; }).join(", ");
+          alertForm.elements.service.value = !visible.length ? "catalog_notify" : "selection";
           var districtOption = Array.from(alertForm.elements.territory.options).find(function (o) { return o.dataset.key === field("district"); });
-          [["property_type", types[field("type")] || alertForm.elements.property_type.dataset.initialType], ["territory", districtOption ? districtOption.value : ""], ["notify_budget", field("priceMax")]].forEach(function (pair) {
+          [["property_type", types[field("type")] || alertForm.elements.property_type.dataset.initialType], ["territory", city?.value && city.value !== "unspecified" ? city.text : districtOption ? districtOption.value : ""], ["notify_budget", field("priceMax")]].forEach(function (pair) {
             var control = alertForm.elements[pair[0]];
             if (control && control.dataset.manual !== "true" && pair[1] != null) control.value = pair[1];
           });
@@ -1034,7 +1047,7 @@
         }
       }
 
-      var alertForm = root.closest(".catalog-shell")?.querySelector("[data-catalog-alert]");
+      var alertForm = root.dataset.productCatalog === "inventory" && document.querySelector("[data-catalog-alert]");
       if (alertForm) {
         alertForm.elements.property_type.dataset.initialType = alertForm.elements.property_type.value;
         ["property_type", "territory", "notify_budget"].forEach(function (key) {
@@ -1146,7 +1159,7 @@
             if (!Array.from(select.options).some(function (option) { return option.value === districtName; })) {
               select.add(new Option(districtName, districtName));
             }
-            select.value = districtName;
+            if (!select.dataset.manual) select.value = districtName;
           }
         }
       });
@@ -1182,6 +1195,132 @@
     });
   }
 
+  function initMobileContacts() {
+    const bar = document.querySelector(".mobile-contacts");
+    if (!bar) return;
+    const target = document.querySelector("#request.home-request, .lead-section#lead-form-section");
+    const hero = document.querySelector("main .hero-actions");
+    const popup = bar.querySelector("details");
+    const mobile = matchMedia("(max-width: 820px)");
+    const viewport = window.visualViewport;
+    function close() { if (popup) popup.open = false; }
+    function update() {
+      const rect = target?.getBoundingClientRect();
+      const covered = document.querySelector(".analytics-consent, .drawer-open, dialog[open], [aria-modal=true]:not([hidden]):not(.mobile-drawer), [data-comparison-tray]:not([hidden]), .gallery-open");
+      const hide = !mobile.matches || !!covered || (hero ? hero.getBoundingClientRect().bottom > 0 : scrollY < 96)
+        || (rect && rect.top < innerHeight && rect.bottom > 0) || target?.contains(document.activeElement)
+        || document.activeElement.matches("input,textarea,select,[contenteditable=true]")
+        || (viewport && viewport.height < innerHeight * .78);
+      if (hide) close();
+      bar.hidden = Boolean(hide);
+    }
+    bar.addEventListener("keydown", event => {
+      if (event.key === "Escape" && popup?.open) { close(); popup.querySelector("summary").focus(); }
+    });
+    document.addEventListener("click", event => {
+      if (!popup?.contains(event.target) || event.target.closest("a")) close();
+    });
+    document.addEventListener("focusin", event => { if (!bar.contains(event.target)) close(); update(); });
+    document.addEventListener("focusout", () => requestAnimationFrame(update));
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    viewport?.addEventListener("resize", update);
+    new MutationObserver(records => {
+      if (records.some(record => !bar.contains(record.target))) update();
+    }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden","open","class","aria-modal"] });
+    update();
+  }
+
+  function initComplexComparison() {
+    const panel = document.querySelector("[data-complex-comparison]");
+    if (!panel) return;
+    const items = JSON.parse(panel.dataset.complexComparison);
+    const filters = document.querySelector("[data-product-filters]");
+    const buttons = queryAll("[data-complex]");
+    const selected = new Set();
+    const form = document.querySelector("[data-lead-form]");
+    const action = panel.querySelector("a");
+    const clear = panel.querySelector("[data-clear]");
+    const summary = document.createElement("p");
+    summary.className = "comparison-summary";
+    form?.querySelector("fieldset").prepend(summary);
+    const original = form?.dataset.sourceCta;
+    function refresh() {
+      const rows = items.filter(item => selected.has(item.id));
+      const ready = rows.length >= 2;
+      buttons.forEach(button => {
+        button.hidden = false;
+        const chosen = selected.has(button.dataset.complex);
+        button.disabled = !chosen && rows.length === 3;
+        button.setAttribute("aria-pressed", String(chosen));
+        button.textContent = chosen ? "Убрать из сравнения" : "Сравнить";
+        let jump = button.nextElementSibling;
+        if (!jump.matches(".compare-jump")) {
+          jump = document.createElement("a");
+          jump.className = "compare-jump text-link";
+          jump.href = "#complex-compare";
+          button.after(jump);
+        }
+        jump.hidden = !rows.length;
+        jump.textContent = "К сравнению (" + rows.length + ")";
+      });
+      panel.hidden = !rows.length;
+      action.hidden = !ready;
+      panel.querySelector("p").textContent = ready ? "Выбрано " + rows.length + " из 3" : "Выберите ещё один или два комплекса";
+      const list = panel.querySelector(".complex-list");
+      list.replaceChildren();
+      rows.forEach(item => {
+        const card = document.createElement("article");
+        const title = document.createElement("strong");
+        title.textContent = item.title;
+        card.append(title);
+        Object.entries(item.facts).forEach(([key,value]) => {
+          const line = document.createElement("div");
+          const name = document.createElement("span");
+          name.textContent = key;
+          line.append(name, value && value !== "Уточняется" ? value : "Нет данных");
+          card.append(line);
+        });
+        const remove = document.createElement("button");
+        remove.type = "button";
+        remove.textContent = "Убрать";
+        remove.setAttribute("aria-label", "Убрать " + item.title);
+        remove.onclick = () => { selected.delete(item.id); refresh(); focusPanel(); };
+        card.append(remove);
+        list.append(card);
+      });
+      if (!form) return;
+      summary.hidden = !ready;
+      summary.textContent = ready ? "Сравнить комплексы — " + rows.map(i => i.title).join(", ") : "";
+      form.dataset.comparing = ready ? "yes" : "";
+      form.dataset.sourceCta = ready ? action.textContent : original;
+      form.querySelector("[type=submit]").textContent = ready ? "Запросить сравнение" : "Запросить подборку";
+      form.querySelectorAll("[name=complexes]").forEach(node => node.remove());
+      if (ready) {
+        const input = document.createElement("input");
+        input.type = "hidden";
+        input.name = "complexes";
+        input.value = rows.map(i => i.title + " (" + i.id + ")").join(", ");
+        form.querySelector("fieldset").append(input);
+      }
+      if (!regionalLeadTerritory.manual) {
+        const city = ready ? (new Set(rows.map(i => i.city)).size === 1 ? rows[0].city : "") : filters.elements.city.value;
+        regionalLeadTerritory.value = form.elements.territory.value = city;
+      }
+    }
+    function focusPanel() { (panel.hidden ? buttons[0] : panel.querySelector("h3")).focus(); }
+    clear.onclick = () => { selected.clear(); refresh(); focusPanel(); };
+    buttons.forEach(button => button.addEventListener("click", () => {
+      const id = button.dataset.complex;
+      if (selected.has(id)) selected.delete(id);
+      else if (selected.size < 3) selected.add(id);
+      refresh();
+    }));
+    filters.addEventListener("change", refresh);
+    filters.addEventListener("reset", () => setTimeout(refresh, 0));
+    refresh();
+  }
+
   initPumpTabs();
   initDistrictMap();
   initReviewWidgets();
@@ -1194,7 +1333,7 @@
   initNavigationMenus();
   initReveal();
   initLeadCommentOwnership();
-  applyLeadContext(readLeadContext());
+  // Initial values come from this page and its active filters.
   initRequestBuilders();
   initHomeRequestBuilder();
   initLeadDisclosure();
@@ -1204,4 +1343,6 @@
   initCatalogs();
   initLocationSearch();
   initProductCatalogs();
+  initComplexComparison();
+  initMobileContacts();
 }());
