@@ -1,4 +1,3 @@
-import { formConsent } from "./legal.mjs";
 import { SCENARIOS, filterCatalog } from './catalog-pump.mjs';
 export function catalogScenarios(items) {
   return SCENARIOS.map(s => ({ ...s, count: filterCatalog(items, { scenario: s.key }).length })).filter(s => s.count >= 3);

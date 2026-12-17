@@ -78,7 +78,7 @@
       if (phone) error(phone, "Введите российский номер из 10 или 11 цифр либо международный с «+» и кодом страны.");
       first = first || phone;
     }
-    if (!goal || !goal.value) {
+    if (!compact && (!goal || !goal.value)) {
       if (goal) error(goal, "Выберите цель обращения.");
       first = first || goal;
     }
@@ -147,11 +147,12 @@
     hidden(fields, "lead_type", form.elements.service ? form.elements.service.value : "service");
     hidden(fields, "lead_goal", form.elements.goal ? form.elements.goal.value : "");
     hidden(fields, "property_type_context", form.elements.property_type ? form.elements.property_type.value : "");
-    hidden(fields, "market_context", form.elements.market ? form.elements.market.value : "");
+    hidden(fields, "market_context", form.elements.market && !form.elements.market.disabled ? form.elements.market.value : "");
     hidden(fields, "territory_context", form.elements.territory ? form.elements.territory.value : "");
     hidden(fields, "origin_page", form.getAttribute("data-origin-page") || window.location.pathname);
     hidden(fields, "source_cta", form.dataset.sourceCta || "form");
     var payload = new FormData(form);
+    if (!payload.has("market")) payload.set("market", "");
     if (!payload.get("viewing_date")) payload.delete("viewing_date");
     if (!payload.get("viewing_time")) payload.delete("viewing_time");
     if (form.dataset.moveRequest === "true" && form.dataset.moveAmounts) payload.set("move_amounts", form.dataset.moveAmounts);

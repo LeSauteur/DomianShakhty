@@ -55,8 +55,8 @@ test("all generated phone forms keep personal and hidden fields disabled until s
   const expectedFields = {
     home: "botcheck goal message phone privacy_consent property_type requestBudget requestLocation requestType service territory",
     lead: "botcheck goal market message name phone privacy_consent property_type service territory",
-    viewing: "botcheck goal listing_id listing_request message phone privacy_consent property_type service viewing_date viewing_time",
-    alert: "botcheck goal message notify_budget phone privacy_consent property_type service territory",
+    viewing: "botcheck goal listing_id listing_request market message phone privacy_consent property_type service territory viewing_date viewing_time",
+    alert: "botcheck goal market message name notify_budget phone privacy_consent property_type service territory",
     preview: "botcheck goal message name phone privacy_consent property_type service territory",
   };
   const counts = { home: 0, lead: 0, viewing: 0, alert: 0, preview: 0 };

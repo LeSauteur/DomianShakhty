@@ -200,13 +200,16 @@ test("location lead context survives reload, follows filters and preserves a man
   await expect(comment).toHaveValue("Критерии подбора: Территория: Аюта; Тип: любая недвижимость.");
 
   const manualComment = "Синтетический комментарий для браузерного теста.";
+  await leadForm.locator('.wishes summary').click();
   await comment.fill(manualComment);
   await page.locator('[data-location-type="houses"]').click();
   await expect(comment).toHaveValue(manualComment);
   await expect(leadForm.locator('select[name="property_type"]')).toHaveValue("house");
   expect(await page.evaluate(() => JSON.parse(sessionStorage.getItem("domian_lead_context") || "{}").criteria)).toContain("Тип: дома");
+  expect(await page.evaluate(() => JSON.stringify([localStorage,sessionStorage]))).not.toContain(manualComment);
   await page.reload();
-  await expect(comment).toHaveValue(manualComment);
+  await expect(comment).toHaveValue(/Тип: дома/);
+  await expect(comment).not.toHaveValue(manualComment);
 });
 
 test("navigation switches to the drawer before narrow-desktop overflow", async ({ page }) => {
@@ -411,6 +414,7 @@ test("lead form validates locally and handles provider rejection", async ({ page
   const form = page.locator("form[data-lead-form]");
   await form.locator('button[type="submit"]').click();
   await expect(form.locator("[data-form-status]")).toContainText("Проверьте");
+  await form.locator('.wishes summary').click();
   await form.locator('input[name="name"]').fill("Анна");
   await form.locator('input[name="phone"]').fill("8 918 000-00-00");
   await form.locator('input[name="privacy_consent"]').check();
@@ -423,6 +427,7 @@ test("compact home lead redirects only after provider success", async ({ page })
   await page.route("https://api.web3forms.com/submit", async (route) => { await route.fulfill({ status: 200, contentType: "application/json", body: '{"success":true}' }); });
   await page.goto("");
   const form = page.locator("form[data-lead-compact]");
+  await form.locator('.wishes summary').click();
   await form.locator('select[name="requestType"]').selectOption("apartment");
   await form.locator('input[name="phone"]').fill("8 918 000-00-00");
   await form.locator('input[name="privacy_consent"]').check();
@@ -440,6 +445,7 @@ test("lead analytics never receives entered personal data", async ({ page }) => 
   });
   await page.goto("commercial.html#lead-form-section");
   const form = page.locator("#lead-form-section form[data-lead-form]");
+  await form.locator('.wishes summary').click();
   await form.locator('input[name="name"]').fill("Анна Проверка");
   await form.locator('input[name="phone"]').fill("8 918 123-45-67");
   await form.locator('input[name="privacy_consent"]').check();
@@ -524,6 +530,7 @@ test("the single home request form sends criteria, validates consent and preserv
   await expect(page.locator('form[data-lead-form]')).toHaveCount(1);
   const consent = builder.locator('input[name="privacy_consent"]');
   expect((await consent.boundingBox()).width).toBeLessThanOrEqual(20);
+  await builder.locator('.wishes summary').click();
   await builder.locator('select[name="requestType"]').selectOption("apartment");
   await builder.locator('select[name="requestLocation"]').selectOption({ label: "Каменоломни" });
   await builder.locator('select[name="requestBudget"]').selectOption({ label: "4–7 млн ₽" });
@@ -531,11 +538,11 @@ test("the single home request form sends criteria, validates consent and preserv
   await expect(builder.locator('input[name="territory"]')).toHaveValue('');
   await builder.locator('select[name="requestLocation"]').selectOption({ label: "Каменоломни" });
   await builder.locator('input[name="phone"]').fill("8 918 123-45-67");
-  await builder.getByRole("button", { name: "Получить актуальную подборку" }).click();
+  await builder.getByRole("button", { name: "Запросить подборку" }).click();
   await expect(builder.locator("[data-form-status]")).toContainText("Проверьте отмеченные поля");
   expect(requests).toHaveLength(0);
   await builder.locator('input[name="privacy_consent"]').check();
-  await builder.getByRole("button", { name: "Получить актуальную подборку" }).click();
+  await builder.getByRole("button", { name: "Запросить подборку" }).click();
   await expect(builder.locator("[data-form-status]")).toContainText("Сервис не подтвердил отправку");
   expect(requests).toHaveLength(1);
   expect(requests[0]).toContain("Каменоломни");
@@ -545,7 +552,7 @@ test("the single home request form sends criteria, validates consent and preserv
   await expect(builder.locator('select[name="requestLocation"]')).toHaveValue("Каменоломни");
   await expect(builder.locator('select[name="requestBudget"]')).toHaveValue("4–7 млн ₽");
   accepted = true;
-  await builder.getByRole("button", { name: "Получить актуальную подборку" }).click();
+  await builder.getByRole("button", { name: "Запросить подборку" }).click();
   await expect(page).toHaveURL(/thanks\.html/u);
   expect(requests).toHaveLength(2);
 });

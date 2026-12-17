@@ -367,6 +367,10 @@
     queryAll("form[data-lead-form]").forEach(function (form) {
       form.addEventListener("input", function ({ target }) {
         target.dataset.manual = "true";
+        if (target.name === "territory" && form.elements.catalog_filters) {
+          const district = document.querySelector("[data-product-filters] [name=district]");
+          if (district?.value) form.elements.catalog_filters.value = form.elements.catalog_filters.value.split(", ").filter(value => value !== district.selectedOptions[0].text).join(", ");
+        }
         if (target.name === "message") target.dataset.criteriaPrefilled = "false";
         if (["territory", "property_type", "market"].includes(target.name) && form.elements.message?.dataset.criteriaPrefilled === "true") {
           form.elements.message.value = "";
@@ -431,6 +435,7 @@
       if (goal && !goal.dataset.manual && context.goal) goal.value = context.goal;
       if (propertyType && !propertyType.dataset.manual && context.property_type) propertyType.value = context.property_type;
       if (market && !market.dataset.manual && context.market) market.value = context.market;
+      if (propertyType && context.property_type) propertyType.dispatchEvent(new Event("lead-type"));
       if (territory?.dataset.manual) { /* keep manual choice */ }
       else if (territory && regionalLeadTerritory && regionalLeadTerritory.form === form) territory.value = regionalLeadTerritory.value;
       else if (territory && form.dataset.defaultTerritory) territory.value = form.dataset.defaultTerritory;
@@ -670,6 +675,7 @@
         market.hidden = !show;
         if (form.elements.market) form.elements.market.disabled = !show;
       }
+      type.addEventListener("lead-type", update);
       type.addEventListener("change", update);
       update();
     });
@@ -822,7 +828,8 @@
         queryAll("form[data-lead-form]").forEach(function (leadForm) {
           if (leadForm.elements.territory && !leadForm.elements.territory.dataset.manual) leadForm.elements.territory.value = currentLocationName;
           if (leadForm.elements.property_type && !leadForm.elements.property_type.dataset.manual) leadForm.elements.property_type.value = context.property_type;
-          if (leadForm.elements.service) leadForm.elements.service.value = context.service;
+          if (!leadForm.elements.property_type.dataset.manual) leadForm.elements.service.value = context.service;
+          leadForm.elements.property_type.dispatchEvent(new Event("lead-type"));
           if (leadForm.elements.message && !leadForm.elements.message.dataset.manual && !leadForm.elements.territory.dataset.manual && !leadForm.elements.property_type.dataset.manual && (!leadForm.elements.message.value.trim() || leadForm.elements.message.dataset.criteriaPrefilled === "true")) {
             leadForm.elements.message.value = message;
             leadForm.elements.message.dataset.criteriaPrefilled = "true";
@@ -1029,13 +1036,19 @@
             criteria = document.createElement("input");
             criteria.type = "hidden"; criteria.name = "catalog_filters"; alertForm.querySelector("[data-lead-fields]").append(criteria);
           }
-          criteria.value = Array.from(root.querySelectorAll("select")).filter(function (el) { return el.value && !alertForm.elements.property_type.dataset.manual && !alertForm.elements.territory.dataset.manual; })
+          criteria.value = Array.from(root.querySelectorAll("select")).filter(function (el) {
+            return el.value && !["type","city"].includes(el.name) && !(el.name === "district" && alertForm.elements.territory.dataset.manual);
+          })
             .map(function (el) { return el.selectedOptions[0].text; }).join(", ");
-          alertForm.elements.service.value = !visible.length ? "catalog_notify" : "selection";
+          if (root.dataset.productCatalog === "inventory" && document.body.dataset.pageType !== "location") {
+            if (!alertForm.dataset.initialService) alertForm.dataset.initialService = alertForm.elements.service.value;
+            alertForm.elements.service.value = !visible.length ? "catalog_notify" : alertForm.dataset.initialService;
+          }
           var districtOption = Array.from(alertForm.elements.territory.options).find(function (o) { return o.dataset.key === field("district"); });
           [["property_type", types[field("type")] || alertForm.elements.property_type.dataset.initialType], ["territory", city?.value && city.value !== "unspecified" ? city.text : districtOption ? districtOption.value : ""], ["notify_budget", field("priceMax")]].forEach(function (pair) {
             var control = alertForm.elements[pair[0]];
             if (control && control.dataset.manual !== "true" && pair[1] != null) control.value = pair[1];
+            if (control?.name === "property_type") control.dispatchEvent(new Event("lead-type"));
           });
         }
         if (announce) {

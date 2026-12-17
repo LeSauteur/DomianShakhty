@@ -47,11 +47,12 @@ test("builder enquiry preserves house service and identifies the office and sour
   await page.goto(builderPath);
   const form = page.locator("[data-lead-form]");
   await expect(form).toHaveAttribute("data-source-cta", "builder_postroim_dom");
+  await form.locator('.wishes summary').click();
   await form.locator('[name="name"]').fill("Тест формы");
   await form.locator('[name="phone"]').fill("+79991234567");
   await form.locator('[name="message"]').fill("Участок в Шахтах, дом 110 м², бюджет обсудим с офисом");
   await form.locator('[name="privacy_consent"]').check();
-  await form.getByRole("button", { name: "Передать обращение" }).click();
+  await form.getByRole("button", { name: "Заказать звонок" }).click();
   await expect(page).toHaveURL(/thanks\.html/u);
   const field = (name, value) => expect(payload).toContain(`name="${name}"\r\n\r\n${value}\r\n`);
   field("source_cta", "builder_postroim_dom");
