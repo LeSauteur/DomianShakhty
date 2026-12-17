@@ -28,7 +28,8 @@ export function filterCatalog(listings, filters = {}) {
     (filters.priceMax == null || (Number.isFinite(item.price) && item.price <= Number(filters.priceMax)))
   );
 }
-export const newestListings = (listings, limit = 6) => listings.filter(isAvailableListing).sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')) || a.id.localeCompare(b.id)).slice(0, limit);
+// Intake appends records. Edits keep their position, including same-day batches.
+export const newestListings = (listings, limit = 6) => listings.filter(isAvailableListing).reverse().slice(0, limit);
 
 // Keep the type in the spoken code: apartment 05 and house 05 must differ.
 export function listingCode(item) {
@@ -43,13 +44,12 @@ export function unitPrice(item) {
   if (!land && !['apartments', 'houses'].includes(categoryForListing(item))) return null;
   return { value: Math.round(item.price / area), unit: land ? 'сотку' : 'м²' };
 }
-export function similarListings(listings, current, limit = 4) {
+export function similarListings(listings, current, limit = 3) {
   const district = districtFor(current);
   const nearby = item => district && districtFor(item) === district;
   const distance = item => Math.abs(item.price - current.price);
-  return listings.filter(isAvailableListing)
-    .filter(item => item.id !== current.id && categoryForListing(item) === categoryForListing(current))
+  return newestListings(listings, Infinity)
+    .filter(item => item.location === current.location && item.id !== current.id && categoryForListing(item) === categoryForListing(current))
     .filter(item => nearby(item) || (Number.isFinite(item.price) && Number.isFinite(current.price) && distance(item) <= current.price * .3))
-    .sort((a, b) => Number(nearby(b)) - Number(nearby(a)) || distance(a) - distance(b) || a.id.localeCompare(b.id))
     .slice(0, limit);
 }

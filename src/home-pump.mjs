@@ -23,8 +23,9 @@ export function homeBuyerPaths(ctx) {
 export function homeNewest(ctx, card) {
   const items = newestListings(ctx.listings);
   return `<section class="section home-hot-offers" id="hot-offers" data-home-section="new-objects"><div class="container">
-    <div class="section-heading"><div><h2>Новые объекты</h2><p>Последние обновлённые предложения офиса.</p></div><a class="text-link" href="${ctx.href('catalog.html#catalog-results')}">Все объекты ↗</a></div>
+    <div class="section-heading"><div><h2>Новые объекты</h2><p>Последние поступления в каталог.</p></div><a class="text-link" href="${ctx.href('catalog.html#catalog-results')}">Все объекты ↗</a></div>
     <div class="home-hot-offers__grid listing-grid">${items.map(item => card(ctx, item, { compact: true })).join('')}</div>
+    <p>Не нашли подходящий вариант? Подберём жильё в Шахтах под ваш бюджет. <a class="text-link" href="#request">Оставить заявку на подбор</a></p>
   </div></section>`;
 }
 export function homeSpecials(ctx, card, complexCard) {

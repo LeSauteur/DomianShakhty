@@ -142,7 +142,7 @@
     if (form.hasAttribute("data-viewing-form") && form.elements.message) {
       var date = form.elements.viewing_date.value;
       var time = form.elements.viewing_time.value;
-      comment = "Просмотр: " + date + ", время: " + time + ".";
+      comment = form.elements.listing_request?.value === "similar" ? "Нужны похожие варианты." : "Просмотр: " + date + ", время: " + time + ".";
     }
     if (form.hasAttribute("data-catalog-alert") && form.elements.message) {
       var type = form.elements.property_type;
@@ -250,7 +250,7 @@
         typeof window.fetch !== "function" || typeof window.FormData !== "function" ||
         typeof window.AbortController !== "function") return;
     if (form.hasAttribute("data-home-request-builder") && !form.hasAttribute("data-home-request-ready")) return;
-    if (form.hasAttribute("data-viewing-form") && !form.elements.viewing_date.value) return;
+    if (form.hasAttribute("data-viewing-form") && form.elements.listing_request?.value !== "similar" && !form.elements.viewing_date.value) return;
     var requiredNote = document.createElement("p");
     requiredNote.className = "form-note";
     requiredNote.textContent = form.hasAttribute("data-home-request-builder") ? "Обязательные поля: тип недвижимости, телефон и согласие." : form.hasAttribute("data-lead-compact") ? "Обязательные поля: телефон и согласие." : "Обязательные поля: имя, телефон, цель обращения, тип недвижимости и согласие.";

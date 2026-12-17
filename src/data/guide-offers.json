@@ -1,0 +1,342 @@
+{
+  "kak-vybrat-dom-ot-zastroyshchika-v-shakhtah": {
+    "after": "request",
+    "title": "Дома от застройщика в Шахтах",
+    "action": "Подобрать дом от застройщика в Шахтах",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Подберём предложения застройщиков по бюджету и отделке.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "developer"
+      }
+    ]
+  },
+  "chto-proverit-pered-pokupkoy-novogo-doma": {
+    "after": "structure",
+    "title": "Новые дома в Шахтах",
+    "action": "Оставить заявку на просмотр нового дома в Шахтах",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Укажите район и удобный день для просмотра.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "new"
+      }
+    ]
+  },
+  "gotovyy-dom-ili-stroitelstvo-po-proektu": {
+    "after": "project",
+    "title": "Готовые дома в Шахтах",
+    "action": "Сравнить покупку дома и строительство в Шахтах",
+    "goal": "consultation",
+    "propertyType": "house",
+    "hint": "Сопоставим затраты на покупку и строительство с учётом площади и отделки.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "ready"
+      }
+    ]
+  },
+  "dom-i-uchastok-chto-proverit": {
+    "after": "boundaries",
+    "title": "Дома с участками в Шахтах",
+    "action": "Подобрать дом с участком в Шахтах",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Укажите бюджет и площадь участка, чтобы подобрать дом с подходящим двором.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "land"
+      }
+    ]
+  },
+  "shakhty-novoshakhtinsk-ili-krasnyy-sulin": {
+    "after": "route",
+    "title": "Дома в городах из сравнения",
+    "action": "Оставить заявку на подбор дома по городу и бюджету",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Сравним города по бюджету и времени в пути до работы.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty"
+      },
+      {
+        "category": "houses",
+        "location": "novoshakhtinsk"
+      },
+      {
+        "category": "houses",
+        "location": "krasnyy-sulin"
+      }
+    ]
+  },
+  "kak-podgotovit-nedvizhimost-k-prodazhe-v-shakhtah": {
+    "after": "goal",
+    "title": "Что ещё смотрят покупатели в Шахтах",
+    "action": "Обсудить продажу недвижимости в Шахтах",
+    "goal": "sell",
+    "propertyType": "",
+    "hint": "Обсудим цену старта с учётом состояния объекта и срока продажи. Карточки показывают примеры подачи.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty"
+      },
+      {
+        "category": "apartments",
+        "location": "shakhty"
+      }
+    ]
+  },
+  "podrabotannye-territorii-shahty": {
+    "after": "different",
+    "title": "Дома в Шахтах для сравнения",
+    "action": "Уточнить, что проверить по участку в Шахтах",
+    "goal": "consultation",
+    "propertyType": "house",
+    "hint": "По карточке нельзя установить подработку или безопасность участка. По адресу наметим вопросы для проверки.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty"
+      }
+    ]
+  },
+  "mezhevanie-pered-pokupkoy": {
+    "after": "fence",
+    "title": "Дома и участки в Шахтах",
+    "action": "Обсудить границы участка перед покупкой",
+    "goal": "consultation",
+    "propertyType": "",
+    "hint": "Сведения о межевании нужно сверить отдельно. Расскажите, где проходит забор и есть ли спор с соседями.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "land"
+      },
+      {
+        "category": "lands",
+        "location": "shakhty"
+      }
+    ]
+  },
+  "proverka-doma-s-gazom": {
+    "after": "status",
+    "title": "Дома с газом в Шахтах",
+    "action": "Подобрать дом с газом в Шахтах",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Подберём дома с подключённым газом по району и бюджету. Документы нужно сверить отдельно.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "gas"
+      }
+    ]
+  },
+  "kvartira-ili-dom-v-shakhtah": {
+    "after": "part-1",
+    "title": "Квартиры и дома в Шахтах до 3 млн ₽",
+    "action": "Сравнить квартиру и дом в Шахтах в моём бюджете",
+    "goal": "buy",
+    "propertyType": "",
+    "hint": "Сравним, какую площадь можно купить за ваш бюджет.",
+    "groups": [
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "budget"
+      },
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "budget"
+      }
+    ]
+  },
+  "dom-v-kamenolomnyah-dvor-i-planirovka": {
+    "after": "part-2",
+    "title": "Дома в Каменоломнях",
+    "action": "Оставить заявку на подбор дома в Каменоломнях",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Назовите бюджет и расскажите, что важно во дворе. Подберём дома, где хватит места для машины, сада или летней кухни. Если ездите в Шахты без машины, учтём дорогу до остановки",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "kamenolomni"
+      }
+    ]
+  },
+  "dom-ot-zastroyshchika-ili-vtorichka-shakhty": {
+    "after": "part-2",
+    "title": "Дом от застройщика и вторичный дом в Шахтах",
+    "action": "Подобрать дома в Шахтах для сравнения",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Сравним оба рынка с учётом бюджета и готовности к ремонту.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "developer"
+      },
+      {
+        "category": "houses",
+        "location": "shakhty",
+        "criterion": "secondary"
+      }
+    ]
+  },
+  "novocherkassk-ili-rostov-iz-shakht": {
+    "after": "part-2",
+    "title": "Новостройки Новочеркасска и Ростова-на-Дону",
+    "action": "Получить подборку жилья в Новочеркасске или Ростове",
+    "goal": "buy",
+    "propertyType": "",
+    "hint": "Укажите срок переезда и бюджет, чтобы сузить список комплексов.",
+    "groups": [
+      {
+        "category": "complex",
+        "location": "Новочеркасск"
+      },
+      {
+        "category": "complex",
+        "location": "Ростов-на-Дону"
+      }
+    ]
+  },
+  "iz-persianovki-kuda-pereehat": {
+    "after": "part-1",
+    "title": "Варианты для переезда из Персиановки",
+    "action": "Подобрать жильё для переезда из Персиановки",
+    "goal": "buy",
+    "propertyType": "",
+    "hint": "Подберём жильё с учётом места работы и привычного транспорта.",
+    "groups": [
+      {
+        "category": "housing",
+        "location": "shakhty"
+      },
+      {
+        "category": "housing",
+        "location": "kamenolomni"
+      },
+      {
+        "category": "complex",
+        "location": "Ростов-на-Дону"
+      }
+    ]
+  },
+  "dom-v-novoshakhtinske-dva-uchastka": {
+    "after": "part-1",
+    "title": "Дома с землёй в Новошахтинске",
+    "action": "Оставить заявку на подбор дома в Новошахтинске",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Укажите размер двора и бюджет. Рассмотрим каждый участок отдельно.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "novoshakhtinsk",
+        "criterion": "land"
+      }
+    ]
+  },
+  "krasnyy-sulin-dom-i-doroga-v-shakhty": {
+    "after": "part-2",
+    "title": "Дома в Красном Сулине",
+    "action": "Подобрать дом в Красном Сулине с учётом дороги в Шахты",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Укажите бюджет и время начала смены в Шахтах, чтобы мы учли дорогу при подборе.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "krasnyy-sulin"
+      }
+    ]
+  },
+  "dom-v-ayute-shakhty-podezd-i-dvor": {
+    "after": "part-2",
+    "title": "Дома в Аюте",
+    "action": "Оставить заявку на подбор дома в Аюте",
+    "goal": "buy",
+    "propertyType": "house",
+    "hint": "Подберём дом с учётом размера двора и требований к подъезду.",
+    "groups": [
+      {
+        "category": "houses",
+        "location": "ayutinskiy"
+      }
+    ]
+  },
+  "cena-prodazhi-kvartiry-v-shakhtah": {
+    "after": "part-1",
+    "title": "Квартиры на ХБК для сравнения",
+    "action": "Оставить заявку на оценку квартиры в Шахтах",
+    "goal": "valuation",
+    "propertyType": "apartment",
+    "hint": "Это цены предложений. Обсудим цену старта с учётом ремонта и срока продажи.",
+    "groups": [
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "hbk"
+      }
+    ]
+  },
+  "odnokomnatnaya-kvartira-centr-hbk-shakhty": {
+    "after": "part-1",
+    "title": "Однокомнатные квартиры в трёх районах Шахт",
+    "action": "Получить подборку однокомнатных квартир в Шахтах",
+    "goal": "buy",
+    "propertyType": "apartment",
+    "hint": "Сопоставим районы по вашему бюджету и маршруту до работы.",
+    "groups": [
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "center"
+      },
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "hbk"
+      },
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "mash"
+      }
+    ]
+  },
+  "kvartira-s-agv-shakhty": {
+    "after": "part-1",
+    "title": "Квартиры в Шахтах с индивидуальным отоплением",
+    "action": "Подобрать квартиру с индивидуальным отоплением в Шахтах",
+    "goal": "buy",
+    "propertyType": "apartment",
+    "hint": "Подберём квартиры по бюджету и району. Тип оборудования уточним отдельно.",
+    "groups": [
+      {
+        "category": "apartments",
+        "location": "shakhty",
+        "criterion": "heating"
+      }
+    ]
+  }
+}

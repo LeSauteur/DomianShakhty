@@ -7592,3 +7592,30 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
   .guide-hero .button { width: 100%; }
   .guide-hero .guide-hero__layout { gap: 30px; }
 }
+
+.guide-content, .guide-hero__layout > div { min-width: 0; }
+.guide-offers { margin-block: 36px; padding-block: 24px; border-block: 1px solid #d6cec5; overflow-wrap: anywhere; }
+.guide-offers h2 { font-size: clamp(24px, 3vw, 34px); }
+.guide-offers h3 { margin-top: 24px; font-size: 23px; }
+.guide-offers p { margin-block: 14px; line-height: 1.55; }
+.guide-offers summary { cursor: pointer; padding: 10px 0; text-decoration: underline; }
+.guide-offers .button, .guide-offers .text-link, .guide-hero .text-link, .home-hero .button, .home-seller .button, .inventory-request {
+  white-space: normal; max-width: 100%; height: auto; line-height: 1.35; text-align: center; padding-block: 14px;
+}
+.guide-offers .text-link, .inventory-request:not([hidden]) { display: block; width: fit-content; }
+.offer-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); gap: 12px; margin-block: 16px; }
+.offer-card { background: white; border: 1px solid #ded9d1; border-radius: 14px; overflow: hidden; text-decoration: none; color: #242323; }
+.offer-card:hover, .offer-card:focus-visible { border-color: #9c2a2a; }
+.offer-card picture, .offer-card img { display: block; width: 100%; height: 145px; object-fit: cover; }
+.offer-card > span { display: grid; padding: 13px; gap: 6px; font-size: 15px; line-height: 1.35; }
+.offer-card small { font-size: 13px; color: #625952; }
+.offer-card b { font-size: 18px; }
+#lead-form-section, #catalog-alert { scroll-margin-top: 100px; }
+@media(max-width: 700px) {
+  .offer-grid { grid-template-columns: 1fr; }
+  .offer-card { display: grid; grid-template-columns: 31% 1fr; }
+  .offer-card picture, .offer-card img { height: 100%; min-height: 108px; }
+  .offer-card > span { padding: 10px; }
+}
+
+.listing-grid .inventory-request { grid-column: 1 / -1; }

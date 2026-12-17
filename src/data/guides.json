@@ -577,11 +577,7 @@
       ]
     ],
     "reviewedBy": null,
-    "leadLabel": "Сравнить дом и квартиру в моём бюджете",
-    "exampleIds": [
-      "shk-a03-hbk-1k",
-      "shk-h13-krasina-brick-58"
-    ]
+    "leadLabel": "Сравнить дом и квартиру в моём бюджете"
   },
   {
     "slug": "dom-v-kamenolomnyah-dvor-i-planirovka",
@@ -647,12 +643,7 @@
     ],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Подобрать дом с удобным двором",
-    "exampleIds": [
-      "shk-h21-kamenolomni-mira-100",
-      "shk-h18-kamenolomni-pochtovy-123",
-      "shk-h30-naselennyy-punkt-i-adres-utochnyayutsya"
-    ]
+    "leadLabel": "Подобрать дом с удобным двором"
   },
   {
     "slug": "dom-ot-zastroyshchika-ili-vtorichka-shakhty",
@@ -721,11 +712,7 @@
     "sources": [],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Сравнить два дома по расходам до въезда",
-    "exampleIds": [
-      "shk-h14-whitebox-three-bedrooms",
-      "shk-h04-garage-house"
-    ]
+    "leadLabel": "Сравнить два дома по расходам до въезда"
   },
   {
     "slug": "novocherkassk-ili-rostov-iz-shakht",
@@ -806,8 +793,7 @@
     ],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Сравнить жильё в двух городах",
-    "exampleIds": []
+    "leadLabel": "Сравнить жильё в двух городах"
   },
   {
     "slug": "iz-persianovki-kuda-pereehat",
@@ -894,8 +880,7 @@
     ],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Обсудить переезд из Персиановки",
-    "exampleIds": []
+    "leadLabel": "Обсудить переезд из Персиановки"
   },
   {
     "slug": "dom-v-novoshakhtinske-dva-uchastka",
@@ -949,11 +934,7 @@
     "sources": [],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Уточнить, какие участки входят в цену",
-    "exampleIds": [
-      "shk-h17-gazetny-90",
-      "shk-h27-naselennyy-punkt-i-adres-utochnyayutsya"
-    ]
+    "leadLabel": "Уточнить, какие участки входят в цену"
   },
   {
     "slug": "krasnyy-sulin-dom-i-doroga-v-shakhty",
@@ -1024,8 +1005,7 @@
     ],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Подобрать дом с учётом графика работы",
-    "exampleIds": []
+    "leadLabel": "Подобрать дом с учётом графика работы"
   },
   {
     "slug": "dom-v-ayute-shakhty-podezd-i-dvor",
@@ -1091,8 +1071,7 @@
     ],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Подобрать дом в Аюте",
-    "exampleIds": []
+    "leadLabel": "Подобрать дом в Аюте"
   },
   {
     "slug": "cena-prodazhi-kvartiry-v-shakhtah",
@@ -1162,11 +1141,7 @@
       ]
     ],
     "reviewedBy": null,
-    "leadLabel": "Обсудить цену моей квартиры",
-    "exampleIds": [
-      "shk-a03-hbk-1k",
-      "shk-a15-hbk-1k-37"
-    ]
+    "leadLabel": "Обсудить цену моей квартиры"
   },
   {
     "slug": "odnokomnatnaya-kvartira-centr-hbk-shakhty",
@@ -1220,12 +1195,7 @@
     "sources": [],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Сравнить однокомнатные в двух районах",
-    "exampleIds": [
-      "shk-a02-budget-1k",
-      "shk-a03-hbk-1k",
-      "shk-a05-center-renovated-1k"
-    ]
+    "leadLabel": "Сравнить однокомнатные в двух районах"
   },
   {
     "slug": "kvartira-s-agv-shakhty",
@@ -1285,10 +1255,6 @@
     "sources": [],
     "faq": [],
     "reviewedBy": null,
-    "leadLabel": "Уточнить отопление в выбранных квартирах",
-    "exampleIds": [
-      "shk-a08-aogv-2k",
-      "shk-a15-hbk-1k-37"
-    ]
+    "leadLabel": "Уточнить отопление в выбранных квартирах"
   }
 ]
