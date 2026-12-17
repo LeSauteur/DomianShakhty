@@ -10,7 +10,7 @@ export function inventory(items) {
 }
 
 const money = n => n.toLocaleString('ru-RU') + ' ₽';
-const proof = 'Офис на Маяковского · В топ-10 офисов по продажам · 62 задатка в сентябре';
+const proof = 'Офис на Маяковского · В топ-10 офисов по продажам · 60+ сделок в месяц';
 const movePath = 'sell.html#move';
 export function entry(ctx, key, esc, item) {
   const url = ctx.href(movePath);
