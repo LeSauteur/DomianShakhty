@@ -27,6 +27,7 @@ const comparisonOffers = [
   'Получить подборку жилья в Новочеркасске или Ростове',
   'Новочеркасск · ЖК'
 ];
+const comparisonLink = `<a class="text-link offer-more" href="/newbuilds.html?city=${encodeURIComponent('Новочеркасск')}">ЖК · Новочеркасск в каталоге</a>`;
 const option = '<option value="Новочеркасск">Новочеркасск</option>';
 function maskPhrases(text, phrases) {
   return phrases.reduce((value, phrase) => value.replaceAll(phrase, '[guide geography]'), text);
@@ -42,7 +43,7 @@ export function maskGuideGeography(file, text) {
       guide.slug === comparison ? travel : guide.slug === relocation ? directions : [])).join('\n');
   }
   if (file === 'dist/guides/index.html') return maskPhrases(text, heading);
-  if (file === 'dist/guides/' + comparison + '.html') return maskPhrases(text, [...travel, option, ...comparisonOffers]);
+  if (file === 'dist/guides/' + comparison + '.html') return maskPhrases(text, [...travel, option, comparisonLink, ...comparisonOffers]);
   if (file === 'dist/guides/' + relocation + '.html') return maskPhrases(text, [...directions, option]);
   return text;
 }
