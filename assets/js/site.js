@@ -1182,7 +1182,7 @@
         var pointCount = isNew ? 0 : Object.values(data).filter(function(d){return d.kind==="point";}).reduce(function(n,d){return n+d.byType[activeType].count;},0);
         find("[data-map-summary]").textContent=isNew ? meta.complexes.length+" ЖК в Шахтах · "+meta.regional+" ЖК в регионе" :
           (activeType==="all"?"":countLabel(meta.totalByType[activeType])+" · ")+"На точках "+pointCount+" · вне точек "+(meta.totalByType[activeType]-pointCount);
-        find(".district-map__all").href=filteredHref(meta.catalog);
+        find(".district-map__all").href=isNew ? find("[data-map-regional]").href : filteredHref(meta.catalog);
       }
       function showDistrict(key) {
         if (!data[key]) return;
