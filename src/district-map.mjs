@@ -82,6 +82,8 @@ export function renderDistrictMap(ctx) {
     cta:d.count ? (d.kind === "point" ? "Подобрать в этом районе" : "Подобрать недвижимость") : "Оставить запрос"
   }]));
   const current = data.center;
+  const onPoints = groups.filter(d => d.kind === "point").reduce((n,d) => n+d.count,0);
+  const initialTypes = types.filter(t=>t.key!=="all" && current.byType[t.key].count).map(t=>`${t.label} ${current.byType[t.key].count}`).join(" · ");
   const pins = groups.filter(d => d.kind === "point").map(d => `<button type="button" class="district-map__pin district-map__pin--${esc(d.labelSide)}" style="${mapPosition(d)}" data-district="${esc(d.key)}" aria-pressed="${d.key === "center"}" aria-label="${esc(d.name)}, ${countLabel(d.count)}"><i aria-hidden="true" data-pin-count>${d.count}</i><span>${esc(d.name)}</span></button>`).join("");
   const complexPins = complexes.filter(c => c.area).map(c => `<button type="button" class="district-map__complex-pin" style="${mapPosition(c.area)}" data-map-complex="${esc(c.slug)}" title="${esc(c.name)} · ориентир" aria-label="ЖК ${esc(c.name)}, приблизительное расположение" aria-pressed="false"><i aria-hidden="true">▦</i></button>`).join("");
   const chips = groups.filter(d => d.kind === "point").map(d => `<a class="district-map__chip" href="${esc(url(d.key))}" data-district="${esc(d.key)}">${esc(d.name)} <b data-chip-count>${d.count}</b></a>`).join("");
@@ -91,7 +93,7 @@ export function renderDistrictMap(ctx) {
   return `<div class="district-map" data-district-map>
     <div class="district-map__head"><div><strong>Найдите недвижимость на карте</strong><span data-map-total>${countLabel(total)}</span></div><a class="district-map__all" href="${esc(catalog)}" data-map-catalog>Весь каталог →</a></div>
     <nav class="district-map__filters" aria-label="Тип недвижимости">${filterLinks}<a class="district-map__filter district-map__filter--gold" data-map-filter="newbuilds" href="${ctx.href("novostroyki-shakhty.html")}" aria-current="false">Новостройки</a></nav>
-    <p class="district-map__summary" data-map-summary aria-live="polite">${countLabel(total)} · ${complexes.length} ЖК отдельно</p>
+    <p class="district-map__summary" data-map-summary aria-live="polite">На точках ${onPoints} · вне точек ${total-onPoints}</p>
     <div class="district-map__canvas" style="aspect-ratio:${config.projection.viewBox[2]}/${config.projection.viewBox[3]}">
       <svg class="district-map__geometry" viewBox="${config.projection.viewBox.join(" ")}" aria-hidden="true">
         <defs><filter id="district-soft" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="var(--ink-deep)" flood-opacity=".08"/></filter><pattern id="district-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="var(--stone)"/></pattern></defs>
@@ -117,7 +119,7 @@ export function renderDistrictMap(ctx) {
     <nav class="district-map__areas" aria-label="Объекты вне точек карты">${extra}</nav>
     <div class="district-map__newbuilds"><div>${complexLinks}</div><a href="${ctx.href("newbuilds.html")}" data-map-regional>Новостройки Ростовской области · ${regional} ЖК →</a></div>
     <div class="district-map__detail" aria-live="polite" aria-atomic="true">
-      <div><span class="district-map__kicker" data-district-kicker>${esc(current.kicker)}</span><h2><span data-district-name>${esc(current.name)}</span><small data-district-count>${current.countLabel}</small></h2><p data-district-text>${esc(current.text)}</p><p data-district-types></p><div data-map-preview hidden></div></div>
+      <div><span class="district-map__kicker" data-district-kicker>${esc(current.kicker)}</span><h2><span data-district-name>${esc(current.name)}</span><small data-district-count>${current.countLabel}</small></h2><p data-district-text>${esc(current.text)}</p><p data-district-types>${esc(initialTypes)}</p><div data-map-preview hidden></div></div>
       <div class="district-map__links"><div data-district-links>${current.links.map(l => `<a href="${esc(l.href)}" data-map-catalog>${esc(l.label)} →</a>`).join("")}</div><a class="district-map__cta" href="#request" data-district-cta data-source-cta="hero_district_map">${current.cta}</a></div>
     </div>
     <script type="application/json" data-district-data>${safeJson(data)}</script>
