@@ -35,7 +35,7 @@ test("all available records counted exactly once; every geography and type match
 test("match explicit district names, not street substrings, and fail closed on ambiguity",()=>{
  const item={...listings[0],id:"fixture",location:"shakhty"};
  assert.equal(classifyListing({...item,address:"Центр, рядом с гимназией №10"}).key,"center");
- assert.equal(classifyListing({...item,address:"г. Шахты, пос. Атюхта, ул. Центральная, 10"}).key,"other-shakhty");
+ assert.equal(classifyListing({...item,address:"г. Шахты, пос. Атюхта, ул. Центральная, 10"}).key,"atyukhta");
  assert.equal(classifyListing({...item,address:"ХБК, Фрунзе"}).key,"other-shakhty");
  assert.equal(classifyListing({...item,address:"ул. Артёма"}).key,"other-shakhty");
  assert.equal(classifyListing({...item,location:"unspecified",address:"Артём"}).key,"unknown-geography");
