@@ -5,7 +5,7 @@ import { isAvailableListing, categoryForListing, SEARCH_CATEGORIES } from "./lis
 export const FALLBACK_GROUPS = Object.freeze([
   { key: "other-shakhty", name: "Другие объекты в Шахтах", kind: "city" },
   { key: "other-territories", name: "Другие населённые пункты", kind: "territories" },
-  { key: "unknown-geography", name: "Местоположение уточняется", kind: "unknown" }
+  { key: "unknown-geography", name: "Без точного местоположения", kind: "unknown" }
 ]);
 export const mapDistricts = [...config.districts, ...evidence.extraDistricts].map(d => ({ ...d, kind: "point" }));
 export const catalogDistricts = [...mapDistricts, ...FALLBACK_GROUPS];
