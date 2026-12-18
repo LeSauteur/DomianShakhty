@@ -7,7 +7,7 @@
   // Only known public values are safe to expose to third-party scripts.
   var safeUrlValues = {
     type: ["all", "apartments", "houses", "lands", "commercial", "parking"],
-    district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy", "krasina", "sport", "bus", "other-shakhty", "other-territories", "unknown-geography"],
+    district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy", "krasina", "sport", "bus", "atyukhta", "dolina", "mashzavod", "other-shakhty", "other-territories", "unknown-geography"],
     city: ["shakhty","ayutinskiy","kamenolomni","razdorskaya","internatsionalny","novoshakhtinsk","melikhovskaya","unspecified","atyukhta"]
   };
   var safeHashes = ["", "#move", "#request", "#lead-form-section", "#hot-offers", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
