@@ -53,7 +53,7 @@ test('May district counter matches its new apartment and excludes Novoshakhtinsk
   const districts=districtInventory(records);const may=districts.find(x=>x.key==='mayskiy');
   assert.ok(may.listingIds.includes('shk-a24-mayskiy-4k-66'));assert.equal(may.count,new Set(may.listingIds).size);
   const home=fs.readFileSync('dist/index.html','utf8');const data=JSON.parse(home.match(/data-district-data>(.*?)<\/script>/su)[1]);
-  assert.equal(data.mayskiy.count,may.listingIds.length);assert.match(data.mayskiy.text,/Четырёхкомнатная квартира 66 м²/u);
+  assert.equal(data.mayskiy.count,may.listingIds.length);assert.equal(data.mayskiy.byType.apartments.count,may.byType.apartments.count);assert.ok(data.mayskiy.byType.apartments.count >= 1);
   const mapped=new Set(districts.flatMap(x=>x.listingIds));
   assert.ok(records.filter(x=>x.location==='novoshakhtinsk').every(x=>!mapped.has(x.id)));
 });

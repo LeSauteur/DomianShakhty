@@ -1,5 +1,6 @@
 import { assertPublishedInventory, assertMediaIntegrity } from './helpers/catalog-integrity.mjs';
 import assert from "node:assert/strict";
+import { mapDistricts } from "../src/map-geography.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import test from "node:test";
@@ -396,7 +397,7 @@ test("homepage uses the editorial composition with catalog offers", () => {
   assert.match(home, /data-lead-compact/u);
   assert.match(home, /mailto:Babushkina_Mariya\.10@mail\.ru/u);
   assert.match(home, /data-district-map/u);
-  assert.equal((home.match(/class="district-map__pin /gu) || []).length, 14);
+  assert.equal((home.match(/class="district-map__pin /gu) || []).length, mapDistricts.length);
   assert.match(home, /district-map__office/u);
   assert.doesNotMatch(home, /main-hero-[^" ]*\.webp/u);
   assert.doesNotMatch(home, /apartment-building-(?:640|960)\.webp/u);

@@ -1,70 +1,94 @@
-import { districtInventory } from '../src/district-map.mjs';
-import { listings } from './helpers/browser-inventory.mjs';
 import { test, expect } from "@playwright/test";
+import { mapDistricts, geographicInventory } from "../src/map-geography.mjs";
+import { filterCatalog } from "../src/catalog-pump.mjs";
+import { listings } from "./helpers/browser-inventory.mjs";
 
-test("district picker works with mouse, keyboard and mobile chips without remote map requests", async ({ page }) => {
-  const errors = [], requests = [];
-  page.on("pageerror", error => errors.push(error.message));
-  page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
-  page.on("request", request => requests.push(request.url()));
-  await page.goto("");
-  await page.locator('.district-map__pin[data-district="hbk"]').click();
-  await expect(page.locator("[data-district-name]")).toHaveText("ХБК");
-  await expect(page.locator("[data-district-count]")).toHaveText(new RegExp('^'+districtInventory(listings).find(d=>d.key==='hbk').count+' '));
-  const kamen = page.locator('.district-map__pin[data-district="kamen"]');
-  await kamen.focus();
-  await page.keyboard.press("Enter");
-  await expect(page.locator("[data-district-name]")).toHaveText("Каменоломни");
-  await expect(kamen).toHaveAttribute("aria-pressed", "true");
-  await page.setViewportSize({ width: 375, height: 812 });
-  await expect(page.locator(".district-map__chips")).toBeVisible();
-  const ayuta = page.locator('.district-map__chip[data-district="ayuta"]');
-  await ayuta.scrollIntoViewIfNeeded();
-  await ayuta.click();
-  const ayutaCount=districtInventory(listings).find(d=>d.key==="ayuta").count;
-  await expect(page.locator("[data-district-count]")).toHaveText(ayutaCount?new RegExp("^"+ayutaCount+" "):"Под запрос");
-  await expect(page.locator("[data-district-cta]")).toHaveText(ayutaCount?"Подобрать в этом районе":"Оставить запрос");
-  await page.locator(".district-map__canvas").evaluate(node => node.scrollIntoView({ block: "center", behavior: "instant" }));
-  for (const pin of await page.locator(".district-map__pin").all()) {
-    const box = await pin.boundingBox();
-    expect(box.width).toBeGreaterThanOrEqual(44);
-    expect(box.height).toBeGreaterThanOrEqual(44);
-    await page.mouse.click(box.x + box.width / 2, box.y + box.height / 2);
-    await expect(pin).toHaveAttribute("aria-pressed", "true");
-  }
-  await ayuta.click();
-  await page.locator("[data-district-cta]").click();
-  await expect(page.locator('[data-home-request-builder] select[name="requestLocation"]')).toHaveValue("Аюта");
-  expect(await page.evaluate(() => JSON.parse(sessionStorage.getItem("domian_lead_context")).territory)).toBe("Аюта");
-  expect(requests.filter(url => /main-hero-|tile\.|leaflet|mapbox|openstreetmap/u.test(url))).toEqual([]);
-  expect(errors).toEqual([]);
+test("map selects districts with keyboard and touch, no external map runtime",async({page})=>{
+ const errors=[],requests=[];
+ page.on("pageerror",e=>errors.push(e.message));
+ page.on("request",r=>requests.push(r.url()));
+ await page.goto("");
+ const hbk=page.locator('.district-map__chip[data-district="hbk"]');
+ await hbk.click();
+ await expect(page.locator("[data-district-name]")).toHaveText("ХБК");
+ const kamen=page.locator('.district-map__pin[data-district="kamen"]');
+ await kamen.focus();await page.keyboard.press("Enter");
+ await expect(page.locator("[data-district-name]")).toHaveText("Каменоломни");
+ await expect(kamen).toHaveAttribute("aria-pressed","true");
+ await page.setViewportSize({width:375,height:812});
+ const ayuta=page.locator('.district-map__chip[data-district="ayuta"]');
+ await ayuta.click();
+ await expect(page.locator("[data-district-name]")).toHaveText("Аюта");
+ for(const pin of await page.locator(".district-map__pin").all()){
+   const box=await pin.boundingBox();expect(box.width).toBeGreaterThanOrEqual(44);expect(box.height).toBeGreaterThanOrEqual(44);
+   await pin.focus();await page.keyboard.press("Enter");await expect(pin).toHaveAttribute("aria-pressed","true");
+ }
+ await ayuta.click();
+ await page.locator("[data-district-cta]").click();
+ await expect(page.locator('[data-home-request-builder] select[name="requestLocation"]')).toHaveValue("Аюта");
+ expect(requests.filter(u=>/main-hero-|tile\.|leaflet|mapbox|openstreetmap/u.test(u))).toEqual([]);
+ expect(errors).toEqual([]);
 });
-
-test("district map keeps Center content and section links without JavaScript", async ({ browser, baseURL }) => {
-  const context = await browser.newContext({ javaScriptEnabled: false, viewport: { width: 375, height: 812 } });
-  const page = await context.newPage();
-  await page.goto(baseURL);
-  await expect(page.locator("[data-district-name]")).toHaveText("Центр");
-  await expect(page.locator(".district-map__chips a")).toHaveCount(14);
-  await expect(page.locator('.district-map__chips a[data-district="kamen"]')).toHaveAttribute("href", /locations\/kamenolomni.html$/u);
-  await page.setViewportSize({ width: 1440, height: 900 });
-  await expect(page.locator(".district-map__chips")).toBeVisible();
-  await context.close();
+test("all areas and types link to matching inventory with no reload on map filter change",async({page})=>{
+ for(const key of ["hbk","other-shakhty","other-territories","unknown-geography"]){
+   await page.goto("/#district="+key);
+   await page.locator('[data-map-filter="apartments"]').click();
+   await expect(page.locator("[data-district-count]")).toHaveText(new RegExp("^"+filterCatalog(listings,{district:key,type:"apartments"}).length+" "));
+   await page.locator("[data-district-links] a").first().click();
+   await expect(page).toHaveURL(new RegExp("district="+key+"&type=apartments"));
+   const expected=filterCatalog(listings,{district:key,type:"apartments"});
+   await expect(page.locator("[data-product-card]:visible")).toHaveCount(expected.length);
+ }
 });
-
-test("district labels do not overlap at desktop and tablet widths", async ({ page }) => {
-  for (const width of [1440, 1280, 1024, 768]) {
-    await page.setViewportSize({ width, height: 1000 });
-    await page.goto("");
-    const collisions = await page.locator("[data-district-map]").evaluate(root => {
-      const labels = [...root.querySelectorAll(".district-map__pin span")].map(label => ({ name: label.textContent, box: label.getBoundingClientRect() }));
-      const collisions = [];
-      for (let i = 0; i < labels.length; i++) for (let j = i + 1; j < labels.length; j++) {
-        const a = labels[i].box, b = labels[j].box;
-        if (Math.min(a.right, b.right) - Math.max(a.left, b.left) > 1 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 1) collisions.push([labels[i].name, labels[j].name]);
-      }
-      return collisions;
-    });
-    expect(collisions, `label collisions at ${width}px`).toEqual([]);
-  }
+test("newbuilds remain separate, known complex form context survives until manually changed",async({page})=>{
+ await page.goto("");
+ const meta=await page.locator("[data-map-meta]").evaluate(n=>JSON.parse(n.textContent));
+ await page.locator('[data-map-filter="newbuilds"]').click();
+ await expect(page.locator("[data-district-name]")).toHaveText(meta.complexes[0].name);
+ await expect(page.locator("[data-district-links] a").first()).toHaveAttribute("href",meta.complexes[0].href);
+ await expect(page.locator(".district-map__pin:visible")).toHaveCount(0);
+ await page.locator("[data-district-cta]").click();
+ const form=page.locator("[data-home-request-builder]");
+ await expect(form.locator('[name="requestType"]')).toHaveValue("apartment");
+ await expect(form.locator('[name="requestLocation"]')).toHaveValue("Шахты");
+ await expect(form).toHaveAttribute("data-map-complex",meta.complexes[0].name);
+ await form.locator('[name="requestType"]').selectOption("house");
+ await expect(form).not.toHaveAttribute("data-map-complex",meta.complexes[0].name);
+ await page.locator('[data-map-filter="houses"]').click();
+ await page.locator('[data-district="hbk"].district-map__chip').click();
+ await page.locator("[data-district-cta]").click();
+ await expect(form.locator('[name="requestType"]')).toHaveValue("house");
+ await expect(form.locator('[name="requestLocation"]')).toHaveValue("ХБК");
+});
+test("basic catalog and all geographic links remain available without JavaScript",async({browser,baseURL})=>{
+ const context=await browser.newContext({javaScriptEnabled:false,viewport:{width:375,height:812}});
+ const page=await context.newPage();await page.goto(baseURL);
+ await expect(page.locator(".district-map__chips a")).toHaveCount(mapDistricts.length);
+ await expect(page.locator('.district-map__chips a[data-district="kamen"]')).toHaveAttribute("href",/catalog\.html\?district=kamen$/u);
+ await expect(page.locator(".district-map__areas a")).toHaveCount(3);
+ await expect(page.locator(".district-map__newbuilds a").first()).toBeVisible();
+ await context.close();
+});
+test("responsive map at all required widths, screenshots on desktop and phone",async({page},testInfo)=>{
+ for(const width of [320,360,375,390,414,430,768,1024,1366,1440,1920]){
+   await page.setViewportSize({width,height:width<600?844:1000});
+   await page.goto("");
+   const bounds=await page.locator("[data-district-map]").evaluate(root=>{
+     const visible=e=>e.getBoundingClientRect().width>0&&e.getBoundingClientRect().height>0;
+     const r=root.getBoundingClientRect();
+     const labels=[...root.querySelectorAll(".district-map__pin span")].filter(visible);
+     return {left:r.left,right:r.right,viewport:document.documentElement.clientWidth,scroll:document.documentElement.scrollWidth,labels:labels.length,mapWidth:root.clientWidth,mapScroll:root.scrollWidth};
+   });
+   expect(bounds.left,`left at ${width}`).toBeGreaterThanOrEqual(-1);
+   expect(bounds.right,`right at ${width}`).toBeLessThanOrEqual(bounds.viewport+1);
+   expect(bounds.scroll,`page overflow at ${width}`).toBeLessThanOrEqual(bounds.viewport+1);
+   expect(bounds.mapScroll,`map overflow at ${width}`).toBeLessThanOrEqual(bounds.mapWidth+1);
+   expect(bounds.labels).toBeLessThanOrEqual(1);
+   await expect(page.locator('[data-map-filter="all"]')).toBeVisible();
+   await expect(page.locator(".district-map__all")).toBeVisible();
+   if(width===390||width===1440){
+     await page.screenshot({path:testInfo.outputPath("map-home-"+width+".png"),animations:"disabled",fullPage:false});
+     await page.locator("[data-district-map]").screenshot({path:testInfo.outputPath("map-panel-"+width+".png"),animations:"disabled"});
+   }
+ }
 });

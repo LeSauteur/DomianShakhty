@@ -1,5 +1,5 @@
 import { categoryForListing } from "./listing-search.mjs";
-import { matchingDistricts } from "./district-map.mjs";
+import { classifyListing, mapDistricts } from "./map-geography.mjs";
 
 export const PUBLICATION_DATE = '2026-11-03';
 export const CONTENT_UPDATED_AT = '2026-11-05';
@@ -25,17 +25,18 @@ export function listingFacts(item) {
 }
 export function publicListing(item,transform = value=>value) {
   // The existing browser catalogue needs presentation data, not approval provenance.
-  const {verifiedAt,verifiedBy,publicationApproval,pageUpdatedAt,contentIssues,descriptionOriginal,featuresOriginal,source,provenance,...visible}=item;
+  const {verifiedAt,verifiedBy,publicationApproval,pageUpdatedAt,contentIssues,descriptionOriginal,featuresOriginal,source,provenance,geography,coordinates,...visible}=item;
 
   const features = (item.features || []).map(transform);
-  const districts = matchingDistricts(item).filter(district => district.match.address?.length);
+  const classification = classifyListing(item);
+  const district = classification.reason === 'locality' ? null : mapDistricts.find(d => d.key === classification.key);
   const facts = listingFacts(item);
   const conditionPattern = /^(?:(?:под ремонт|требует(?:ся)? (?:косметический )?ремонт[а]?|здание требует ремонта|жилое состояние|(?:хорошее|простое)(?: жилое)? состояние|(?:свежий|современный|хороший|качественный|дизайнерский|косметический|капитальный) ремонт|евроремонт|под чистовую отделку|(?:предчистовая|чистовая|простая|современная) отделка(?: white-box)?|без (?:финишной внутренней )?отделки|дом после капитального ремонта))[.!]?$/iu;
   const conditions = features.filter(text => conditionPattern.test(text));
   if (!conditions.length) conditions.push(...(item.description || "").split(/[,;.!?]\s*/u).map(text => text.trim()).filter(text => conditionPattern.test(text)));
   const propertyFacts = {
     category: categoryForListing(item),
-    district: districts.length === 1 ? districts[0].name : null,
+    district: district?.name || null,
     floor: item.floor ?? facts.floor,
     floors: item.floors ?? facts.floors,
     condition: item.condition || [...new Set(conditions)].join(" · ") || null

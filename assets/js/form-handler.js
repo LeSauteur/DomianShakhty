@@ -31,6 +31,10 @@
     var type = form.hasAttribute("data-viewing-form") ? "viewing" : form.hasAttribute("data-catalog-alert") ? "catalog_alert" : form.hasAttribute("data-home-request-builder") ? "home_selection" : "lead";
     var values = { page_type: document.body.dataset.pageType || "", form_type: type };
     if (interaction) values.interaction = interaction;
+    if (form.dataset.sourceCta === "hero_district_map") {
+      values.placement = "hero_district_map";
+      if (form.dataset.mapComplexSlug) values.object_id = form.dataset.mapComplexSlug;
+    }
     return values;
   }
 

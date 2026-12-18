@@ -1,5 +1,5 @@
 import { categoryForListing, isAvailableListing } from './listing-search.mjs';
-import { districtInventory } from './district-map.mjs';
+import { classifyListing, isMapDistrict } from './map-geography.mjs';
 
 const text = item => [item.material, item.description, ...(item.features || [])].join(' ').toLocaleLowerCase('ru');
 // Only complete statements in the listing itself may supply legacy evidence.
@@ -34,7 +34,7 @@ export const SCENARIOS = [
 ];
 export const quickKeys = item => QUICK_FILTERS.filter(f => f.test(item)).map(f => f.key);
 export const scenarioKeys = item => SCENARIOS.filter(f => f.test(item)).map(f => f.key);
-export const districtFor = item => districtInventory([item]).find(d => d.count)?.key || '';
+export const districtFor = item => isAvailableListing(item) ? classifyListing(item).key : '';
 export function filterCatalog(listings, filters = {}) {
   return listings.filter(isAvailableListing).filter(item =>
     (!filters.quick || quickKeys(item).includes(filters.quick)) &&
@@ -61,7 +61,8 @@ export function unitPrice(item) {
   return { value: Math.round(item.price / area), unit: land ? 'сотку' : 'м²' };
 }
 export function similarListings(listings, current, limit = 3) {
-  const district = districtFor(current);
+  const key = districtFor(current);
+  const district = isMapDistrict(key) ? key : '';
   const category = categoryForListing(current);
   if (!category || !current.location || current.location === 'unspecified') return [];
   const delta = (item, key) => item[key] > 0 && current[key] > 0 ? Math.abs(item[key] / current[key] - 1) : null;
