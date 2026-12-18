@@ -7771,7 +7771,7 @@ body[data-page-type="home"] .page-hero__copy { grid-area:copy; min-width:0; alig
   body[data-page-type="home"] .hero-actions .button { min-height:44px; padding:7px; font-size:12px; line-height:1.25; }
   body[data-page-type="home"] .hero-actions .button--primary { grid-column:1/-1; }
   .district-map__head strong { font-size:19px; }
-  .district-map__filters { flex-wrap:nowrap; overflow-x:auto; scrollbar-width:thin; }
+  .district-map__filters { flex-wrap:wrap; }
   .district-map__filter { flex:none; }
   .district-map__area { min-height:44px; }
   .district-map__office > span { width:24px; height:24px; transform:translate(-10px,11px); }
