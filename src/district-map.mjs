@@ -56,7 +56,7 @@ export function localMapComplexes(ctx) {
     const price = item.facts?.price?.value;
     return {
       slug: item.slug, name: item.name, address: item.address, area: area ? { lat: area.lat, lon: area.lon, precision: area.precision } : null,
-      description: statuses.length ? statuses.join(" · ") : "Сроки и наличие квартир уточняются по корпусам.",
+      description: statuses.length ? statuses.join(" · ") : "Запросите сроки и наличие квартир по корпусам.",
       price: item.facts?.price?.verified === true && Number.isFinite(price) && price > 0 ? rub(price) : "Цена по запросу",
       image: image ? { src: ctx.href(image.srcset?.find(s => s.width >= 650)?.src || image.src), alt: image.alt } : null,
       href: ctx.href("zhk-" + item.slug + ".html"), request: ctx.href("zhk-" + item.slug + ".html#lead-form-section")
