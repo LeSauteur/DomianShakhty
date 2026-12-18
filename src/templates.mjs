@@ -375,6 +375,9 @@ function hero(ctx, page) {
         <div class="architectural-card__meta"><span>объект</span><span>критерии</span><span>сделка</span></div>
         <strong>ШХ · 01</strong>
       </div>`;
+  const secondary = `${entry(ctx, page.pageType === "home" ? "home" : page.path, esc)}
+        ${page.geoLinks ? `<nav class="hero-locations" aria-label="Территории работы">${ctx.locations.map((location) => `<a href="${ctx.href(`locations/${location.slug}.html`)}">${esc(location.name)}</a>`).join("")}</nav>` : page.geo ? `<p class="hero-geo">${esc(page.geo)}</p>` : ""}
+        ${facts ? `<ul class="hero-facts">${facts}</ul>` : ""}`;
   return `<section class="page-hero page-hero--${esc(page.pageType || "standard")}">
     <div class="blueprint-grid" aria-hidden="true"></div>
     <div class="container page-hero__layout">
@@ -387,11 +390,10 @@ function hero(ctx, page) {
           <a class="button button--ghost" href="${ctx.href(page.secondaryCta.href)}">${esc(page.secondaryCta.label)}</a>
           ${page.tertiaryCta ? `<a class="button button--text" href="${ctx.href(page.tertiaryCta.href)}">${esc(page.tertiaryCta.label)}</a>` : ""}
         </div>
-        ${entry(ctx, page.pageType === "home" ? "home" : page.path, esc)}
-        ${page.geoLinks ? `<nav class="hero-locations" aria-label="Территории работы">${ctx.locations.map((location) => `<a href="${ctx.href(`locations/${location.slug}.html`)}">${esc(location.name)}</a>`).join("")}</nav>` : page.geo ? `<p class="hero-geo">${esc(page.geo)}</p>` : ""}
-        ${facts ? `<ul class="hero-facts">${facts}</ul>` : ""}
+        ${page.pageType !== "home" ? secondary : ""}
       </div>
       ${visual}
+      ${page.pageType === "home" ? `<div class="home-hero-secondary">${secondary}</div>` : ""}
     </div>
   </section>`;
 }
