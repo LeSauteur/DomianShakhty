@@ -22,11 +22,13 @@ jobs:
         run: npm ci
       - name: Install Chromium
         run: npx playwright install --with-deps chromium
-      - name: Static tests
-        run: npm test
-      - name: SEO audit
-        run: npm run seo:audit
-      - name: Donor-leak audit
-        run: npm run donor:audit
-      - name: Browser tests
-        run: npm run test:browser
+      - name: Full QA
+        run: npm run qa
+      - name: Map review screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: homepage-map-review
+          path: test-results/**/map-*.png
+          if-no-files-found: ignore
+          retention-days: 7
