@@ -1,0 +1,92 @@
+{
+  "checkedAt": "2026-12-18",
+  "note": "Точки обозначают общественные ориентиры, не координаты продаваемых объектов. Привязка по точному публичному адресу/сведениям агента. Если адрес изменился, правило не применяется.",
+  "extraDistricts": [
+    {
+      "key": "krasina",
+      "name": "Красина",
+      "lat": 47.6824,
+      "lon": 40.2351,
+      "labelSide": "s",
+      "aliases": [
+        "красина"
+      ],
+      "source": "https://rnd.bebeshka.info/shahty/klub-imeni-lb-krasina-423884/"
+    },
+    {
+      "key": "sport",
+      "name": "Дворец Спорта",
+      "lat": 47.705485,
+      "lon": 40.200414,
+      "labelSide": "w",
+      "aliases": [
+        "дворца спорта",
+        "дворец спорта"
+      ],
+      "source": "https://xn--80aabjhkiabkj9b0amel2g.xn--p1ai/post/dvorec-sporta-3483"
+    },
+    {
+      "key": "bus",
+      "name": "Автовокзал",
+      "lat": 47.694922,
+      "lon": 40.205377,
+      "labelSide": "e",
+      "aliases": [
+        "автовокзал",
+        "автовокзала"
+      ],
+      "source": "https://shakhti.spravka-region.ru/avtovokzali/avtovokzal-shahty-47"
+    }
+  ],
+  "overrides": [
+    {
+      "id": "shk-a27-mayakovskogo-54",
+      "address": "Шахты, ул. Маяковского, 54",
+      "district": "center",
+      "source": "Описание агента в публичной карточке: в центре Шахт."
+    },
+    {
+      "id": "shk-l17-tsentralnaya-chast-goroda-naselennyy-punkt-i-adres-utochnyayutsya",
+      "address": "г. Шахты, ул. Трудовая, 68",
+      "district": "center",
+      "source": "Описание агента: центральная часть города."
+    },
+    {
+      "id": "shk-a29-shakhty-ul-ordzhonikidze-72",
+      "address": "Шахты, ул. Орджоникидзе, 72",
+      "district": "center",
+      "source": "Описание агента: тихий центр Шахт."
+    },
+    {
+      "id": "shk-a17-kalinina-31a-2k",
+      "address": "Шахты, ул. Калинина, 31А",
+      "district": "artem",
+      "source": "Спорткомплекс Артёмовец по описанию, соседний подтверждённый адрес Калинина 34А в каталоге."
+    },
+    {
+      "id": "shk-l21-shakhty-ul-chkalova-1",
+      "address": "Шахты, ул. Чкалова, 1",
+      "district": "ayuta",
+      "source": "https://www.t.me/s/admshakhty?after=30686 — улица Чкалова в посёлке Аюта."
+    },
+    {
+      "id": "shk-c02-virgo-hotel-m4",
+      "address": "Ростовская область, Октябрьский район, трасса М4 «Дон», 1003-й км",
+      "district": "other-territories",
+      "source": "Публичный адрес явно указывает Октябрьский район, а не город."
+    }
+  ],
+  "streetHouses": [],
+  "districtBoundaries": [],
+  "newbuildAreas": [
+    {
+      "slug": "aleksandrovskiy-park",
+      "address": "Шахты, ул. Шевченко, 135-А",
+      "lat": 47.704806,
+      "lon": 40.206111,
+      "precision": "area",
+      "source": "https://pamyatdon.ru/ajax/territories/",
+      "addressSource": "https://alexandrovskii-park.ru/"
+    }
+  ]
+}
