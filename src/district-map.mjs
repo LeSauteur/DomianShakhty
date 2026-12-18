@@ -81,19 +81,14 @@ export function renderDistrictMap(ctx) {
     territories:Object.entries(d.territories).map(([key,stats]) => ({key, label:ctx.locations?.find(l=>l.slug===key)?.name || names[key] || key, stats, href:url(d.key)+"&city="+(key==="october-district"?"shakhty":encodeURIComponent(key))})),
     cta:d.count ? (d.kind === "point" ? "Подобрать в этом районе" : "Подобрать недвижимость") : "Оставить запрос"
   }]));
-  const current = data.center;
-  const onPoints = groups.filter(d => d.kind === "point").reduce((n,d) => n+d.count,0);
-  const initialTypes = types.filter(t=>t.key!=="all" && current.byType[t.key].count).map(t=>`${t.label} ${current.byType[t.key].count}`).join(" · ");
-  const pins = groups.filter(d => d.kind === "point").map(d => `<button type="button" class="district-map__pin district-map__pin--${esc(d.labelSide)}" style="${mapPosition(d)}" data-district="${esc(d.key)}" aria-pressed="${d.key === "center"}" aria-label="${esc(d.name)}, ${countLabel(d.count)}"><i aria-hidden="true" data-pin-count>${d.count}</i><span>${esc(d.name)}</span></button>`).join("");
+  const pins = groups.filter(d => d.kind === "point").map(d => `<button type="button" class="district-map__pin district-map__pin--${esc(d.labelSide)}" style="${mapPosition(d)}" data-district="${esc(d.key)}" aria-pressed="false" aria-label="${esc(d.name)}, ${countLabel(d.count)}"><i aria-hidden="true" data-pin-count>${d.count}</i><span>${esc(d.name)}</span></button>`).join("");
   const complexPins = complexes.filter(c => c.area).map(c => `<button type="button" class="district-map__complex-pin" style="${mapPosition(c.area)}" data-map-complex="${esc(c.slug)}" title="${esc(c.name)} · ориентир" aria-label="ЖК ${esc(c.name)}, приблизительное расположение" aria-pressed="false"><i aria-hidden="true">▦</i></button>`).join("");
   const chips = groups.filter(d => d.kind === "point").map(d => `<a class="district-map__chip" href="${esc(url(d.key))}" data-district="${esc(d.key)}">${esc(d.name)} <b data-chip-count>${d.count}</b></a>`).join("");
   const extra = groups.filter(d => d.kind !== "point").map(d => `<a class="district-map__area" href="${esc(url(d.key))}" data-district="${esc(d.key)}">${esc(d.name)} <b data-chip-count>${d.count}</b></a>`).join("");
   const filterLinks = types.map(t => `<a class="district-map__filter" data-map-filter="${t.key}" href="${esc(catalog+(t.key==="all"?"":"?type="+t.key))}" aria-current="${t.key==="all"?"true":"false"}">${esc(t.label)}</a>`).join("");
   const complexLinks = complexes.map(c => `<a class="district-map__complex-link" data-map-complex="${esc(c.slug)}" href="${esc(c.href)}">▦ ${esc(c.name)}</a>`).join("");
   return `<div class="district-map" data-district-map>
-    <div class="district-map__head"><div><strong>Найдите недвижимость на карте</strong><span data-map-total>${countLabel(total)}</span></div><a class="district-map__all" href="${esc(catalog)}" data-map-catalog>Весь каталог →</a></div>
-    <nav class="district-map__filters" aria-label="Тип недвижимости">${filterLinks}<a class="district-map__filter district-map__filter--gold" data-map-filter="newbuilds" href="${ctx.href("novostroyki-shakhty.html")}" aria-current="false">Новостройки</a></nav>
-    <p class="district-map__summary" data-map-summary aria-live="polite">На точках ${onPoints} · вне точек ${total-onPoints}</p>
+    <div class="district-map__head"><strong>Карта</strong><a class="district-map__all" href="${esc(catalog)}" data-map-catalog><span data-map-total aria-live="polite">${countLabel(total)}</span> →</a></div>
     <div class="district-map__canvas" style="aspect-ratio:${config.projection.viewBox[2]}/${config.projection.viewBox[3]}">
       <svg class="district-map__geometry" viewBox="${config.projection.viewBox.join(" ")}" aria-hidden="true">
         <defs><filter id="district-soft" x="-10%" y="-10%" width="120%" height="120%"><feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="var(--ink-deep)" flood-opacity=".08"/></filter><pattern id="district-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="var(--stone)"/></pattern></defs>
@@ -115,12 +110,19 @@ export function renderDistrictMap(ctx) {
       ${pins}${complexPins}
     </div>
 
+    <div class="district-map__pickers" hidden>
+      <select aria-label="Тип недвижимости" data-map-type>${types.map(t=>`<option value="${t.key}">${esc(t.key==="all"?"Все типы":t.label)}</option>`).join("")}<option value="newbuilds">Новостройки</option></select>
+      <select aria-label="Район или населённый пункт" data-map-place></select>
+    </div>
+    <noscript>
+    <nav class="district-map__filters" aria-label="Тип недвижимости">${filterLinks}<a class="district-map__filter district-map__filter--gold" data-map-filter="newbuilds" href="${ctx.href("novostroyki-shakhty.html")}" aria-current="false">Новостройки</a></nav>
     <nav class="district-map__chips" aria-label="Районы на карте">${chips}</nav>
     <nav class="district-map__areas" aria-label="Объекты вне точек карты">${extra}</nav>
-    <div class="district-map__newbuilds"><div>${complexLinks}</div><a href="${ctx.href("newbuilds.html")}" data-map-regional>Новостройки Ростовской области · ${regional} ЖК →</a></div>
-    <div class="district-map__detail" aria-live="polite" aria-atomic="true">
-      <div><span class="district-map__kicker" data-district-kicker>${esc(current.kicker)}</span><h2><span data-district-name>${esc(current.name)}</span><small data-district-count>${current.countLabel}</small></h2><p data-district-text>${esc(current.text)}</p><p data-district-types>${esc(initialTypes)}</p><div data-map-preview hidden></div></div>
-      <div class="district-map__links"><div data-district-links>${current.links.map(l => `<a href="${esc(l.href)}" data-map-catalog>${esc(l.label)} →</a>`).join("")}</div><a class="district-map__cta" href="#request" data-district-cta data-source-cta="hero_district_map">${current.cta}</a></div>
+    <div class="district-map__newbuilds">${complexLinks}</div></noscript>
+    <div class="district-map__newbuilds" data-map-region><a href="${ctx.href("newbuilds.html")}" data-map-regional>Новостройки Ростовской области · ${regional} ЖК →</a></div>
+    <div class="district-map__detail" hidden aria-live="polite" aria-atomic="true">
+      <div><span class="district-map__kicker" data-district-kicker></span><h2><span data-district-name></span><small data-district-count></small></h2><p data-district-text></p><p data-district-types></p><div data-map-preview hidden></div></div>
+      <div class="district-map__links"><div data-district-links></div><a class="district-map__cta" href="#request" data-district-cta data-source-cta="hero_district_map"></a></div>
     </div>
     <script type="application/json" data-district-data>${safeJson(data)}</script>
     <script type="application/json" data-map-meta>${safeJson({ types, totalByType, complexes, regional, catalog })}</script>
