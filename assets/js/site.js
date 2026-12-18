@@ -521,10 +521,11 @@
         var location = String(values.get("requestLocation") || "");
         var budget = String(values.get("requestBudget") || "");
         var typeLabel = typeField.options[typeField.selectedIndex].text;
-        var summary = [type && "Тип: " + typeLabel, location && "Территория: " + location, budget && "Бюджет: " + budget].filter(Boolean).join("; ");
+        var complex = form.dataset.mapComplex && type === "apartment" && location === "Шахты" ? form.dataset.mapComplex : "";
+        var summary = [type && "Тип: " + typeLabel, location && "Территория: " + location, budget && "Бюджет: " + budget, complex && "ЖК: " + complex].filter(Boolean).join("; ");
         var context = {
           page_type: "home", source_cta: form.dataset.sourceCta === "hero_district_map" ? "hero_district_map" : "Подбор под запрос",
-          service: serviceForCategory(type) || "selection", goal: "buy",
+          service: complex ? "apartment-newbuild" : serviceForCategory(type) || "selection", goal: "buy",
           property_type: propertyTypeForCategory(type), territory: location,
           criteria: summary, message: summary ? "Критерии подбора: " + summary + "." : "", captured_at: Date.now()
         };
@@ -535,7 +536,10 @@
           form.elements[name].value = context[name] || "";
         });
       }
-      form.addEventListener("change", updateContext);
+      form.addEventListener("change", function (event) {
+        if ((event.target.name === "requestLocation" && event.target.value !== "Шахты") || (event.target.name === "requestType" && event.target.value !== "apartment")) { delete form.dataset.mapComplex; delete form.dataset.mapComplexSlug; }
+        updateContext();
+      });
       // Prepare criteria before the shared form handler validates and sends this form.
       form.addEventListener("submit", function (event) {
         event.preventDefault();
@@ -1177,7 +1181,7 @@
         find(".district-map__areas").hidden=isNew;
         var pointCount = isNew ? 0 : Object.values(data).filter(function(d){return d.kind==="point";}).reduce(function(n,d){return n+d.byType[activeType].count;},0);
         find("[data-map-summary]").textContent=isNew ? meta.complexes.length+" ЖК в Шахтах · "+meta.regional+" ЖК в регионе" :
-          countLabel(meta.totalByType[activeType])+" · на точках "+pointCount+" · вне точек "+(meta.totalByType[activeType]-pointCount);
+          (activeType==="all"?"":countLabel(meta.totalByType[activeType])+" · ")+"На точках "+pointCount+" · вне точек "+(meta.totalByType[activeType]-pointCount);
         find(".district-map__all").href=filteredHref(meta.catalog);
       }
       function showDistrict(key) {
@@ -1214,7 +1218,7 @@
           var img=document.createElement("img");img.src=c.image.src;img.alt=c.image.alt||c.name;img.width=160;img.height=100;img.loading="lazy";preview.append(img);
         }
         var links=find("[data-district-links]"); links.replaceChildren(link("Смотреть ЖК",c.href,"data-map-project"));
-        var cta=find("[data-district-cta]");cta.textContent="Узнать цены и планировки";cta.href=c.request;cta.setAttribute("data-map-complex-request","");
+        var cta=find("[data-district-cta]");cta.textContent="Узнать цены и планировки";cta.href="#request";cta.setAttribute("data-map-complex-request","");
       }
       function selectFilter(type) {
         activeType=type;
@@ -1245,14 +1249,17 @@
           captured_at:Date.now() };
         writeLeadContext(context); applyLeadContext(context);
         var form=document.querySelector("[data-home-request-builder]");
-        if(form && !c) {
+        if(form) {
           form.dataset.sourceCta="hero_district_map";
+          form.dataset.mapComplex=c?c.name:"";
+          form.dataset.mapComplexSlug=c?c.slug:"";
           var select=form.elements.requestLocation, typeField=form.elements.requestType;
           if(select && districtName && !select.dataset.manual) {
             if(!Array.from(select.options).some(function(o){return o.value===districtName;}))select.add(new Option(districtName,districtName));
             select.value=districtName;
           }
           if(typeField && type && !typeField.dataset.manual) typeField.value=type;
+          if(c && (typeField?.value !== "apartment" || select?.value !== "Шахты")) {delete form.dataset.mapComplex;delete form.dataset.mapComplexSlug;}
           var wishes=form.querySelector("details");if(wishes) wishes.open=true;
         }
         trackMap("lead_open",{object_id:c?.slug||""});
