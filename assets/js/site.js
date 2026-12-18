@@ -1122,7 +1122,7 @@
     queryAll("[data-district-map]").forEach(function (root) {
       var data = JSON.parse(root.querySelector("[data-district-data]").textContent);
       var meta = JSON.parse(root.querySelector("[data-map-meta]").textContent);
-      var activeKey = "center", activeType = "all", activeComplex = "";
+      var activeKey = "", activeType = "all", activeComplex = "";
       var labels = Object.fromEntries(meta.types.map(function (t) { return [t.key,t.label]; }));
       var kindTypes = { apartments:"apartment", houses:"house", lands:"land", commercial:"commercial", parking:"garage-parking", newbuilds:"apartment" };
       var number = new Intl.NumberFormat("ru-RU");
@@ -1130,18 +1130,23 @@
       var trackMap = function (interaction, extra) {
         track("map_click", Object.assign({ page_type:"home", placement:"hero_district_map", interaction:interaction, location:activeKey, object_type:activeType }, extra || {}));
       };
-      function enhance(selector) {
-        queryAll(selector, root).forEach(function (link) {
-          var button = document.createElement("button");
-          button.type = "button";
-          button.className = link.className;
-          Object.assign(button.dataset, link.dataset);
-          button.append.apply(button, Array.from(link.childNodes));
-          link.replaceWith(button);
-        });
-      }
-      enhance(".district-map__chip, .district-map__area, .district-map__filter, .district-map__complex-link");
+      var typePicker=find("[data-map-type]"), place=find("[data-map-place]");
+      var detail=find(".district-map__detail");
+      typePicker.addEventListener("change",function(){
+        selectFilter(typePicker.value);
+        trackMap("type_select");
+      });
+      place.addEventListener("change",function(){
+        if(activeType==="newbuilds") {
+          showComplex(place.value);
+          trackMap("complex_select",{object_id:activeComplex});
+        } else {
+          showDistrict(place.value);
+          trackMap("district_select");
+        }
+      });
       root.dataset.enhanced = "true";
+      find(".district-map__pickers").hidden=false;
       function countLabel(n) {
         var word = n%10===1 && n%100!==11 ? "объект" : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? "объекта" : "объектов";
         return n+" "+word+" в каталоге";
@@ -1163,7 +1168,23 @@
       }
       function updateControls() {
         var isNew = activeType === "newbuilds";
-        queryAll("[data-map-filter]",root).forEach(function (button) { button.setAttribute("aria-pressed", String(button.dataset.mapFilter===activeType)); });
+        typePicker.value=activeType;
+        place.replaceChildren();
+        place.setAttribute("aria-label",isNew?"Жилой комплекс":"Район или населённый пункт");
+        if(isNew) {
+          meta.complexes.forEach(function(c){place.add(new Option(c.name,c.slug));});
+          place.value=activeComplex;
+        } else {
+          place.add(new Option("Все районы",""));
+          Object.entries(data).forEach(function([key,d]){
+            place.add(new Option(d.name+" · "+d.byType[activeType].count,key));
+          });
+          place.value=activeKey;
+        }
+        place.hidden=isNew && !meta.complexes.length;
+        find("[data-map-region]").hidden=!isNew;
+        detail.hidden=!isNew && !activeKey;
+        find("[data-map-total]").textContent=isNew ? "Все новостройки · "+meta.regional+" ЖК" : countLabel(meta.totalByType[activeType]);
         queryAll("[data-district]",root).forEach(function (button) {
           var row = data[button.dataset.district], n = isNew ? 0 : row.byType[activeType].count;
           button.setAttribute("aria-pressed",String(!activeComplex && button.dataset.district===activeKey));
@@ -1175,16 +1196,12 @@
         });
         queryAll("[data-map-complex]",root).forEach(function(button) {
           button.setAttribute("aria-pressed", String(activeComplex === button.dataset.mapComplex));
-          if (button.matches(".district-map__complex-pin")) button.hidden = activeType !== "all" && !isNew;
+          if (button.matches(".district-map__complex-pin")) button.hidden = !isNew;
         });
-        find(".district-map__chips").hidden=isNew;
-        find(".district-map__areas").hidden=isNew;
-        var pointCount = isNew ? 0 : Object.values(data).filter(function(d){return d.kind==="point";}).reduce(function(n,d){return n+d.byType[activeType].count;},0);
-        find("[data-map-summary]").textContent=isNew ? meta.complexes.length+" ЖК в Шахтах · "+meta.regional+" ЖК в регионе" :
-          (activeType==="all"?"":countLabel(meta.totalByType[activeType])+" · ")+"На точках "+pointCount+" · вне точек "+(meta.totalByType[activeType]-pointCount);
         find(".district-map__all").href=isNew ? find("[data-map-regional]").href : filteredHref(meta.catalog);
       }
       function showDistrict(key) {
+        if (!key) {activeKey="";activeComplex="";updateControls();return;}
         if (!data[key]) return;
         activeKey=key; activeComplex="";
         if (activeType==="newbuilds") activeType="all";
@@ -1207,7 +1224,7 @@
       }
       function showComplex(slug) {
         var c=meta.complexes.find(function(item){return item.slug===slug;}); if (!c) return;
-        activeComplex=slug; updateControls();
+        activeType="newbuilds"; activeComplex=slug; updateControls();
         find("[data-district-kicker]").textContent="Жилой комплекс · "+(c.area ? "ориентир на карте" : "Шахты");
         find("[data-district-name]").textContent=c.name;
         find("[data-district-count]").textContent="ЖК";
@@ -1241,7 +1258,7 @@
       }
       function leadFromMap() {
         var c=meta.complexes.find(function(x){return x.slug===activeComplex;});
-        var districtName=c?"Шахты":data[activeKey].kind==="point"?data[activeKey].name:data[activeKey].kind==="city"?"Шахты":"";
+        var districtName=c?"Шахты":!activeKey?"":data[activeKey].kind==="point"?data[activeKey].name:data[activeKey].kind==="city"?"Шахты":"";
         var type=c?"apartment":kindTypes[activeType]||"";
         var context={ page_type:"home", source_cta:"hero_district_map", goal:"buy", service:c?"apartment-newbuild":type||"selection",
           property_type:type, market:c?"primary":"", territory:districtName, 
@@ -1266,10 +1283,8 @@
         track("lead_form_open",{page_type:"home",placement:"hero_district_map",location:activeKey,object_type:activeType,object_id:c?.slug||""});
       }
       root.addEventListener("click",function(event){
-        var filter=event.target.closest("[data-map-filter]");
         var btn=event.target.closest("[data-district]");
         var complex=event.target.closest("[data-map-complex]");
-        if(filter){selectFilter(filter.dataset.mapFilter);trackMap("type_select");return;}
         if(btn){
           if(event.detail>0 && btn.matches(".district-map__pin")){
             var nearest=Infinity;
@@ -1290,10 +1305,10 @@
       if(form) ["requestLocation","requestType"].forEach(function(name){form.elements[name]?.addEventListener("change",function(){this.dataset.manual="true";});});
       function restoreDistrict() {
         var params=new URLSearchParams(location.hash.slice(1)), key=params.get("district");
-        if(params.has("district") || !location.hash) showDistrict(data[key]?key:"center");
+        if(params.has("district") || !location.hash) showDistrict(Object.hasOwn(data,key)?key:"");
       }
       window.addEventListener("hashchange",restoreDistrict);
-      showDistrict("center");restoreDistrict();
+      updateControls();restoreDistrict();
     });
   }
 

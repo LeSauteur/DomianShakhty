@@ -700,7 +700,8 @@ test("mobile hero shows the district map instead of the photograph", async ({ pa
   await page.goto("");
   await expect(page.locator("[data-district-map]")).toBeVisible();
   await expect(page.locator(".page-hero .hero-media")).toHaveCount(0);
-  await expect(page.locator(".district-map__chips")).toBeVisible();
+  await expect(page.locator("[data-map-place]")).toBeVisible();
+  await expect(page.locator(".district-map__chips")).toHaveCount(0);
 });
 
 test("new-build card uses the generated modern house instead of the panel facade", async ({ page }) => {
