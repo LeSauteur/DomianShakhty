@@ -2,7 +2,7 @@ import { priceSummary } from './move.mjs';
 import pricing from "./data/pricing.json" with { type: "json" };
 import pending from './data/office-pending.json' with { type: 'json' };
 import { activeNewbuilds } from './newbuilds.mjs';
-import { QUICK_FILTERS, filterCatalog, newestListings } from './catalog-pump.mjs';
+import { QUICK_FILTERS, filterCatalog, cityInventory, newestListings } from './catalog-pump.mjs';
 import { categoryForListing, SEARCH_CATEGORIES } from './listing-search.mjs';
 const esc = value => String(value ?? '').replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('"', '&quot;');
 const money = value => `${Number(value).toLocaleString('ru-RU')} ₽`;
@@ -23,14 +23,14 @@ export function homeBuyerPaths(ctx) {
 export function homeNewest(ctx, card) {
   const items = newestListings(ctx.listings);
   return `<section class="section home-hot-offers" id="hot-offers" data-home-section="new-objects"><div class="container">
-    <div class="section-heading"><div><h2>Новые объекты</h2><p>Последние поступления в каталог.</p></div><a class="text-link" href="${ctx.href('catalog.html#catalog-results')}">Все объекты ↗</a></div>
+    <div class="section-heading"><div><h2>Новые объекты</h2><p><a class="text-link" href="${ctx.href('apartments.html#offers')}">Квартиры ↗</a> · <a class="text-link" href="${ctx.href('houses.html#offers')}">Дома ↗</a></p></div><a class="text-link" href="${ctx.href('catalog.html#catalog-results')}">Все объекты ↗</a></div>
     <div class="home-hot-offers__grid listing-grid">${items.map(item => card(ctx, item, { compact: true })).join('')}</div>
     <p>Не нашли подходящий вариант? Подберём жильё в Шахтах под ваш бюджет. <a class="text-link" href="#request">Оставить заявку на подбор</a></p>
   </div></section>`;
 }
 export function homeSpecials(ctx, card, complexCard) {
   const recentIds = new Set(newestListings(ctx.listings).map(item => item.id));
-  const available = newestListings(ctx.listings, ctx.listings.length).filter(item => !recentIds.has(item.id));
+  const available = cityInventory(newestListings(ctx.listings, ctx.listings.length).filter(item => !recentIds.has(item.id)));
   const apartmentsInNewbuilds = available.filter(i => i.type === 'apartment-newbuild');
   const complexes = activeNewbuilds(ctx.newbuilds).filter(i => i.sales.status === 'confirmed' && i.cover?.src);
   const newbuilds = [...apartmentsInNewbuilds, ...complexes].slice(0, 3);

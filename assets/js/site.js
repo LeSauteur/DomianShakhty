@@ -1051,6 +1051,11 @@
           card.hidden = !show;
           return show;
         });
+        queryAll(".inventory-divider", root).forEach(function (divider) {
+          var next = divider.nextElementSibling;
+          while (next && next.hidden && next.matches("[data-product-card]")) next = next.nextElementSibling;
+          divider.hidden = !next || !next.matches("[data-product-card]");
+        });
         if (count) count.textContent = String(visible.length);
         if (empty) empty.hidden = visible.length > 0;
         var request = root.querySelector("[data-places]");

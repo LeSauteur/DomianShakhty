@@ -44,6 +44,15 @@ export function filterCatalog(listings, filters = {}) {
     (filters.priceMax == null || (Number.isFinite(item.price) && item.price <= Number(filters.priceMax)))
   );
 }
+export function cityInventory(items) {
+  // Stable sort preserves intake order within each tier.
+  const rank = item => {
+    const group = item.location === 'shakhty' ? 0 : !item.location || item.location === 'unspecified' ? 4 : 2;
+    return group + (item.price > 0 && item.image?.src && item.address?.trim() ? 0 : 1);
+  };
+  return items.slice().sort((a, b) => rank(a) - rank(b));
+}
+
 // Intake appends records. Edits keep their position, including same-day batches.
 export const newestListings = (listings, limit = 6) => listings.filter(isAvailableListing).reverse().slice(0, limit);
 
