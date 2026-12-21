@@ -3,9 +3,9 @@
 
   var config = window.DOMIAN_SITE_CONFIG || {};
   var allowedValues = {
-    utm_source: ["yandex", "google", "telegram", "max", "agent", "office"],
+    utm_source: ["yandex", "google", "telegram", "max", "agent", "office", "2gis", "yandex_maps", "chatgpt", "perplexity"],
     utm_medium: ["cpc", "organic", "social", "referral", "email", "share", "qr", "status"],
-    utm_campaign: ["listing_promo"],
+    utm_campaign: ["listing_promo", "office_profile"],
     utm_content: config.analyticsListingIds || []
   };
   var keys = Object.keys(allowedValues);

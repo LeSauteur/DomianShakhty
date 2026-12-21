@@ -2,15 +2,19 @@
   "use strict";
 
   var config = window.DOMIAN_SITE_CONFIG || {};
-  var allowedAnalyticsKeys = ["page_type", "object_type", "object_id", "location", "source_section", "interaction", "filter_name", "office_id", "placement", "event_type", "format", "contact_role", "form_type", "contact_method"];
+  var allowedAnalyticsKeys = ["page_type", "object_type", "object_id", "location", "source_section", "interaction", "filter_name", "office_id", "placement", "event_type", "format", "contact_role", "form_type", "contact_method", "lead_goal", "source_cta"];
   var attribution = window.domianAttribution;
   // Only known public values are safe to expose to third-party scripts.
   var safeUrlValues = {
+    owner: ["apartment", "house"],
+    rooms: ["0", "1", "2", "3plus"],
+    quick: ["budget", "renovated", "gas", "individual", "developer", "brick", "izhs", "center"],
+    scenario: ["first", "ready", "family", "own-land"],
     type: ["all", "apartments", "houses", "lands", "commercial", "parking"],
     district: ["center", "sotsgorod", "hbk", "olymp", "mash", "artem", "frunze", "gb", "yuzh", "danil", "kireev", "kamen", "ayuta", "mayskiy", "krasina", "sport", "bus", "atyukhta", "dolina", "mashzavod", "other-shakhty", "other-territories", "unknown-geography"],
     city: ["shakhty","ayutinskiy","kamenolomni","razdorskaya","internatsionalny","novoshakhtinsk","melikhovskaya","unspecified","atyukhta"]
   };
-  var safeHashes = ["", "#move", "#request", "#lead-form-section", "#hot-offers", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
+  var safeHashes = ["", "#move", "#request", "#lead-form-section", "#hot-offers", "#offers", "#catalog-results", "#contacts", "#team", "#local-newbuilds", "#catalog-alert", "#built-examples", "#center-apartments", "#mortgage-calculator", "#service-prices", "#construction-projects", "#guide-list", "#location-search", "#locations", "#main-content", "#newbuild-catalog", "#offer", "#team-life", "#team-members"];
   var allowedEvents = [
     "move_open", "move_result", "move_request",
     "catalog_filter_use", "property_card_open", "construction_interest", "project_open",
@@ -64,6 +68,11 @@
       var referrer = new URL(document.referrer);
       if (!safeAnalyticsUrl(referrer)) return false;
       if (referrer.origin === window.location.origin) return (config.analyticsPaths || []).indexOf(referrer.pathname) !== -1;
+      if (referrer.protocol !== "https:" || referrer.port) return false;
+      var host = referrer.hostname;
+      if (["ya.ru", "www.ya.ru"].includes(host)) return ["/", "/search", "/yandsearch"].includes(referrer.pathname);
+      if (["yandex.ru", "www.yandex.ru", "yandex.com"].includes(host) && ["/maps", "/maps/"].includes(referrer.pathname)) return true;
+      if (["2gis.ru", "www.2gis.ru", "chatgpt.com", "chat.openai.com", "perplexity.ai", "www.perplexity.ai"].includes(host)) return referrer.pathname === "/";
       var hosts = ["google.com", "www.google.com", "google.ru", "www.google.ru", "yandex.ru", "www.yandex.ru", "yandex.com", "www.yandex.com", "t.me", "max.ru"];
       return hosts.indexOf(referrer.hostname) !== -1 && ["/", "/search", "/yandsearch", "/url", "/results"].indexOf(referrer.pathname) !== -1;
     }
@@ -82,6 +91,8 @@
     allowedAnalyticsKeys.forEach(function (key) {
       if (!params || params[key] == null || params[key] === "") return;
       var value = String(params[key]).trim();
+      if (key === "lead_goal" && !["buy", "sell", "valuation", "consultation"].includes(value)) return;
+      if (key === "source_cta" && !["map", "viewing", "similar", "selection", "catalog", "seller", "estimate", "move", "form"].includes(value)) return;
       if (/@|\+?\d[\d\s().-]{8,}/u.test(value)) return;
       safe[key] = value.replace(/[^a-zа-яё0-9_-]+/giu, "_").slice(0, 64);
     });
@@ -1088,7 +1099,10 @@
         function save() {
           var url = new URL(window.location.href);
           ["type", "quick", "district", "scenario", "priceMax", "query", "city", "rooms"].forEach(function (key) {
-            if (field(key)) url.searchParams.set(key, field(key)); else url.searchParams.delete(key);
+            // Never put free search text in browser history or expose it to loaded tags.
+            var value = field(key);
+            if (value && (key === "priceMax" ? /^[1-9]\d{0,7}$/.test(value) : safeUrlValue(key, value))) url.searchParams.set(key, value);
+            else url.searchParams.delete(key);
           });
           window.history.replaceState(null, "", url.pathname + url.search + url.hash);
         }

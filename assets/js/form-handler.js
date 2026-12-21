@@ -30,6 +30,11 @@
   function formContext(form, interaction) {
     var type = form.hasAttribute("data-viewing-form") ? "viewing" : form.hasAttribute("data-catalog-alert") ? "catalog_alert" : form.hasAttribute("data-home-request-builder") ? "home_selection" : "lead";
     var values = { page_type: document.body.dataset.pageType || "", form_type: type };
+    var source = form.dataset.sourceCta;
+    values.lead_goal = form.elements.goal?.value || (type === "viewing" || type === "home_selection" ? "buy" : "");
+    values.source_cta = source === "hero_district_map" ? "map" : source === "listing_similar" ? "similar" :
+      source === "move" ? "move" : type === "home_selection" ? "selection" : type === "catalog_alert" ? "catalog" :
+      type === "viewing" ? "viewing" : values.lead_goal === "sell" ? "seller" : values.lead_goal === "valuation" ? "estimate" : "form";
     if (interaction) values.interaction = interaction;
     if (form.dataset.sourceCta === "hero_district_map") {
       values.placement = "hero_district_map";
