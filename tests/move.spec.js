@@ -73,7 +73,9 @@ test('move: card to calculation to one editable seller request, failed delivery 
   await expect(msg).toHaveValue(comment);
   await page.locator('.hero-actions a[href="#lead-form-section"]').first().click();
   await expect(msg).toHaveValue('Звонить вечером.');
-  await expect(form.locator('[name=goal]')).toHaveValue('valuation');
+  await expect(form.locator('[name=goal]')).toHaveValue('sell');
+  await expect(form.locator('[name=service]')).toHaveValue('sell');
+  await expect(form.locator('[type=submit]')).toHaveText('Обсудить продажу');
   await expect(page.locator('#move-debt')).toHaveValue('123456');
   await expect(form.locator('[type=submit]')).toBeEnabled();
 });
@@ -99,13 +101,15 @@ test('seller situation is opt-in and survives rejected submission', async ({page
   const form = page.locator('form[data-lead-form]');
   const check = page.locator('.seller-case input').nth(1);
   await check.check();
-  await page.locator('[data-seller-action]').last().click();
+  await page.getByRole('link', {name:'Обсудить мою ситуацию', exact:true}).click();
   await form.locator('[name=phone]').fill('89991234567');
   await form.locator('[name=privacy_consent]').check();
   await form.locator('[type=submit]').click();
   await expect(form.locator('[data-form-status]')).toContainText('не подтвердил');
   await expect(check).toBeChecked();
   await check.uncheck();
+  if (!(await form.locator('[name=goal]').isVisible())) await form.locator('.wishes summary').click();
+  await form.locator('[name=goal]').selectOption('valuation');
   await page.locator('.hero-actions a[href="#lead-form-section"]').first().click();
   await form.locator('[type=submit]').click();
   await expect.poll(()=>values).toEqual([['sell','Недвижимость получена в наследство'],['valuation',null]]);
