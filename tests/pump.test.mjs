@@ -24,7 +24,11 @@ test('newest objects use intake order, exclude unavailable/unverified listings a
   const source = [{ id: 'b', verified: true, status: 'available', updatedAt: '2026-01-01' }, { id: 'c', verified: true, status: 'sold', updatedAt: '2026-12-31' }, { id: 'a', verified: true, status: 'available', updatedAt: '2026-02-01' }, { id: 'd', verified: false, status: 'available', updatedAt: '2026-12-31' }];
   assert.deepEqual(newestListings(source).map(i => i.id), ['a', 'b']);
   const section = home().match(/data-home-section="new-objects"[\s\S]*?<\/section>/u)[0];
-  assert.deepEqual([...section.matchAll(/class="listing-card__media" href="\/listings\/([^"/]+)\.html"/gu)].map(m => m[1]), newestListings(listings).map(i => i.id));
+  const ids = [...section.matchAll(/class="listing-card__media" href="\/listings\/([^"/]+)\.html"/gu)].map(m => m[1]);
+  const recent = newestListings(listings);
+  assert.deepEqual([...ids].sort(), recent.map(item => item.id).sort());
+  const local = recent.filter(item => item.location === 'shakhty' && item.price > 0 && item.image?.src && item.address?.trim());
+  assert.deepEqual(ids.slice(0, local.length), local.map(item => item.id));
   const specials = home().match(/data-home-section="specials"[\s\S]*?<\/section>/u)[0];
   for (const item of newestListings(listings)) assert.ok(!specials.includes(`/listings/${item.id}.html`), item.id);
 });

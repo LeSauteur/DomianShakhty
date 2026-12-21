@@ -399,7 +399,7 @@ function hero(ctx, page) {
         <h1>${esc(page.h1)}</h1>
         <p class="hero-lead">${esc(page.lead)}${page.inventoryLink || ""}</p>
         <div class="hero-actions">
-          <a class="button button--primary" href="${ctx.href(page.primaryCta.href)}"${page.primaryCta.event ? ` data-analytics="${esc(page.primaryCta.event)}"` : ""}>${esc(page.primaryCta.label)}</a>
+          <a class="button button--primary" href="${ctx.href(page.primaryCta.href)}"${page.slug === "sell" ? " data-seller-action" : ""}${page.primaryCta.event ? ` data-analytics="${esc(page.primaryCta.event)}"` : ""}>${esc(page.primaryCta.label)}</a>
           <a class="button button--ghost" href="${ctx.href(page.secondaryCta.href)}">${esc(page.secondaryCta.label)}</a>
           ${page.tertiaryCta ? `<a class="button button--text" href="${ctx.href(page.tertiaryCta.href)}">${esc(page.tertiaryCta.label)}</a>` : ""}
         </div>
@@ -861,10 +861,10 @@ function mobileContacts(ctx, page) {
   const phone = listing ? phoneControl(ctx, listing, listingAgent(ctx, listing), "mobile_bar").replace("Показать телефон", "Позвонить")
     : `<a href="${esc(page.person?.phoneHref || ctx.site.phoneHref)}" data-analytics="phone_click">Позвонить</a>`;
   const seller = ["sell.html","valuation.html"].includes(page.path) || page.form?.goal === "valuation";
-  const label = listing ? "Просмотр" : seller ? "Оценка" : page.path.startsWith("newbuilds") ? "Цены ЖК" : "Подбор";
+  const label = listing ? "Просмотр" : page.path === "sell.html" ? "Продать" : seller ? "Оценка" : page.path.startsWith("newbuilds") ? "Цены ЖК" : "Подбор";
   const channels = socialLinks(ctx, "bar-channels");
   return `<nav class="mobile-contacts" aria-label="Быстрая связь" hidden>
-    <a class="bar-action" href="${page.pageType === "home" ? "#request" : "#lead-form-section"}" data-lead-label="${esc(page.primaryCta?.label || label)}">${label}</a>
+    <a class="bar-action"${page.path === "sell.html" ? " data-seller-action" : ""} href="${page.pageType === "home" ? "#request" : "#lead-form-section"}" data-lead-label="${esc(page.primaryCta?.label || label)}">${label}</a>
     ${phone}${channels ? `<details class="bar-messengers"><summary>Написать</summary>${channels}</details>` : ""}
   </nav>`;
 }
@@ -913,7 +913,7 @@ export function renderCommercialPage(ctx, page) {
   const seller = page.slug === "sell";
   const valuation = page.slug === "valuation";
   page = { ...page };
-  if (seller) page.factLinks = [["Продать квартиру", "sell.html?owner=apartment#lead-form-section"], ["Продать дом", "sell.html?owner=house#lead-form-section"]];
+  if (seller) page.factLinks = [["Продать квартиру", "sell.html?owner=apartment#lead-form-section"], ["Продать дом", "sell.html?owner=house#lead-form-section"], ["Оценить недвижимость", "valuation.html"]];
   if (["houses", "apartments"].includes(page.slug)) {
     const flat = page.slug === "apartments";
     page.secondaryCta = { ...page.secondaryCta, href: flat ? "sell.html?owner=apartment#lead-form-section" : "sell.html?owner=house#lead-form-section" };
@@ -947,11 +947,13 @@ export function renderCommercialPage(ctx, page) {
     page.primaryCta = { label: form.sourceCta, href: "#lead-form-section" };
   } else if (seller || valuation) {
     if (seller) Object.assign(page, {
-      primaryCta: { label: "Получить предварительную оценку", href: "#lead-form-section" },
+      primaryCta: { label: "Обсудить продажу", href: "#lead-form-section" },
       secondaryCta: { label: "Рассчитать доплату за новое жильё", href: "#move" }
     });
-    Object.assign(form, { type: "valuation", goal: "valuation", sourceCta: page.primaryCta.label,
-      title: "Оценить мою недвижимость", text: seller ? "Оставьте телефон. Для первого разговора достаточно знать район, тип объекта и его состояние. Точный адрес и документы пока не нужны" : "Оставьте телефон. Агент объяснит, с какими предложениями сравнить объект и что повлияет на стартовую цену." });
+    const intent = seller ? "sell" : "valuation";
+    Object.assign(form, { type: intent, goal: intent, sourceCta: page.primaryCta.label,
+      submit: seller ? "Обсудить продажу" : "Запросить оценку",
+      title: seller ? "Обсудить продажу" : "Оценить мою недвижимость", text: seller ? "Оставьте телефон. Для первого разговора достаточно знать район, тип объекта и его состояние. Точный адрес и документы пока не нужны" : "Оставьте телефон. Агент объяснит, с какими предложениями сравнить объект и что повлияет на стартовую цену." });
   } else if (["service", "cadastre", "mortgage"].includes(form.type)) {
     const key = page.primaryCta.href === "#lead-form-section" ? "primaryCta" : "secondaryCta";
     page[key] = { label: "Обсудить с агентом", href: "#lead-form-section" };

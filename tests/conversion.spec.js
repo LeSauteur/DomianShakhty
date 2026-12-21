@@ -445,14 +445,14 @@ for (const width of [390, 1440]) for (const [path, selector] of [
 
 test('only public referral routes and categorical form attributes reach counters', async ({page}) => {
   await setup(page, "accepted", true);
-  for (const host of ['ya.ru','yandex.ru/maps/','2gis.ru','chatgpt.com','www.perplexity.ai','t.me','max.ru']) {
-    await page.goto('/apartments.html?rooms=1&utm_source=2gis&utm_campaign=office_profile', {referer:'https://'+host});
+  for (const host of ['ya.ru','yandex.ru/maps/','yandex.ru/maps/org/6252687869/','yandex.ru/maps/org/domian/6252687869/','2gis.ru/shakhty/firm/70000001105836319','2gis.ru','chatgpt.com','www.perplexity.ai','t.me','max.ru']) {
+    await page.goto('/apartments.html?rooms=1&priceMax=4000000&priceMin=900000&utm_source=2gis&utm_campaign=office_profile', {referer:'https://'+host});
     expect(await page.evaluate(()=>window.ymCalls.filter(x=>x[1]==='hit').length)).toBe(1);
     expect(await page.evaluate(()=>window.dataLayer.filter(x=>x[1]==='page_view').length)).toBe(1);
   }
   await page.evaluate(()=>window.domianTrack('lead_form_start',{source_cta:'privateName',lead_goal:'privateName'}));
   expect(await page.evaluate(()=>JSON.stringify([window.ymCalls,window.dataLayer]))).not.toContain('privateName');
-  for(const path of ['ya.ru/search?text=private','2gis.ru/private','chatgpt.com/c/private','ya.ru.example.org']){
+  for(const path of ['ya.ru/search?text=private','2gis.ru/private','2gis.ru/shakhty/firm/123/private','yandex.ru/maps/org/123/?text=private','chatgpt.com/c/private','ya.ru.example.org']){
     await page.goto('/', {referer:'https://'+path});
     expect(await page.evaluate(()=>[window.ymCalls,window.dataLayer || []])).toEqual([[],[]]);
   }

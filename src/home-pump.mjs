@@ -20,8 +20,13 @@ export function homeBuyerPaths(ctx) {
   ];
   return section('buyer-paths', 'С какой задачей вы пришли?', `<div class="pump-paths">${paths.map(([title, text, href], i) => `<a href="${ctx.href(href)}"><span class="eyebrow">0${i + 1}</span><h3>${title}</h3><p>${text}</p><strong>Выбрать направление ↗</strong></a>`).join('')}</div>${priceSummary(ctx)}`);
 }
+function recentOffers(ctx) {
+  // Keep the six latest arrivals, prioritising complete local offers within them.
+  return cityInventory(newestListings(ctx.listings));
+}
+
 export function homeNewest(ctx, card) {
-  const items = newestListings(ctx.listings);
+  const items = recentOffers(ctx);
   return `<section class="section home-hot-offers" id="hot-offers" data-home-section="new-objects"><div class="container">
     <div class="section-heading"><div><h2>Новые объекты</h2><p><a class="text-link" href="${ctx.href('apartments.html#offers')}">Квартиры ↗</a> · <a class="text-link" href="${ctx.href('houses.html#offers')}">Дома ↗</a></p></div><a class="text-link" href="${ctx.href('catalog.html#catalog-results')}">Все объекты ↗</a></div>
     <div class="home-hot-offers__grid listing-grid">${items.map(item => card(ctx, item, { compact: true })).join('')}</div>
@@ -29,7 +34,7 @@ export function homeNewest(ctx, card) {
   </div></section>`;
 }
 export function homeSpecials(ctx, card, complexCard) {
-  const recentIds = new Set(newestListings(ctx.listings).map(item => item.id));
+  const recentIds = new Set(recentOffers(ctx).map(item => item.id));
   const available = cityInventory(newestListings(ctx.listings, ctx.listings.length).filter(item => !recentIds.has(item.id)));
   const apartmentsInNewbuilds = available.filter(i => i.type === 'apartment-newbuild');
   const complexes = activeNewbuilds(ctx.newbuilds).filter(i => i.sales.status === 'confirmed' && i.cover?.src);

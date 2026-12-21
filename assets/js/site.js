@@ -51,6 +51,7 @@
   }
 
   function safeUrlValue(key, value) {
+    if (key === "priceMax" || key === "priceMin") return /^[1-9]\d{0,7}$/.test(value);
     return attribution.allows(key, value) ||
       (Object.prototype.hasOwnProperty.call(safeUrlValues, key) && safeUrlValues[key].indexOf(value) !== -1);
   }
@@ -70,6 +71,13 @@
       if (referrer.origin === window.location.origin) return (config.analyticsPaths || []).indexOf(referrer.pathname) !== -1;
       if (referrer.protocol !== "https:" || referrer.port) return false;
       var host = referrer.hostname;
+      // Only public organisation pages. Never allow arbitrary chat or search paths.
+      if (!referrer.search && !referrer.hash) {
+        if (["yandex.ru", "www.yandex.ru", "yandex.com"].includes(host) &&
+            /^\/maps\/org\/(?:[a-z][a-z0-9_-]{0,99}\/)?[0-9]{1,20}\/?$/.test(referrer.pathname)) return true;
+        if (["2gis.ru", "www.2gis.ru"].includes(host) &&
+            /^\/shakhty\/firm\/[0-9]{1,20}\/?$/.test(referrer.pathname)) return true;
+      }
       if (["ya.ru", "www.ya.ru"].includes(host)) return ["/", "/search", "/yandsearch"].includes(referrer.pathname);
       if (["yandex.ru", "www.yandex.ru", "yandex.com"].includes(host) && ["/maps", "/maps/"].includes(referrer.pathname)) return true;
       if (["2gis.ru", "www.2gis.ru", "chatgpt.com", "chat.openai.com", "perplexity.ai", "www.perplexity.ai"].includes(host)) return referrer.pathname === "/";
@@ -103,6 +111,7 @@
     if (!document.referrer) return "";
     try {
       var referrer = new URL(document.referrer);
+      if (referrer.pathname.startsWith("/maps/org/") || referrer.pathname.startsWith("/shakhty/firm/")) return referrer.origin + "/";
       return referrer.origin + referrer.pathname;
     } catch (_error) { return ""; }
   }
@@ -1128,7 +1137,7 @@
           ["type", "quick", "district", "scenario", "priceMax", "query", "city", "rooms"].forEach(function (key) {
             // Never put free search text in browser history or expose it to loaded tags.
             var value = field(key);
-            if (value && (key === "priceMax" ? /^[1-9]\d{0,7}$/.test(value) : safeUrlValue(key, value))) url.searchParams.set(key, value);
+            if (value && safeUrlValue(key, value)) url.searchParams.set(key, value);
             else url.searchParams.delete(key);
           });
           window.history.replaceState(null, "", url.pathname + url.search + url.hash);
