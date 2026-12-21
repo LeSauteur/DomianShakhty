@@ -197,6 +197,16 @@
     }
     track("lead_form_submit_attempt", formContext(form));
     var payload = buildPayload(form, state.fields);
+    // Retry the same submission with the same reference. Keep fields in memory only.
+    var snapshot = JSON.stringify(Array.from(payload.entries()));
+    if (state.snapshot !== snapshot) {
+      state.snapshot = snapshot;
+      state.code = "SH-" + Array.from(crypto.getRandomValues(new Uint8Array(6)), function (n) {
+        return n.toString(16).padStart(2, "0");
+      }).join("").toUpperCase();
+    }
+    var reference = " Код обращения " + state.code;
+    payload.set("request_code", state.code);
     var controller = new AbortController();
     var didTimeout = false;
     var timer = window.setTimeout(function () { didTimeout = true; controller.abort(); }, timeoutMs);
@@ -215,9 +225,10 @@
         track("lead_form_success", formContext(form));
         try {
           window.sessionStorage.removeItem("domian_lead_context");
+          window.sessionStorage.setItem("domian_request_code", state.code);
           window.sessionStorage.setItem("domian_form_success", String(Date.now()));
         } catch (_error) {
-          status(form, "Сервис принял заявку. Если вопрос срочный, позвоните в офис", "success");
+          status(form, "Сервис принял заявку. Если вопрос срочный, позвоните в офис." + reference, "success");
           form.querySelector("[data-lead-fallback]").hidden = false;
           return;
         }
@@ -225,7 +236,7 @@
       })
       .catch(function (reason) {
         var category = didTimeout || reason.name === "AbortError" ? "timeout" : (reason.message === "rejected" ? "rejected" : "network");
-        status(form, providerError(category), "error");
+        status(form, providerError(category) + reference, "error");
         form.querySelector("[data-lead-fallback]").hidden = false;
         track("lead_form_error", formContext(form, category));
       })

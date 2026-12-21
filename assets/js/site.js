@@ -31,7 +31,7 @@
   function analyticsEnvironmentBlocked() {
     var host = (window.location.hostname || "").toLowerCase();
     var qa = new URLSearchParams(window.location.search || "").get("qa") === "1";
-    return !attribution || (!config.ga4Id && !config.metrikaId) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
+    return !!document.querySelector("[data-thanks-title]") || !attribution || (!config.ga4Id && !config.metrikaId) || (!config.analyticsTestMode && (host === "localhost" || host === "::1" || /^127(?:\.\d+){3}$/u.test(host))) || qa;
   }
 
   function analyticsDisabled() {
@@ -185,11 +185,20 @@
     var message = document.querySelector("[data-thanks-message]");
     if (!title || !message) return;
     var sentAt = 0;
+    var code = "";
+    // The confirmation page must not load third-party tags with the reference visible.
     try {
       sentAt = Number(window.sessionStorage.getItem("domian_form_success") || 0);
       window.sessionStorage.removeItem("domian_form_success");
+      code = window.sessionStorage.getItem("domian_request_code") || "";
+      window.sessionStorage.removeItem("domian_request_code");
     } catch (_error) { /* optional */ }
     if (!sentAt || Date.now() - sentAt > 5 * 60 * 1000) return;
+    if (/^SH-[A-F0-9]{12}$/.test(code)) {
+      var receipt = document.createElement("p");
+      receipt.textContent = "Код обращения " + code;
+      message.after(receipt);
+    }
     title.textContent = "Спасибо за обращение";
     message.textContent = "Сервис принял заявку. Если вопрос срочный, позвоните в офис";
     document.title = "Спасибо за обращение — Домиан Шахты";

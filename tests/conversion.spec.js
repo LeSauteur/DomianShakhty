@@ -157,11 +157,15 @@ test('phone normalization preserves international country codes and rejects malf
   await expect(status).toContainText('не подтвердил');
   await expect(phone).toHaveValue('+4412345678');
   expect(requests).toBe(1);
+  const reference = (await status.innerText()).match(/SH-[A-F0-9]{12}/)[0];
+  const retry = page.waitForRequest('https://api.web3forms.com/submit');
   await submit.click();
+  expect((await retry).postDataBuffer().toString()).toContain(reference);
   await expect(page).toHaveURL(/thanks\.html$/u);
   await expect(page.locator('[data-thanks-message]')).toHaveText('Сервис принял заявку. Если вопрос срочный, позвоните в офис');
   await expect(page.getByRole('link', { name: 'Контакты офиса' })).toBeVisible();
   expect(requests).toBe(2);
+  await expect(page.getByText('Код обращения ' + reference)).toBeVisible();
 });
 
 test('validation, rejection and pending submit produce safe events once in both transports', async ({ page }) => {
@@ -215,6 +219,8 @@ test('confirmed provider success is sent once to both transports before redirect
   expect(calls[0]).toMatchObject(['event','lead_form_success',{form_type:'viewing'}]);
   expect(calls[1]).toMatchObject([12345678,'reachGoal','lead_form_success',{form_type:'viewing'}]);
   expect(JSON.stringify(calls)).not.toContain('79181234567');
+  expect(JSON.stringify(calls)).not.toMatch(/SH-[A-F0-9]{12}/);
+  await expect(page.getByText(/Код обращения SH-[A-F0-9]{12}/)).toBeVisible();
 });
 
 test('timeout preserves input and reports uncertain delivery without success', async ({ page }) => {
