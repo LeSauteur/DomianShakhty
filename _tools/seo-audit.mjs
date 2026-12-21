@@ -107,12 +107,24 @@ for (const file of htmlFiles) {
   if (!title || text(title).length < 20 || text(title).length > 90) failures.push(`${relative}: title length is outside 20–90`);
   if (!description || text(description).length < 70 || text(description).length > 220) failures.push(`${relative}: description length is outside 70–220`);
   if (!jsonLd.length) failures.push(`${relative}: JSON-LD is missing`);
+  const record = inventoryByPath.get(relative);
   for (const block of jsonLd) {
-    try { JSON.parse(block[1]); } catch { failures.push(`${relative}: invalid JSON-LD`); }
+    try {
+      JSON.parse(block[1], (key, node) => {
+        if (record && node?.["@type"] === "Offer") {
+          const shown = html.match(/class="listing-detail__price">([^<]+)</u)?.[1];
+          const agrees = Number.isFinite(record.price)
+            ? node.priceCurrency === "RUB" && node.price === record.price && shown?.replace(/\s/gu, "") === record.price + "₽"
+            : !("price" in node || "priceCurrency" in node) && shown === "Цена по запросу";
+          if (!agrees)
+            failures.push(relative + ": visible price, source and Offer must agree");
+        }
+        return node;
+      });
+    } catch { failures.push(`${relative}: invalid JSON-LD`); }
   }
 
-  const listing = inventoryByPath.get(relative);
-  if (listing && (!listing.verifiedAt || !listing.verifiedBy) && /"@type":"Offer"/u.test(html)) failures.push(relative + ': unconfirmed Offer');
+  if (record && (!record.verifiedAt || !record.verifiedBy) && /"@type":"Offer"/u.test(html)) failures.push(relative + ': unconfirmed Offer');
   if (builtPaths.has(relative) && /"@type":"(?:Product|Offer)"/u.test(html)) failures.push(relative + ': portfolio example treated as an offer');
   if (/"@type":"(?:AggregateRating|Review)"|"aggregateRating"/u.test(html)) failures.push(relative + ': third-party review schema');
   const technical = technicalPages.includes(relative) || relative.startsWith("promo/");

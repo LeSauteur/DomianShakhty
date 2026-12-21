@@ -1,17 +1,17 @@
 import { test, expect } from '@playwright/test';
 
-async function setup(page, consent = 'accepted') {
+async function setup(page, consent = 'accepted', nativeQueue = false) {
   const config = { basePath:'', analyticsTestMode:true, ga4Id:'G-TEST123456', metrikaId:12345678, analyticsPaths:['/','/index.html','/apartments.html'], analyticsListingIds:['shk-a01-studio-olymp'], web3formsAccessKey:'test-only-placeholder', endpoint:'https://api.web3forms.com/submit', redirectUrl:'/thanks.html' };
   await page.route('**/assets/js/site-config.js*', route => route.fulfill({ contentType:'text/javascript', body:`window.DOMIAN_SITE_CONFIG=${JSON.stringify(config)}` }));
   await page.route('https://www.googletagmanager.com/**', route => route.fulfill({ contentType:'text/javascript', body:'' }));
   await page.route('https://mc.yandex.ru/**', route => route.fulfill({ contentType:'text/javascript', body:'' }));
-  await page.addInitScript(choice => {
+  await page.addInitScript(({choice,nativeQueue}) => {
     if (choice) localStorage.setItem('domian_analytics_consent', choice);
     window.gaCalls = []; window.ymCalls = [];
-    window.gtag = (...args) => { window.gaCalls.push(args); if (args[1] === 'lead_form_success') sessionStorage.setItem('test_ga_success', JSON.stringify(args)); };
+    if (!nativeQueue) window.gtag = (...args) => { window.gaCalls.push(args); if (args[1] === 'lead_form_success') sessionStorage.setItem('test_ga_success', JSON.stringify(args)); };
     window.ym = (...args) => { window.ymCalls.push(args); if (args[2] === 'lead_form_success') sessionStorage.setItem('test_ym_success', JSON.stringify(args)); };
     document.addEventListener('click', event => { if (event.target.closest('a[href^="tel:"],a[href^="mailto:"],a[target="_blank"]')) event.preventDefault(); }, true);
-  }, consent);
+  }, {choice:consent,nativeQueue});
 }
 
 for (const mode of ['JavaScript off', 'form handler blocked']) test.describe(mode, () => {
@@ -157,11 +157,15 @@ test('phone normalization preserves international country codes and rejects malf
   await expect(status).toContainText('не подтвердил');
   await expect(phone).toHaveValue('+4412345678');
   expect(requests).toBe(1);
+  const reference = (await status.innerText()).match(/SH-[A-F0-9]{12}/)[0];
+  const retry = page.waitForRequest('https://api.web3forms.com/submit');
   await submit.click();
+  expect((await retry).postDataBuffer().toString()).toContain(reference);
   await expect(page).toHaveURL(/thanks\.html$/u);
   await expect(page.locator('[data-thanks-message]')).toHaveText('Сервис принял заявку. Если вопрос срочный, позвоните в офис');
   await expect(page.getByRole('link', { name: 'Контакты офиса' })).toBeVisible();
   expect(requests).toBe(2);
+  await expect(page.getByText('Код обращения ' + reference)).toBeVisible();
 });
 
 test('validation, rejection and pending submit produce safe events once in both transports', async ({ page }) => {
@@ -215,6 +219,8 @@ test('confirmed provider success is sent once to both transports before redirect
   expect(calls[0]).toMatchObject(['event','lead_form_success',{form_type:'viewing'}]);
   expect(calls[1]).toMatchObject([12345678,'reachGoal','lead_form_success',{form_type:'viewing'}]);
   expect(JSON.stringify(calls)).not.toContain('79181234567');
+  expect(JSON.stringify(calls)).not.toMatch(/SH-[A-F0-9]{12}/);
+  await expect(page.getByText(/Код обращения SH-[A-F0-9]{12}/)).toBeVisible();
 });
 
 test('timeout preserves input and reports uncertain delivery without success', async ({ page }) => {
@@ -435,4 +441,19 @@ for (const width of [390, 1440]) for (const [path, selector] of [
   await form.locator('button[type=submit]').click();
   await expect(page).toHaveURL(/thanks\.html$/u);
   expect(requests).toBe(2);
+});
+
+test('only public referral routes and categorical form attributes reach counters', async ({page}) => {
+  await setup(page, "accepted", true);
+  for (const host of ['ya.ru','yandex.ru/maps/','2gis.ru','chatgpt.com','www.perplexity.ai','t.me','max.ru']) {
+    await page.goto('/apartments.html?rooms=1&utm_source=2gis&utm_campaign=office_profile', {referer:'https://'+host});
+    expect(await page.evaluate(()=>window.ymCalls.filter(x=>x[1]==='hit').length)).toBe(1);
+    expect(await page.evaluate(()=>window.dataLayer.filter(x=>x[1]==='page_view').length)).toBe(1);
+  }
+  await page.evaluate(()=>window.domianTrack('lead_form_start',{source_cta:'privateName',lead_goal:'privateName'}));
+  expect(await page.evaluate(()=>JSON.stringify([window.ymCalls,window.dataLayer]))).not.toContain('privateName');
+  for(const path of ['ya.ru/search?text=private','2gis.ru/private','chatgpt.com/c/private','ya.ru.example.org']){
+    await page.goto('/', {referer:'https://'+path});
+    expect(await page.evaluate(()=>[window.ymCalls,window.dataLayer || []])).toEqual([[],[]]);
+  }
 });
