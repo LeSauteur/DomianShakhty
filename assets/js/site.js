@@ -410,6 +410,19 @@
       }
       queryAll('a[href="#lead-form-section"]').forEach(link => link.addEventListener("click", () =>
         sellerAction(link.hasAttribute("data-seller-action"), link.dataset.leadLabel || link.textContent.trim())));
+      var owner = new URLSearchParams(location.search).get("owner");
+      if (["apartment", "house"].includes(owner)) {
+        const property = form.elements.property_type;
+        property.value = owner;
+        property.dispatchEvent(new Event("lead-type"));
+        sellerAction(true, owner === "house" ? "Продать дом" : "Продать квартиру");
+        const summary = form.querySelector(".wishes summary");
+        function describeProperty() {
+          summary.textContent = property.value ? property.selectedOptions[0].text + " · изменить данные" : "Уточнить пожелания";
+        }
+        describeProperty();
+        property.addEventListener("change", describeProperty);
+      }
       form.addEventListener("move-request", () => sellerAction(true, "move"));
       form.elements.goal.addEventListener("change", () => sellerAction(false, form.elements.goal.selectedOptions[0].text));
     });

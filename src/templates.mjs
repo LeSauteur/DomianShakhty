@@ -351,11 +351,17 @@ function decisionLinks(ctx, path) {
   if (!slugs) return "";
   const links = (ctx.guides || []).filter(g => slugs.includes(g.slug)).map(g =>
     `<a class="text-link" href="${ctx.href('guides/' + g.slug + '.html')}">${esc(g.title)} ↗</a>`);
+  if (["secondary-apartments.html", "secondary-houses.html"].includes(path)) {
+    const flat = path === "secondary-apartments.html";
+    links.unshift(`<a class="text-link" href="${ctx.href(flat ? 'sell.html?owner=apartment#lead-form-section' : 'sell.html?owner=house#lead-form-section')}">${flat ? "Продать свою квартиру" : "Продать свой дом"} ↗</a>`);
+  }
   return `<div class="container decision-links">${["apartments.html", "houses.html"].includes(path) ? priceSummary(ctx, path) : path === "valuation.html" ? priceSummary(ctx) : ""}${links.join("")}</div>`;
 }
 
 function hero(ctx, page) {
-  const facts = (page.heroFacts || []).map((item) => `<li>${esc(item)}</li>`).join("");
+  const facts = page.factLinks ? page.factLinks.map(([label, url]) =>
+    `<li><a class="text-link" href="${ctx.href(url)}">${esc(label)} ↗</a></li>`).join("") :
+    (page.heroFacts || []).map((item) => `<li>${esc(item)}</li>`).join("");
   const heroImageKey = page.heroImage || ({
     home: "hero-house",
     construction: "hero-house",
@@ -907,6 +913,20 @@ export function renderCommercialPage(ctx, page) {
   const seller = page.slug === "sell";
   const valuation = page.slug === "valuation";
   page = { ...page };
+  if (seller) page.factLinks = [["Продать квартиру", "sell.html?owner=apartment#lead-form-section"], ["Продать дом", "sell.html?owner=house#lead-form-section"]];
+  if (["houses", "apartments"].includes(page.slug)) {
+    const flat = page.slug === "apartments";
+    page.secondaryCta = { ...page.secondaryCta, href: flat ? "sell.html?owner=apartment#lead-form-section" : "sell.html?owner=house#lead-form-section" };
+    if (flat) {
+      page.sections = page.sections.map(section => section.kind === "catalog" ? { ...section, anchor: "catalog-results" } : section);
+      const inventory = visibleListings(ctx).filter(item => item.location === "shakhty" && categoryForListing(item) === "apartments");
+      const links = [];
+      if (inventory.some(item => districtFor(item) === "center")) links.push(["В центре", "kvartiry-v-centre-shakhty.html"]);
+      if (inventory.some(item => item.rooms === 1)) links.push(["Однокомнатные", "apartments.html?rooms=1&city=shakhty#catalog-results"]);
+      if (inventory.some(item => quickKeys(item).includes("individual"))) links.push(["С индивидуальным отоплением", "apartments.html?quick=individual&city=shakhty#catalog-results"]);
+      if (links.length) page.factLinks = links;
+    }
+  }
   const form = { ...page.form, catalog };
   if (["houses", "apartments"].includes(page.slug)) {
     const city = visibleListings(ctx).filter(item => item.location === "shakhty" && categoryForListing(item) === page.slug);
@@ -927,8 +947,6 @@ export function renderCommercialPage(ctx, page) {
     page.primaryCta = { label: form.sourceCta, href: "#lead-form-section" };
   } else if (seller || valuation) {
     if (seller) Object.assign(page, {
-      h1: "За сколько можно продать вашу недвижимость в Шахтах?",
-      lead: "Сравним ваш объект с похожими предложениями, объясним, что влияет на цену, и обсудим, с какой суммы начать продажу",
       primaryCta: { label: "Получить предварительную оценку", href: "#lead-form-section" },
       secondaryCta: { label: "Рассчитать доплату за новое жильё", href: "#move" }
     });

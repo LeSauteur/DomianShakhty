@@ -177,3 +177,29 @@ test('office trust and expert profiles are visible and linked on mobile',async({
     expect(await page.evaluate(()=>document.documentElement.scrollWidth)).toBeLessThanOrEqual(360);
   }
 });
+
+test('seller entry preserves category and accepts an explicit change before submission', async ({page}) => {
+  const submitted = [];
+  await page.route(endpoint, async route => {
+    const req = route.request();
+    const data = await new Response(req.postDataBuffer(),{headers:{'Content-Type':req.headers()['content-type']}}).formData();
+    submitted.push([data.get('lead_goal'),data.get('property_type_context'),data.get('lead_type')]);
+    await route.fulfill({json:{success:false}});
+  });
+  for (const [path,owner] of [['secondary-houses','house'],['secondary-apartments','apartment']]) {
+    await page.goto('/'+path+'.html');
+    await page.locator('.decision-links a[href*="owner="]').click();
+    const form = page.locator('form[data-lead-form]');
+    await expect(form.locator('[name=goal]')).toHaveValue('sell');
+    await expect(form.locator('[name=property_type]')).toHaveValue(owner);
+    await form.locator('.wishes summary').click();
+    const changed = owner === 'house' ? 'apartment' : 'house';
+    await form.locator('[name=property_type]').selectOption(changed);
+    await form.locator('[name=phone]').fill('89990000000');
+    await form.locator('[name=privacy_consent]').check();
+    await form.locator('[type=submit]').click();
+    await expect(form.locator('[data-form-status]')).toContainText('не подтвердил');
+    expect(submitted.at(-1)).toEqual(['sell',changed,'sell']);
+    await expect(form.locator('.wishes summary')).toContainText(changed === 'house' ? /дом/i : /квартир/i);
+  }
+});
