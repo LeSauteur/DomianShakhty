@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import sharp from "sharp";
-import { collectionUrl, readCollection, collectionLimit, collectionBuilderPath, propertyToolPaths } from "../assets/js/property-tool-model.js";
+import { collectionUrl, readCollection, collectionLimit, propertyToolPaths } from "../assets/js/property-tool-model.js";
 
 const page = "https://example.test/collection.html";
 const collection = { agentId: "inessa-kovaleva", ids: ["shk-a02-budget-1k", "shk-l01-snt-plot"], title: "Квартиры & участки 🏡 #1", greeting: "Здравствуйте!\nЦена: 10% & «сравнить» <текст>." };
@@ -36,16 +36,15 @@ test("collection links reject unsupported, corrupted and oversized input", () =>
   assert.throws(() => collectionUrl(page, { ...collection, ids: longIds, title: "Я".repeat(80), greeting: "Я".repeat(240) }), RangeError);
 });
 
-test("only the builder is excluded from indexing and the tools remain outside analytics", () => {
+test("all state-dependent tools are excluded from indexing and remain outside analytics", () => {
   const sandbox = { window: {} };
   vm.runInNewContext(read("dist/assets/js/site-config.js"), sandbox);
   const { analyticsPaths } = sandbox.window.DOMIAN_SITE_CONFIG;
   const sitemap = read("dist/sitemap.xml");
   for (const route of propertyToolPaths) {
     const html = read(`dist/${route}`);
-    const indexable = route !== collectionBuilderPath;
-    assert.ok(html.includes(`name="robots" content="${indexable ? "index" : "noindex"},follow"`), route);
-    assert.equal(sitemap.includes(`/${route}</loc>`), indexable, route);
+    assert.ok(html.includes('name="robots" content="noindex,follow"'), route);
+    assert.equal(sitemap.includes(`/${route}</loc>`), false, route);
     assert.ok(!analyticsPaths.some(entry => entry.endsWith(`/${route}`)), route);
     assert.doesNotMatch(html, /attribution\.js|form-handler\.js/u, route);
   }

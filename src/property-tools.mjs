@@ -104,7 +104,7 @@ export const propertyToolPages = [
   { path: collectionBuilderPath, tool: "builder", noindex: true, title: "Создать подборку недвижимости · Домиан Шахты", description: "Конструктор для агентов Домиан в Шахтах. Выберите объекты, добавьте приветствие и поделитесь подборкой с покупателем.", body: builderBody },
   {
     path: collectionPath,
-    tool: "collection",
+    tool: "collection", noindex: true,
     title: "Подборка недвижимости | Домиан Шахты",
     description: "Посмотрите объекты, выбранные агентом Домиан в Шахтах. Сравните фотографии, цены и характеристики и договоритесь о просмотре.",
     ogImage: collectionPreview.path,
@@ -113,7 +113,7 @@ export const propertyToolPages = [
     ogAlt: "Иллюстрация к подборке недвижимости. Двор жилого дома.",
     body: collectionBody
   },
-  { path: comparisonPath, tool: "comparison", title: "Сравнение объектов недвижимости · Домиан Шахты", description: "Сравните цены, площади и характеристики нескольких объектов из каталога Домиан в Шахтах, чтобы выбрать вариант для просмотра.", body: comparisonBody }
+  { path: comparisonPath, tool: "comparison", noindex: true, title: "Сравнение объектов недвижимости · Домиан Шахты", description: "Сравните цены, площади и характеристики нескольких объектов из каталога Домиан в Шахтах, чтобы выбрать вариант для просмотра.", body: comparisonBody }
 ];
 
 export function propertyToolBody(ctx, page) {
