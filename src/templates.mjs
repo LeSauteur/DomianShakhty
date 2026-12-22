@@ -924,12 +924,13 @@ export function renderCommercialPage(ctx, page) {
       const links = [];
       if (inventory.some(item => districtFor(item) === "center")) links.push(["В центре", "kvartiry-v-centre-shakhty.html"]);
       if (inventory.some(item => item.rooms === 1)) links.push(["Однокомнатные", "apartments.html?rooms=1&city=shakhty#catalog-results"]);
+      if (inventory.some(item => item.rooms === 2)) links.push(["Двухкомнатные", "apartments.html?rooms=2&city=shakhty#catalog-results"]);
       if (inventory.some(item => quickKeys(item).includes("individual"))) links.push(["С индивидуальным отоплением", "apartments.html?quick=individual&city=shakhty#catalog-results"]);
       if (links.length) page.factLinks = links;
     }
   }
   const form = { ...page.form, catalog };
-  if (["houses", "apartments"].includes(page.slug)) {
+  if (["houses", "apartments", "lands"].includes(page.slug)) {
     const city = visibleListings(ctx).filter(item => item.location === "shakhty" && categoryForListing(item) === page.slug);
     const prices = city.map(item => item.price).filter(price => Number.isFinite(price) && price > 0);
     if (city.length) {
@@ -938,7 +939,7 @@ export function renderCommercialPage(ctx, page) {
       const noun = new Intl.PluralRules("ru").select(city.length);
       const unit = { one: "предложение", few: "предложения" }[noun] || "предложений";
       page.lead = `В Шахтах · ${city.length} ${unit}${range}. `;
-      page.inventoryLink = `<a class="text-link" href="#offers">Смотреть ${page.slug === "houses" ? "дома" : "квартиры"} ↓</a>`;
+      page.inventoryLink = `<a class="text-link" href="#offers">Смотреть ${{ houses: "дома", apartments: "квартиры", lands: "участки" }[page.slug]} ↓</a>`;
     }
   }
   if (catalog) {
@@ -1241,7 +1242,7 @@ function locationSearchSection(ctx, location) {
   const nearbyBlock = nearbyCandidates.length ? `<div class="location-nearby" data-nearby-section${showNearby ? "" : " hidden"}><div class="container"><div class="location-results__heading"><div><p class="eyebrow">Расширение географии</p><h2>${location.slug === "ayutinskiy" ? "В других локациях Шахт и поблизости" : "В других локациях поблизости"}</h2></div><p>Те же тип и диапазон цены; фактическая территория указана в каждой карточке.</p></div><div class="listing-grid location-listing-grid" data-nearby-grid>${nearbyCards}</div></div></div>` : "";
   return `<section class="location-search" id="location-search" data-location-search data-location="${esc(location.slug)}" data-location-name="${esc(location.name)}" data-nearby-threshold="${NEARBY_AUTO_THRESHOLD}">
     <div class="container location-search__shell">
-      <div class="location-search__heading"><div><p class="eyebrow">Поиск по каталогу офиса</p><h2>Найти недвижимость в ${esc(location.namePrepositional)}</h2></div><p>${location.slug === "shakhty" ? `<a class="text-link" href="${ctx.href("houses.html#offers")}">Дома в Шахтах ↗</a> · <a class="text-link" href="${ctx.href("apartments.html#offers")}">Квартиры в Шахтах ↗</a>` : "Выберите тип недвижимости и бюджет. Поможем сравнить предложения и договориться о просмотре."}</p></div>
+      <div class="location-search__heading"><div><p class="eyebrow">Поиск по каталогу офиса</p><h2>Найти недвижимость в ${esc(location.namePrepositional)}</h2></div><p>${location.slug === "shakhty" ? `<a class="text-link" href="${ctx.href("houses.html#offers")}">Дома в Шахтах ↗</a> · <a class="text-link" href="${ctx.href("apartments.html#offers")}">Квартиры в Шахтах ↗</a> · <a class="text-link" href="${ctx.href(initial.local.some(item => categoryForListing(item) === "lands") ? "lands.html#offers" : "lands.html")}">Участки в Шахтах ↗</a>` : "Выберите тип недвижимости и бюджет. Поможем сравнить предложения и договориться о просмотре."}</p></div>
       <form class="location-search__form" data-location-search-form action="${ctx.href(`locations/${location.slug}.html`)}" method="get">
         <label><span>Территория</span><select name="location">${territoryOptions}</select></label>
         <label><span>Тип недвижимости</span><select name="type">${typeOptions}</select></label>
