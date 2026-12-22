@@ -852,6 +852,7 @@ function documentHead(ctx, page, breadcrumbsItems) {
   ${page.pageType === "listing" ? `<script src="${ctx.href(`assets/js/listing-contact.js?v=${ctx.site.assetVersion}`)}" defer></script>` : ""}
   ${page.pageType === "promo" ? `<script src="${ctx.href(`assets/js/promo.js?v=${ctx.site.assetVersion}`)}" defer></script>` : ""}
   <link rel="stylesheet" href="${ctx.href(`assets/css/property-tools.css?v=${ctx.site.assetVersion}`)}">
+  ${["legal", "promo"].includes(page.pageType) ? "" : `<script type="module" src="${ctx.href("assets/winter/season.js")}"></script>`}
   <script type="module" src="${ctx.href(`assets/js/property-tools-entry.js?v=${ctx.site.assetVersion}`)}"></script>
   ${schemaFor(ctx, page, breadcrumbsItems)}`;
 }
