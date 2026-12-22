@@ -108,3 +108,23 @@ test("nearby order follows neighbors and stays stable inside each territory", ()
   const result = searchLocationInventory(items, location("ayutinskiy", ["shakhty", "kamenolomni"]));
   assert.deepEqual(result.nearby.map((item) => item.id), ["shakhty-1", "shakhty-2", "kamen-1", "kamen-2"]);
 });
+
+test("Ayuta includes classified city plots once, without reassigning the city or other districts", () => {
+  const plot = listing("shk-l21-shakhty-ul-chkalova-1", { type: "land", address: "Шахты, ул. Чкалова, 1" });
+  const verified = listing("structured", { geography: { verified: true, district: "ayuta" } });
+  const others = [
+    listing("unknown", { address: "Шахты" }),
+    listing("atyukhta", { address: "Шахты, район Атюхта" }),
+    listing("unverified", { geography: { verified: false, district: "ayuta" } })
+  ];
+  const items = [plot, plot, verified, ...others, { ...verified, id: "sold", status: "sold" }];
+  const district = location("ayutinskiy", ["shakhty"]);
+  const result = searchLocationInventory(items, district);
+  assert.deepEqual(result.local, [plot, verified]);
+  assert.deepEqual(result.nearby, others);
+  assert.deepEqual(searchLocationInventory(items, location("shakhty")).local, [plot, verified, ...others]);
+  assert.equal(plot.location, "shakhty");
+  assert.deepEqual(searchLocationInventory(items, district, { type: "lands", priceMax: plot.price }).local, [plot]);
+  assert.deepEqual(searchLocationInventory(items, district, { priceMax: plot.price - 1 }).local, []);
+  assert.deepEqual(searchLocationInventory([{ ...plot, address: "Шахты" }], district).local, []);
+});

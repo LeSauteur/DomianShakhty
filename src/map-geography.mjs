@@ -1,6 +1,6 @@
 import config from "./data/district-map.json" with { type: "json" };
 import evidence from "./data/map-geography.json" with { type: "json" };
-import { isAvailableListing, categoryForListing, SEARCH_CATEGORIES } from "./listing-search.mjs";
+import { isAvailableListing, categoryForListing, SEARCH_CATEGORIES } from "./listing-core.mjs";
 
 export const FALLBACK_GROUPS = Object.freeze([
   { key: "other-shakhty", name: "Другие объекты в Шахтах", kind: "city" },
