@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 82">
+ <defs>
+  <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#f8ffff"/><stop offset="1" stop-color="#9ababc"/></linearGradient>
+  <g id="cottage">
+   <path fill="#52706d" d="M2 32V10L15 0h27l12 11v21"/>
+   <path fill="#395653" d="M2 32V10L15 0l13 11v21"/>
+   <path fill="url(#ice)" d="M-2 12L14-2h29l14 14-30 1L15 3 0 15z"/>
+   <path fill="#ffc676" d="M7 17h6v8H7zm11 0h5v8h-5zm17 1h5v6h-5zm9 0h5v6h-5z"/>
+   <path fill="#fff3bc" d="M12 9h6v4h-6z"/>
+  </g>
+  <g id="fir"><path fill="#71908a" d="M0 0l8 20-4-1 8 15-6-2 10 16H-15l9-16-6 2 9-15-5 1Z"/><path fill="#cfe6e2" d="M0 0l4 15-5-5-7 10zm-3 17l-9 17 10-10 4 3zm0 14l-12 17 12-10 6 3z"/></g>
+ </defs>
+ <path fill="#42635f" d="M20 78Q100 30 180 56T360 43T520 80"/>
+ <use href="#fir" x="85" y="27"/><use href="#cottage" x="104" y="41"/>
+ <use href="#fir" x="163" y="24"/><use href="#fir" x="184" y="13"/>
+ <use href="#cottage" transform="translate(202 29) scale(1.4)"/>
+ <use href="#cottage" x="275" y="44"/><use href="#fir" x="339" y="28"/>
+ <use href="#cottage" x="357" y="31"/><use href="#fir" x="422" y="19"/><use href="#fir" x="446" y="31"/>
+ <path fill="url(#ice)" d="M0 82Q72 64 132 70T295 68T423 64T540 82Z"/>
+</svg>
