@@ -2,6 +2,18 @@ import { categoryForListing, isAvailableListing } from './listing-search.mjs';
 import { classifyListing, isMapDistrict } from './map-geography.mjs';
 
 const text = item => [item.material, item.description, ...(item.features || [])].join(' ').toLocaleLowerCase('ru');
+function renovated(item) {
+  const details = [item.title, text(item)].join(' ').toLowerCase();
+  if (/(?:без|под|требует|требуется|нужен|нуждается в|не сделан|предстоит) (?:[а-яё-]+ ){0,2}(?:евро)?ремонт/u.test(details)) return false;
+  return /(?:^|[\s,])(?:евро)?ремонт(?:ом)?(?:[.,\s]|$)/u.test(details);
+}
+
+function brickHome(item) {
+  if (!['houses', 'apartments'].includes(categoryForListing(item))) return false;
+  if (item.material?.trim()) return /^кирпич(?:ный дом)?$/iu.test(item.material.trim());
+  return /(?:^|[\s,])кирпичн(?:ый дом|ого дома|ом доме)(?:[\s.,]|$)/iu.test([item.title, text(item)].join(' '));
+}
+
 // Only complete statements in the listing itself may supply legacy evidence.
 export function listingFacts(item) {
   const sources = [item.title, item.description, ...(item.features || [])].filter(Boolean);
@@ -18,11 +30,11 @@ export function listingFacts(item) {
 }
 export const QUICK_FILTERS = [
   { key: 'budget', label: 'До 2,5 млн', test: item => Number.isFinite(item.price) && item.price <= 2500000 },
-  { key: 'renovated', label: 'С ремонтом', test: item => /(?:современн\S*|хорош\S*|качественн\S*|дизайнерск\S*) ремонт|(?:^|\s)ремонт(?:[.,\s]|$)/u.test(text(item)) && !/без ремонта|под ремонт|требует ремонта/u.test(text(item)) },
+  { key: 'renovated', label: 'С ремонтом', test: renovated },
   { key: 'gas', label: 'Газ подключён', test: item => listingFacts(item).connected },
   { key: 'individual', label: 'Индивидуальное отопление', test: item => listingFacts(item).individual },
   { key: 'developer', label: 'От застройщика', test: item => listingFacts(item).developer },
-  { key: 'brick', label: 'Кирпичный дом', test: item => /кирпич/u.test(text(item)) },
+  { key: 'brick', label: 'Кирпичный дом', test: brickHome },
   { key: 'izhs', label: 'Участки ИЖС', test: item => categoryForListing(item) === 'lands' && /ижс/u.test(text(item)) },
   { key: 'center', label: 'Рядом с центром', test: item => /центре|центром|(?:район|р-н)\s+центр/iu.test(item.address || '') || (item.features || []).some(f => /^(?:центр$|центральн\S* локаци)/iu.test(f)) }
 ];
