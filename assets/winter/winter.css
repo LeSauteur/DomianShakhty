@@ -72,3 +72,17 @@
 @media print {
   .winter-switch,.winter-trim,.winter-snow { display:none!important }
 }
+/* The consent notice moves the hero below the header and reduces its top padding. */
+.analytics-consent + main .page-hero--home .winter-trim { top:0; --size:clamp(100px,14vw,270px) }
+.analytics-consent + main .page-hero--home .winter-trim::before { top:-10px; width:clamp(90px,9vw,176px) }
+.analytics-consent + main .page-hero--home .winter-trim::after { top:-10px; width:var(--size) }
+.analytics-consent + main .page-hero--home .winter-wire { top:-6px; height:48px; left:7%; width:84% }
+@media (max-width:1280px) {
+  .analytics-consent + main .page-hero--home .winter-trim { --size:110px }
+  .analytics-consent + main .page-hero--home .winter-trim::before { width:68px; top:-11px }
+  .analytics-consent + main .page-hero--home .winter-wire { height:36px; width:max(90%,560px); left:4% }
+}
+@media (max-width:355px) {
+  .analytics-consent + main .page-hero--home .winter-trim { --size:72px }
+  .analytics-consent + main .page-hero--home .winter-trim::after { top:-15px }
+}
