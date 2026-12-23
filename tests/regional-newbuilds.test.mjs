@@ -89,7 +89,7 @@ test('published projects describe real floorplans, local service and current pri
     const graph = JSON.parse(html.match(/<script type="application\/ld\+json">([^<]+)<\/script>/u)[1])['@graph'];
     const service = graph.find(node => node['@type'] === 'Service');
     const office = graph.find(node => node['@type'] === 'RealEstateAgent');
-    const floorplanSection = html.match(/<h2>Планировки квартир<\/h2>([\s\S]*?)<\/section>/u)?.[1];
+    const floorplanSection = html.match(/<h2>Примеры планировок квартир<\/h2>([\s\S]*?)<\/section>/u)?.[1];
     const plans = (project.floorplans || []).filter(plan => plan.src);
     assert.ok(title?.includes(escapeHtml(project.title)) && title.includes(project.city), route);
     const city = project.city.replace(/[\\^$.*+?()[\]{}|]/gu, '\\$&');
@@ -109,17 +109,16 @@ test('published projects describe real floorplans, local service and current pri
     assert.equal(office.address.addressLocality, 'Шахты', route);
     assert.ok(!graph.some(node => ['Offer', 'AggregateRating', 'FAQPage'].includes(node['@type'])), route);
 
-    assert.ok(floorplanSection, route);
-    assert.equal((floorplanSection.match(/<figure>/gu) || []).length, plans.length, route);
+    assert.equal(Boolean(floorplanSection), plans.length > 0, route);
+    assert.equal((floorplanSection?.match(/<figure>/gu) || []).length, plans.length, route);
     if (plans.length) {
       assert.match(title, /\| Планировки и условия покупки \| Домиан$/u, route);
       assert.match(description, /Планировки квартир/u, route);
-      assert.match(floorplanSection, /Примеры планировок/u, route);
+      assert.match(floorplanSection, /catalog-plan-grid/u, route);
       for (const plan of plans) assert.ok(floorplanSection.includes(`href="/${plan.src}"`), route);
     } else {
       assert.doesNotMatch(`${title} ${description}`, /планиров/iu, route);
-      assert.doesNotMatch(floorplanSection, /Примеры планировок/u, route);
-      assert.match(floorplanSection, /Планировки на сайте пока не опубликованы/u, route);
+      assert.doesNotMatch(html, /Примеры планировок|Планировки на сайте пока не опубликованы/u, route);
     }
 
     const lead = html.match(/<section class="lead-section" id="lead-form-section">([\s\S]*?)<\/section>/u)?.[1];
@@ -133,7 +132,8 @@ test('published projects describe real floorplans, local service and current pri
       assert.match(html, /href="#lead-form-section">Проверить наличие квартир<\/a>/u, route);
     }
     if (!hasCurrentPrice(project)) {
-      assert.match(html, /Цена уточняется у застройщика/u, route);
+      assert.match(html, /<strong>Уточняйте стоимость<\/strong>/u, route);
+      assert.doesNotMatch(html, /Цена уточняется у застройщика/u, route);
     } else if (project.price.validUntil) {
       const developer = developers.items.find(item => item.id === project.developerId);
       const surfaces = [readHtml(`developers/${developer.slug}.html`)];

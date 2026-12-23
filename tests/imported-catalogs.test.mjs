@@ -154,8 +154,8 @@ test("partner house cards are anonymized and use the supplied presentation value
   assert.doesNotMatch(catalog, /product-card__payment|₽\/мес\./u);
   assert.doesNotMatch(catalog, /Союз Застройщиков|soyuz-|souz-zastroi/iu);
   const builtPage = readDist("construction/projects/dom-pod-klyuch-83-8m2-s-terrasoy.html");
-  assert.match(builtPage, /Примеры близкого архитектурного профиля/u);
-  assert.match(builtPage, /Точное соответствие выбранной планировке, фасаду и комплектации подтверждается агентством/u);
+  assert.match(builtPage, /Фотографии похожих домов/u);
+  assert.doesNotMatch(builtPage, /Точное соответствие выбранной планировке|Фотографии сопоставлены/u);
 });
 
 test("all imported responsive media is local WebP and exists", () => {

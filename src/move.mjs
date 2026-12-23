@@ -42,20 +42,13 @@ export function priceSummary(ctx, path) {
     ['houses.html', 'house-secondary', 'Дома на вторичном рынке']
   ].filter(([url]) => !path || path === url);
   const stats = groups.map(([url, type, label]) => ({ url, label, ...priceStats(ctx.listings, type) }));
-  const rows = stats.map(({ url, label, count, median, date }) => {
+  const rows = stats.map(({ url, label, count, median }) => {
     const noun = new Intl.PluralRules('ru').select(count);
     const unit = { one: 'предложение', few: 'предложения' }[noun] || 'предложений';
     const link = path ? '#lead-form-section' : ctx.href(url);
-    return `<div><a class="text-link" href="${link}">${label} в Шахтах · ${count} ${unit}${median ? ' · медиана цены ' + money(median) : ' · Запросить подбор'}</a>
-      ${date ? `<small>Последнее обновление среди этих объявлений · ${date.split('-').reverse().join('.')}</small>` : ''}</div>`;
+    return `<a class="text-link" href="${link}">${label} в Шахтах · ${count} ${unit}${median ? ' · медиана цены ' + money(median) : ' · Запросить подбор'}</a>`;
   });
-  return `<div class="price-summary"><strong>Весь каталог офиса · без учёта фильтров</strong>
-    ${rows.join('')}<p>Цены объявлений офиса. ${stats.some(s => s.median) ? 'Как минимум у половины предложений цена не выше медианы и как минимум у половины не ниже. ' : ''}Итог сделки зависит от объекта.</p></div>`;
-}
-
-function source(items) {
-  const date = items.map(i => i.updatedAt).filter(d => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().at(-1);
-  return `Домиан · Шахты на Маяковского. Вторичное жильё в каталоге офиса.${date ? ' Последнее обновление среди этих записей ' + date.split('-').reverse().join('.') + '.' : ''} Указаны цены предложений. Наличие и итоговую стоимость уточните у агента.`;
+  return `<div class="price-summary">${rows.join('')}</div>`;
 }
 
 export function budgetSummary(ctx, esc) {
@@ -69,7 +62,7 @@ export function budgetSummary(ctx, esc) {
       : '<span>Уточните поступления у агента</span>'}</div>`;
   });
   return `<section class="container move-summary"><h2>Что можно купить в Шахтах до 3 млн ₽?</h2>
-    <div class="move-pair">${groups.join('')}</div><a class="text-link" href="#choice-guide">Дом или квартира в этом бюджете? Читать разбор ↓</a><p>${source(items)}</p>
+    <div class="move-pair">${groups.join('')}</div><a class="text-link" href="#choice-guide">Дом или квартира в этом бюджете? Читать разбор ↓</a>
     <a class="text-link" href="${ctx.href(movePath)}">Сравнить с деньгами от продажи своего жилья</a></section>`;
 }
 
@@ -93,7 +86,7 @@ export function movePanel(ctx, esc) {
         <div data-move-fields hidden>
           <button type="button" class="text-link" data-start>Рассчитать для себя</button>
           <div class="move-pair">${fields.map(([id,label,hint]) => `<label>${label}<input autocomplete="off" inputmode="numeric" id="move-${id}" placeholder="${hint}" ${id === 'sale' ? 'required' : ''}></label>`).join('')}</div>
-          <small>Нужна только цена продажи. Пустые дополнительные поля считаем равными нулю. Проверьте расходы, включая возможную комиссию и налоги.</small>
+          <small>В расходы включите комиссию и налоги, если они есть.</small>
           <label>Что хотите купить?<select id="move-type"><option value="house">Дом</option><option value="apartment">Квартиру</option></select></label>
           <label>Цель переезда<select id="move-target"><option value="">Подобрать по бюджету</option>${items.map(i=>`<option value="${esc(i.id)}" data-kind="${i.type.split('-')[0]}" data-url="${link(i)}" data-price="${i.price}" data-title="${esc(i.title)}">${money(i.price)} · ${esc(i.title)}</option>`).join('')}</select></label>
         </div>
@@ -105,13 +98,12 @@ export function movePanel(ctx, esc) {
           <div role="status" aria-live="polite" data-total></div>
           <div data-picked></div>
           <button type="button" class="button button--primary" data-request hidden></button>
-          <small>В комментарий попадёт задача и выбранный объект. Суммы расчёта останутся на этом экране.</small>
+          <small>Суммы расчёта агенту не отправляются.</small>
           <div data-choices></div>
         </div>
         <p>${proof}</p><a href="${ctx.href('team/index.html')}">Команда офиса</a>
       </div>
     </div>
-    ${items.length ? `<p class="move-source">${source(items)}</p>` : ''}
     <details><summary>Как согласовать продажу и покупку до задатка?</summary>
       <p>Сначала сравните предложения по своему жилью и уточните остаток долга. Если покупатель предложит на 150 тыс. ₽ меньше, при прочих равных потребуется ещё 150 тыс. ₽. Проверьте второй сценарий в расчёте.</p>
       <p>Согласуйте даты расчётов, освобождения квартиры и передачи ключей. До задатка обсудите условия на случай задержки продажи. Для дома отдельно проверьте <a href="${ctx.href('guides/dom-i-uchastok-chto-proverit.html')}">документы на дом и участок</a>.</p>

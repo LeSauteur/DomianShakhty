@@ -21,6 +21,7 @@ test('all public HTML omits origin badges and legacy caveats including old pages
       assert.ok(publicCopy.includes(sentence), file);
       publicCopy = publicCopy.replace(sentence, '');
     }
+    assert.doesNotMatch(publicCopy, /Цены объявлений офиса|минимум у половины предложений|Последнее обновление среди этих|Итог сделки зависит|Цены в тексте приведены|Срок ввода дома и срок передачи ключей|Рендеры показывают замысел|Бренд группы не заменяет|Сведения о комплексе проходят проверку|Возможность реализации подтверждается|фотографии очередей сохраняются|Профиль ведётся отдельно/iu, file);
     const regional = /<body data-page-type="(?:newbuild-catalog|newbuild|newbuild-review|developer|developers)"/.test(html);
     if (regional) { assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса/iu,file); continue; }
     assert.doesNotMatch(publicCopy,/Объект из обзора рынка|Объект офиса|не гарант|не подтвержда|уточня(?:ет|ют)ся|не является|не являются|не заменя|не означает|не обеща|не показывает|не подменяет|не отменяет|уточняется под рынок/iu,file);
