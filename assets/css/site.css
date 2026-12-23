@@ -7549,7 +7549,7 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
 .move-grid { align-items: start; margin-block: 24px; }
 .move-grid > *, .move-summary .move-pair > div { background: var(--paper-mint); padding: clamp(18px,2.4vw,36px); border-radius: 22px; overflow-wrap: anywhere; }
 .move-entry, .move-link, .move-inputs p, .move-summary p { margin-block: 12px; }
-.move-entry p, .move-source, .move-summary p, .move small { font-size: .9rem; line-height: 1.5; }
+.move-entry p, .move-summary p, .move small { font-size: .9rem; line-height: 1.5; }
 .move small, .move-summary strong { display: block; margin-bottom: 10px; }
 .move a, .move-summary a, .move-link, .move-entry a { text-decoration: underline; text-underline-offset: .2em; }
 .move input, .move select { margin-top: 6px; padding: 10px; width: 100%; max-width: 100%; min-width: 0; border-radius: 10px; background: white; border: 1px solid var(--mint); font-size: 16px; color: var(--ink-deep); min-height: 46px; }
@@ -7580,8 +7580,36 @@ body[data-page-type="home"] :is(#home-services, #home-rules) .pump-paths h3 { ma
   overflow-wrap: anywhere;
 }
 .price-summary { border-block: 1px solid var(--line); }
-.price-summary small { display: block; margin-top: 4px; }
-.price-summary p { margin: 0; font-size: .9rem; }
+.buyer-prices { margin-top: 12px; }
+.buyer-prices summary {
+  padding-block: 12px;
+  color: var(--mint-deep);
+  font-weight: 650;
+  cursor: pointer;
+}
+@media (max-width: 760px) {
+  #home-buyer-paths { padding-block: 20px 10px; }
+  #home-buyer-paths .section-heading { margin-bottom: 14px; }
+  #home-buyer-paths h2 { font-size: clamp(1.35rem, 6vw, 1.65rem); line-height: 1.14; }
+  #home-buyer-paths .pump-paths { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+  #home-buyer-paths .pump-paths > a {
+    min-height: 52px;
+    padding: 8px;
+    border-radius: 12px;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  #home-buyer-paths .pump-paths :is(.eyebrow, p, strong) { display: none; }
+  #home-buyer-paths h3 {
+    margin: 0;
+    font: 650 clamp(.875rem, 3.8vw, 1rem)/1.2 var(--sans);
+    letter-spacing: 0;
+    text-wrap: balance;
+  }
+  .buyer-prices { margin-top: 4px; font-size: .9rem; }
+  .buyer-prices summary { min-height: 44px; }
+}
 .guide-group { margin-top: 48px; }
 .guide-group .guide-card { min-height: 0; }
 .guide-card h3 { font-size: clamp(1.45rem, 2.4vw, 2.2rem); margin-block: 18px; }

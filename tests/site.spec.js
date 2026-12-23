@@ -658,7 +658,7 @@ test("desktop local offers form a balanced three-column grid", async ({ page }) 
   expect(layout.scrollWidth).toBeLessThanOrEqual(layout.clientWidth + 1);
 });
 
-test("mobile buyer directions remain usable without duplicate property tiles", async ({ page }) => {
+test("mobile buyer directions fit in three compact rows with all six destinations", async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 824 });
   await page.goto("");
   const grid = page.locator("[data-home-section='buyer-paths'] .pump-paths");
@@ -675,9 +675,22 @@ test("mobile buyer directions remain usable without duplicate property tiles", a
     };
   });
   expect(layout.display).toBe("grid");
-  expect(layout.columns).toBe(1);
+  expect(layout.columns).toBe(2);
   expect(layout.scrollWidth).toBeLessThanOrEqual(layout.clientWidth + 1);
   expect(layout.cardsInside).toBe(true);
+  const links = grid.getByRole("link");
+  expect(await links.evaluateAll(nodes => nodes.map(a => a.getAttribute("href")))).toEqual([
+    "/apartments.html", "/houses.html", "/lands.html", "/novostroyki-shakhty.html",
+    "/services.html#service-prices", "/construction/builders/postroim-dom.html"
+  ]);
+  for (const width of [320, 375, 430]) {
+    await page.setViewportSize({ width, height: 824 });
+    expect(await links.evaluateAll(nodes => nodes.every(a => a.offsetHeight >= 44 && a.scrollWidth <= a.clientWidth))).toBe(true);
+    expect((await page.locator("#home-buyer-paths").boundingBox()).height).toBeLessThan(350);
+  }
+  await page.locator(".buyer-prices summary").click();
+  await expect(page.locator(".buyer-prices .price-summary a")).toHaveCount(2);
+  await expect(page.locator(".buyer-prices .price-summary")).toBeVisible();
 });
 
 test("mobile local offers remain readable in one column", async ({ page }) => {
@@ -779,7 +792,7 @@ test("matched built-house galleries load full-resolution photos without layout o
     await page.setViewportSize(viewport);
     for (const [slug, photoCount] of projects) {
       await page.goto(`construction/projects/${slug}.html`);
-      await expect(page.locator(".catalog-gallery h2")).toHaveText("Примеры близкого архитектурного профиля");
+      await expect(page.locator(".catalog-gallery h2")).toHaveText("Фотографии похожих домов");
       const links = page.locator(".catalog-gallery__photo-link");
       await expect(links).toHaveCount(photoCount);
       await expect(links.first()).toHaveAttribute("target", "_blank");

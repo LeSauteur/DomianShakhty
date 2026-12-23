@@ -14,11 +14,12 @@ export function homeBuyerPaths(ctx) {
     ['Купить квартиру', 'Вторичный рынок и новостройки под ваш бюджет.', 'apartments.html'],
     ['Подобрать дом', 'Планировка, участок и коммуникации для жизни семьи.', 'houses.html'],
     ['Выбрать участок', 'Назначение земли, границы и подъезд до покупки.', 'lands.html'],
-    ['Новостройка или вторичка', 'Сравните готовность к переезду и расходы на обустройство.', 'novostroyki-shakhty.html'],
-    ['Проверить объект и документы', 'Разберём право, обременения и условия расчётов.', 'services.html#service-prices'],
+    ['Новостройки', 'Сравните готовность к переезду и расходы на обустройство.', 'novostroyki-shakhty.html'],
+    ['Проверка документов', 'Разберём право, обременения и условия расчётов.', 'services.html#service-prices'],
     ['Построить дом', 'Проекты и построенные дома компании «Построим Дом».', 'construction/builders/postroim-dom.html']
   ];
-  return section('buyer-paths', 'С какой задачей вы пришли?', `<div class="pump-paths">${paths.map(([title, text, href], i) => `<a href="${ctx.href(href)}"><span class="eyebrow">0${i + 1}</span><h3>${title}</h3><p>${text}</p><strong>Выбрать направление ↗</strong></a>`).join('')}</div>${priceSummary(ctx)}`);
+  return section('buyer-paths', 'С какой задачей вы пришли?', `<div class="pump-paths">${paths.map(([title, text, href], i) => `<a href="${ctx.href(href)}"><span class="eyebrow">0${i + 1}</span><h3>${title}</h3><p>${text}</p><strong>Выбрать направление ↗</strong></a>`).join('')}</div>
+    <details class="buyer-prices"><summary>Цены на вторичное жильё в Шахтах</summary>${priceSummary(ctx)}</details>`);
 }
 function recentOffers(ctx) {
   // Keep the six latest arrivals, prioritising complete local offers within them.
@@ -44,7 +45,7 @@ export function homeSpecials(ctx, card, complexCard) {
     ['houses-land', 'Дома и участки', [...available.filter(i => categoryForListing(i) === 'houses').slice(0, 2), ...available.filter(i => categoryForListing(i) === 'lands').slice(0, 1)], 'catalog.html?type=houses'],
     ['newbuilds', 'Новостройки', newbuilds, 'newbuilds.html']
   ];
-  return section('specials', 'Специальные предложения', `<div data-pump-tabs><div class="pump-tabs" role="tablist" aria-label="Тип недвижимости">${groups.map(([key, label], i) => `<button type="button" role="tab" id="tab-${key}" aria-controls="panel-${key}" aria-selected="${i === 0}">${label}</button>`).join('')}</div>${groups.map(([key, label, items, href]) => `<div id="panel-${key}" role="tabpanel" aria-labelledby="tab-${key}" tabindex="0"><div class="listing-grid pump-cards">${items.slice(0, 3).map(item => item.type ? card(ctx, item) : complexCard(ctx, item)).join('')}</div><a class="text-link" href="${ctx.href(href)}">Смотреть раздел ↗</a>${key === 'houses-land' ? `<a class="text-link" href="${ctx.href('lands.html')}">Все участки ↗</a>` : ''}</div>`).join('')}</div>`, 'Несколько вариантов из каталога для сравнения по цене, площади и расположению.');
+  return section('specials', 'Специальные предложения', `<div data-pump-tabs><div class="pump-tabs" role="tablist" aria-label="Тип недвижимости">${groups.map(([key, label], i) => `<button type="button" role="tab" id="tab-${key}" aria-controls="panel-${key}" aria-selected="${i === 0}">${label}</button>`).join('')}</div>${groups.map(([key, label, items, href]) => `<div id="panel-${key}" role="tabpanel" aria-labelledby="tab-${key}" tabindex="0"><div class="listing-grid pump-cards">${items.slice(0, 3).map(item => item.type ? card(ctx, item) : complexCard(ctx, item)).join('')}</div><a class="text-link" href="${ctx.href(href)}">Смотреть раздел ↗</a>${key === 'houses-land' ? `<a class="text-link" href="${ctx.href('lands.html')}">Все участки ↗</a>` : ''}</div>`).join('')}</div>`);
 }
 export function homeQuickSearch(ctx) {
   const tiles = QUICK_FILTERS.map(f => ({ ...f, count: filterCatalog(ctx.listings, { quick: f.key }).length })).filter(f => f.count >= 2);
