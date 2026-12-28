@@ -1,0 +1,1789 @@
+{
+  "version": 1,
+  "batchId": "topnlab-20261228",
+  "approval": {
+    "confirmed": true,
+    "date": "2026-12-28",
+    "note": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе»."
+  },
+  "sources": [
+    {
+      "fingerprint": "topnlab|topnlab-144277594",
+      "listingId": "shk-a31-shakhty-ul-azovskaya-65",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144277594",
+      "photos": [
+        {
+          "name": "cc89c15cb09c1a5ee13ceca5e24497cd566d5e74bc9bfcab29fd179620b10246.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/hero.webp",
+          "sourceSha256": "cc89c15cb09c1a5ee13ceca5e24497cd566d5e74bc9bfcab29fd179620b10246",
+          "outputSha256": "1dfcf73a28adfb73bdcab787909a23b72f95b92b2244c3236ac90e442676efef"
+        },
+        {
+          "name": "8f2f9dd9d72e2de18b1205a643ae94b4e9898e98f4c08a8ceb405f962648acb6.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/01.webp",
+          "sourceSha256": "8f2f9dd9d72e2de18b1205a643ae94b4e9898e98f4c08a8ceb405f962648acb6",
+          "outputSha256": "d01b8ff0a0e989a373f40b6d6563e1339abe58fa0fe99ca4ffb397a5c964a5f9"
+        },
+        {
+          "name": "c358e2b60e80874917d07b7d52a2ac0616902d8f439d215368655333c710cb1f.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/02.webp",
+          "sourceSha256": "c358e2b60e80874917d07b7d52a2ac0616902d8f439d215368655333c710cb1f",
+          "outputSha256": "50bffefe8b563c909dd070b41de2a22a93c4063c9bffe7354e59cf60c4b2e159"
+        },
+        {
+          "name": "18349f49318c97fb7904bac4f3445eb27b7cfc77f68e0e183be6d3c2a6374225.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/03.webp",
+          "sourceSha256": "18349f49318c97fb7904bac4f3445eb27b7cfc77f68e0e183be6d3c2a6374225",
+          "outputSha256": "16d7cdb105ed066cfb87f67dcc38dab7ba89813008f22887d83c6a82bf6e0290"
+        },
+        {
+          "name": "362bff056c69248a0002f86d4d6158b3eb1b6d4b0efd1fef89dba090da15651d.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/04.webp",
+          "sourceSha256": "362bff056c69248a0002f86d4d6158b3eb1b6d4b0efd1fef89dba090da15651d",
+          "outputSha256": "cf9600b6493c72f5c48197d642fd1bcdfcf9c887cca181e8471880113c615225"
+        },
+        {
+          "name": "1c9d623128d44272b36c8ec7cb1ec4f939fa434672bf08ebeef12477bdc4d1d2.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/05.webp",
+          "sourceSha256": "1c9d623128d44272b36c8ec7cb1ec4f939fa434672bf08ebeef12477bdc4d1d2",
+          "outputSha256": "d678256def0ca9cc394af4063ad7d7dbb130a30e8a25e07cbb491f2f1ffc9ac8"
+        },
+        {
+          "name": "d917d76f2162a973f1a3573cfff5659e1606ec593234e414ab21b15976708f10.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/06.webp",
+          "sourceSha256": "d917d76f2162a973f1a3573cfff5659e1606ec593234e414ab21b15976708f10",
+          "outputSha256": "e0c125f692e762bfa4c16ba6c86297595ce120468bb7eb27f9f8733eeadf40c5"
+        },
+        {
+          "name": "de45343c964ad55998e98d58ff1b181c354c6bb1fd88de243b78df22bd1a779f.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/07.webp",
+          "sourceSha256": "de45343c964ad55998e98d58ff1b181c354c6bb1fd88de243b78df22bd1a779f",
+          "outputSha256": "e33c9b26420c5f572e5379d49850519eed93cfcd6591d3ced2fa5306cf0d05f3"
+        },
+        {
+          "name": "ae6ff8d0a22b55e2d4145069bced1d334ce5422e4cf81537e7342d7da75f6b82.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/08.webp",
+          "sourceSha256": "ae6ff8d0a22b55e2d4145069bced1d334ce5422e4cf81537e7342d7da75f6b82",
+          "outputSha256": "bd2731f98b34811b60e6e58b46a8b2a02bca8b13e50eae09e8c12cd326706123"
+        },
+        {
+          "name": "2720fa9e6f1791ea248dd014f0fbacaaee9ec8e2b0724a2c58921a400ce35585.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/09.webp",
+          "sourceSha256": "2720fa9e6f1791ea248dd014f0fbacaaee9ec8e2b0724a2c58921a400ce35585",
+          "outputSha256": "26da78e254ca024e5e9b547fb43392d4cc3df4fe98b4470033e6eecdf4f0bc8f"
+        },
+        {
+          "name": "59efa39d308158ababfe2c35b9edc0e9cdd5cbaa74ff79c9f6643071cee65a11.jpg",
+          "outputPath": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/10.webp",
+          "sourceSha256": "59efa39d308158ababfe2c35b9edc0e9cdd5cbaa74ff79c9f6643071cee65a11",
+          "outputSha256": "6f212be77170b4a0bc6490e9ec40a7321cfc516e81a2ddb71dd411d4e4cb5434"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144279851",
+      "listingId": "shk-a32-shakhty-ul-keldysha-3-lit-a",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144279851",
+      "photos": [
+        {
+          "name": "99bff9eed80ba8ee0693d585c88493ca19561bcb82c82fba63bc8022515f236b.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/hero.webp",
+          "sourceSha256": "99bff9eed80ba8ee0693d585c88493ca19561bcb82c82fba63bc8022515f236b",
+          "outputSha256": "c990ff87d2325108a241e935f40f196b700e47d94af44f33a17ed3593eb3ce3e"
+        },
+        {
+          "name": "e6362c7d71c53f64e5368cedb8d10617f54c90b6432a3110a67a303fb2d14248.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/01.webp",
+          "sourceSha256": "e6362c7d71c53f64e5368cedb8d10617f54c90b6432a3110a67a303fb2d14248",
+          "outputSha256": "c60585778231bd6a642d91d9cb73a6ad130834ee447d051c943f334081685693"
+        },
+        {
+          "name": "3a9a521b29716cfb8261e9a8615ad3aff0bdaaadb91021c4d602f7782c9e4634.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/02.webp",
+          "sourceSha256": "3a9a521b29716cfb8261e9a8615ad3aff0bdaaadb91021c4d602f7782c9e4634",
+          "outputSha256": "6a19c4fef8e8535ba173bf68a74e9ff2b9d7cb018cdadc543fe063265d05b45c"
+        },
+        {
+          "name": "be05728fcdbfbcd73f66763e3266336eeec951791da8d27025e1ab1a998f1f41.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/03.webp",
+          "sourceSha256": "be05728fcdbfbcd73f66763e3266336eeec951791da8d27025e1ab1a998f1f41",
+          "outputSha256": "d3232add880063e7baced37011219f61a5c954b93c0b01901fa7eab0566c4f01"
+        },
+        {
+          "name": "d4860d5483978a16e661759fd2fc13e64ec5238ae3154f678f98655e2d518fac.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/04.webp",
+          "sourceSha256": "d4860d5483978a16e661759fd2fc13e64ec5238ae3154f678f98655e2d518fac",
+          "outputSha256": "605d4be2e8a0ef07d10bbec8e64c5df0da0cd9f2fcdb4acfdd82abbd2e531686"
+        },
+        {
+          "name": "1d5c4e7741d3351be3c373e8428d1fcc880cfa4a7f6b9108ee27299ddf11cd91.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/05.webp",
+          "sourceSha256": "1d5c4e7741d3351be3c373e8428d1fcc880cfa4a7f6b9108ee27299ddf11cd91",
+          "outputSha256": "edfa4d266bf607c7befe9112ecd0e5fce0308a15f9d59dd795e08c9d15e3b777"
+        },
+        {
+          "name": "66686ecfea9f2726f1fc736304839268e1c81eb3926630d6bb8bdc30eb3efd0b.jpg",
+          "outputPath": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/06.webp",
+          "sourceSha256": "66686ecfea9f2726f1fc736304839268e1c81eb3926630d6bb8bdc30eb3efd0b",
+          "outputSha256": "529e6052b2fde868d173eb66c1e316f959bdbb060bf2d3fc1d149c0605184b98"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144529058",
+      "listingId": "shk-a33-shakhty-per-tatarkina-12",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144529058",
+      "photos": [
+        {
+          "name": "17ec7bb20c5e1d6d43140ca03d3db39ecde458890de6f28c7a3717769bb8fe5e.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/hero.webp",
+          "sourceSha256": "17ec7bb20c5e1d6d43140ca03d3db39ecde458890de6f28c7a3717769bb8fe5e",
+          "outputSha256": "569bc30c80f116392da98981fc1c2b7213d81bb1a21912713570768f0829cd63"
+        },
+        {
+          "name": "40dce5c3e2f8cf28809d3a075ae2ad1f7e0502fcb0cebd6c6093ce3df5278b48.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/01.webp",
+          "sourceSha256": "40dce5c3e2f8cf28809d3a075ae2ad1f7e0502fcb0cebd6c6093ce3df5278b48",
+          "outputSha256": "7eeb56bf1307e562fa8fcce24bb3391035cbe701562a16b809e46e232ff8a6d6"
+        },
+        {
+          "name": "a6cddf507c53a2f40444fd1e774bb67732f67f423db9e3b1c653381cf8fb68a2.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/02.webp",
+          "sourceSha256": "a6cddf507c53a2f40444fd1e774bb67732f67f423db9e3b1c653381cf8fb68a2",
+          "outputSha256": "ff7fdb3f1ee2d0d75b4397818f4f0e21823e0e0dd49a7ebaaf087e92d111c6bc"
+        },
+        {
+          "name": "9e3ef00d50fa27096d60cbb5d2d91300f54414f5b75bf4552a9293e25eecbedd.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/03.webp",
+          "sourceSha256": "9e3ef00d50fa27096d60cbb5d2d91300f54414f5b75bf4552a9293e25eecbedd",
+          "outputSha256": "59176ad13de951bb91622709edd0139586e1922fa822398576f7948aeb863db9"
+        },
+        {
+          "name": "9bc78b29915e14f506f527da8aab6e1f8c4b3607ff7e462087310e1db4b56f87.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/04.webp",
+          "sourceSha256": "9bc78b29915e14f506f527da8aab6e1f8c4b3607ff7e462087310e1db4b56f87",
+          "outputSha256": "f08c095ee4fb8c6babd5340325d8ee7068109e572f28a497585e645bc4ca68e8"
+        },
+        {
+          "name": "f9753c877c3ed27012b196955f9332bf5dfc5e3b0fc1898518391689c9c3c6d0.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/05.webp",
+          "sourceSha256": "f9753c877c3ed27012b196955f9332bf5dfc5e3b0fc1898518391689c9c3c6d0",
+          "outputSha256": "aab1043b8468dfffe6d25005033a83c181f19f0d1b1ff37782487b07b2e65b3d"
+        },
+        {
+          "name": "7d4a3e180be05cddb640bf904b64b94dfb2c23acc7e1ab4cb4c837d16b56bbbb.jpg",
+          "outputPath": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/06.webp",
+          "sourceSha256": "7d4a3e180be05cddb640bf904b64b94dfb2c23acc7e1ab4cb4c837d16b56bbbb",
+          "outputSha256": "6a68ad1659007ab735ba18344f4c0d9f4752b6f9048d9ce287fb230fba62e12a"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144530868",
+      "listingId": "shk-a34-shakhty-ul-shevchenko-109",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144530868",
+      "photos": [
+        {
+          "name": "36ccaa39f49771196dfca6899ca6e63a1f5b8a294d66739383463a910f3cbfd3.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/hero.webp",
+          "sourceSha256": "36ccaa39f49771196dfca6899ca6e63a1f5b8a294d66739383463a910f3cbfd3",
+          "outputSha256": "d63c15884797a03ddabb9cc983216430a2253129cd0d7f2142f0f12f934fb60e"
+        },
+        {
+          "name": "a551d2c5317b4d93f95e386a47d57afcf8fc51479ff058fe89f0f453bb0d296c.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/01.webp",
+          "sourceSha256": "a551d2c5317b4d93f95e386a47d57afcf8fc51479ff058fe89f0f453bb0d296c",
+          "outputSha256": "ef724e918c086b7fa577139893e3d2df0a02458fcb90a72c47d9f934000ba5a5"
+        },
+        {
+          "name": "26e875e95ee39136ebdd371aa94be7747d638b0a1d8264147e13212dc70860c5.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/02.webp",
+          "sourceSha256": "26e875e95ee39136ebdd371aa94be7747d638b0a1d8264147e13212dc70860c5",
+          "outputSha256": "10559537b711532d0cd41ddf441123358c99c13c4edddd448615128aa2353d32"
+        },
+        {
+          "name": "2750bafcf23ee7073716dcf72a35ef633c79d6b79ad10a1fb8073e18f0a5f83f.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/03.webp",
+          "sourceSha256": "2750bafcf23ee7073716dcf72a35ef633c79d6b79ad10a1fb8073e18f0a5f83f",
+          "outputSha256": "4a60e43ea743ecbdcb61c49aec6ffa3efcd57607e5bcbb08bdd6a6b5b9ff178c"
+        },
+        {
+          "name": "a9b5a350cb8306c58090f7ed47a6cd5f8d0a2e2e598054a54d0eff2dad21b886.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/04.webp",
+          "sourceSha256": "a9b5a350cb8306c58090f7ed47a6cd5f8d0a2e2e598054a54d0eff2dad21b886",
+          "outputSha256": "ea021fb1577c8a5bd98d9757a6521d7485bbdaf63f1247ed0187a121bea98ac5"
+        },
+        {
+          "name": "3627a00f80c5fea98767471f0c8f65d2b2c48b7174cf6a561c065aaa68c4dd1f.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/05.webp",
+          "sourceSha256": "3627a00f80c5fea98767471f0c8f65d2b2c48b7174cf6a561c065aaa68c4dd1f",
+          "outputSha256": "0a3dc23a68d7f30179d9a4e351fca6f36051c77a2395d4aac268ca16fac795dd"
+        },
+        {
+          "name": "e2c9ed86e2d3a6c4ef4a10fa2a8cfecf2c4e74a9a4cc8991927898858a96a84e.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/06.webp",
+          "sourceSha256": "e2c9ed86e2d3a6c4ef4a10fa2a8cfecf2c4e74a9a4cc8991927898858a96a84e",
+          "outputSha256": "0cdf8b05dae6a2ac6b97b308cd556207035383b2c4c2b7d2f0788f79a3bb3d33"
+        },
+        {
+          "name": "5891029a4ea597cd001963888c4eb4a3032e66773870c9a01cb65b9ae4b0d65c.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/07.webp",
+          "sourceSha256": "5891029a4ea597cd001963888c4eb4a3032e66773870c9a01cb65b9ae4b0d65c",
+          "outputSha256": "3fb5b8f83e4e68e1458f143a613af95ec94740aa45486c22b48d4350f170ca2d"
+        },
+        {
+          "name": "09a0bc06e8d309c8f959227a5d8c8ffce82a782148ac617921c01604edfb2b2f.jpg",
+          "outputPath": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/08.webp",
+          "sourceSha256": "09a0bc06e8d309c8f959227a5d8c8ffce82a782148ac617921c01604edfb2b2f",
+          "outputSha256": "29585cc2aa4f54edfbbbe342cebca6ff4565dc277d010c424bccdb05345cc109"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144697478",
+      "listingId": "shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144697478",
+      "photos": [
+        {
+          "name": "55f04b0d2162f5a05be921b6a5344d740765f5b86e9a39b04eaffd8ac78c84b0.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/hero.webp",
+          "sourceSha256": "55f04b0d2162f5a05be921b6a5344d740765f5b86e9a39b04eaffd8ac78c84b0",
+          "outputSha256": "0071222a28120e2a76249e3b1976056c37b6ce8d3c36ad0db3823d20a9261855"
+        },
+        {
+          "name": "28b2ad2dbb9dd8ed94301789139942d4ea1cfd7b03eb9d594cebd2211bf0143e.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/01.webp",
+          "sourceSha256": "28b2ad2dbb9dd8ed94301789139942d4ea1cfd7b03eb9d594cebd2211bf0143e",
+          "outputSha256": "df0ed9e918b8673f7956e8077fe880f59b2fd0ebaef7d9e702a1d96c22c74329"
+        },
+        {
+          "name": "18276703947633e364321784da6474d41706dd07bf32b2acdec48dd59272a515.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/02.webp",
+          "sourceSha256": "18276703947633e364321784da6474d41706dd07bf32b2acdec48dd59272a515",
+          "outputSha256": "475833a49dd1455460fb77ea04018bc596b3513d7faa664a7060a2b9d66fb63d"
+        },
+        {
+          "name": "6cbb3e8ac3292748385bd1cba5a13ffe0a1d5c22f5477027ebfbcd2516bad5fe.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/03.webp",
+          "sourceSha256": "6cbb3e8ac3292748385bd1cba5a13ffe0a1d5c22f5477027ebfbcd2516bad5fe",
+          "outputSha256": "25d12faf7eb68427f761b26e73a2d0c048a778ca796236fef27b171de2b6cb6f"
+        },
+        {
+          "name": "827b3c8d416095ef3c554fe410e79e5d804733f7df3578de187a1d6501334b84.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/04.webp",
+          "sourceSha256": "827b3c8d416095ef3c554fe410e79e5d804733f7df3578de187a1d6501334b84",
+          "outputSha256": "2a9c1cd95b222a16eb4839c905e084cee4c2f4263dc0b6489c86c1452dbcf48d"
+        },
+        {
+          "name": "d04cd96e042e8dba530d2582578f07a8adcb1bf6d38b21d81b8260d49d964be3.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/05.webp",
+          "sourceSha256": "d04cd96e042e8dba530d2582578f07a8adcb1bf6d38b21d81b8260d49d964be3",
+          "outputSha256": "0685bc9807a40c219ff42f58aa926779d9151eb109ed3faa76d5d6ba0a7846a6"
+        },
+        {
+          "name": "d074d1db6993ce305e0e36ac4899ecd5ac5e1e2ad83885bf0d01c5304372f3a8.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/06.webp",
+          "sourceSha256": "d074d1db6993ce305e0e36ac4899ecd5ac5e1e2ad83885bf0d01c5304372f3a8",
+          "outputSha256": "473c30c78798e73f5cd4f511f37f3e67a8e2d1537343a7a81a58ae17cd437831"
+        },
+        {
+          "name": "cc2f02403f2fda2721b013fa56555c3dd06c71853ab39254fb1fa2da48e514fe.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/07.webp",
+          "sourceSha256": "cc2f02403f2fda2721b013fa56555c3dd06c71853ab39254fb1fa2da48e514fe",
+          "outputSha256": "727a67089927ab5ae48e7944fda780ded004f3c9fd12390d9a76089af009ce47"
+        },
+        {
+          "name": "8fc3967e2deb82cdcc9dfc9e2ee1d883c60f913179daa71abb563b8d0dadbe9d.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/08.webp",
+          "sourceSha256": "8fc3967e2deb82cdcc9dfc9e2ee1d883c60f913179daa71abb563b8d0dadbe9d",
+          "outputSha256": "ab39dd712dfdc1416c2aedc10d07f672c943666cce3ae73ea99fbf3770d69de1"
+        },
+        {
+          "name": "0a529382bf7448a26b12ab2eb8e6ce578e77d29367d66d89f90d40c5291b7212.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/09.webp",
+          "sourceSha256": "0a529382bf7448a26b12ab2eb8e6ce578e77d29367d66d89f90d40c5291b7212",
+          "outputSha256": "f32e8b28403aaacb56b4a0537982cbbce3e2f08e9872d41dc612017fae80a7fa"
+        },
+        {
+          "name": "f1ebf93bb435878cf8c610dbd8488ae428345460758ed92e2759fe0a212befef.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/10.webp",
+          "sourceSha256": "f1ebf93bb435878cf8c610dbd8488ae428345460758ed92e2759fe0a212befef",
+          "outputSha256": "36e97023f31ce9387f02579b440f52932d320c0837a5f4be4dcf4d484abaf07e"
+        },
+        {
+          "name": "772826480fbe801574f091a796b5aae6959d23e088462747489202251c0a8e2a.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/11.webp",
+          "sourceSha256": "772826480fbe801574f091a796b5aae6959d23e088462747489202251c0a8e2a",
+          "outputSha256": "cc2a8799da297b6e21f93a60eb4087d8185fb7b41dedf4aa06b5e05d80916aa7"
+        },
+        {
+          "name": "73ce9bd218a25eb9b0ba2737c716591960dec8ca83fafe4eb096bc0b84f55b42.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/12.webp",
+          "sourceSha256": "73ce9bd218a25eb9b0ba2737c716591960dec8ca83fafe4eb096bc0b84f55b42",
+          "outputSha256": "8f5adf40d11237cb6181e7357dc57e7af4edee4ebf48a8e227ee284ee03c4b56"
+        },
+        {
+          "name": "5516f57c507462ed048681ec48a915d8362773516c1553680a2def0e82f5214f.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/13.webp",
+          "sourceSha256": "5516f57c507462ed048681ec48a915d8362773516c1553680a2def0e82f5214f",
+          "outputSha256": "08ea03137d5e3333ac076bc7ac1787b4aa14e5cc708db5a958316a94efee3b9e"
+        },
+        {
+          "name": "4a18557cd1fbf53c570d75bb00fef2fdadd7c189f2742e695952c7c36bf17dee.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/14.webp",
+          "sourceSha256": "4a18557cd1fbf53c570d75bb00fef2fdadd7c189f2742e695952c7c36bf17dee",
+          "outputSha256": "b99002987fdeb7fef3fcb57c66e27775de1f35e0e834057f0d7ba4ba326c4df5"
+        },
+        {
+          "name": "047fbad45df0f6e1746908aa84aa48b6b28cf043da8f42a134fbb006245568f5.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/15.webp",
+          "sourceSha256": "047fbad45df0f6e1746908aa84aa48b6b28cf043da8f42a134fbb006245568f5",
+          "outputSha256": "bc0105ee9fa706e0b4c67136b04a5b2a6cc0e39185d878e56f972f58fa5fdf17"
+        },
+        {
+          "name": "fb6fab401745160ad4b1ba47bfa42095367d06bf8777c1efa5c616210685ce85.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/16.webp",
+          "sourceSha256": "fb6fab401745160ad4b1ba47bfa42095367d06bf8777c1efa5c616210685ce85",
+          "outputSha256": "85040c9894633e329d223ad9cdce045cc1711123cf92f127d6104774dcf73437"
+        },
+        {
+          "name": "8ebf3113797e475f0311c23bd05ed7682f418a5816e0a0854b25c0cddcc45fb3.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/17.webp",
+          "sourceSha256": "8ebf3113797e475f0311c23bd05ed7682f418a5816e0a0854b25c0cddcc45fb3",
+          "outputSha256": "814df03545b149288c65808fb62fa4588c75acf5769fcd4fad6b5ff7f611e9ea"
+        },
+        {
+          "name": "14773745102a5416e658762845aef217915918fba48813e2acab3f3e3025ab7b.jpg",
+          "outputPath": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/18.webp",
+          "sourceSha256": "14773745102a5416e658762845aef217915918fba48813e2acab3f3e3025ab7b",
+          "outputSha256": "91dec88367960dadb43d595fa5f2f8a8764df5d03b9ba451e392f58c4406d94f"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144697506",
+      "listingId": "shk-a36-shakhty-ul-khabarova-18",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144697506",
+      "photos": [
+        {
+          "name": "8592f46d03f5545a28a53fbab43251ceda49363d0df37998a9876fd6518399f3.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/hero.webp",
+          "sourceSha256": "8592f46d03f5545a28a53fbab43251ceda49363d0df37998a9876fd6518399f3",
+          "outputSha256": "6e78b8fc5ccfecb41108348a0533814fc83dd916157fdb4b6601de20a11c8426"
+        },
+        {
+          "name": "2fc902f395187ecd109c371556d24e1c29d5e91e04114ed83b0b1c6e0324c97d.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/01.webp",
+          "sourceSha256": "2fc902f395187ecd109c371556d24e1c29d5e91e04114ed83b0b1c6e0324c97d",
+          "outputSha256": "04aff8c3f422d17f081cd119f92dd10c59fa5f49d5caf45b1c7c3a8c83bf9095"
+        },
+        {
+          "name": "a3950e71260f3d702d9f4ff65236168cabc8d91db056caf3cb62be21029a5168.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/02.webp",
+          "sourceSha256": "a3950e71260f3d702d9f4ff65236168cabc8d91db056caf3cb62be21029a5168",
+          "outputSha256": "cb0da220737c64a6b30a6224d7f3f2865be698a23463bb4cdbdc9eb995c11e58"
+        },
+        {
+          "name": "0f568419aa0a8cec46eaac90107f8a64f07a71034a99b2dfa2a3704d333bc2a8.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/03.webp",
+          "sourceSha256": "0f568419aa0a8cec46eaac90107f8a64f07a71034a99b2dfa2a3704d333bc2a8",
+          "outputSha256": "c12826dc3ee9d7266339ff429869cfeee7b563bb4b17a6e9f297eff0e8ed62e3"
+        },
+        {
+          "name": "1a09ed70cc83e8a606b159e43a44259f4aed15e7905801a52f68a5091ba19b5b.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/04.webp",
+          "sourceSha256": "1a09ed70cc83e8a606b159e43a44259f4aed15e7905801a52f68a5091ba19b5b",
+          "outputSha256": "e0ea5764c26baf15518199e9c6de38997c1430695c5f9f8d90e2b98810e61b65"
+        },
+        {
+          "name": "0469a1960d5fc8191278db4fbf48851a403ae1862ee90a0308845518b595610f.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/05.webp",
+          "sourceSha256": "0469a1960d5fc8191278db4fbf48851a403ae1862ee90a0308845518b595610f",
+          "outputSha256": "d0782997712f1f51bbead892bd92b2817b0ef3483b2a120accedec8c9bd537cd"
+        },
+        {
+          "name": "c26d05bb431392ad046ad9f402266b59e19c9af51e0364d70a0315bda90c7f91.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/06.webp",
+          "sourceSha256": "c26d05bb431392ad046ad9f402266b59e19c9af51e0364d70a0315bda90c7f91",
+          "outputSha256": "16f62738f8ac4ece20ad94c75b2cb7753429baa1e5fc8cc71c2d117cb3e76f80"
+        },
+        {
+          "name": "ee4debad3e860eb44ff36f3a2318627ea062921ff5013d741d30487c24b1f1ce.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/07.webp",
+          "sourceSha256": "ee4debad3e860eb44ff36f3a2318627ea062921ff5013d741d30487c24b1f1ce",
+          "outputSha256": "8a50a48661d058ed92ddfe563343ed73a2c6bf64d79f1b1f673fd76670e291be"
+        },
+        {
+          "name": "1e961d4e541930e0c27207b57c34adb02de70a706398a7c010b7f2936b4afed2.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/08.webp",
+          "sourceSha256": "1e961d4e541930e0c27207b57c34adb02de70a706398a7c010b7f2936b4afed2",
+          "outputSha256": "042732bbefbc1313cc604195faadfea011e847202d75be8231dcd1373be8d196"
+        },
+        {
+          "name": "2eb9ac5ec616b19519885f691adb3323a81d2beb75c40e2a11ebb1f639196357.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/09.webp",
+          "sourceSha256": "2eb9ac5ec616b19519885f691adb3323a81d2beb75c40e2a11ebb1f639196357",
+          "outputSha256": "fe4c94062c492c59ed7a4e2b86cdc677ffb55b9b7a70edb330c6e6bac3dc89b3"
+        },
+        {
+          "name": "16c64e068559f0208cf88ce770df053e739b9343348f23fbcb16476e36cea66d.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/10.webp",
+          "sourceSha256": "16c64e068559f0208cf88ce770df053e739b9343348f23fbcb16476e36cea66d",
+          "outputSha256": "948dc364af887153a43490eeb3d6b4abb8b15b71a36a25968bee6c5e906099aa"
+        },
+        {
+          "name": "98d72948ae024aa3034bbb79fd79de98bb70272eb09342777ca8f74fb70e3570.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/11.webp",
+          "sourceSha256": "98d72948ae024aa3034bbb79fd79de98bb70272eb09342777ca8f74fb70e3570",
+          "outputSha256": "d83fa63650dac65bc18638a60dbe5c3cac64ecf26a8db980e87a60dd4629960d"
+        },
+        {
+          "name": "f9d317ecaa627e0ee4a8f13889ad7f70d170f8f043a09d197ac82b3af1bc6ac4.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/12.webp",
+          "sourceSha256": "f9d317ecaa627e0ee4a8f13889ad7f70d170f8f043a09d197ac82b3af1bc6ac4",
+          "outputSha256": "c01d16ecf9be2ac0548e213ce1197e592da79077f907e0c06be2ce9c5a298a3f"
+        },
+        {
+          "name": "c0aca8d0cb8872d5ca915c82c7abaf44d59586248a8e0db7aa634fb28e1d4cbc.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/13.webp",
+          "sourceSha256": "c0aca8d0cb8872d5ca915c82c7abaf44d59586248a8e0db7aa634fb28e1d4cbc",
+          "outputSha256": "54904692eb280dbe5b57135b1ed9a6a0582ec7cb17f5281b922660e7409a0a16"
+        },
+        {
+          "name": "62dc222b7209181a9d673ee9a36143d99ef6e59d4da16f8fbb75feee4cabec5a.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/14.webp",
+          "sourceSha256": "62dc222b7209181a9d673ee9a36143d99ef6e59d4da16f8fbb75feee4cabec5a",
+          "outputSha256": "88d11f5830f0b67fac2047d175a31823064218e45d4f89d14f95bd1929ca8f14"
+        },
+        {
+          "name": "f699052387e99985faf9448803dbd7cbc5d70c53dcdcab5b03f6a47e2a34f5a0.jpg",
+          "outputPath": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/15.webp",
+          "sourceSha256": "f699052387e99985faf9448803dbd7cbc5d70c53dcdcab5b03f6a47e2a34f5a0",
+          "outputSha256": "7e9bb07dbacbd251d7f7b39394f321e2c58f64603eabeeb83e740fd8ddb9381c"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144697511",
+      "listingId": "shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144697511",
+      "photos": [
+        {
+          "name": "041b2b7badf6abfe7f3110cf3ad0151d3c66e72620c7f2f0f2fcbd7e1aa93aca.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/hero.webp",
+          "sourceSha256": "041b2b7badf6abfe7f3110cf3ad0151d3c66e72620c7f2f0f2fcbd7e1aa93aca",
+          "outputSha256": "c69d32bb8faf252149ad5ff989dc005904619ff607f09b7a482ea60c53aba8d0"
+        },
+        {
+          "name": "ab35d1bb60354fa3c069ccae8cffe09432feab853f727c1b87f1fbcb312b788a.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/01.webp",
+          "sourceSha256": "ab35d1bb60354fa3c069ccae8cffe09432feab853f727c1b87f1fbcb312b788a",
+          "outputSha256": "b11add5a01f8b05476377eede36446c287b8e248180c512dcbeb5b929c6494dc"
+        },
+        {
+          "name": "fe6ec3504fb6feaf7f46cbd8503ce40bad377ae175d7619b6d69f9ba2f1f9973.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/02.webp",
+          "sourceSha256": "fe6ec3504fb6feaf7f46cbd8503ce40bad377ae175d7619b6d69f9ba2f1f9973",
+          "outputSha256": "2ca26279aba5f04e91fc1ece0183a9cf8d49fd31517daf4c4e8684e209b696cd"
+        },
+        {
+          "name": "8c865177ce8a7625e372c6f746feb87e563be6d6db516b2aad6b6f0dc3f83e54.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/03.webp",
+          "sourceSha256": "8c865177ce8a7625e372c6f746feb87e563be6d6db516b2aad6b6f0dc3f83e54",
+          "outputSha256": "bc430c257fc24dacccfce95f7cd204a26b5512fa49531ad058d7d3d07ac73cde"
+        },
+        {
+          "name": "80b867eb0e304fb7c4de9ec945b2047e2a46072708cfa869366e2744eb485dce.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/04.webp",
+          "sourceSha256": "80b867eb0e304fb7c4de9ec945b2047e2a46072708cfa869366e2744eb485dce",
+          "outputSha256": "b701988e308b6cd99df350ffcd9b18c7fdf236bc53b61ad17980d5356155f95c"
+        },
+        {
+          "name": "2bd443773418bc8152c713b644e1a0595286f8bca1f378cf265ecd61fec37b2b.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/05.webp",
+          "sourceSha256": "2bd443773418bc8152c713b644e1a0595286f8bca1f378cf265ecd61fec37b2b",
+          "outputSha256": "1fbd84b9497fb0f7afa3d8e20e5d2ec813a281b07d9d5d7ae7428a205027e7a2"
+        },
+        {
+          "name": "6ad6d5d87963082fa1c7be948051e315a4426396188ce16cd67a557f7d903db2.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/06.webp",
+          "sourceSha256": "6ad6d5d87963082fa1c7be948051e315a4426396188ce16cd67a557f7d903db2",
+          "outputSha256": "2721c05a0c648b3e8a409c330867ca97370c6874eb3e46c45721b8cb83936a90"
+        },
+        {
+          "name": "53f38faf45442de303437eddd91278d78fc6ec2f4d419d0bb46388610c8dcbe6.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/07.webp",
+          "sourceSha256": "53f38faf45442de303437eddd91278d78fc6ec2f4d419d0bb46388610c8dcbe6",
+          "outputSha256": "a756003509eaee6fed62d5fc4c402f55387deafb727715ac7dab72cf6b70c0b7"
+        },
+        {
+          "name": "0a54570a153b763b754d84c77251e838df85dc483f56066c5100f7719d39b371.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/08.webp",
+          "sourceSha256": "0a54570a153b763b754d84c77251e838df85dc483f56066c5100f7719d39b371",
+          "outputSha256": "3a4cdfef6c5c5c7a183910630a23e5947b2488d9b24f2db55e181b798ef0819d"
+        },
+        {
+          "name": "660f9a4e1dd538f259c6b3a769955caedc7419270b8119cc41545a58cf3ad86f.jpg",
+          "outputPath": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/09.webp",
+          "sourceSha256": "660f9a4e1dd538f259c6b3a769955caedc7419270b8119cc41545a58cf3ad86f",
+          "outputSha256": "86f16b43b1f1e2270c78518b20442683796d9df80d1725eae260e6ee91fc56b7"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-144697517",
+      "listingId": "shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-144697517",
+      "photos": [
+        {
+          "name": "9c8eafe8cb056d26262bbeaddac979cbd57d4911415ca8c84584ee4f57c3dada.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/hero.webp",
+          "sourceSha256": "9c8eafe8cb056d26262bbeaddac979cbd57d4911415ca8c84584ee4f57c3dada",
+          "outputSha256": "75091c2aa8899a9289a6614708c2550209f19c4b765006cbd662d48dd04154a1"
+        },
+        {
+          "name": "11af8b442bd11647d4225dc9a3b827b444c4de0927fcc616a90bc51cc52f24f0.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/01.webp",
+          "sourceSha256": "11af8b442bd11647d4225dc9a3b827b444c4de0927fcc616a90bc51cc52f24f0",
+          "outputSha256": "f137049b43713b7c317ee003c0900d698aae9054895431e65e5e2ae115f7a139"
+        },
+        {
+          "name": "93de087cd12277a64a65cd22c114a74f0a10ebaa6aa50603348caad05a47aac6.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/02.webp",
+          "sourceSha256": "93de087cd12277a64a65cd22c114a74f0a10ebaa6aa50603348caad05a47aac6",
+          "outputSha256": "95efd14bdb6f61ea8ab4b287d7681abe1b3f470b5dd79d627326aa73da5325ab"
+        },
+        {
+          "name": "5e1297c4530955c32482ee21ee0dcc2b593a0d6275dacb0d1f46559c2cc8b425.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/03.webp",
+          "sourceSha256": "5e1297c4530955c32482ee21ee0dcc2b593a0d6275dacb0d1f46559c2cc8b425",
+          "outputSha256": "11ba8f0319bde9c4ecfb036da12c41a6eca841854bcc9e897791716b1e4e2d23"
+        },
+        {
+          "name": "224385a5b4634f591a9318bb6f76c25f1f0b80eb68d6611c07ce903963cdb095.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/04.webp",
+          "sourceSha256": "224385a5b4634f591a9318bb6f76c25f1f0b80eb68d6611c07ce903963cdb095",
+          "outputSha256": "76ed1970ddbbd212cb2ddb81d02aacd938335b4ba21176e59a6b4de81cda8875"
+        },
+        {
+          "name": "cf0f11b6c32cefa95a2129dc22d0063a949c58f98edf93f6a335b268de9f96b1.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/05.webp",
+          "sourceSha256": "cf0f11b6c32cefa95a2129dc22d0063a949c58f98edf93f6a335b268de9f96b1",
+          "outputSha256": "2ffa36deddd977c3a20b645ce8711fec427bb4f7ddd069844a592d961cf466cb"
+        },
+        {
+          "name": "27ad9cc84bd72d9191a613c6d3886b270f3f4fb9c72c15a750c191b7c204e69f.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/06.webp",
+          "sourceSha256": "27ad9cc84bd72d9191a613c6d3886b270f3f4fb9c72c15a750c191b7c204e69f",
+          "outputSha256": "00bbb43e08a252ad2e70d02e164cfbf7b7ae5ccebd365077fcef20734ff2909c"
+        },
+        {
+          "name": "f89a91a448b228f6afd45f248fbb454259c6e0f0e65aaa78763d2ff6c4314317.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/07.webp",
+          "sourceSha256": "f89a91a448b228f6afd45f248fbb454259c6e0f0e65aaa78763d2ff6c4314317",
+          "outputSha256": "eda5026e2d7f3f0c00ef3f559327ab33af83a700a0c342efcc6fc1a20d4929c1"
+        },
+        {
+          "name": "245e548bd0c3cd94329e9d62bd2871cfadb218d9724328c8c70d6dae65425c5b.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/08.webp",
+          "sourceSha256": "245e548bd0c3cd94329e9d62bd2871cfadb218d9724328c8c70d6dae65425c5b",
+          "outputSha256": "9e95f141072cbc73220f4dd1d7015992141e52ec9c474e2f51ee0665f53c6b01"
+        },
+        {
+          "name": "864a3585906b190e09baa2d01a51917a0af6ab51c5e479d9e949d8e2bdec2f18.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/09.webp",
+          "sourceSha256": "864a3585906b190e09baa2d01a51917a0af6ab51c5e479d9e949d8e2bdec2f18",
+          "outputSha256": "c48d69e63d26bfa5b9484417a112e8bb819d35a725dc254c3cbaf69fea5ad4a5"
+        },
+        {
+          "name": "f5bf98ed71489b2f50102c5f23dfad161259baa9d86ad6dc974480d517290480.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/10.webp",
+          "sourceSha256": "f5bf98ed71489b2f50102c5f23dfad161259baa9d86ad6dc974480d517290480",
+          "outputSha256": "db0fa38fa45fc4640a74ad9ffd2a777b23579aaa4a99150473f7343508c1b53a"
+        },
+        {
+          "name": "f0b4c76c6815eb0f714cbaf8bdf43868fd6b4badb3f4c19e3a44c94c9175cced.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/11.webp",
+          "sourceSha256": "f0b4c76c6815eb0f714cbaf8bdf43868fd6b4badb3f4c19e3a44c94c9175cced",
+          "outputSha256": "72dbb4c175d41983aeea37de73c2233dbb064206a05cb0ea682f13cf96293d34"
+        },
+        {
+          "name": "68bfc3a06b0f9673de5559fdd7ea4244ba189995fe092aaf3604ad4054b3b2d4.jpg",
+          "outputPath": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/12.webp",
+          "sourceSha256": "68bfc3a06b0f9673de5559fdd7ea4244ba189995fe092aaf3604ad4054b3b2d4",
+          "outputSha256": "0eede2a595bb86d57685fa2dc246d202250889cd44eff41933a2a4640c0a55ca"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-145363320",
+      "listingId": "shk-a39-shakhty-ul-ostrovskogo-23",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-145363320",
+      "photos": [
+        {
+          "name": "99be47711dcc8aa88dadfd5a73b426331fdbac2bd576bfddb6ba77b1f0372f49.jpg",
+          "outputPath": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/hero.webp",
+          "sourceSha256": "99be47711dcc8aa88dadfd5a73b426331fdbac2bd576bfddb6ba77b1f0372f49",
+          "outputSha256": "090938d3956c8528febad095ec14a664c5d4aeb937d9babcb5875e1bf85a44fd"
+        },
+        {
+          "name": "4d5ea6e07943087775a632ca01ec3e49baa5852ea75c54bf0284be38a03dd734.jpg",
+          "outputPath": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/01.webp",
+          "sourceSha256": "4d5ea6e07943087775a632ca01ec3e49baa5852ea75c54bf0284be38a03dd734",
+          "outputSha256": "a1d05d92dace95d14d24110346487b27cfe10913b932fc33e8878607d934f6b5"
+        },
+        {
+          "name": "64c4e8f0bb94ce790b8bbaa67e13556c0781b550855772b5007c3a2abaa94dd5.jpg",
+          "outputPath": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/02.webp",
+          "sourceSha256": "64c4e8f0bb94ce790b8bbaa67e13556c0781b550855772b5007c3a2abaa94dd5",
+          "outputSha256": "2220a925fe0aaf6b500830eeac700defd7a1859e3ca7295df676d6e1543aa876"
+        },
+        {
+          "name": "620e13bfa5266fff9b52f72ea5edb0bf77d93ffc7793c3f37ffdde22b6697c94.jpg",
+          "outputPath": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/03.webp",
+          "sourceSha256": "620e13bfa5266fff9b52f72ea5edb0bf77d93ffc7793c3f37ffdde22b6697c94",
+          "outputSha256": "e06ddf299198eed97b5c026a3958387d0fd83bf3767617d4f0fdb6c8d9a65a6d"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-145918198",
+      "listingId": "shk-a40-shakhty-ul-parkovaya-9",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-145918198",
+      "photos": [
+        {
+          "name": "f64c0c4109b37c8a896ceec798c088a3b6cff9cba627180d9fae35da4809ef7e.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/hero.webp",
+          "sourceSha256": "f64c0c4109b37c8a896ceec798c088a3b6cff9cba627180d9fae35da4809ef7e",
+          "outputSha256": "1a7ddcf7916a8f8b64e9c0a60126439b1ea648c0e2855beb199d7c901b779681"
+        },
+        {
+          "name": "0e7229a0826600fc2c05e8d8edaceccca20cdc11d4eedad5d7085ccafdce3455.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/01.webp",
+          "sourceSha256": "0e7229a0826600fc2c05e8d8edaceccca20cdc11d4eedad5d7085ccafdce3455",
+          "outputSha256": "8eb04c943e0026babfee0b8a03be3119e457a05168f568a5b389b10216afeafb"
+        },
+        {
+          "name": "1cb92494540e04a487f8aa8f7ef485e4c3e18114a6410cc1464a16618de72bdc.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/02.webp",
+          "sourceSha256": "1cb92494540e04a487f8aa8f7ef485e4c3e18114a6410cc1464a16618de72bdc",
+          "outputSha256": "08e9655a5eeb9c2cd97ff597da989a93f2f92c322ef6231cab86266dab677b3f"
+        },
+        {
+          "name": "ffe963287d511da793e9e96a3291816eca8351565cac134e6d389453d635439a.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/03.webp",
+          "sourceSha256": "ffe963287d511da793e9e96a3291816eca8351565cac134e6d389453d635439a",
+          "outputSha256": "fae9df54bae7b76facf66ee15fec3f764663aac6d93da386ba53e33dc3cc2e85"
+        },
+        {
+          "name": "8c62bf0747c06abbe0534478d6adedecbc060fe13fc95f6fe56938cd63f15a36.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/04.webp",
+          "sourceSha256": "8c62bf0747c06abbe0534478d6adedecbc060fe13fc95f6fe56938cd63f15a36",
+          "outputSha256": "ebb4d8b496f2e05a5f677fa2356e33ed8a528753b55197a29bda07f79a1e7a28"
+        },
+        {
+          "name": "941426b30667ddb892f730a5b98f1209d9526f5945da95d5f2a99061016bd087.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/05.webp",
+          "sourceSha256": "941426b30667ddb892f730a5b98f1209d9526f5945da95d5f2a99061016bd087",
+          "outputSha256": "6d7093a4fe3c8bd49b0ce3754e0f09931f69544e29907f1e3b2e4f2469b8a105"
+        },
+        {
+          "name": "aaaa5428092c438c7bb090f2f35b5aa8e67647878847f1785aa43a41a130a914.jpg",
+          "outputPath": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/06.webp",
+          "sourceSha256": "aaaa5428092c438c7bb090f2f35b5aa8e67647878847f1785aa43a41a130a914",
+          "outputSha256": "7de876f147612bece2940404310976774c9a65fbc490766a204096eb3e803ecb"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-146446683",
+      "listingId": "shk-a41-shakhty-ul-parkovaya-11",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-146446683",
+      "photos": [
+        {
+          "name": "7cd57309e405462f85648a5f13da839604723c7396620ac8fc99499e26eae777.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/hero.webp",
+          "sourceSha256": "7cd57309e405462f85648a5f13da839604723c7396620ac8fc99499e26eae777",
+          "outputSha256": "ed51e6427213ad5de4612d75dd15135362158549dc6f0e831f22399bda0d9174"
+        },
+        {
+          "name": "e8118eec4e8faa105f52d2c213a5a19390a6f592413fb253e40700db21db3c4f.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/01.webp",
+          "sourceSha256": "e8118eec4e8faa105f52d2c213a5a19390a6f592413fb253e40700db21db3c4f",
+          "outputSha256": "f564e217cb7e34f01153511b8cc004fff9bfc7a58febd4686c9068d1baf9bca9"
+        },
+        {
+          "name": "01669104cb50b70c9c8681a3515fbeb0c9117baf1472330f922e68e0579dc91f.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/02.webp",
+          "sourceSha256": "01669104cb50b70c9c8681a3515fbeb0c9117baf1472330f922e68e0579dc91f",
+          "outputSha256": "de5b3b88007b86c226a8915088beda40a3325233411f689b8c4a5132c7a925ca"
+        },
+        {
+          "name": "4bc6adbfdebdfdc03ebbf3f09ffd150c08d934374c9f3e337a9fe9c6bfe4789e.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/03.webp",
+          "sourceSha256": "4bc6adbfdebdfdc03ebbf3f09ffd150c08d934374c9f3e337a9fe9c6bfe4789e",
+          "outputSha256": "64921f7aa112ed327db9b3bf794e9e9032c8936bed7223324a0564fd151e8aac"
+        },
+        {
+          "name": "d1c0fa307025e9b7d23a5ba70f2a9926f65b4b7d9dd8674540c535ce5e5e3971.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/04.webp",
+          "sourceSha256": "d1c0fa307025e9b7d23a5ba70f2a9926f65b4b7d9dd8674540c535ce5e5e3971",
+          "outputSha256": "adea1c090886898dd6f65803f874d06005af654555d281b8a73044eaff03a829"
+        },
+        {
+          "name": "59abe8ea8bcfd96125436c72a680c7b7125f95c2e9152650d4bea6aecac2c455.jpg",
+          "outputPath": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/05.webp",
+          "sourceSha256": "59abe8ea8bcfd96125436c72a680c7b7125f95c2e9152650d4bea6aecac2c455",
+          "outputSha256": "343abe086b5ce0d567eda4502e3e0dce3fe78e6f0b90201ab6356d8355b83517"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-146511361",
+      "listingId": "shk-h32-shakhty-ul-baturina-8",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-146511361",
+      "photos": [
+        {
+          "name": "b38285136387c3fff4f09582c070a277656729a5192ef0c4082ea641acc8cfe2.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/hero.webp",
+          "sourceSha256": "b38285136387c3fff4f09582c070a277656729a5192ef0c4082ea641acc8cfe2",
+          "outputSha256": "4831dc0dace91c3fadb16c04577af3150e2bb259d3bf430a3d5b97a29687a5c4"
+        },
+        {
+          "name": "6c042c147bea3491eec0e2d93435af9840e7de11c47aae0aff4f3dd4404b6723.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/01.webp",
+          "sourceSha256": "6c042c147bea3491eec0e2d93435af9840e7de11c47aae0aff4f3dd4404b6723",
+          "outputSha256": "11292257edec3c753da0a451e4d46f45170bb49d6c6350a7e8b230fcc67a8790"
+        },
+        {
+          "name": "8a4512ab27e63e78d29dec877a9ff7654d0c6f732e2738cf14fcf3c749c3ed52.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/02.webp",
+          "sourceSha256": "8a4512ab27e63e78d29dec877a9ff7654d0c6f732e2738cf14fcf3c749c3ed52",
+          "outputSha256": "e3ed032fe97554f3b146381991621b1c7542291ea1660083afacbf95dd03bd4d"
+        },
+        {
+          "name": "e5f16e89e9351337e6a890cc89f5c8af61d6d5aae2a88b354b760a984fd2d64d.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/03.webp",
+          "sourceSha256": "e5f16e89e9351337e6a890cc89f5c8af61d6d5aae2a88b354b760a984fd2d64d",
+          "outputSha256": "af1daa7857773d284fb1ee4e0045a439725b93434ba3cb9ce5e3b1e7a6e543f1"
+        },
+        {
+          "name": "7311f7c062d284f4d00f16feef00a5c559ba0ca196044d0906998795d610ec92.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/04.webp",
+          "sourceSha256": "7311f7c062d284f4d00f16feef00a5c559ba0ca196044d0906998795d610ec92",
+          "outputSha256": "85f360f631033e539a411c3eedc9c7c1e1485b7dfce420a317af0132cdd1cc8e"
+        },
+        {
+          "name": "231df725f7f2b8d3308c74b8c5f75ab5caab48c57af9bfa66c5fe99237edc72e.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/05.webp",
+          "sourceSha256": "231df725f7f2b8d3308c74b8c5f75ab5caab48c57af9bfa66c5fe99237edc72e",
+          "outputSha256": "b28b3046ff2b9bf022e2643d94d9e150009f17c3ea4bd0ed2651a10a5bf80bd1"
+        },
+        {
+          "name": "2fd0ea20712b5a5f9a5822c267295aaf5bec522a756e777c666cff97cbbb7f16.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/06.webp",
+          "sourceSha256": "2fd0ea20712b5a5f9a5822c267295aaf5bec522a756e777c666cff97cbbb7f16",
+          "outputSha256": "8796335d6651504933b7f2b917f05c96a71328271f17c2a0d850198e46b0e010"
+        },
+        {
+          "name": "ad1a1000071c56fdbb3edc8f6037e85b62de63fb69800ca6ef05e47ff70e28f1.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/07.webp",
+          "sourceSha256": "ad1a1000071c56fdbb3edc8f6037e85b62de63fb69800ca6ef05e47ff70e28f1",
+          "outputSha256": "1e94e989511c89970a1d0574bc7444f74a2772432380979dcf40039799ca9b65"
+        },
+        {
+          "name": "a6b22b88988ad5e831a58332372abcc95f4a1e7e756477bad4424e2748af2d13.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/08.webp",
+          "sourceSha256": "a6b22b88988ad5e831a58332372abcc95f4a1e7e756477bad4424e2748af2d13",
+          "outputSha256": "2c1be92a49df17c08d08de110718c5168d548ce520529b5d33a33b1768077153"
+        },
+        {
+          "name": "3165c1b3ae117a3fef5479ada3edb1e6b89b1c2b12b84fc2aa9d7848ac8841df.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/09.webp",
+          "sourceSha256": "3165c1b3ae117a3fef5479ada3edb1e6b89b1c2b12b84fc2aa9d7848ac8841df",
+          "outputSha256": "31e2e2602b1f9d04f083858ec9b66061ea47b84a2b3f0dd0d99279c9a3498af0"
+        },
+        {
+          "name": "4ae2c8b9ba86e3cb29657acbf27327d47c16f82df4f819b5e96e4e35a8b5b96d.jpg",
+          "outputPath": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/10.webp",
+          "sourceSha256": "4ae2c8b9ba86e3cb29657acbf27327d47c16f82df4f819b5e96e4e35a8b5b96d",
+          "outputSha256": "1a54dfb6e1124b404ea57c16b2341c981f6f5d0c556e7c1a73dc5e0de16a707c"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-147063888",
+      "listingId": "shk-a42-shakhty-ul-iskra-57",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-147063888",
+      "photos": [
+        {
+          "name": "90b967b7423f247a702618c3807f27a3097aa1dd747012e5acf010364c9bd06a.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/hero.webp",
+          "sourceSha256": "90b967b7423f247a702618c3807f27a3097aa1dd747012e5acf010364c9bd06a",
+          "outputSha256": "746d70162f42d9cffecb04d58e7c4142e6eb2c38aa988d5ac900c0817a0225ed"
+        },
+        {
+          "name": "ca71c04822a632754afea37bac58dfffb69a727067ae3dd0f8aa666b91fe62fe.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/01.webp",
+          "sourceSha256": "ca71c04822a632754afea37bac58dfffb69a727067ae3dd0f8aa666b91fe62fe",
+          "outputSha256": "98f84446ee07fe245745654345f7e766af8934a94dde04d8db24b4838a827725"
+        },
+        {
+          "name": "57e108c947b74578ddb25c7e3a97ef8df34bf8eeee25a8c897be991c943c0fa7.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/02.webp",
+          "sourceSha256": "57e108c947b74578ddb25c7e3a97ef8df34bf8eeee25a8c897be991c943c0fa7",
+          "outputSha256": "f55bd331e92bd9961857a8d61f278a9f587450b8176f8c61cb9144b968aa4996"
+        },
+        {
+          "name": "34c8789595b29a188476b7236256b4f98db21e1715daf1f64aa1ad515a7abf0a.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/03.webp",
+          "sourceSha256": "34c8789595b29a188476b7236256b4f98db21e1715daf1f64aa1ad515a7abf0a",
+          "outputSha256": "292c7b7f9f2c09c5c1ab612c227129ce42ad4c0a351899b5ec71720b0d4e8933"
+        },
+        {
+          "name": "0a5abd3222cc85ce4b641400607f76462afaada4e0eeba78641fe9b91ba22337.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/04.webp",
+          "sourceSha256": "0a5abd3222cc85ce4b641400607f76462afaada4e0eeba78641fe9b91ba22337",
+          "outputSha256": "ee68bb58d6680db983f7e41329dbd9ca541f33f06f5e7f1375e769f312891b3b"
+        },
+        {
+          "name": "457b59156476cb3ec90c98f0209a5cffb57f4b32b99cbe6646e7b34691857d12.jpg",
+          "outputPath": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/05.webp",
+          "sourceSha256": "457b59156476cb3ec90c98f0209a5cffb57f4b32b99cbe6646e7b34691857d12",
+          "outputSha256": "cd6f359648a24d68658b1703823ce62ee245ae9428f257338c2eb3ff75877322"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-149034689",
+      "listingId": "shk-l23-shakhty-ul-sverdlova-63",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-149034689",
+      "photos": [
+        {
+          "name": "7f1321f3b0fd89f90959a617b70c614256c80d991e2df8ef267c146f171ac686.jpg",
+          "outputPath": "assets/images/listings/shk-l23-shakhty-ul-sverdlova-63/hero.webp",
+          "sourceSha256": "7f1321f3b0fd89f90959a617b70c614256c80d991e2df8ef267c146f171ac686",
+          "outputSha256": "a2659dbf6d7b886b5b2eb12564cf7aa03c133424a5119124aec879ca743d4b8f"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-149992601",
+      "listingId": "shk-h33-shakhty-ul-piterskaya-30",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-149992601",
+      "photos": [
+        {
+          "name": "3b41e7816e47fe4ae33aadeb4df28935b4de442ea793f784c91553d028631ac0.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/hero.webp",
+          "sourceSha256": "3b41e7816e47fe4ae33aadeb4df28935b4de442ea793f784c91553d028631ac0",
+          "outputSha256": "0f7ccf9beda5c01cf686222846de4b994e48f927edc1527bbdeb0f22edabef06"
+        },
+        {
+          "name": "c8f50f15a3689b72c6f7335785aa0b5425d9e18b048fa80424339b0ddd99b99c.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/01.webp",
+          "sourceSha256": "c8f50f15a3689b72c6f7335785aa0b5425d9e18b048fa80424339b0ddd99b99c",
+          "outputSha256": "1d8ab9a927c4385c8dda5b748a24b7b924da3c78fe7acc11b6585a9383527315"
+        },
+        {
+          "name": "e2101c193e87efdeee06644e9a68efb9d5d03fbb3fbb2dc50ba1f1a7ed9de14d.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/02.webp",
+          "sourceSha256": "e2101c193e87efdeee06644e9a68efb9d5d03fbb3fbb2dc50ba1f1a7ed9de14d",
+          "outputSha256": "2f54aca1c0c56ec6b9ecc753c3cee24c9d9dd8215d66761355debd2fa79158d9"
+        },
+        {
+          "name": "6caf978ff581342dce60595668ef56b17211aaae6f3865209999afc5c9ee789f.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/03.webp",
+          "sourceSha256": "6caf978ff581342dce60595668ef56b17211aaae6f3865209999afc5c9ee789f",
+          "outputSha256": "279454fee7be577b8b2ab2bb0b6f6b440730f569bb4d712f57ec8afdd39f855a"
+        },
+        {
+          "name": "ee32065986133a04841c52b9be6cf6e7ac9f5310f82a6940ba5d33757e8e6706.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/04.webp",
+          "sourceSha256": "ee32065986133a04841c52b9be6cf6e7ac9f5310f82a6940ba5d33757e8e6706",
+          "outputSha256": "f644059f32397ec7fba18163dedd9128e96fa2f2b136e56fbc2549d72c7f21af"
+        },
+        {
+          "name": "c43d160d8e1d92d809e7ca9b0c95ed436d55d73b40dea16ab67a8e076876639b.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/05.webp",
+          "sourceSha256": "c43d160d8e1d92d809e7ca9b0c95ed436d55d73b40dea16ab67a8e076876639b",
+          "outputSha256": "3b59a67d9975c0697ea3a051b69164c07676701d6c7e2ad655a216e24a42eabc"
+        },
+        {
+          "name": "3d40a8534eed28e8a9f7416419c3a331839cc0841038e6cecff3d2ee93abdfdd.jpg",
+          "outputPath": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/06.webp",
+          "sourceSha256": "3d40a8534eed28e8a9f7416419c3a331839cc0841038e6cecff3d2ee93abdfdd",
+          "outputSha256": "5dc060867b12775b231cf5396ee4ef923c51bde1c211f11eb2ded75dc764ff02"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-150500552",
+      "listingId": "shk-a43-shakhty-ul-shevchenko-68",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-150500552",
+      "photos": [
+        {
+          "name": "fcd6f3e14e9a88e17c4a3b550d24e17d24fe028fc1ebeb83dc0860487329322c.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/hero.webp",
+          "sourceSha256": "fcd6f3e14e9a88e17c4a3b550d24e17d24fe028fc1ebeb83dc0860487329322c",
+          "outputSha256": "5feb6527201685306113464943d64f415e29924df15d1966b96d68299c7e89a5"
+        },
+        {
+          "name": "d62ee2e7ace20d75bdc8d65d400e970ae23e4183110111443b2ecabc26eaabb8.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/01.webp",
+          "sourceSha256": "d62ee2e7ace20d75bdc8d65d400e970ae23e4183110111443b2ecabc26eaabb8",
+          "outputSha256": "ed5a754ca94e56aa036d7d9424922fda999056086de019abd8779ec4e2d8c89f"
+        },
+        {
+          "name": "2c38d2e3b565ce01aabea84fca9c5201485d04e545723b58ef542e8b651f1d6d.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/02.webp",
+          "sourceSha256": "2c38d2e3b565ce01aabea84fca9c5201485d04e545723b58ef542e8b651f1d6d",
+          "outputSha256": "c53ba94a0a293647da714225429c99a6975506253b34017fe9c734aab035a466"
+        },
+        {
+          "name": "b8662e94663f896d62687042bedcdaf3512a89ebf36801cf8ee33d8f1edbea45.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/03.webp",
+          "sourceSha256": "b8662e94663f896d62687042bedcdaf3512a89ebf36801cf8ee33d8f1edbea45",
+          "outputSha256": "50605058baa2150bf0a351c09307e42b7af2de7e590b21aa6a5fafed99e641fa"
+        },
+        {
+          "name": "0d488f31ef34b6fe8b426a797eb33b94047f7b555c434b5fb6147a1f269ec861.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/04.webp",
+          "sourceSha256": "0d488f31ef34b6fe8b426a797eb33b94047f7b555c434b5fb6147a1f269ec861",
+          "outputSha256": "cded476816613f00057c2bea9fbfba33c1de2e1f23086307718eec2397bf4de5"
+        },
+        {
+          "name": "30ef48d7f0238545c7c461e602c938110fcfe530cda220104af1a793a208110a.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/05.webp",
+          "sourceSha256": "30ef48d7f0238545c7c461e602c938110fcfe530cda220104af1a793a208110a",
+          "outputSha256": "a066d70acdb6db9c6da50b0565a7d940c168ea26b1dd831a655a53b6af7b4906"
+        },
+        {
+          "name": "de833c145377ce7e837ef3228072c31fadb8ac59e8555021adfea507781f2389.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/06.webp",
+          "sourceSha256": "de833c145377ce7e837ef3228072c31fadb8ac59e8555021adfea507781f2389",
+          "outputSha256": "2da471087ec97650a49a4338e987fa1ac8408cb5ea4cb2dca02d83507cd3e124"
+        },
+        {
+          "name": "4fc1d7c1f820e1802b5e21f04fce250d758dbb5865f1c50263597c28ed28b952.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/07.webp",
+          "sourceSha256": "4fc1d7c1f820e1802b5e21f04fce250d758dbb5865f1c50263597c28ed28b952",
+          "outputSha256": "c0c428ed8eef522da7f7d98b60df42e8f9631ec7117e727475529750e5fd2f8b"
+        },
+        {
+          "name": "6be4b2b9dc98dc9ca6aa36c0d8c3cafe1cec445ee2658e29e9f79b246851f39c.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/08.webp",
+          "sourceSha256": "6be4b2b9dc98dc9ca6aa36c0d8c3cafe1cec445ee2658e29e9f79b246851f39c",
+          "outputSha256": "8b77cb5766a5ba47edf7eb44b1d95fec08f0594d292355f6198c95c71bd581d7"
+        },
+        {
+          "name": "1b99c5a5628cd7c147936dd0fcabb61bac8ba48ca1e35fce4c5cbffce4070451.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/09.webp",
+          "sourceSha256": "1b99c5a5628cd7c147936dd0fcabb61bac8ba48ca1e35fce4c5cbffce4070451",
+          "outputSha256": "ca0a9d028071dbcbdbb36f4cc3cfe62e145cc62b0ed3243b33728df94eee44e4"
+        },
+        {
+          "name": "edc376a691ed7ef32860f1e2ae05c1f33ad12d9913c3e23a4c641df8214197b5.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/10.webp",
+          "sourceSha256": "edc376a691ed7ef32860f1e2ae05c1f33ad12d9913c3e23a4c641df8214197b5",
+          "outputSha256": "7c85d333da4bd9d23423540e2d75557b7e402ebbae69b55ce0141524af969b96"
+        },
+        {
+          "name": "2f76d81ff79b6ad43522b74213b36d50d4c91a7d01b0c29cd2724224200a610a.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/11.webp",
+          "sourceSha256": "2f76d81ff79b6ad43522b74213b36d50d4c91a7d01b0c29cd2724224200a610a",
+          "outputSha256": "b12c3d0658284cf4170b2bdefd9b0e88c7cfa1dea6b2de70feea686c70a8ef03"
+        },
+        {
+          "name": "554cd582548ea36a2047cb2d404884286f8dcee7f6545dfde675a64cc9d85809.jpg",
+          "outputPath": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/12.webp",
+          "sourceSha256": "554cd582548ea36a2047cb2d404884286f8dcee7f6545dfde675a64cc9d85809",
+          "outputSha256": "4ba6e02fe0565ea1691a67135ae2e974ce4300e7cebbd80a1557e8a780522ac0"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-150506348",
+      "listingId": "shk-a44-shakhty-ul-tekstilnaya-25",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-150506348",
+      "photos": [
+        {
+          "name": "13594d11aee7d1bdd883019d6c56b9e5aeaaeed321108faf9a2caf3cecbbfdc5.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/hero.webp",
+          "sourceSha256": "13594d11aee7d1bdd883019d6c56b9e5aeaaeed321108faf9a2caf3cecbbfdc5",
+          "outputSha256": "34d064082839660dd68eeb2c750e78ab9b2aa1712d39c79b3b20738ffe5a90f1"
+        },
+        {
+          "name": "638abb9d5b9c2cf9d357f7964f51970ac400267b0abcc264738724640a562226.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/01.webp",
+          "sourceSha256": "638abb9d5b9c2cf9d357f7964f51970ac400267b0abcc264738724640a562226",
+          "outputSha256": "7c9f28449d314ac399f125d26110fc3ca25b3e6684f4d904c0b02e1c5a4fd4c0"
+        },
+        {
+          "name": "3f4e6c1ad76c76ab33e5f6c7a21572d36868dc5a0af90b61605a146dcf05f705.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/02.webp",
+          "sourceSha256": "3f4e6c1ad76c76ab33e5f6c7a21572d36868dc5a0af90b61605a146dcf05f705",
+          "outputSha256": "2cef2835afc8d988bbbc6094ca9a176f28ee17aaf35d3180140aa17cae709a3e"
+        },
+        {
+          "name": "f41f0d6ed9f300b8e92bf82f66234288c3e4829a74fd61fb118ecbfa06d27e32.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/03.webp",
+          "sourceSha256": "f41f0d6ed9f300b8e92bf82f66234288c3e4829a74fd61fb118ecbfa06d27e32",
+          "outputSha256": "cd6c0e009c2c2ae199dc92919c046082e15fbc527e561a615f1d7df34a7b1498"
+        },
+        {
+          "name": "2ce8a8ed5ff881acf88d481a2920577ccafd2957ad2367eca288fb9e268d7268.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/04.webp",
+          "sourceSha256": "2ce8a8ed5ff881acf88d481a2920577ccafd2957ad2367eca288fb9e268d7268",
+          "outputSha256": "b32a92e6829a39c232e5a28727ee79476fdc9c7e569c3c21ac051a17a99deef9"
+        },
+        {
+          "name": "6dc646d9296539d4f82577fa80e4b5aabc98aaf850e5c3e4d5373eaab4293895.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/05.webp",
+          "sourceSha256": "6dc646d9296539d4f82577fa80e4b5aabc98aaf850e5c3e4d5373eaab4293895",
+          "outputSha256": "7c82b6d111ab1d525dc7edee48334439fe11b35d39e35affa83a64303ab68e69"
+        },
+        {
+          "name": "d254a9f1d65afbafb6985e83ca6598ee8fec95af30b1a3db096102c44e82c636.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/06.webp",
+          "sourceSha256": "d254a9f1d65afbafb6985e83ca6598ee8fec95af30b1a3db096102c44e82c636",
+          "outputSha256": "b6b835177184682c2aee6c336a87d707f93477de7b919bc0d988bb15b0518c94"
+        },
+        {
+          "name": "d2f40b78154edfb82dd5a484f4d6cd5648183be72a51b289ba90b236d5df8910.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/07.webp",
+          "sourceSha256": "d2f40b78154edfb82dd5a484f4d6cd5648183be72a51b289ba90b236d5df8910",
+          "outputSha256": "b07e7d01b2e8b37d2621a8e825286b6aa7d56f96e00bbd96892bc8995295ec3b"
+        },
+        {
+          "name": "5065cc1ae7d7214d3ef1fdab9ec37c833c69068fa00ac763cc90c63531d1a5af.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/08.webp",
+          "sourceSha256": "5065cc1ae7d7214d3ef1fdab9ec37c833c69068fa00ac763cc90c63531d1a5af",
+          "outputSha256": "d3aa4adaa2c3cc7ccc387a09646178e07e758bd20528dc091bf0b9227cc9ceec"
+        },
+        {
+          "name": "8bd50c30f6a52d23f32b4af720bb6bab487158b0a2be20175708e6aac6401f01.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/09.webp",
+          "sourceSha256": "8bd50c30f6a52d23f32b4af720bb6bab487158b0a2be20175708e6aac6401f01",
+          "outputSha256": "9af3071c2792b47883621a906411bb2780f3104acc03b0083c723360bb12e68c"
+        },
+        {
+          "name": "ba6cb0b48d328f6fe0d7e59d5d3d461b087785cb178c01f0bbe4139f9869c541.jpg",
+          "outputPath": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/10.webp",
+          "sourceSha256": "ba6cb0b48d328f6fe0d7e59d5d3d461b087785cb178c01f0bbe4139f9869c541",
+          "outputSha256": "f44deef2e023da2a16d0fc80039d673c6494dd808e3b781d0e309b5aeed079df"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-153346936",
+      "listingId": "shk-a45-shakhty-pr-kt-leninskogo-komsomola-61",
+      "assignedAgentId": "maria-voronina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Воронина Мария.",
+      "from": "Topnlab",
+      "id": "topnlab-153346936",
+      "photos": [
+        {
+          "name": "bc4191f64699dc83dd68eb729cf43e96a354de4659cf5fd56c0e817c8eb9ecc6.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/hero.webp",
+          "sourceSha256": "bc4191f64699dc83dd68eb729cf43e96a354de4659cf5fd56c0e817c8eb9ecc6",
+          "outputSha256": "753e70b928b24b5046965acf1f11e18f973884e39b6023ef1481ed9e01a70461"
+        },
+        {
+          "name": "314aaae33473a20ae53e3753ab66d5a23a12982085dd8eac8d52b981a82ccee6.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/01.webp",
+          "sourceSha256": "314aaae33473a20ae53e3753ab66d5a23a12982085dd8eac8d52b981a82ccee6",
+          "outputSha256": "324f43d6a433a46922023f7fe887b5e652c3d7a41a7f781f14f446e458340a44"
+        },
+        {
+          "name": "9f4e2fcafc27ab820b78d2da21639d0f6f8978985014092b36f45e4b5cd6095e.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/02.webp",
+          "sourceSha256": "9f4e2fcafc27ab820b78d2da21639d0f6f8978985014092b36f45e4b5cd6095e",
+          "outputSha256": "7e574a578c5b48ad972524f1620ba290da1f1fdeb0cf996d77ea58c513490045"
+        },
+        {
+          "name": "60fc8b3cb60f552e38459465bde70696ef697ed29f2a1fc593707c63a509ac90.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/03.webp",
+          "sourceSha256": "60fc8b3cb60f552e38459465bde70696ef697ed29f2a1fc593707c63a509ac90",
+          "outputSha256": "9f8c42b0bc9623f70c925d6740c76083a165a3dd89824b71767ebd67b7ae6412"
+        },
+        {
+          "name": "24af4bb2dc07aec3d36c10329e39cf1d4ec056424a53cb0dec92e2495b6f4e8b.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/04.webp",
+          "sourceSha256": "24af4bb2dc07aec3d36c10329e39cf1d4ec056424a53cb0dec92e2495b6f4e8b",
+          "outputSha256": "9084bba36a625ba71287a9793cdf891cd0b52b03ecfb2dcebb702de7696c7e53"
+        },
+        {
+          "name": "0af1561d57922df5bb72633e60032c0db743798f4c7df379198b589e483f720e.jpg",
+          "outputPath": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/05.webp",
+          "sourceSha256": "0af1561d57922df5bb72633e60032c0db743798f4c7df379198b589e483f720e",
+          "outputSha256": "d77e09a35fcf46f9b9de1582ca663d1becd52d87f3702c7c9207fb9e2fb7d7ea"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-153517539",
+      "listingId": "shk-a46-shakhty-ul-50-let-vlksm-19",
+      "assignedAgentId": "inessa-kovaleva",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Ковалева Инесса.",
+      "from": "Topnlab",
+      "id": "topnlab-153517539",
+      "photos": [
+        {
+          "name": "d0346a1f9fc4ce838230f6bb452349d255f6655df219f26ba478879e1d57bbfe.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/hero.webp",
+          "sourceSha256": "d0346a1f9fc4ce838230f6bb452349d255f6655df219f26ba478879e1d57bbfe",
+          "outputSha256": "a52de82c4a69ed9dc0f9876ea2202c23f1da4aa902e374bfa022cedc68b71ba5"
+        },
+        {
+          "name": "1a7e1c3559bb057d5195f426f7ea353a121384b38313d246ea194cb4cdc8a509.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/01.webp",
+          "sourceSha256": "1a7e1c3559bb057d5195f426f7ea353a121384b38313d246ea194cb4cdc8a509",
+          "outputSha256": "fdad81343016b62c097f0c3f557541ac731a5d7d6fab49bb610db6b0eac14538"
+        },
+        {
+          "name": "df34a0d57df15ff746004e9810b897d4810a36f7a36cb1463e858d658b50b662.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/02.webp",
+          "sourceSha256": "df34a0d57df15ff746004e9810b897d4810a36f7a36cb1463e858d658b50b662",
+          "outputSha256": "8f344a25de916907df9bf27e64d492dc2b5c709957965d0d734ad37f233146f3"
+        },
+        {
+          "name": "577ef88503c6e7a8e43ad6d7d4cdee77083e4bc0bb15ac53847f8eeee10d5bf3.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/03.webp",
+          "sourceSha256": "577ef88503c6e7a8e43ad6d7d4cdee77083e4bc0bb15ac53847f8eeee10d5bf3",
+          "outputSha256": "30afd5f1f99305c67c832aff597b9ef5f66a515c41b2e0a39f91f5ab7d303ece"
+        },
+        {
+          "name": "823a3ecbe0508f8f6e77f67910602c9489da923b3df95b1bacbb875bae48ef2a.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/04.webp",
+          "sourceSha256": "823a3ecbe0508f8f6e77f67910602c9489da923b3df95b1bacbb875bae48ef2a",
+          "outputSha256": "f5bb8c071f41fb1fc9dfdb32f57fe300857c186a086bc409dc548db9087566d1"
+        },
+        {
+          "name": "e038e09f4445501238aac01d99109b0b9f5689ab5a9ffef174101f93650aca75.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/05.webp",
+          "sourceSha256": "e038e09f4445501238aac01d99109b0b9f5689ab5a9ffef174101f93650aca75",
+          "outputSha256": "47e9e77cd0567b213150d66e7367026898637fd8e14117f23719ab5bcc96166a"
+        },
+        {
+          "name": "fe668ab9a65ed9d0d637bc6cf48ad738b7754738d968f2080172bde856dbb39b.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/06.webp",
+          "sourceSha256": "fe668ab9a65ed9d0d637bc6cf48ad738b7754738d968f2080172bde856dbb39b",
+          "outputSha256": "462021f57a810ed67767626e1149a3cb318bb02b74cfd14f4bccf126f2484ccf"
+        },
+        {
+          "name": "c94ae325ea3e8ec1ca0db4a569777af3c51c328d269a13e1192a35b68ef1a4a6.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/07.webp",
+          "sourceSha256": "c94ae325ea3e8ec1ca0db4a569777af3c51c328d269a13e1192a35b68ef1a4a6",
+          "outputSha256": "81412b11b98a6ba023c3f1cbb6d0b3fc7f4bbca587f05cd858fb57ee9b651d69"
+        },
+        {
+          "name": "b63ac5df68e2728d3d9369f584271d69b15dea4515759968b35e55b0c0121c01.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/08.webp",
+          "sourceSha256": "b63ac5df68e2728d3d9369f584271d69b15dea4515759968b35e55b0c0121c01",
+          "outputSha256": "51b4750d8e2650a89a04061f1f36c150dc7770673274a8233e824298cbc162f3"
+        },
+        {
+          "name": "164c882166421a7c11dc9cfd924b1dca215e60530175bebd3bfa69ebe4e502bb.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/09.webp",
+          "sourceSha256": "164c882166421a7c11dc9cfd924b1dca215e60530175bebd3bfa69ebe4e502bb",
+          "outputSha256": "319fa4ac6e3ecfb3806736148d3911bc7c208245366e3296e6b193ed466e70d0"
+        },
+        {
+          "name": "b77a3596633cfd0c44e07917d23e351dd4eb88dd8efe6110d3310e49a2906d01.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/10.webp",
+          "sourceSha256": "b77a3596633cfd0c44e07917d23e351dd4eb88dd8efe6110d3310e49a2906d01",
+          "outputSha256": "14f85616363c0125c239ad0c94c9923407322c3f3f09de646fe82915fd676b61"
+        },
+        {
+          "name": "7a86f5356e15165052dc4a2d5019623bbc9db69a1efa28bbd4733ffabb2eaf50.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/11.webp",
+          "sourceSha256": "7a86f5356e15165052dc4a2d5019623bbc9db69a1efa28bbd4733ffabb2eaf50",
+          "outputSha256": "4ff91b8de44b077f246219c562f6ecece4339858ea0489b604475e35a155d686"
+        },
+        {
+          "name": "a33ad8081fd544c8d276122e7462b51f6ac195794a1cdbf65ffe50b793d0385b.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/12.webp",
+          "sourceSha256": "a33ad8081fd544c8d276122e7462b51f6ac195794a1cdbf65ffe50b793d0385b",
+          "outputSha256": "a3cffa35ed91ac3ac9191fbca99c1f6e90d27119fa3f6ed250c01bcd621d89e4"
+        },
+        {
+          "name": "e077611bf93bfe793f9330705298f5a0b1c44aba537714c1ad6f4a00f64e77a9.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/13.webp",
+          "sourceSha256": "e077611bf93bfe793f9330705298f5a0b1c44aba537714c1ad6f4a00f64e77a9",
+          "outputSha256": "5bf121aa2f1cc231a2bb2780aae2c1693c3815e427f81c5ce627fa4dd3dad875"
+        },
+        {
+          "name": "929f151a0c09444f897ef7544b646ea9643e1337edad9e893b74ec334178f57c.jpg",
+          "outputPath": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/14.webp",
+          "sourceSha256": "929f151a0c09444f897ef7544b646ea9643e1337edad9e893b74ec334178f57c",
+          "outputSha256": "291a07fe5afe5acd2b8333c8998894277e52ac23d001aa94b77c13a6676f8eb8"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-153521475",
+      "listingId": "shk-h34-shakhty-ul-tverskaya-37",
+      "assignedAgentId": "evgeniya-kargina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Каргина Евгения.",
+      "from": "Topnlab",
+      "id": "topnlab-153521475",
+      "photos": [
+        {
+          "name": "8241aaca561b6573863e1ea9f92d69ae89a3d46900df2b46af256b5e90dc1766.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/hero.webp",
+          "sourceSha256": "8241aaca561b6573863e1ea9f92d69ae89a3d46900df2b46af256b5e90dc1766",
+          "outputSha256": "26419329831a875e2a88cf9865eb98c88bdf8f9f73d8b1e119faf07e0b8eaf23"
+        },
+        {
+          "name": "417c6c2a83e7dd01835310b3971bacdb8d37a4f58085781a9c994815e79991ab.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/01.webp",
+          "sourceSha256": "417c6c2a83e7dd01835310b3971bacdb8d37a4f58085781a9c994815e79991ab",
+          "outputSha256": "f82914bd27df5ea6a583c78af3601feef61a520b352d5e0e71dc2b0479ecc795"
+        },
+        {
+          "name": "752d445139f52c4f2bc4a0e185eb32741b095e4dff68740edbfd0b27bb9c6374.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/02.webp",
+          "sourceSha256": "752d445139f52c4f2bc4a0e185eb32741b095e4dff68740edbfd0b27bb9c6374",
+          "outputSha256": "3691025e38e6f56203448d1259b35be6fbfdf9f13bb782f48e61f46364aa86dd"
+        },
+        {
+          "name": "74e625060b904241af93f5a7ca1232ce2901a281214348f5d4ef5f8f654e03e7.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/03.webp",
+          "sourceSha256": "74e625060b904241af93f5a7ca1232ce2901a281214348f5d4ef5f8f654e03e7",
+          "outputSha256": "a4c2a70d959ab17642e6e2b1b6224c269fc42a696fdd747c931f29de61c23bd6"
+        },
+        {
+          "name": "fd2e8258af1bb0c6a4e98e014789c7a962044b5b9e7e217a1707271071df8ffd.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/04.webp",
+          "sourceSha256": "fd2e8258af1bb0c6a4e98e014789c7a962044b5b9e7e217a1707271071df8ffd",
+          "outputSha256": "a23b42040586603e5501c4ab2a502c4417155a9a1545f04372eaaef119fbf8eb"
+        },
+        {
+          "name": "e45264272a429d2796dcc6b3ffb032dc0ad5eecd5c695a98dc9524e030d1d131.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/05.webp",
+          "sourceSha256": "e45264272a429d2796dcc6b3ffb032dc0ad5eecd5c695a98dc9524e030d1d131",
+          "outputSha256": "392f02f1a705c6ad5c459776d0e805b20a0786c5d0dde29d024ef1f82467841f"
+        },
+        {
+          "name": "987f3c13cfe0e0e4295300c2b11972ea2dabd54183edb792f4abc573c436400d.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/06.webp",
+          "sourceSha256": "987f3c13cfe0e0e4295300c2b11972ea2dabd54183edb792f4abc573c436400d",
+          "outputSha256": "2ab854d530140b09223664ab9d92c4033c82a0124c8a0bf1cad86363a6b23111"
+        },
+        {
+          "name": "f09f961f76a45d68d98b2b30675d34440038b22c82d8e13be27605e3bffbbc87.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/07.webp",
+          "sourceSha256": "f09f961f76a45d68d98b2b30675d34440038b22c82d8e13be27605e3bffbbc87",
+          "outputSha256": "1423290ade0347f0435c2c2b52b30582bdc34b51fbd0ce4cdcfa2e2616699961"
+        },
+        {
+          "name": "b84c564de26f21332a669855513fb86838b66c639aff97554d63635f6b2aba30.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/08.webp",
+          "sourceSha256": "b84c564de26f21332a669855513fb86838b66c639aff97554d63635f6b2aba30",
+          "outputSha256": "659b90a0cad6d243ba68c04d8f65c07922f7b47d116b06ae6f6fbaa9e00e756b"
+        },
+        {
+          "name": "a476fbf1ebed37b813753bde1de4d10db78e10dce3f8daae9a11db8a881405d7.jpg",
+          "outputPath": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/09.webp",
+          "sourceSha256": "a476fbf1ebed37b813753bde1de4d10db78e10dce3f8daae9a11db8a881405d7",
+          "outputSha256": "0c9c04a3a4bfeb1f247c8754999e1feb5ad5cd9bce4f3f4378912197b66d86c8"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-154580877",
+      "listingId": "shk-a47-shakhty-ul-meshkova-15",
+      "assignedAgentId": "elena-salnikova",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Сальникова Елена.",
+      "from": "Topnlab",
+      "id": "topnlab-154580877",
+      "photos": [
+        {
+          "name": "1d880bb0ebfb6b6adeeccf581bc052ad8596a79491e8eb8676e496a68638102e.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/hero.webp",
+          "sourceSha256": "1d880bb0ebfb6b6adeeccf581bc052ad8596a79491e8eb8676e496a68638102e",
+          "outputSha256": "db9345fd2fe0338e476bde6e573f1b397b29c6b155ad564fd03cb8aa42632be4"
+        },
+        {
+          "name": "8be0ff8400eb7c368608b350b3cd5aae450090fe9d452b9bbf4c52a7631ca3b1.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/01.webp",
+          "sourceSha256": "8be0ff8400eb7c368608b350b3cd5aae450090fe9d452b9bbf4c52a7631ca3b1",
+          "outputSha256": "711b5941ad5be4d4590750162a1bd7506d17a99134b775cf917cbe979ec36b79"
+        },
+        {
+          "name": "f5d4a5cd75b5b890f9bd48d582c6651eae26729047a0c9b5c3db056254292255.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/02.webp",
+          "sourceSha256": "f5d4a5cd75b5b890f9bd48d582c6651eae26729047a0c9b5c3db056254292255",
+          "outputSha256": "2974857e06c9f33eaed920ebda3efe599dc4653f8fa947337a09ede3e1fe1fe4"
+        },
+        {
+          "name": "8c39e9439d0f31e7e29224fc6e336f85036a8311a63ced6e66820ffb852cd823.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/03.webp",
+          "sourceSha256": "8c39e9439d0f31e7e29224fc6e336f85036a8311a63ced6e66820ffb852cd823",
+          "outputSha256": "ade384a2c24b10cb17be86c74e7e0f6a947e30bb9ba694f1a519afc44f1bceb7"
+        },
+        {
+          "name": "caae3586377ad6c5d64dbc497f6f05390789b11f0b6d5cf8e14cab15aed96220.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/04.webp",
+          "sourceSha256": "caae3586377ad6c5d64dbc497f6f05390789b11f0b6d5cf8e14cab15aed96220",
+          "outputSha256": "35a2f7fc979cc122789b81977894aa589f806081ca12fd42f2c1051f615cd98c"
+        },
+        {
+          "name": "97b51930e71d64edb6cbb7d3409aa5e5e3707668e1dd94bda67e92997becfe5e.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/05.webp",
+          "sourceSha256": "97b51930e71d64edb6cbb7d3409aa5e5e3707668e1dd94bda67e92997becfe5e",
+          "outputSha256": "e00499288bb6b4739b43403d945b0e28d4661a30c17c2afd0f2d295ce51859cd"
+        },
+        {
+          "name": "22fd4e8782558d37bcb76da8ec41fc9ad53c6c7323d1f75a034b678058323796.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/06.webp",
+          "sourceSha256": "22fd4e8782558d37bcb76da8ec41fc9ad53c6c7323d1f75a034b678058323796",
+          "outputSha256": "335e88674c4e129cc82a7b2a4993c5f6e3bb189f7fc0578781c91f7cfffdbba3"
+        },
+        {
+          "name": "24403e4c4cf0cb751e3cf8e64bbd3b38e0955a9cb47dbb69b4cc5a6d876933c6.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/07.webp",
+          "sourceSha256": "24403e4c4cf0cb751e3cf8e64bbd3b38e0955a9cb47dbb69b4cc5a6d876933c6",
+          "outputSha256": "c4ed4a634fb27a466eb7d474d25afdea3ec8d716dd87e8644e153ec3cf22aa50"
+        },
+        {
+          "name": "cf2bcc392168af0e3497cf8da662f322ec2e2afb00059e58d838d19ab2331ddc.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/08.webp",
+          "sourceSha256": "cf2bcc392168af0e3497cf8da662f322ec2e2afb00059e58d838d19ab2331ddc",
+          "outputSha256": "b41959c76e4c7307433b30271239d1825f74593859bf4c95fc4c25530dfff7d2"
+        },
+        {
+          "name": "747fb23eb4b3dc675dee8cfdcc4df1d314ae49ebd8fce58e185fbd6c8c657aca.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/09.webp",
+          "sourceSha256": "747fb23eb4b3dc675dee8cfdcc4df1d314ae49ebd8fce58e185fbd6c8c657aca",
+          "outputSha256": "8859dc7a2181afa2975c4d0677130e731676c4b4964ee73c0fddbdcbd7b390c9"
+        },
+        {
+          "name": "2ed0e4552e6658c9dc55ea98feb59c1737ee7e127c3da9553c7dab4bccbb3fc0.jpg",
+          "outputPath": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/10.webp",
+          "sourceSha256": "2ed0e4552e6658c9dc55ea98feb59c1737ee7e127c3da9553c7dab4bccbb3fc0",
+          "outputSha256": "d76d03c6c6ef0a7e767641a1545f8a81bc31e8a991e67ca7477bd5d78f641cdc"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-154599687",
+      "listingId": "shk-h35-shakhty-ul-filipchukova-21",
+      "assignedAgentId": "evgeniya-kargina",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Каргина Евгения.",
+      "from": "Topnlab",
+      "id": "topnlab-154599687",
+      "photos": [
+        {
+          "name": "056f70e42314aeb0ecb113103cefa7cead82680a4f3eab8bdd372e1f13f661ac.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/hero.webp",
+          "sourceSha256": "056f70e42314aeb0ecb113103cefa7cead82680a4f3eab8bdd372e1f13f661ac",
+          "outputSha256": "c04c7bf4e519f189d4b58a97856fe1ebed4061acbf1a216bed0ef9f8b266d4ae"
+        },
+        {
+          "name": "988e17c66f506bc4066c162353c3f182e047215b02511db66e7afea54b60d1c0.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/01.webp",
+          "sourceSha256": "988e17c66f506bc4066c162353c3f182e047215b02511db66e7afea54b60d1c0",
+          "outputSha256": "5ca37bd7ff24ee83305d0435991c9ef46301be3c9db6ac0265f1fb04048ded1c"
+        },
+        {
+          "name": "a2b20b70c451d6a80af49cf8e19184be3855e3d7fe2fcb04b77484cdb7e3daf5.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/02.webp",
+          "sourceSha256": "a2b20b70c451d6a80af49cf8e19184be3855e3d7fe2fcb04b77484cdb7e3daf5",
+          "outputSha256": "088285f7de1f14f4e09b5935b4eda1c3da04a84314fccf0ba0f55fd8201b13cc"
+        },
+        {
+          "name": "5b71cd55cf40e8b4395d658b4decd3b963f78dd5e2e2a8405f38da34068f7791.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/03.webp",
+          "sourceSha256": "5b71cd55cf40e8b4395d658b4decd3b963f78dd5e2e2a8405f38da34068f7791",
+          "outputSha256": "841347be5ac6333fce4db5e1bd9c64dc530b0316a37e22fd2d6da1aa757d964b"
+        },
+        {
+          "name": "6812d2d20ef8f58565a7d7e8b51d940dc8b26c4f56e54ea35e821976e940d23c.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/04.webp",
+          "sourceSha256": "6812d2d20ef8f58565a7d7e8b51d940dc8b26c4f56e54ea35e821976e940d23c",
+          "outputSha256": "14b7d8f4c89bb13c557ede0c316fc8e51e79f846d30266884c3a76835339af2c"
+        },
+        {
+          "name": "4d827b993340522b7d7d7d8f11865bfd002f119bba0dca1c21fa5a86882fd9b3.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/05.webp",
+          "sourceSha256": "4d827b993340522b7d7d7d8f11865bfd002f119bba0dca1c21fa5a86882fd9b3",
+          "outputSha256": "8f378ba29398ccbe1414698823093042a08e46ed6a11021fa73d3899830a1a15"
+        },
+        {
+          "name": "cc96582702e0593e8c737d6f40d63f9aa3730b769c3e1aa8c7a962cbc4c7e114.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/06.webp",
+          "sourceSha256": "cc96582702e0593e8c737d6f40d63f9aa3730b769c3e1aa8c7a962cbc4c7e114",
+          "outputSha256": "71e142ccfb4f8f569b2911e35a2879b076bb19b0424860c8f063f9e7629754dc"
+        },
+        {
+          "name": "0f14634c4a4bbf688b0cbe0550d6a4884f1c9be274dde145df62ff785fcf0a26.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/07.webp",
+          "sourceSha256": "0f14634c4a4bbf688b0cbe0550d6a4884f1c9be274dde145df62ff785fcf0a26",
+          "outputSha256": "59ac3d1657ed1842ea5fed066a7703cf913f85ada2b66ec6beef69fc5b2107cc"
+        },
+        {
+          "name": "cf8a8c7146fe73c8c61d30fed37229129b2fb6868512f488ced3cb2cae8b05d0.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/08.webp",
+          "sourceSha256": "cf8a8c7146fe73c8c61d30fed37229129b2fb6868512f488ced3cb2cae8b05d0",
+          "outputSha256": "5b160ecf1e2b572e8b2e5b2cf37e36a0f1fd639ffee40f0c79cbd21309610315"
+        },
+        {
+          "name": "92682be51d04cde4c18ab31c67ca0261fe905c46f27c58171b8c140b301a6352.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/09.webp",
+          "sourceSha256": "92682be51d04cde4c18ab31c67ca0261fe905c46f27c58171b8c140b301a6352",
+          "outputSha256": "6c4ac20031cdb98fb8f8ffbe2e710159d283d85d3dfc0838c3fa0e85e74ba688"
+        },
+        {
+          "name": "ca3ed254adb86c4e6c3c4f61d10efffdccac7a126f34fb4e51957702d46907ec.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/10.webp",
+          "sourceSha256": "ca3ed254adb86c4e6c3c4f61d10efffdccac7a126f34fb4e51957702d46907ec",
+          "outputSha256": "9349995e57684204ba30e9dacc1d9fa7b43372ecfb5bb7a646bcbe6ee727a90a"
+        },
+        {
+          "name": "7006a3919c733e0fa89ce4c4de2d62721a52d44d5e3372e3350a4ae5796264f5.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/11.webp",
+          "sourceSha256": "7006a3919c733e0fa89ce4c4de2d62721a52d44d5e3372e3350a4ae5796264f5",
+          "outputSha256": "6841e15614b66451260c50a3265796dff4cb37aba86b40960d00d2c5fd92beb7"
+        },
+        {
+          "name": "54e7adf159139eecccc938f96ad52733a97566eff3334e31f8d4a9463b135686.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/12.webp",
+          "sourceSha256": "54e7adf159139eecccc938f96ad52733a97566eff3334e31f8d4a9463b135686",
+          "outputSha256": "8f24751d75f2907dffdb69437d71c1767f0d5ae1d45c86a025d0e823ec5ae7b7"
+        },
+        {
+          "name": "d02e16566524f819e5f69b7d2bcca29beb426d5264ddce87024392cc8a1adf86.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/13.webp",
+          "sourceSha256": "d02e16566524f819e5f69b7d2bcca29beb426d5264ddce87024392cc8a1adf86",
+          "outputSha256": "48cbfc74c29827eeef3e98f0e56cb677da44962644ba07b1c3263e46ae2f9856"
+        },
+        {
+          "name": "288ea23de0b0c424da7efbbe4915cbe533295310db0deaaddcdc858f3eb7261d.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/14.webp",
+          "sourceSha256": "288ea23de0b0c424da7efbbe4915cbe533295310db0deaaddcdc858f3eb7261d",
+          "outputSha256": "35053c611d82854fd6b8f723c1578e819acc04d50c52cca13677813a19154268"
+        },
+        {
+          "name": "05e16219d665ff1cc3833bdd32c1cdc30a2b6e3f3ca759e216ce72bf1b228d9c.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/15.webp",
+          "sourceSha256": "05e16219d665ff1cc3833bdd32c1cdc30a2b6e3f3ca759e216ce72bf1b228d9c",
+          "outputSha256": "b23c84a44eb3c579b5b544f6f7d4f46b8e3b8281e0fe4e73c286108768a5d48d"
+        },
+        {
+          "name": "940dddf79144f30c18154ab14ec2278cfcda211602d91bcafd19fd969928c43e.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/16.webp",
+          "sourceSha256": "940dddf79144f30c18154ab14ec2278cfcda211602d91bcafd19fd969928c43e",
+          "outputSha256": "3d91b8ff962692b2f952d00fe3bd0768bc5dae2bbaa58fc688f420d5d023f2d7"
+        },
+        {
+          "name": "b8c41bf4de276d440bc2fa0d0d9459933adeb0c728ef0bf1466c20feb4201df6.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/17.webp",
+          "sourceSha256": "b8c41bf4de276d440bc2fa0d0d9459933adeb0c728ef0bf1466c20feb4201df6",
+          "outputSha256": "ef5fda5ec4d1bf0d7ed214eaa69142679e8aa7b603ea4b539d0bbec7cfa52a98"
+        },
+        {
+          "name": "393512b8d3132eebd8cbef1f313e21b95168b608bb2929047cc82adc49501258.jpg",
+          "outputPath": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/18.webp",
+          "sourceSha256": "393512b8d3132eebd8cbef1f313e21b95168b608bb2929047cc82adc49501258",
+          "outputSha256": "37c012e06100de76f4a4c99600a89fda02a7389ffda3b3dde66240ddc2b70ffa"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-154898217",
+      "listingId": "shk-l24-shakhty-ul-entuziastov-41",
+      "assignedAgentId": "olesya-semutenko",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Семутенко Олеся.",
+      "from": "Topnlab",
+      "id": "topnlab-154898217",
+      "photos": [
+        {
+          "name": "5a09141e5fe9436a8548fc67baeaaf6bfd91a2b9adf944d200a9cdeec7507813.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/hero.webp",
+          "sourceSha256": "5a09141e5fe9436a8548fc67baeaaf6bfd91a2b9adf944d200a9cdeec7507813",
+          "outputSha256": "8b5f6a8bdfdc164c02cfff9312bfc158072836079002ae3c4986b3decd692dd2"
+        },
+        {
+          "name": "efa6a7eb1a28e88e956f0b39875631f95362bc5280b01dbe09879b979a969232.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/01.webp",
+          "sourceSha256": "efa6a7eb1a28e88e956f0b39875631f95362bc5280b01dbe09879b979a969232",
+          "outputSha256": "0d96c1f4389d14e25901172eec3b6a1e12b01b82320a650214f39ca055d96fd3"
+        },
+        {
+          "name": "eea876089b11059944244c7517ad4e37a3ce55c38310d177be94787bd80772f8.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/02.webp",
+          "sourceSha256": "eea876089b11059944244c7517ad4e37a3ce55c38310d177be94787bd80772f8",
+          "outputSha256": "c0443ea5bab4eaba8b551c8b7c6540c689dd22ac85b4f1d91f95a843278dbb7d"
+        },
+        {
+          "name": "e3392c9dee1edf40a6e8ba7d08b3b12bb618cc592f90a41c24198dd9f63a8be1.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/03.webp",
+          "sourceSha256": "e3392c9dee1edf40a6e8ba7d08b3b12bb618cc592f90a41c24198dd9f63a8be1",
+          "outputSha256": "a01403cce35bce27567088a444fc508ca3a5c1de15dcd819ab5d5c2c44a5e964"
+        },
+        {
+          "name": "b733e8c35e86814108fd7137ef5e68f45e25a2075f6e0ce61d37b1164d7ca668.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/04.webp",
+          "sourceSha256": "b733e8c35e86814108fd7137ef5e68f45e25a2075f6e0ce61d37b1164d7ca668",
+          "outputSha256": "556dfc73736aabd9692b43d6aa901ab4c9f22fc6648c9356370d4e93fa2c42c3"
+        },
+        {
+          "name": "e911dda369f6f6cad9819fe7e489a32a7f5ae04bea28b8262338e612891e666e.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/05.webp",
+          "sourceSha256": "e911dda369f6f6cad9819fe7e489a32a7f5ae04bea28b8262338e612891e666e",
+          "outputSha256": "c9cefda1178d7fb6b3241d13938cd3c60595d3b07112f7fe8880be3e3926e4a7"
+        },
+        {
+          "name": "a081baa540a14bd6bc14d6c4287c5cfec644e7ae91a3a219b8703dab6b7c5f88.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/06.webp",
+          "sourceSha256": "a081baa540a14bd6bc14d6c4287c5cfec644e7ae91a3a219b8703dab6b7c5f88",
+          "outputSha256": "ce04ce0d00f62171cff745c100dbad87ebc7a30299d5f9461a6194307689ac23"
+        },
+        {
+          "name": "3560c4b87302a11f2450d99ae79b82fc88a951092f8afcc2377f6534bb965446.jpg",
+          "outputPath": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/07.webp",
+          "sourceSha256": "3560c4b87302a11f2450d99ae79b82fc88a951092f8afcc2377f6534bb965446",
+          "outputSha256": "34a2c995a5007d0cf3ad4af75e51f780ec6b477b8c2d037a0db7d5770e1297b7"
+        }
+      ]
+    },
+    {
+      "fingerprint": "topnlab|topnlab-154903882",
+      "listingId": "shk-l25-shakhty-ul-oktyabrskaya-38",
+      "assignedAgentId": "olesya-semutenko",
+      "agentAssignmentNote": "Ответственный в карточке Topnlab — Семутенко Олеся.",
+      "from": "Topnlab",
+      "id": "topnlab-154903882",
+      "photos": [
+        {
+          "name": "70609d5a88735abda70add7698489af97a02a2a42227069e7e418bb6b123eaad.jpg",
+          "outputPath": "assets/images/listings/shk-l25-shakhty-ul-oktyabrskaya-38/hero.webp",
+          "sourceSha256": "70609d5a88735abda70add7698489af97a02a2a42227069e7e418bb6b123eaad",
+          "outputSha256": "bede430541acd08bfb8d4aa01677b6246a3d3e95a95dc23e415852ec97155cfd"
+        }
+      ]
+    }
+  ],
+  "added": [
+    {
+      "kind": "listing",
+      "id": "shk-a31-shakhty-ul-azovskaya-65",
+      "agentId": "maria-voronina",
+      "price": 3800000,
+      "photoCount": 11
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a32-shakhty-ul-keldysha-3-lit-a",
+      "agentId": "maria-voronina",
+      "price": 2400000,
+      "photoCount": 7
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a33-shakhty-per-tatarkina-12",
+      "agentId": "maria-voronina",
+      "price": 4000000,
+      "photoCount": 7
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a34-shakhty-ul-shevchenko-109",
+      "agentId": "maria-voronina",
+      "price": 3200000,
+      "photoCount": 9
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a",
+      "agentId": "maria-voronina",
+      "price": 9000000,
+      "photoCount": 19
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a36-shakhty-ul-khabarova-18",
+      "agentId": "maria-voronina",
+      "price": 4600000,
+      "photoCount": 16
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120",
+      "agentId": "maria-voronina",
+      "price": 6500000,
+      "photoCount": 10
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103",
+      "agentId": "maria-voronina",
+      "price": 6600000,
+      "photoCount": 13
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a39-shakhty-ul-ostrovskogo-23",
+      "agentId": "maria-voronina",
+      "price": 2700000,
+      "photoCount": 4
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a40-shakhty-ul-parkovaya-9",
+      "agentId": "maria-voronina",
+      "price": 3600000,
+      "photoCount": 7
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a41-shakhty-ul-parkovaya-11",
+      "agentId": "maria-voronina",
+      "price": 3600000,
+      "photoCount": 6
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h32-shakhty-ul-baturina-8",
+      "agentId": "maria-voronina",
+      "price": 4600000,
+      "photoCount": 11
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a42-shakhty-ul-iskra-57",
+      "agentId": "maria-voronina",
+      "price": 2750000,
+      "photoCount": 6
+    },
+    {
+      "kind": "listing",
+      "id": "shk-l23-shakhty-ul-sverdlova-63",
+      "agentId": "maria-voronina",
+      "price": 700000,
+      "photoCount": 1
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h33-shakhty-ul-piterskaya-30",
+      "agentId": "maria-voronina",
+      "price": 1400000,
+      "photoCount": 7
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a43-shakhty-ul-shevchenko-68",
+      "agentId": "maria-voronina",
+      "price": 6000000,
+      "photoCount": 13
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a44-shakhty-ul-tekstilnaya-25",
+      "agentId": "maria-voronina",
+      "price": 3150000,
+      "photoCount": 11
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a45-shakhty-pr-kt-leninskogo-komsomola-61",
+      "agentId": "maria-voronina",
+      "price": 1800000,
+      "photoCount": 6
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a46-shakhty-ul-50-let-vlksm-19",
+      "agentId": "inessa-kovaleva",
+      "price": 6500000,
+      "photoCount": 15
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h34-shakhty-ul-tverskaya-37",
+      "agentId": "evgeniya-kargina",
+      "price": 11900000,
+      "photoCount": 10
+    },
+    {
+      "kind": "listing",
+      "id": "shk-a47-shakhty-ul-meshkova-15",
+      "agentId": "elena-salnikova",
+      "price": 2799000,
+      "photoCount": 11
+    },
+    {
+      "kind": "listing",
+      "id": "shk-h35-shakhty-ul-filipchukova-21",
+      "agentId": "evgeniya-kargina",
+      "price": 8500000,
+      "photoCount": 19
+    },
+    {
+      "kind": "listing",
+      "id": "shk-l24-shakhty-ul-entuziastov-41",
+      "agentId": "olesya-semutenko",
+      "price": 2600000,
+      "photoCount": 8
+    },
+    {
+      "kind": "listing",
+      "id": "shk-l25-shakhty-ul-oktyabrskaya-38",
+      "agentId": "olesya-semutenko",
+      "price": 600000,
+      "photoCount": 1
+    }
+  ]
+}
