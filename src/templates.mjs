@@ -1449,6 +1449,11 @@ export function renderTeam(ctx) {
   return layout(ctx, page, `${hero(ctx, page)}${team}${teamLifeSection(ctx)}${leadForm(ctx, { type: "service", title: "Обсудить задачу с командой", text: "Опишите объект или критерии подбора — офис направит обращение профильному специалисту." })}`, { active: "team", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: page.path }] });
 }
 
+function personInventory(ctx, person, nameGenitive) {
+  const assignedListings = ctx.listings.filter(item => item.agentId === person.id && item.verified === true && item.status === "available");
+  return assignedListings.length ? `<section class="section" data-agent-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Предложения специалиста</p><h2>Объекты ${esc(nameGenitive)}</h2></div></div><div class="listing-grid">${assignedListings.map(item => listingCard(ctx, item)).join("")}</div></div></section>` : "";
+}
+
 export function renderPerson(ctx, person = ctx.team.find((item) => item.id === "maria-voronina")) {
   if (!person || person.id === "maria-voronina") {
     const maria = person || ctx.team.find((item) => item.id === "maria-voronina");
@@ -1459,7 +1464,7 @@ export function renderPerson(ctx, person = ctx.team.find((item) => item.id === "
       { index: "02", title: "Продажа недвижимости", text: "Предварительный разбор объекта и следующего шага.", href: "sell.html" },
       { index: "03", title: "Предварительная оценка", text: "Характеристики объекта и доступные аналоги без автоматической цены.", href: "valuation.html" }
     ] });
-    return layout(ctx, page, `${hero(ctx, page)}${profile}${roles}${leadForm(ctx, { type: "service", title: "Написать в офис", text: "Используйте форму, телефон или email, чтобы передать задачу." })}`, { active: "maria-voronina", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: "Мария Воронина", href: page.path }] });
+    return layout(ctx, page, `${hero(ctx, page)}${profile}${roles}${personInventory(ctx, maria, "Марии Ворониной")}${leadForm(ctx, { type: "service", title: "Написать в офис", text: "Используйте форму, телефон или email, чтобы передать задачу." })}`, { active: "maria-voronina", breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: "Мария Воронина", href: page.path }] });
   }
 
   const path = `team/${person.slug || person.id}.html`;
@@ -1482,8 +1487,7 @@ export function renderPerson(ctx, person = ctx.team.find((item) => item.id === "
   };
   const expertise = `<section class="section section--stone agent-expertise" id="agent-expertise"><div class="container">${sectionHeading({ kicker: "Работа с недвижимостью", title: "Всё важное — в одном маршруте", intro: `Коротко о направлениях, задачах и территориях работы ${nameGenitive}.` })}<div class="agent-expertise__layout"><div class="agent-direction-grid">${(person.directions || []).map((title, index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><div><h3>${esc(title)}</h3><p>${esc(directionNotes[title] || "Подбор, подготовка и сопровождение сделки")}</p></div></article>`).join("")}</div><div class="agent-skill-panel"><p class="eyebrow">Что беру на себя</p><h3>Подготовка и сопровождение сделки</h3><ul>${(person.skills || []).map((skill) => `<li><span aria-hidden="true">✓</span>${esc(skill)}</li>`).join("")}</ul></div></div><div class="agent-area-strip"><div><p class="eyebrow">География</p><h3>Шахты и рядом</h3></div><ul>${(person.serviceAreas || []).map((area) => `<li>${esc(area)}</li>`).join("")}</ul></div></div></section>`;
   const biography = person.biography?.length ? editorialSection(ctx, { title: "О подходе к работе", items: person.biography.map(item => ({ title: item.title, paragraphs: [item.text] })) }) : "";
-  const assignedListings = ctx.listings.filter(item => item.agentId === person.id && item.verified === true && item.status === "available");
-  const inventory = assignedListings.length ? `<section class="section" data-agent-listings><div class="container"><div class="section-heading"><div><p class="eyebrow">Предложения специалиста</p><h2>Объекты ${esc(nameGenitive)}</h2></div></div><div class="listing-grid">${assignedListings.map(item => listingCard(ctx, item)).join("")}</div></div></section>` : "";
+  const inventory = personInventory(ctx, person, nameGenitive);
   return layout(ctx, page, `${hero(ctx, page)}${profile}${expertise}${biography}${inventory}${person.id === "olga-chernenko" ? editorialSection(ctx, { title: "Межевание и кадастровые работы", items: [{ title: "Дом и участок перед сделкой", paragraphs: ["Обсудите документы, границы земли и характеристики построек. Стоимость определяется после изучения исходных сведений."], links: [{ label: "Кадастровые работы в Шахтах и Каменоломнях", href: "kadastrovye-raboty.html" }] }] }) : ""}${leadForm(ctx, { type: "service", kicker: `Связаться с ${nameInstrumental}`, title: `Передать задачу ${nameDative}`, text: "Укажите тип недвижимости, территорию и желаемый результат. Не отправляйте чувствительные документы через форму.", phone: person.phone, phoneHref: person.phoneHref, email: person.email || false, socials: false })}`, { active: person.id, breadcrumbs: [{ label: "Главная", href: "" }, { label: "Команда", href: "team/index.html" }, { label: displayName, href: page.path }] });
 }
 

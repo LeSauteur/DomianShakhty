@@ -6448,5 +6448,2126 @@
       "height": 1200
     },
     "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Азовская, 65",
+    "title": "2-комнатная квартира 56 м² — ул. Азовская, 65",
+    "price": 3800000,
+    "area": 56,
+    "rooms": 2,
+    "heating": "individual",
+    "features": [
+      "56 м²",
+      "Этаж 5 из 5",
+      "Панельный дом",
+      "Индивидуальное отопление"
+    ],
+    "description": "Квартира площадью 56 м² на 5-м этаже 5-этажного дома. Изолированные комнаты, кухня 9 м² и застеклённая лоджия. В квартире выполнен евроремонт, установлена сплит-система. Санузел раздельный. Мебель остаётся. Во дворе есть детская площадка, рядом школа, детский сад, больница и рынок.",
+    "id": "shk-a31-shakhty-ul-azovskaya-65",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 56 м² на 5-м этаже 5-этажного дома. Изолированные комнаты, кухня 9 м² и застеклённая лоджия. В квартире выполнен евроремонт, установлена сплит-система. Санузел раздельный. Мебель остаётся. Во дворе есть детская площадка, рядом школа, детский сад, больница и рынок.",
+    "image": {
+      "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/hero.webp",
+      "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65",
+      "width": 432,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/01.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 2",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/02.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 3",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/03.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 4",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/04.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 5",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/05.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 6",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/06.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 7",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/07.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 8",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/08.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 9",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/09.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 10",
+        "width": 432,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a31-shakhty-ul-azovskaya-65/10.webp",
+        "alt": "2-комнатная квартира 56 м² — ул. Азовская, 65: фотография 11",
+        "width": 432,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Келдыша, 3 лит. А",
+    "title": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А",
+    "price": 2400000,
+    "area": 50,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "50 м²",
+      "Этаж 1 из 3",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 50 м² на 1-м этаже 3-этажного дома. В квартире две изолированные комнаты, кухня 6 м² и раздельный санузел. Сделан косметический ремонт, установлены новые счётчики. Во дворе есть хозяйственная постройка с подвалом.",
+    "id": "shk-a32-shakhty-ul-keldysha-3-lit-a",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 50 м² на 1-м этаже 3-этажного дома. В квартире две изолированные комнаты, кухня 6 м² и раздельный санузел. Сделан косметический ремонт, установлены новые счётчики. Во дворе есть хозяйственная постройка с подвалом.",
+    "image": {
+      "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/hero.webp",
+      "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А",
+      "width": 719,
+      "height": 918
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/01.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 2",
+        "width": 720,
+        "height": 920
+      },
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/02.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 3",
+        "width": 719,
+        "height": 913
+      },
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/03.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 4",
+        "width": 718,
+        "height": 918
+      },
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/04.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 5",
+        "width": 720,
+        "height": 914
+      },
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/05.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 6",
+        "width": 720,
+        "height": 916
+      },
+      {
+        "src": "assets/images/listings/shk-a32-shakhty-ul-keldysha-3-lit-a/06.webp",
+        "alt": "2-комнатная квартира 50 м² — ул. Келдыша, 3 лит. А: фотография 7",
+        "width": 720,
+        "height": 920
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пер. Татаркина, 12",
+    "title": "2-комнатная квартира 48 м² — пер. Татаркина, 12",
+    "price": 4000000,
+    "area": 48,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "48 м²",
+      "Этаж 2 из 4",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 48 м² на 2-м этаже 4-этажного дома. Квартира не угловая, с изолированными комнатами и застеклённым балконом. Недавно сделан косметический ремонт. Кухня 7 м². Рядом школа, детский сад, магазины, аптеки и остановки.",
+    "id": "shk-a33-shakhty-per-tatarkina-12",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 48 м² на 2-м этаже 4-этажного дома. Квартира не угловая, с изолированными комнатами и застеклённым балконом. Недавно сделан косметический ремонт. Кухня 7 м². Рядом школа, детский сад, магазины, аптеки и остановки.",
+    "image": {
+      "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/hero.webp",
+      "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12",
+      "width": 903,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/01.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 2",
+        "width": 903,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/02.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 3",
+        "width": 903,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/03.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 4",
+        "width": 903,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/04.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 5",
+        "width": 903,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/05.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 6",
+        "width": 903,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a33-shakhty-per-tatarkina-12/06.webp",
+        "alt": "2-комнатная квартира 48 м² — пер. Татаркина, 12: фотография 7",
+        "width": 903,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Шевченко, 109",
+    "title": "2-комнатная квартира 38 м² — ул. Шевченко, 109",
+    "price": 3200000,
+    "area": 38,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "38 м²",
+      "Этаж 1 из 2",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 38 м² на 1-м этаже 2-этажного дома. Квартира в центре города с двумя изолированными комнатами. Заменены коммуникации. Кухня 7 м². Мебель и техника остаются. Во дворе есть место для парковки, рядом школа и детский сад.",
+    "contentIssues": [
+      {
+        "field": "material",
+        "note": "Материал дома требует уточнения."
+      }
+    ],
+    "id": "shk-a34-shakhty-ul-shevchenko-109",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 38 м² на 1-м этаже 2-этажного дома. Квартира в центре города с двумя изолированными комнатами. Заменены коммуникации. Кухня 7 м². Мебель и техника остаются. Во дворе есть место для парковки, рядом школа и детский сад.",
+    "image": {
+      "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/hero.webp",
+      "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109",
+      "width": 749,
+      "height": 513
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/01.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 2",
+        "width": 750,
+        "height": 510
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/02.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 3",
+        "width": 750,
+        "height": 504
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/03.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 4",
+        "width": 725,
+        "height": 908
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/04.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 5",
+        "width": 750,
+        "height": 517
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/05.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 6",
+        "width": 730,
+        "height": 913
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/06.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 7",
+        "width": 750,
+        "height": 701
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/07.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 8",
+        "width": 733,
+        "height": 915
+      },
+      {
+        "src": "assets/images/listings/shk-a34-shakhty-ul-shevchenko-109/08.webp",
+        "alt": "2-комнатная квартира 38 м² — ул. Шевченко, 109: фотография 9",
+        "width": 824,
+        "height": 732
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пр-кт Победа Революции, 107 кор. А",
+    "title": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А",
+    "price": 9000000,
+    "area": 85,
+    "rooms": 3,
+    "heating": "central",
+    "features": [
+      "85 м²",
+      "Этаж 4 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 85 м² на 4-м этаже 5-этажного дома. Квартира с дизайнерским ремонтом в центре Шахт. Кухня 12 м², застеклённый балкон, тёплый пол, три кондиционера. В ванной установлены джакузи и биде. Вся мебель и техника остаются. Рядом Александровский парк, рынок, школа и детский сад.",
+    "id": "shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 85 м² на 4-м этаже 5-этажного дома. Квартира с дизайнерским ремонтом в центре Шахт. Кухня 12 м², застеклённый балкон, тёплый пол, три кондиционера. В ванной установлены джакузи и биде. Вся мебель и техника остаются. Рядом Александровский парк, рынок, школа и детский сад.",
+    "image": {
+      "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/hero.webp",
+      "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/01.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/02.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 3",
+        "width": 1156,
+        "height": 868
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/03.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 4",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/04.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 5",
+        "width": 1156,
+        "height": 868
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/05.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 6",
+        "width": 1156,
+        "height": 868
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/06.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 7",
+        "width": 1156,
+        "height": 868
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/07.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 8",
+        "width": 721,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/08.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 9",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/09.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 10",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/10.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 11",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/11.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 12",
+        "width": 721,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/12.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 13",
+        "width": 1156,
+        "height": 868
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/13.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 14",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/14.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 15",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/15.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 16",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/16.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 17",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/17.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 18",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a35-shakhty-pr-kt-pobeda-revolyutsii-107-kor-a/18.webp",
+        "alt": "3-комнатная квартира 85 м² — пр-кт Победа Революции, 107 кор. А: фотография 19",
+        "width": 512,
+        "height": 512
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Хабарова, 18",
+    "title": "3-комнатная квартира 58 м² — ул. Хабарова, 18",
+    "price": 4600000,
+    "area": 58,
+    "rooms": 3,
+    "heating": "central",
+    "features": [
+      "58 м²",
+      "Этаж 5 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 58 м² на 5-м этаже 5-этажного дома. Три изолированные комнаты, кухня 8 м² и раздельный санузел. Сделан евроремонт. В квартире есть мебель и техника. Во дворе обустроена территория, рядом школа, детский сад, магазины и остановка.",
+    "id": "shk-a36-shakhty-ul-khabarova-18",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 58 м² на 5-м этаже 5-этажного дома. Три изолированные комнаты, кухня 8 м² и раздельный санузел. Сделан евроремонт. В квартире есть мебель и техника. Во дворе обустроена территория, рядом школа, детский сад, магазины и остановка.",
+    "image": {
+      "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/hero.webp",
+      "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18",
+      "width": 726,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/01.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 2",
+        "width": 747,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/02.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 3",
+        "width": 828,
+        "height": 527
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/03.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 4",
+        "width": 772,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/04.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 5",
+        "width": 715,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/05.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/06.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 7",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/07.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 8",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/08.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 9",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/09.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 10",
+        "width": 821,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/10.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 11",
+        "width": 719,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/11.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 12",
+        "width": 923,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/12.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 13",
+        "width": 786,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/13.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 14",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/14.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 15",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a36-shakhty-ul-khabarova-18/15.webp",
+        "alt": "3-комнатная квартира 58 м² — ул. Хабарова, 18: фотография 16",
+        "width": 715,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пр-кт Победа Революции, 120",
+    "title": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120",
+    "price": 6500000,
+    "area": 65,
+    "rooms": 3,
+    "heating": "central",
+    "features": [
+      "65 м²",
+      "Этаж 3 из 4",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 65 м² на 3-м этаже 4-этажного дома. Квартира в центре города с кухней-гостиной и просторной гардеробной. Выполнен евроремонт. Мебель остаётся. Двор закрытый, есть место для парковки. Рядом центральный рынок, школа и детский сад.",
+    "id": "shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 65 м² на 3-м этаже 4-этажного дома. Квартира в центре города с кухней-гостиной и просторной гардеробной. Выполнен евроремонт. Мебель остаётся. Двор закрытый, есть место для парковки. Рядом центральный рынок, школа и детский сад.",
+    "image": {
+      "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/hero.webp",
+      "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/01.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/02.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 3",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/03.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 4",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/04.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 5",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/05.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 6",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/06.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 7",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/07.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 8",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/08.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 9",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a37-shakhty-pr-kt-pobeda-revolyutsii-120/09.webp",
+        "alt": "3-комнатная квартира 65 м² — пр-кт Победа Революции, 120: фотография 10",
+        "width": 512,
+        "height": 512
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пр-кт Победа Революции, 103",
+    "title": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103",
+    "price": 6600000,
+    "area": 57,
+    "rooms": 3,
+    "heating": "individual",
+    "features": [
+      "57 м²",
+      "Этаж 4 из 5",
+      "Кирпичный дом",
+      "Индивидуальное отопление"
+    ],
+    "description": "Квартира площадью 57 м² на 4-м этаже 5-этажного дома. Квартира в центре Шахт со смежно-изолированными комнатами и застеклённым балконом. Кухня 6 м². Выполнен косметический ремонт. Рядом школа, детский сад, магазины и остановки.",
+    "id": "shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 57 м² на 4-м этаже 5-этажного дома. Квартира в центре Шахт со смежно-изолированными комнатами и застеклённым балконом. Кухня 6 м². Выполнен косметический ремонт. Рядом школа, детский сад, магазины и остановки.",
+    "image": {
+      "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/hero.webp",
+      "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103",
+      "width": 540,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/01.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 2",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/02.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 3",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/03.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 4",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/04.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 5",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/05.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 6",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/06.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 7",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/07.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 8",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/08.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 9",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/09.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 10",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/10.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 11",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/11.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 12",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a38-shakhty-pr-kt-pobeda-revolyutsii-103/12.webp",
+        "alt": "3-комнатная квартира 57 м² — пр-кт Победа Революции, 103: фотография 13",
+        "width": 512,
+        "height": 512
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Островского, 23",
+    "title": "2-комнатная квартира 45 м² — ул. Островского, 23",
+    "price": 2700000,
+    "area": 45,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "45 м²",
+      "Этаж 4 из 4",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 45 м² на 4-м этаже 4-этажного дома. Две смежные комнаты и кухня 6,5 м². В квартире сделан косметический ремонт. В пешей доступности школа, детский сад, магазины, аптеки и остановка общественного транспорта.",
+    "id": "shk-a39-shakhty-ul-ostrovskogo-23",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 45 м² на 4-м этаже 4-этажного дома. Две смежные комнаты и кухня 6,5 м². В квартире сделан косметический ремонт. В пешей доступности школа, детский сад, магазины, аптеки и остановка общественного транспорта.",
+    "image": {
+      "src": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/hero.webp",
+      "alt": "2-комнатная квартира 45 м² — ул. Островского, 23",
+      "width": 719,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/01.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 23: фотография 2",
+        "width": 732,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/02.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 23: фотография 3",
+        "width": 806,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a39-shakhty-ul-ostrovskogo-23/03.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 23: фотография 4",
+        "width": 880,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Парковая, 9",
+    "title": "3-комнатная квартира 55 м² — ул. Парковая, 9",
+    "price": 3600000,
+    "area": 55,
+    "rooms": 3,
+    "heating": "central",
+    "features": [
+      "55 м²",
+      "Этаж 4 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 55 м² на 4-м этаже 5-этажного дома. В квартире заменены коммуникации, выполнен евроремонт. В санузле установлен тёплый пол. Балкон застеклён. Во дворе есть парковка. Рядом школа, детский сад, сетевые магазины и остановки.",
+    "id": "shk-a40-shakhty-ul-parkovaya-9",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 55 м² на 4-м этаже 5-этажного дома. В квартире заменены коммуникации, выполнен евроремонт. В санузле установлен тёплый пол. Балкон застеклён. Во дворе есть парковка. Рядом школа, детский сад, сетевые магазины и остановки.",
+    "image": {
+      "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/hero.webp",
+      "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9",
+      "width": 825,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/01.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 2",
+        "width": 780,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/02.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 3",
+        "width": 788,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/03.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 4",
+        "width": 780,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/04.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 5",
+        "width": 799,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/05.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 6",
+        "width": 790,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a40-shakhty-ul-parkovaya-9/06.webp",
+        "alt": "3-комнатная квартира 55 м² — ул. Парковая, 9: фотография 7",
+        "width": 512,
+        "height": 512
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Парковая, 11",
+    "title": "1-комнатная квартира 35 м² — ул. Парковая, 11",
+    "price": 3600000,
+    "area": 35,
+    "rooms": 1,
+    "heating": "central",
+    "features": [
+      "35 м²",
+      "Этаж 3 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 35 м² на 3-м этаже 5-этажного дома. Квартира с евроремонтом и новой мебелью. Коммуникации заменены, балкон застеклён. Площадь кухни 7 м². Во дворе есть парковка. Рядом школа, детский сад, магазины и остановки.",
+    "id": "shk-a41-shakhty-ul-parkovaya-11",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 35 м² на 3-м этаже 5-этажного дома. Квартира с евроремонтом и новой мебелью. Коммуникации заменены, балкон застеклён. Площадь кухни 7 м². Во дворе есть парковка. Рядом школа, детский сад, магазины и остановки.",
+    "image": {
+      "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/hero.webp",
+      "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11",
+      "width": 1200,
+      "height": 675
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/01.webp",
+        "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11: фотография 2",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/02.webp",
+        "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11: фотография 3",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/03.webp",
+        "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11: фотография 4",
+        "width": 1200,
+        "height": 675
+      },
+      {
+        "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/04.webp",
+        "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11: фотография 5",
+        "width": 540,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a41-shakhty-ul-parkovaya-11/05.webp",
+        "alt": "1-комнатная квартира 35 м² — ул. Парковая, 11: фотография 6",
+        "width": 1200,
+        "height": 675
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "house-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Батурина, 8",
+    "title": "Дом 78 м² — ул. Батурина, 8",
+    "price": 4600000,
+    "area": 78,
+    "landArea": 5,
+    "rooms": 3,
+    "floors": 1,
+    "features": [
+      "78 м²",
+      "Участок 5 сот.",
+      "Один этаж"
+    ],
+    "description": "Одноэтажный кирпичный дом с тремя комнатами. Установлены пластиковые окна, сделан косметический ремонт. В доме санузел и водяное отопление на газу. Во дворе растут фруктовые деревья, есть кирпичная летняя кухня и гараж со смотровой ямой. Рядом школа, детский сад и магазины.",
+    "id": "shk-h32-shakhty-ul-baturina-8",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Одноэтажный кирпичный дом с тремя комнатами. Установлены пластиковые окна, сделан косметический ремонт. В доме санузел и водяное отопление на газу. Во дворе растут фруктовые деревья, есть кирпичная летняя кухня и гараж со смотровой ямой. Рядом школа, детский сад и магазины.",
+    "image": {
+      "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/hero.webp",
+      "alt": "Дом 78 м² — ул. Батурина, 8",
+      "width": 1040,
+      "height": 780
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/01.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 2",
+        "width": 1040,
+        "height": 780
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/02.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 3",
+        "width": 1040,
+        "height": 780
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/03.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 4",
+        "width": 1154,
+        "height": 866
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/04.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 5",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/05.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/06.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 7",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/07.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 8",
+        "width": 1040,
+        "height": 780
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/08.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 9",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/09.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 10",
+        "width": 1040,
+        "height": 780
+      },
+      {
+        "src": "assets/images/listings/shk-h32-shakhty-ul-baturina-8/10.webp",
+        "alt": "Дом 78 м² — ул. Батурина, 8: фотография 11",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Искра, 57",
+    "title": "2-комнатная квартира 46 м² — ул. Искра, 57",
+    "price": 2750000,
+    "area": 46,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "46 м²",
+      "Этаж 5 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 46 м² на 5-м этаже 5-этажного дома. Квартира с изолированными комнатами и застеклённым балконом. Установлены пластиковые окна и новая входная дверь. Кухня 6,4 м². Рядом школа, детский сад, аптеки и магазины.",
+    "id": "shk-a42-shakhty-ul-iskra-57",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 46 м² на 5-м этаже 5-этажного дома. Квартира с изолированными комнатами и застеклённым балконом. Установлены пластиковые окна и новая входная дверь. Кухня 6,4 м². Рядом школа, детский сад, аптеки и магазины.",
+    "image": {
+      "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/hero.webp",
+      "alt": "2-комнатная квартира 46 м² — ул. Искра, 57",
+      "width": 900,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/01.webp",
+        "alt": "2-комнатная квартира 46 м² — ул. Искра, 57: фотография 2",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/02.webp",
+        "alt": "2-комнатная квартира 46 м² — ул. Искра, 57: фотография 3",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/03.webp",
+        "alt": "2-комнатная квартира 46 м² — ул. Искра, 57: фотография 4",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/04.webp",
+        "alt": "2-комнатная квартира 46 м² — ул. Искра, 57: фотография 5",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a42-shakhty-ul-iskra-57/05.webp",
+        "alt": "2-комнатная квартира 46 м² — ул. Искра, 57: фотография 6",
+        "width": 900,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. Свердлова, 63",
+    "title": "Участок 3,3 сот. — ул. Свердлова, 63",
+    "price": 700000,
+    "landArea": 3.3,
+    "features": [
+      "3,3 сот.",
+      "Фасад 14 м",
+      "Коммуникации по меже"
+    ],
+    "description": "Ровный участок правильной формы под индивидуальное жилищное строительство. Ширина фасада 14 м. Коммуникации проходят по меже.",
+    "id": "shk-l23-shakhty-ul-sverdlova-63",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Ровный участок правильной формы под индивидуальное жилищное строительство. Ширина фасада 14 м. Коммуникации проходят по меже.",
+    "image": {
+      "src": "assets/images/listings/shk-l23-shakhty-ul-sverdlova-63/hero.webp",
+      "alt": "Участок 3,3 сот. — ул. Свердлова, 63",
+      "width": 1200,
+      "height": 678
+    },
+    "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "house-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Питерская, 30",
+    "title": "Дом 59 м² — ул. Питерская, 30",
+    "price": 1400000,
+    "area": 59,
+    "landArea": 12.8,
+    "rooms": 3,
+    "floors": 1,
+    "features": [
+      "59 м²",
+      "Участок 12,8 сот.",
+      "Один этаж"
+    ],
+    "description": "Дом в Аютинском с сухим подвалом. Подключено электричество, есть газ, вода заведена на участок. Участок в собственности, проведено межевание. Есть выезды на две улицы, кирпичный гараж со смотровой ямой, два навеса и хозяйственные постройки. В саду растут плодовые деревья и ягодные кустарники. До магазинов и остановки около пяти минут пешком.",
+    "contentIssues": [
+      {
+        "field": "heating",
+        "note": "Тип отопления и материал стен требуют уточнения."
+      }
+    ],
+    "id": "shk-h33-shakhty-ul-piterskaya-30",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Дом в Аютинском с сухим подвалом. Подключено электричество, есть газ, вода заведена на участок. Участок в собственности, проведено межевание. Есть выезды на две улицы, кирпичный гараж со смотровой ямой, два навеса и хозяйственные постройки. В саду растут плодовые деревья и ягодные кустарники. До магазинов и остановки около пяти минут пешком.",
+    "image": {
+      "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/hero.webp",
+      "alt": "Дом 59 м² — ул. Питерская, 30",
+      "width": 720,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/01.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/02.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 3",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/03.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 4",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/04.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 5",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/05.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-h33-shakhty-ul-piterskaya-30/06.webp",
+        "alt": "Дом 59 м² — ул. Питерская, 30: фотография 7",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Шевченко, 68",
+    "title": "2-комнатная квартира 40 м² — ул. Шевченко, 68",
+    "price": 6000000,
+    "area": 40,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "40 м²",
+      "Этаж 2 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 40 м² на 2-м этаже 5-этажного дома. Квартира с евроремонтом в центре Шахт. Комнаты изолированные, балкон застеклён. Есть мебель и техника. В доме установлен теплосчётчик. Во дворе есть место для парковки. Рядом парк, школа, детский сад и магазины.",
+    "id": "shk-a43-shakhty-ul-shevchenko-68",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 40 м² на 2-м этаже 5-этажного дома. Квартира с евроремонтом в центре Шахт. Комнаты изолированные, балкон застеклён. Есть мебель и техника. В доме установлен теплосчётчик. Во дворе есть место для парковки. Рядом парк, школа, детский сад и магазины.",
+    "image": {
+      "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/hero.webp",
+      "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/01.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/02.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 3",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/03.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 4",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/04.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 5",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/05.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 6",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/06.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 7",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/07.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 8",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/08.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 9",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/09.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 10",
+        "width": 1200,
+        "height": 896
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/10.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 11",
+        "width": 1200,
+        "height": 896
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/11.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 12",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a43-shakhty-ul-shevchenko-68/12.webp",
+        "alt": "2-комнатная квартира 40 м² — ул. Шевченко, 68: фотография 13",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Текстильная, 25",
+    "title": "1-комнатная квартира 36 м² — ул. Текстильная, 25",
+    "price": 3150000,
+    "area": 36,
+    "rooms": 1,
+    "heating": "individual",
+    "features": [
+      "36 м²",
+      "Этаж 5 из 5",
+      "Кирпичный дом",
+      "Индивидуальное отопление"
+    ],
+    "description": "Квартира площадью 36 м² на 5-м этаже 5-этажного дома. Дом 2010 года постройки. Кухня 8 м², лоджия застеклена. Выполнен косметический ремонт, установлены пластиковые окна и сплит-система. Мебель остаётся. Во дворе есть парковка. Рядом школа, детский сад, магазины и остановки.",
+    "id": "shk-a44-shakhty-ul-tekstilnaya-25",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 36 м² на 5-м этаже 5-этажного дома. Дом 2010 года постройки. Кухня 8 м², лоджия застеклена. Выполнен косметический ремонт, установлены пластиковые окна и сплит-система. Мебель остаётся. Во дворе есть парковка. Рядом школа, детский сад, магазины и остановки.",
+    "image": {
+      "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/hero.webp",
+      "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25",
+      "width": 426,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/01.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 2",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/02.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 3",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/03.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 4",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/04.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 5",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/05.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 6",
+        "width": 425,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/06.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 7",
+        "width": 425,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/07.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 8",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/08.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 9",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/09.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 10",
+        "width": 426,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a44-shakhty-ul-tekstilnaya-25/10.webp",
+        "alt": "1-комнатная квартира 36 м² — ул. Текстильная, 25: фотография 11",
+        "width": 426,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пр-кт Ленинского Комсомола, 61",
+    "title": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61",
+    "price": 1800000,
+    "area": 23,
+    "rooms": 1,
+    "heating": "central",
+    "features": [
+      "23 м²",
+      "Этаж 5 из 5",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 23 м² на 5-м этаже 5-этажного дома. Квартира с косметическим ремонтом в доме после капитального ремонта. Кровля новая. Установлены металлопластиковые окна, рулонные шторы и сплит-система. Во дворе есть место для парковки. Рядом школа, детский сад и сетевые магазины.",
+    "id": "shk-a45-shakhty-pr-kt-leninskogo-komsomola-61",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 23 м² на 5-м этаже 5-этажного дома. Квартира с косметическим ремонтом в доме после капитального ремонта. Кровля новая. Установлены металлопластиковые окна, рулонные шторы и сплит-система. Во дворе есть место для парковки. Рядом школа, детский сад и сетевые магазины.",
+    "image": {
+      "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/hero.webp",
+      "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/01.webp",
+        "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61: фотография 2",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/02.webp",
+        "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61: фотография 3",
+        "width": 719,
+        "height": 965
+      },
+      {
+        "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/03.webp",
+        "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61: фотография 4",
+        "width": 900,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/04.webp",
+        "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61: фотография 5",
+        "width": 719,
+        "height": 923
+      },
+      {
+        "src": "assets/images/listings/shk-a45-shakhty-pr-kt-leninskogo-komsomola-61/05.webp",
+        "alt": "1-комнатная квартира 23 м² — пр-кт Ленинского Комсомола, 61: фотография 6",
+        "width": 719,
+        "height": 945
+      }
+    ]
+  },
+  {
+    "agentId": "inessa-kovaleva",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. 50 лет ВЛКСМ, 19",
+    "title": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19",
+    "price": 6500000,
+    "area": 57.5,
+    "rooms": 3,
+    "features": [
+      "57,5 м²",
+      "Этаж 2 из 5",
+      "Кирпичный дом"
+    ],
+    "description": "Квартира площадью 57,5 м² на 2-м этаже 5-этажного дома. Квартира в центре Шахт. После перепланировки обустроены кухня-столовая и две изолированные спальни. Окна выходят на две стороны. Балкон и лоджия застеклены. На кухне и в ванной тёплые полы. Есть две сплит-системы, встроенные шкафы, резерв воды на 1 000 л и подвал. Гараж под домом входит в стоимость. Свободная продажа, возможна ипотека.",
+    "contentIssues": [
+      {
+        "field": "heating",
+        "note": "Тип отопления и площадь кухни требуют уточнения."
+      }
+    ],
+    "id": "shk-a46-shakhty-ul-50-let-vlksm-19",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 57,5 м² на 2-м этаже 5-этажного дома. Квартира в центре Шахт. После перепланировки обустроены кухня-столовая и две изолированные спальни. Окна выходят на две стороны. Балкон и лоджия застеклены. На кухне и в ванной тёплые полы. Есть две сплит-системы, встроенные шкафы, резерв воды на 1 000 л и подвал. Гараж под домом входит в стоимость. Свободная продажа, возможна ипотека.",
+    "image": {
+      "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/hero.webp",
+      "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19",
+      "width": 675,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/01.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 2",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/02.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 3",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/03.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 4",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/04.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 5",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/05.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 6",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/06.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 7",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/07.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 8",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/08.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 9",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/09.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 10",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/10.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 11",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/11.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 12",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/12.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 13",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/13.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 14",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a46-shakhty-ul-50-let-vlksm-19/14.webp",
+        "alt": "3-комнатная квартира 57,5 м² — ул. 50 лет ВЛКСМ, 19: фотография 15",
+        "width": 675,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "agentId": "evgeniya-kargina",
+    "type": "house-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Тверская, 37",
+    "title": "Дом 137,4 м² — ул. Тверская, 37",
+    "price": 11900000,
+    "area": 137.4,
+    "landArea": 6,
+    "rooms": 5,
+    "floors": 2,
+    "features": [
+      "137,4 м²",
+      "Участок 6 сот.",
+      "Два этажа"
+    ],
+    "description": "Двухэтажный кирпичный дом утеплён и обшит сайдингом. На каждом этаже есть санузел. В доме установлены новый газовый котёл и кондиционер, предусмотрены гардеробная, подвал и чердак. Во дворе гараж, навес, кирпичная летняя кухня с кондиционером, беседка с мангальной зоной и бассейн. Возможна продажа с мебелью.",
+    "id": "shk-h34-shakhty-ul-tverskaya-37",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Двухэтажный кирпичный дом утеплён и обшит сайдингом. На каждом этаже есть санузел. В доме установлены новый газовый котёл и кондиционер, предусмотрены гардеробная, подвал и чердак. Во дворе гараж, навес, кирпичная летняя кухня с кондиционером, беседка с мангальной зоной и бассейн. Возможна продажа с мебелью.",
+    "image": {
+      "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/hero.webp",
+      "alt": "Дом 137,4 м² — ул. Тверская, 37",
+      "width": 675,
+      "height": 1200
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/01.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 2",
+        "width": 643,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/02.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 3",
+        "width": 635,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/03.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 4",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/04.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 5",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/05.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 6",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/06.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 7",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/07.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 8",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/08.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 9",
+        "width": 675,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-h34-shakhty-ul-tverskaya-37/09.webp",
+        "alt": "Дом 137,4 м² — ул. Тверская, 37: фотография 10",
+        "width": 675,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "agentId": "elena-salnikova",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Мешкова, 15",
+    "title": "2-комнатная квартира 43 м² — ул. Мешкова, 15",
+    "price": 2799000,
+    "area": 43,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "43 м²",
+      "Этаж 2 из 2",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "description": "Квартира площадью 43 м² на 2-м этаже 2-этажного дома. Квартира в посёлке Артём. Две смежные комнаты, кухня 8 м², потолки 2,9 м. Состояние жилое, мебель остаётся. Рядом школа, детский сад, поликлиника, спортивный комплекс «Артёмовец» и остановка. Возможна оплата материнским капиталом и сертификатами.",
+    "id": "shk-a47-shakhty-ul-meshkova-15",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Квартира площадью 43 м² на 2-м этаже 2-этажного дома. Квартира в посёлке Артём. Две смежные комнаты, кухня 8 м², потолки 2,9 м. Состояние жилое, мебель остаётся. Рядом школа, детский сад, поликлиника, спортивный комплекс «Артёмовец» и остановка. Возможна оплата материнским капиталом и сертификатами.",
+    "image": {
+      "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/hero.webp",
+      "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15",
+      "width": 1200,
+      "height": 554
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/01.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 2",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/02.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 3",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/03.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 4",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/04.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 5",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/05.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 6",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/06.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 7",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/07.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 8",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/08.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 9",
+        "width": 1200,
+        "height": 554
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/09.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 10",
+        "width": 554,
+        "height": 1200
+      },
+      {
+        "src": "assets/images/listings/shk-a47-shakhty-ul-meshkova-15/10.webp",
+        "alt": "2-комнатная квартира 43 м² — ул. Мешкова, 15: фотография 11",
+        "width": 809,
+        "height": 1200
+      }
+    ]
+  },
+  {
+    "agentId": "evgeniya-kargina",
+    "type": "house-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Филипчукова, 21",
+    "title": "Дом 105 м² — ул. Филипчукова, 21",
+    "price": 8500000,
+    "area": 105,
+    "landArea": 4.36,
+    "floors": 1,
+    "features": [
+      "105 м²",
+      "Участок 4,36 сот.",
+      "Один этаж"
+    ],
+    "description": "Дом в районе Первого пересечения. Кухня-гостиная, две спальни, просторная прихожая и совмещённый санузел с гидромассажной ванной. Коммуникации заменены. В спальнях ламинат, в остальных помещениях керамогранит с подогревом. Есть погреб и утеплённая пристройка без чистовой отделки. Во дворе навес для автомобиля, сад и хозпостройка с душем и туалетом. Возможен торг, рассматриваются разные формы расчёта.",
+    "contentIssues": [
+      {
+        "field": "rooms",
+        "note": "Общее число жилых комнат требует уточнения."
+      }
+    ],
+    "id": "shk-h35-shakhty-ul-filipchukova-21",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Дом в районе Первого пересечения. Кухня-гостиная, две спальни, просторная прихожая и совмещённый санузел с гидромассажной ванной. Коммуникации заменены. В спальнях ламинат, в остальных помещениях керамогранит с подогревом. Есть погреб и утеплённая пристройка без чистовой отделки. Во дворе навес для автомобиля, сад и хозпостройка с душем и туалетом. Возможен торг, рассматриваются разные формы расчёта.",
+    "image": {
+      "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/hero.webp",
+      "alt": "Дом 105 м² — ул. Филипчукова, 21",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/01.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/02.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 3",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/03.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 4",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/04.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 5",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/05.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 6",
+        "width": 1168,
+        "height": 880
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/06.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 7",
+        "width": 1168,
+        "height": 880
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/07.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 8",
+        "width": 1168,
+        "height": 880
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/08.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 9",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/09.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 10",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/10.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 11",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/11.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 12",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/12.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 13",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/13.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 14",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/14.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 15",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/15.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 16",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/16.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 17",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/17.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 18",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-h35-shakhty-ul-filipchukova-21/18.webp",
+        "alt": "Дом 105 м² — ул. Филипчукова, 21: фотография 19",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "agentId": "olesya-semutenko",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. Энтузиастов, 41",
+    "title": "Участок 14 сот. — ул. Энтузиастов, 41",
+    "price": 2600000,
+    "landArea": 14,
+    "features": [
+      "14 сот.",
+      "Фасад 20 м",
+      "Вода и газ по меже"
+    ],
+    "description": "Участок в районе улицы Хабарова. Фасад 20 м. Электричество на участке, вода и газ по меже. Есть фундамент под дом 90 м², сарай 30 м² и яма под гараж. Перед двором расположены колодец и новый септик. Установлены откатные ворота.",
+    "id": "shk-l24-shakhty-ul-entuziastov-41",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Участок в районе улицы Хабарова. Фасад 20 м. Электричество на участке, вода и газ по меже. Есть фундамент под дом 90 м², сарай 30 м² и яма под гараж. Перед двором расположены колодец и новый септик. Установлены откатные ворота.",
+    "image": {
+      "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/hero.webp",
+      "alt": "Участок 14 сот. — ул. Энтузиастов, 41",
+      "width": 1200,
+      "height": 900
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/01.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/02.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 3",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/03.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 4",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/04.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 5",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/05.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 6",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/06.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 7",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-l24-shakhty-ul-entuziastov-41/07.webp",
+        "alt": "Участок 14 сот. — ул. Энтузиастов, 41: фотография 8",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  },
+  {
+    "agentId": "olesya-semutenko",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. Октябрьская, 38",
+    "title": "Участок 7,7 сот. — ул. Октябрьская, 38",
+    "price": 600000,
+    "landArea": 7.7,
+    "features": [
+      "7,7 сот.",
+      "Фасад 12 м",
+      "Коммуникации по меже"
+    ],
+    "description": "Участок в посёлке Артём с фасадом 12 м. Коммуникации проходят по меже. На участке стоит ветхий дом под снос.",
+    "id": "shk-l25-shakhty-ul-oktyabrskaya-38",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-28",
+    "pageUpdatedAt": "2026-12-28",
+    "verifiedAt": "2026-12-28",
+    "verifiedBy": "Поручение Алексея от 28.12.2026 опубликовать проверенные объекты из локальной выгрузки Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Участок в посёлке Артём с фасадом 12 м. Коммуникации проходят по меже. На участке стоит ветхий дом под снос.",
+    "image": {
+      "src": "assets/images/listings/shk-l25-shakhty-ul-oktyabrskaya-38/hero.webp",
+      "alt": "Участок 7,7 сот. — ул. Октябрьская, 38",
+      "width": 1172,
+      "height": 720
+    },
+    "gallery": []
   }
 ]
