@@ -8569,5 +8569,690 @@
       "height": 720
     },
     "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Островского, 25",
+    "price": 2700000,
+    "description": "2-комнатная квартира в тёплом кирпичном доме. Качественный косметический ремонт. Окна металлопластиковые. Балкон застеклён.  Удобная планировка. Остаётся мебель и техника.\n\nДвор благоустроен. Есть место для парковки. \n\nШкола, садик, магазины, аптеки, остановки общественного транспорта - всё в шаговой доступности.",
+    "area": 45,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "45 м²",
+      "Этаж 4 из 4",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "title": "2-комнатная квартира 45 м² — ул. Островского, 25",
+    "id": "shk-a48-shakhty-ul-ostrovskogo-25",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "2-комнатная квартира в тёплом кирпичном доме. Качественный косметический ремонт. Окна металлопластиковые. Балкон застеклён.  Удобная планировка. Остаётся мебель и техника.\n\nДвор благоустроен. Есть место для парковки. \n\nШкола, садик, магазины, аптеки, остановки общественного транспорта - всё в шаговой доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-a48-shakhty-ul-ostrovskogo-25/hero.webp",
+      "alt": "2-комнатная квартира 45 м² — ул. Островского, 25",
+      "width": 762,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a48-shakhty-ul-ostrovskogo-25/01.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 25: фотография 2",
+        "width": 763,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a48-shakhty-ul-ostrovskogo-25/02.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 25: фотография 3",
+        "width": 764,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a48-shakhty-ul-ostrovskogo-25/03.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 25: фотография 4",
+        "width": 760,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a48-shakhty-ul-ostrovskogo-25/04.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Островского, 25: фотография 5",
+        "width": 776,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пр-кт Чернокозова, 146",
+    "price": 4300000,
+    "description": "3-комнатная квартира в тёплом кирпичном доме. Качественный ремонт. Очень удобная планировка. Центр города. Балкон застеклён. \n\nДвор благоустроен. Есть место для парковки. \n\nШкола, детский сад, магазины, аптеки, остановки общественного транспорта, рынок, парк - всё в шаговой доступности.",
+    "area": 58,
+    "rooms": 3,
+    "heating": "central",
+    "features": [
+      "58 м²",
+      "Этаж 4 из 4",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "title": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146",
+    "id": "shk-a49-shakhty-pr-kt-chernokozova-146",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "3-комнатная квартира в тёплом кирпичном доме. Качественный ремонт. Очень удобная планировка. Центр города. Балкон застеклён. \n\nДвор благоустроен. Есть место для парковки. \n\nШкола, детский сад, магазины, аптеки, остановки общественного транспорта, рынок, парк - всё в шаговой доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/hero.webp",
+      "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146",
+      "width": 720,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/01.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 2",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/02.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 3",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/03.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 4",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/04.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 5",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/05.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/06.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 7",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a49-shakhty-pr-kt-chernokozova-146/07.webp",
+        "alt": "3-комнатная квартира 58 м² — пр-кт Чернокозова, 146: фотография 8",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Мировая Коммуна, 21/18",
+    "price": 4000000,
+    "description": "2-комнатная квартира в тёплом кирпичном доме. Евроремонт. Изолированная планировка. Раздельный санузел. Застеклённый балкон. \n\nДом после капремонта. Отапливаемые подъезды.  Благоустроенный двор. Есть место для парковки. \n\nМагазины, садик, школа, аптеки, общественный транспорт - всё рядом.",
+    "area": 45,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "45 м²",
+      "Этаж 2 из 2",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "title": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18",
+    "id": "shk-a50-shakhty-ul-mirovaya-kommuna-21-18",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "2-комнатная квартира в тёплом кирпичном доме. ЕВРОРЕМОНТ. Изолированная планировка. Раздельный санузел. Застеклённый балкон. \n\nДом после капремонта. Отапливаемые подъезды.  Благоустроенный двор. Есть место для парковки. \n\nМагазины, садик, школа, аптеки, общественный транспорт - всё рядом. ",
+    "image": {
+      "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/hero.webp",
+      "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18",
+      "width": 1152,
+      "height": 864
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/01.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 2",
+        "width": 1152,
+        "height": 864
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/02.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 3",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/03.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 4",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/04.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 5",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/05.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/06.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 7",
+        "width": 1152,
+        "height": 864
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/07.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 8",
+        "width": 1152,
+        "height": 864
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/08.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 9",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/09.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 10",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/10.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 11",
+        "width": 1152,
+        "height": 864
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/11.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 12",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/12.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 13",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/13.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 14",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/14.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 15",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/15.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 16",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/16.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 17",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/17.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 18",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a50-shakhty-ul-mirovaya-kommuna-21-18/18.webp",
+        "alt": "2-комнатная квартира 45 м² — ул. Мировая Коммуна, 21/18: фотография 19",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, пер. Доронина, 16А",
+    "price": 3600000,
+    "description": "2-комнатная квартира с ЕвроремонтОМ в хорошей локации. Тёплый кирпичный дом. Очень удобная изолированная планировка. Раздельный санузел. Застеклённая большая лоджия. \n\nТехника, мебель остаётся.\n\nБлагоустроенный двор. Есть место для парковки.\n\nШкола, садик, магазины, аптеки, остановки общественного транспорта - всё рядом.",
+    "area": 46,
+    "rooms": 2,
+    "heating": "central",
+    "features": [
+      "46 м²",
+      "Этаж 2 из 3",
+      "Кирпичный дом",
+      "Центральное отопление"
+    ],
+    "title": "2-комнатная квартира 46 м² — пер. Доронина, 16А",
+    "id": "shk-a51-shakhty-per-doronina-16a",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "2-комнатная квартира с ЕВРОРЕМОНТОМ в хорошей локации. Тёплый кирпичный дом. Очень удобная изолированная планировка. Раздельный санузел. Застеклённая большая лоджия. \n\nТехника, мебель остаётся.\n\nБлагоустроенный двор. Есть место для парковки.\n\nШкола, садик, магазины, аптеки, остановки общественного транспорта - всё рядом.",
+    "image": {
+      "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/hero.webp",
+      "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А",
+      "width": 1154,
+      "height": 866
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/01.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 2",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/02.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 3",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/03.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 4",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/04.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 5",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/05.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/06.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 7",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/07.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 8",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/08.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 9",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/09.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 10",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/10.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 11",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a51-shakhty-per-doronina-16a/11.webp",
+        "alt": "2-комнатная квартира 46 м² — пер. Доронина, 16А: фотография 12",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, пер. Музыкальный, 26",
+    "price": 1600000,
+    "description": "Земельный участок в хорошей локации. Правильная прямоугольная форма. Ровный рельеф. Широкий фасад - 27 м. До центра ХБК - 2 минуты на машине. Коммуникации по меже.\n\nВсе соцобъекты рядом, в пешей доступности.",
+    "landArea": 10,
+    "features": [
+      "10 сот.",
+      "ИЖС",
+      "Фасад 27 м"
+    ],
+    "title": "Участок 10 сот. — пер. Музыкальный, 26",
+    "id": "shk-l26-shakhty-per-muzykalnyy-26",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Земельный участок в хорошей локации. Правильная прямоугольная форма. Ровный рельеф. Широкий фасад - 27 м. До центра ХБК - 2 минуты на машине. Коммуникации по меже.\n\nВсе соцобъекты рядом, в пешей доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-l26-shakhty-per-muzykalnyy-26/hero.webp",
+      "alt": "Участок 10 сот. — пер. Музыкальный, 26",
+      "width": 1200,
+      "height": 675
+    },
+    "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. Платова, 127",
+    "price": 1800000,
+    "description": "Земельный участок в удобной локации. Все коммуникации на участке (есть лицевые счета). \n\nУчасток огорожен забором из металлопрофиля. Фасад 22 м. Рельеф ровный. \n\nШкола, садик, магазины, аптеки и т.д. - всё в шаговой доступности.",
+    "landArea": 9.5,
+    "features": [
+      "9,5 сот.",
+      "ИЖС",
+      "Фасад 22 м"
+    ],
+    "title": "Участок 9,5 сот. — ул. Платова, 127",
+    "id": "shk-l27-shakhty-ul-platova-127",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Земельный участок в удобной локации. ВСЕ КОММУНИКАЦИИ на участке (есть лицевые счета). \n\nУчасток огорожен забором из металлопрофиля. Фасад 22 м. Рельеф ровный. \n\nШкола, садик, магазины, аптеки и т.д. - всё в шаговой доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-l27-shakhty-ul-platova-127/hero.webp",
+      "alt": "Участок 9,5 сот. — ул. Платова, 127",
+      "width": 1200,
+      "height": 675
+    },
+    "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. 2-я Донецкая, 19",
+    "price": 2200000,
+    "description": "Земельный участок в хорошей локации. Широкий фасад (19 м). Ровный рельеф. Все коммуникации на участке! \n\nШкола, садик, сетевые магазины, аптека и пр. - всё шаговой доступности.",
+    "landArea": 5,
+    "features": [
+      "5 сот.",
+      "ИЖС",
+      "Фасад 19 м"
+    ],
+    "title": "Участок 5 сот. — ул. 2-я Донецкая, 19",
+    "id": "shk-l28-shakhty-ul-2-ya-donetskaya-19",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Земельный участок в хорошей локации. Широкий фасад (19 м). Ровный рельеф. ВСЕ КОММУНИКАЦИИ на участке! \n\nШкола, садик, сетевые магазины, аптека и пр. - всё шаговой доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-l28-shakhty-ul-2-ya-donetskaya-19/hero.webp",
+      "alt": "Участок 5 сот. — ул. 2-я Донецкая, 19",
+      "width": 1200,
+      "height": 675
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-l28-shakhty-ul-2-ya-donetskaya-19/01.webp",
+        "alt": "Участок 5 сот. — ул. 2-я Донецкая, 19: фотография 2",
+        "width": 1200,
+        "height": 675
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "apartment-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Планировочная, 30",
+    "price": 2700000,
+    "description": "1-комнатная квартира в хорошей локации. Тёплый кирпичный дом. Комфортный 3-й этаж. Частичный косметический ремонт. Кое-что доделать надо (по чистовой отделке). Индивидуальное отопление. Большая кухня (9 кв м). Просторная лоджия.\n\nВсе соцобъекты в шаговой доступности.",
+    "area": 40,
+    "rooms": 1,
+    "heating": "individual",
+    "features": [
+      "40 м²",
+      "Этаж 3 из 3",
+      "Кирпичный дом",
+      "Индивидуальное отопление"
+    ],
+    "title": "1-комнатная квартира 40 м² — ул. Планировочная, 30",
+    "id": "shk-a52-shakhty-ul-planirovochnaya-30",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "1-комнатная квартира в хорошей локации. Тёплый кирпичный дом. Комфортный 3-й этаж. Частичный косметический ремонт. Кое-что доделать надо (по чистовой отделке). ИНДИВИДУАЛЬНОЕ отопление. Большая кухня (9 кв м). Просторная лоджия.\n\nВсе соцобъекты в шаговой доступности.",
+    "image": {
+      "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/hero.webp",
+      "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30",
+      "width": 720,
+      "height": 960
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/01.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 2",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/02.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 3",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/03.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 4",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/04.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 5",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/05.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 6",
+        "width": 720,
+        "height": 960
+      },
+      {
+        "src": "assets/images/listings/shk-a52-shakhty-ul-planirovochnaya-30/06.webp",
+        "alt": "1-комнатная квартира 40 м² — ул. Планировочная, 30: фотография 7",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "land",
+    "format": "land",
+    "location": "shakhty",
+    "address": "Шахты, ул. Егорова, 70",
+    "price": 850000,
+    "description": "Земельный участок правильной прямоугольной формы с ровным рельефом. Широкий фасад - 20 м. Коммуникации по меже. \n\nСоцобъекты рядом.",
+    "landArea": 7,
+    "features": [
+      "7 сот.",
+      "ИЖС",
+      "Фасад 20 м"
+    ],
+    "title": "Участок 7 сот. — ул. Егорова, 70",
+    "id": "shk-l29-shakhty-ul-egorova-70",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Земельный участок правильной прямоугольной формы с ровным рельефом. Широкий фасад - 20 м. Коммуникации по меже. \n\nСоцобъекты рядом.",
+    "image": {
+      "src": "assets/images/listings/shk-l29-shakhty-ul-egorova-70/hero.webp",
+      "alt": "Участок 7 сот. — ул. Егорова, 70",
+      "width": 1200,
+      "height": 675
+    },
+    "gallery": []
+  },
+  {
+    "agentId": "maria-voronina",
+    "type": "house-secondary",
+    "format": "secondary",
+    "location": "shakhty",
+    "address": "Шахты, ул. Астрономическая, 33",
+    "price": 3600000,
+    "description": "Хороший добротный дом. Косметический ремонт. Водяное отопление. Санузел в доме. Удобная планировка. Во дворе летняя кухня газифицированная. Имеется магазин с ремонтом и отоплением. \n\nШкола, садик, магазины, аптека - всё рядом.",
+    "landArea": 5.5,
+    "area": 57,
+    "rooms": 2,
+    "floors": 1,
+    "features": [
+      "57 м²",
+      "Участок 5,5 сот.",
+      "Один этаж"
+    ],
+    "title": "Дом 57 м² — ул. Астрономическая, 33",
+    "id": "shk-h36-shakhty-ul-astronomicheskaya-33",
+    "verified": true,
+    "status": "available",
+    "statusLabel": "Актуально",
+    "provenance": "office",
+    "updatedAt": "2026-12-29",
+    "pageUpdatedAt": "2026-12-29",
+    "verifiedAt": "2026-12-29",
+    "verifiedBy": "Поручение Алексея опубликовать следующие десять выгруженных объектов Topnlab со статусом «В рекламе».",
+    "descriptionOriginal": "Хороший добротный дом. Косметический ремонт. Водяное отопление. Санузел в доме. Удобная планировка. Во дворе летняя кухня газифицированная. Имеется магазин с ремонтом и отоплением. \n\nШкола, садик, магазины, аптека - всё рядом.",
+    "image": {
+      "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/hero.webp",
+      "alt": "Дом 57 м² — ул. Астрономическая, 33",
+      "width": 1200,
+      "height": 901
+    },
+    "gallery": [
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/01.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 2",
+        "width": 1200,
+        "height": 678
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/02.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 3",
+        "width": 1200,
+        "height": 678
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/03.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 4",
+        "width": 1200,
+        "height": 678
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/04.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 5",
+        "width": 1200,
+        "height": 678
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/05.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 6",
+        "width": 1200,
+        "height": 901
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/06.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 7",
+        "width": 1200,
+        "height": 901
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/07.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 8",
+        "width": 1200,
+        "height": 901
+      },
+      {
+        "src": "assets/images/listings/shk-h36-shakhty-ul-astronomicheskaya-33/08.webp",
+        "alt": "Дом 57 м² — ул. Астрономическая, 33: фотография 9",
+        "width": 900,
+        "height": 1200
+      }
+    ]
   }
 ]
